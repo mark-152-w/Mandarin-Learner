@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "char.schema.json",
+  "title": "CharFile",
+  "description": "public/data/chars.json: every character HSK words use. From Make Me a Hanzi (LGPL-3.0), kept as a separate data file so it can be replaced; Shanghainese readings from Wiktionary (CC BY-SA 4.0).",
+  "type": "object",
+  "required": ["chars"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {"type": "string"},
+    "source": {"type": "string"},
+    "chars": {"type": "array", "items": {"$ref": "#/$defs/char"}}
+  },
+  "$defs": {
+    "char": {
+      "title": "HanChar",
+      "type": "object",
+      "required": ["c", "level", "pinyin", "def", "decomp", "radical", "strokes", "inWords"],
+      "additionalProperties": false,
+      "properties": {
+        "c": {"type": "string", "minLength": 1, "maxLength": 2},
+        "level": {"$ref": "common.schema.json#/$defs/level", "description": "The lowest HSK band of a word using it."},
+        "pinyin": {"type": "array", "items": {"type": "string"}},
+        "def": {"type": "string"},
+        "decomp": {"type": "string", "description": "Ideographic description sequence (⿰⿱…); ？ marks an unknown part."},
+        "radical": {"type": "string"},
+        "etym": {
+          "type": "object",
+          "required": ["type"],
+          "additionalProperties": false,
+          "properties": {
+            "type": {"enum": ["ideographic", "pictographic", "pictophonetic"]},
+            "hint": {"type": "string"},
+            "semantic": {"type": "string"},
+            "phonetic": {"type": "string"}
+          }
+        },
+        "strokes": {"type": "integer", "minimum": 1},
+        "wu": {"type": "array", "items": {"type": "object", "required": ["r"], "additionalProperties": false, "properties": {"r": {"type": "string", "description": "Wugniu with tone (Wiktionary style, e.g. ⁶non)."}, "note": {"type": "string"}}}},
+        "inWords": {"type": "array", "items": {"$ref": "common.schema.json#/$defs/wordId"}}
+      }
+    }
+  }
+}

@@ -83,8 +83,16 @@ check('the main pages render', async (page) => {
     await page.waitForFunction(() => !document.body.innerText.includes('Loading…'), null, { timeout: 15000 })
     assert(!(await page.$("text=This page didn't load")), `${route} showed the error page`)
   }
+  await page.goto(BASE + '#/attributions')
+  await page.waitForSelector('text=Used while building the data, not shipped')
   await page.goto(BASE + '#/trophies')
   await page.waitForSelector('text=The examination ladder')
+  // the subset fonts load and are used for Chinese text
+  const fonts = await page.evaluate(async () => {
+    await document.fonts.ready
+    return ['Longmen Kai', 'Longmen Song'].map((f) => document.fonts.check(`20px "${f}"`, '童生'))
+  })
+  assert(fonts.every(Boolean), `Chinese fonts not loaded: ${fonts}`)
   assert((await page.$$('main svg.seal')).length >= 8, 'seals on the trophy page')
 })
 

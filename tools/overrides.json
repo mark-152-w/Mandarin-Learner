@@ -1,0 +1,389 @@
+{
+ "$comment": "Hand corrections to the word data. gloss = the CC-CEDICT sense (the start of one of the word's senses) to use as the drill gloss; the text always stays CC-CEDICT's. reading = which CC-CEDICT reading is primary. Every entry needs a note. validate.mjs re-checks them.",
+ "words": {
+  "钱": {
+   "note": "money, not the old coin",
+   "gloss": "money"
+  },
+  "太": {
+   "note": "too (much) is the HSK 1 sense",
+   "gloss": "too (much)"
+  },
+  "等": {
+   "note": "to wait for (HSK 1)",
+   "gloss": "to wait for"
+  },
+  "话": {
+   "note": "talk, words; dialect is a later sense",
+   "gloss": "talk"
+  },
+  "干": {
+   "note": "to do (HSK 1); the tree-trunk sense is gàn/gān etymology",
+   "gloss": "to do"
+  },
+  "块": {
+   "note": "the money classifier is the HSK 1 use",
+   "gloss": "(coll.) classifier for money"
+  },
+  "关": {
+   "note": "to close (HSK 1)",
+   "gloss": "to close"
+  },
+  "奶": {
+   "note": "milk",
+   "gloss": "milk"
+  },
+  "别": {
+   "note": "don't …! (HSK 1)",
+   "gloss": "don't"
+  },
+  "次": {
+   "note": "the classifier for times is the HSK 1 use",
+   "gloss": "classifier for enumerated events"
+  },
+  "字": {
+   "note": "character",
+   "gloss": "character"
+  },
+  "先生": {
+   "note": "Mr., sir",
+   "gloss": "mister"
+  },
+  "电": {
+   "note": "electricity",
+   "gloss": "electricity"
+  },
+  "课": {
+   "note": "lesson",
+   "gloss": "lesson"
+  },
+  "包": {
+   "note": "bag (HSK 1)",
+   "gloss": "bag"
+  },
+  "楼": {
+   "note": "building",
+   "gloss": "storied building"
+  },
+  "号": {
+   "note": "day of the month (HSK 1)",
+   "gloss": "day of the month"
+  },
+  "老": {
+   "note": "old",
+   "gloss": "old (of people)"
+  },
+  "打": {
+   "note": "to hit; HSK 1 uses 打 in 打电话, 打车",
+   "gloss": "to hit"
+  },
+  "叫": {
+   "note": "to be called (你叫什么名字)",
+   "gloss": "to be called"
+  },
+  "一块儿": {
+   "note": "together (HSK 1)",
+   "gloss": "together"
+  },
+  "没事儿": {
+   "note": "it's nothing",
+   "gloss": "it's nothing"
+  },
+  "本子": {
+   "note": "notebook",
+   "gloss": "notebook"
+  },
+  "热": {
+   "note": "hot",
+   "gloss": "hot"
+  },
+  "里": {
+   "note": "inside",
+   "gloss": "inside"
+  },
+  "点": {
+   "note": "o'clock (HSK 1)",
+   "gloss": "(after a number) o'clock"
+  },
+  "本": {
+   "note": "the classifier for books is the HSK 1 use",
+   "gloss": "classifier for books"
+  },
+  "门": {
+   "note": "door",
+   "gloss": "door"
+  },
+  "大家": {
+   "note": "everyone",
+   "gloss": "everyone"
+  },
+  "一般": {
+   "note": "HSK 2 sense",
+   "gloss": "ordinary"
+  },
+  "刚": {
+   "note": "HSK 2 sense",
+   "gloss": "just"
+  },
+  "道": {
+   "note": "to say (知道, 道歉 aside, 道 as a verb)",
+   "gloss": "to say"
+  },
+  "心里": {
+   "note": "HSK 2 sense",
+   "gloss": "heart"
+  },
+  "十分": {
+   "note": "very",
+   "gloss": "very"
+  },
+  "封": {
+   "note": "HSK 2 sense",
+   "gloss": "classifier for sealed"
+  },
+  "店": {
+   "note": "HSK 2 sense",
+   "gloss": "(bound form) shop"
+  },
+  "酒店": {
+   "note": "HSK 2 sense",
+   "gloss": "hotel"
+  },
+  "一直": {
+   "note": "HSK 2 sense",
+   "gloss": "continuously"
+  },
+  "不过": {
+   "note": "HSK 2 sense",
+   "gloss": "but"
+  },
+  "条": {
+   "note": "HSK 2 sense",
+   "gloss": "classifier for long thin"
+  },
+  "场": {
+   "note": "HSK 2 sense",
+   "gloss": "classifier for sporting"
+  },
+  "蓝": {
+   "note": "HSK 2 sense",
+   "gloss": "blue"
+  },
+  "挺": {
+   "note": "HSK 2 sense",
+   "gloss": "very"
+  },
+  "克": {
+   "note": "HSK 2 sense",
+   "gloss": "gram"
+  },
+  "队": {
+   "note": "HSK 2 sense",
+   "gloss": "team"
+  },
+  "度": {
+   "note": "HSK 2 sense",
+   "gloss": "degree (angles"
+  },
+  "经常": {
+   "note": "HSK 2 sense",
+   "gloss": "frequently"
+  },
+  "交通": {
+   "note": "HSK 2 sense",
+   "gloss": "traffic"
+  },
+  "心中": {
+   "note": "HSK 2 sense",
+   "gloss": "in one's heart"
+  },
+  "接着": {
+   "note": "HSK 2 sense",
+   "gloss": "then"
+  },
+  "网站": {
+   "note": "HSK 2 sense",
+   "gloss": "website"
+  },
+  "卡": {
+   "note": "HSK 2 sense",
+   "gloss": "(loanword) card"
+  },
+  "段": {
+   "note": "HSK 2 sense",
+   "gloss": "classifier for stories"
+  },
+  "节": {
+   "note": "HSK 2 sense",
+   "gloss": "classifier for segments"
+  },
+  "位": {
+   "note": "HSK 2 sense",
+   "gloss": "classifier for people"
+  },
+  "像": {
+   "note": "HSK 2 sense",
+   "gloss": "to be like"
+  },
+  "出口": {
+   "note": "HSK 2 sense",
+   "gloss": "an exit"
+  },
+  "表": {
+   "note": "HSK 2 sense",
+   "gloss": "watch (timepiece)"
+  },
+  "占": {
+   "note": "HSK 2 sense",
+   "gloss": "to occupy"
+  },
+  "不错": {
+   "note": "HSK 2 sense",
+   "gloss": "not bad"
+  },
+  "带": {
+   "note": "to carry; to bring",
+   "gloss": "to carry"
+  },
+  "年": {
+   "note": "HSK 1–2 sense",
+   "gloss": "year"
+  },
+  "跟": {
+   "note": "with (跟我一起)",
+   "gloss": "with"
+  },
+  "回": {
+   "note": "HSK 1–2 sense",
+   "gloss": "to return"
+  },
+  "月": {
+   "note": "HSK 1–2 sense",
+   "gloss": "month"
+  },
+  "才": {
+   "note": "HSK 1–2 sense",
+   "gloss": "just now"
+  },
+  "日": {
+   "note": "HSK 1–2 sense",
+   "gloss": "day"
+  },
+  "准备": {
+   "note": "HSK 1–2 sense",
+   "gloss": "to prepare"
+  },
+  "越": {
+   "note": "the more… (越来越)",
+   "gloss": "the more"
+  },
+  "腿": {
+   "note": "HSK 1–2 sense",
+   "gloss": "leg"
+  },
+  "层": {
+   "note": "HSK 1–2 sense",
+   "gloss": "floor (of a building)"
+  },
+  "篇": {
+   "note": "HSK 1–2 sense",
+   "gloss": "classifier for written"
+  },
+  "打印": {
+   "note": "HSK 1–2 sense",
+   "gloss": "to print out"
+  },
+  "开学": {
+   "note": "HSK 1–2 sense",
+   "gloss": "the start of a new term"
+  },
+  "中餐": {
+   "note": "HSK 1–2 sense",
+   "gloss": "Chinese food"
+  },
+  "接下来": {
+   "note": "HSK 1–2 sense",
+   "gloss": "next"
+  },
+  "流行": {
+   "note": "HSK 1–2 sense",
+   "gloss": "fashionable"
+  },
+  "响": {
+   "note": "HSK 1–2 sense",
+   "gloss": "loud"
+  },
+  "遍": {
+   "note": "HSK 1–2 sense",
+   "gloss": "classifier for actions"
+  },
+  "装": {
+   "note": "to pretend; also to install",
+   "gloss": "to pretend"
+  },
+  "题": {
+   "note": "HSK 1–2 sense",
+   "gloss": "exam question"
+  },
+  "角": {
+   "note": "HSK 1–2 sense",
+   "gloss": "corner"
+  },
+  "一起": {
+   "note": "HSK 1–2 sense",
+   "gloss": "together"
+  },
+  "请": {
+   "note": "HSK 1–2 sense",
+   "gloss": "please"
+  },
+  "差": {
+   "note": "HSK 1–2 sense",
+   "gloss": "to fall short"
+  },
+  "考": {
+   "note": "HSK 1–2 sense",
+   "gloss": "to take an exam"
+  },
+  "当": {
+   "note": "when (当…的时候)",
+   "gloss": "when"
+  },
+  "笔记": {
+   "note": "HSK 1–2 sense",
+   "gloss": "notes"
+  },
+  "成绩": {
+   "note": "HSK 1–2 sense",
+   "gloss": "grades"
+  },
+  "子": {
+   "note": "HSK 1–2 sense",
+   "gloss": "child"
+  },
+  "为": {
+   "reading": "wei4",
+   "note": "HSK 2 为 is wèi (for, because of); wéi comes later in 认为, 成为"
+  },
+  "只": {
+   "gloss": "classifier for birds",
+   "note": "HSK 1–2 sense"
+  },
+  "穿": {
+   "gloss": "to wear",
+   "note": "HSK 1 sense"
+  },
+  "水平": {
+   "gloss": "level",
+   "note": "HSK 2 sense"
+  },
+  "周": {
+   "gloss": "week",
+   "note": "HSK 2 sense"
+  },
+  "云": {
+   "gloss": "cloud",
+   "note": "the common noun, not the province"
+  }
+ }
+}

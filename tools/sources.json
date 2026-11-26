@@ -2,57 +2,142 @@
   "hsk": {
     "name": "Complete HSK Vocabulary (HSK 3.0 word list)",
     "url": "https://github.com/drkameleon/complete-hsk-vocabulary",
+    "commit": "7ac65bf1a6387d35f1ade478906172a19311c7f9",
     "licence": "MIT",
     "licenceUrl": "https://github.com/drkameleon/complete-hsk-vocabulary/blob/main/LICENSE",
-    "status": "pinned and ingested in Phase 2"
+    "provenance": "OCR of the official HSK 3.0 syllabus (教育部/中文联盟 2021, GF 0025-2021); its meanings come from CC-CEDICT.",
+    "changes": "Kept the HSK 3.0 bands (new-1 … new-7), pinyin, parts of speech, frequency, classifiers and traditional forms. Glosses replaced by CC-CEDICT's, shortened for drills.",
+    "files": {
+      "hsk/complete.json": "https://raw.githubusercontent.com/drkameleon/complete-hsk-vocabulary/{commit}/complete.json",
+      "hsk/LICENSE": "https://raw.githubusercontent.com/drkameleon/complete-hsk-vocabulary/{commit}/LICENSE"
+    }
+  },
+  "hsk2": {
+    "name": "hsk-vocabulary (HSK 2.0 word list with pinyin), tie-breaker only",
+    "url": "https://github.com/clem109/hsk-vocabulary",
+    "commit": "f3dc9d12ae00d04fa3676b0bd4c43cd58de2c264",
+    "licence": "MIT",
+    "licenceUrl": "https://github.com/clem109/hsk-vocabulary/blob/master/LICENSE",
+    "buildOnly": true,
+    "provenance": "From gigacool/hanyu-shuiping-kaoshi (the HSK 2.0 syllabus). Used only to choose which CC-CEDICT reading a polyphonic HSK word means; nothing from it is shipped.",
+    "files": {
+      "hsk2/hsk-level-1.json": "https://raw.githubusercontent.com/clem109/hsk-vocabulary/{commit}/hsk-vocab-json/hsk-level-1.json",
+      "hsk2/hsk-level-2.json": "https://raw.githubusercontent.com/clem109/hsk-vocabulary/{commit}/hsk-vocab-json/hsk-level-2.json",
+      "hsk2/hsk-level-3.json": "https://raw.githubusercontent.com/clem109/hsk-vocabulary/{commit}/hsk-vocab-json/hsk-level-3.json",
+      "hsk2/hsk-level-4.json": "https://raw.githubusercontent.com/clem109/hsk-vocabulary/{commit}/hsk-vocab-json/hsk-level-4.json",
+      "hsk2/hsk-level-5.json": "https://raw.githubusercontent.com/clem109/hsk-vocabulary/{commit}/hsk-vocab-json/hsk-level-5.json",
+      "hsk2/hsk-level-6.json": "https://raw.githubusercontent.com/clem109/hsk-vocabulary/{commit}/hsk-vocab-json/hsk-level-6.json"
+    }
   },
   "cedict": {
     "name": "CC-CEDICT",
     "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "status": "pinned and ingested in Phase 2"
+    "changes": "Glosses shortened and merged per HSK word; readings used to check pinyin and segment sentences.",
+    "files": {
+      "cedict/cedict.txt.gz": "https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdbg.txt.gz"
+    }
   },
   "makemeahanzi": {
     "name": "Make Me a Hanzi (character dictionary)",
     "url": "https://github.com/skishore/makemeahanzi",
+    "commit": "bddc96d41bef78427ed0e034e9f7e31d71fd1b92",
     "licence": "LGPL-3.0",
     "licenceUrl": "https://www.gnu.org/licenses/lgpl-3.0.html",
-    "status": "pinned and ingested in Phase 2"
+    "changes": "Only the characters used by HSK words; fields renamed (decomposition, radical, etymology hint and components). Shipped as a separate data file, replaceable without rebuilding the app.",
+    "files": {
+      "makemeahanzi/dictionary.txt": "https://raw.githubusercontent.com/skishore/makemeahanzi/{commit}/dictionary.txt",
+      "makemeahanzi/COPYING": "https://raw.githubusercontent.com/skishore/makemeahanzi/{commit}/COPYING"
+    }
   },
   "strokes": {
-    "name": "hanzi-writer-data (stroke order, from Make Me a Hanzi and Arphic fonts)",
+    "name": "hanzi-writer-data (stroke order; derived from Make Me a Hanzi and Arphic's fonts)",
     "url": "https://github.com/chanind/hanzi-writer-data",
+    "npm": "hanzi-writer-data@2.0.1",
     "licence": "Arphic Public License",
     "licenceUrl": "https://github.com/chanind/hanzi-writer-data/blob/master/ARPHICPL.TXT",
-    "status": "pinned and ingested in Phase 2"
+    "changes": "Only the characters used by HSK words, copied unchanged one file per character."
   },
   "tatoeba": {
     "name": "Tatoeba (example sentences)",
     "url": "https://tatoeba.org",
     "licence": "CC BY 2.0 FR",
     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
-    "status": "pinned and ingested in Phase 2"
+    "changes": "Selected sentences only, text unchanged (none converted from traditional characters); pinyin and word boundaries added. Every author is credited in credits/tatoeba.txt.",
+    "credits": "credits/tatoeba.txt",
+    "files": {
+      "tatoeba/cmn_sentences_detailed.tsv.bz2": "https://downloads.tatoeba.org/exports/per_language/cmn/cmn_sentences_detailed.tsv.bz2",
+      "tatoeba/eng_sentences_detailed.tsv.bz2": "https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences_detailed.tsv.bz2",
+      "tatoeba/eng_sentences_CC0.tsv.bz2": "https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences_CC0.tsv.bz2",
+      "tatoeba/cmn_sentences_CC0.tsv.bz2": "https://downloads.tatoeba.org/exports/per_language/cmn/cmn_sentences_CC0.tsv.bz2",
+      "tatoeba/cmn-eng_links.tsv.bz2": "https://downloads.tatoeba.org/exports/per_language/cmn/cmn-eng_links.tsv.bz2"
+    }
   },
   "yahwe": {
     "name": "rime-yahwe_zaonhe (Shanghainese word list, Wu Chinese Society romanisation)",
     "url": "https://github.com/wugniu/rime-yahwe_zaonhe",
+    "commit": "dcc476631b761c900cb65cafc07bfa154c7409e9",
     "licence": "CC0 1.0",
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "status": "pinned and ingested in Phase 2"
+    "changes": "Not shipped. Consulted by tools/validate.mjs to check that a Shanghainese word exists and how its syllables are spelled (romanisation converted to Wugniu).",
+    "files": {
+      "wu/yahwe_zaonhe.dict.yaml": "https://raw.githubusercontent.com/wugniu/rime-yahwe_zaonhe/{commit}/yahwe_zaonhe.dict.yaml",
+      "wu/yahwe-LICENSE": "https://raw.githubusercontent.com/wugniu/rime-yahwe_zaonhe/{commit}/LICENSE.txt"
+    },
+    "buildOnly": true,
+    "provenance": "Converted from rime/rime-wugniu's wugniu_lopha.dict.yaml (GPL-3.0, word tables by 上海閒話abc and 吳語越音). The CC0 dedication can't cover data the converters don't own, so the list is used only at build time to check hand-written phrases; nothing from it is shipped."
   },
   "qiannairong": {
     "name": "shanghaineseromanization (Shanghainese word list, Qian Nairong romanisation)",
     "url": "https://github.com/Cathaylaboratory/shanghaineseromanization",
+    "commit": "e23bcb1f98958d2d630e80132fa2d6b9a26c8c9c",
     "licence": "CC0 1.0",
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "status": "pinned and ingested in Phase 2"
+    "changes": "Not shipped. Consulted by tools/validate.mjs to check that a Shanghainese word exists and how its syllables are spelled (romanisation converted to Wugniu).",
+    "files": {
+      "wu/qiannairong.dict.yaml": "https://raw.githubusercontent.com/Cathaylaboratory/shanghaineseromanization/{commit}/qiannairong.dict.yaml",
+      "wu/qiannairong-LICENSE": "https://raw.githubusercontent.com/Cathaylaboratory/shanghaineseromanization/{commit}/LICENSE.txt"
+    },
+    "buildOnly": true,
+    "provenance": "Converted from rime/rime-wugniu's wugniu_lopha.dict.yaml (GPL-3.0, word tables by 上海閒話abc and 吳語越音). The CC0 dedication can't cover data the converters don't own, so the list is used only at build time to check hand-written phrases; nothing from it is shipped."
   },
   "wiktionary": {
-    "name": "Wiktionary (Shanghainese pronunciations), via Wiktextract / kaikki.org",
+    "name": "Wiktionary (Shanghainese pronunciations), via Wiktextract on kaikki.org",
     "url": "https://en.wiktionary.org",
+    "via": {
+      "name": "kaikki.org (Wiktextract, Tatu Ylonen)",
+      "url": "https://kaikki.org/dictionary/Chinese/"
+    },
     "licence": "CC BY-SA 4.0 and GFDL",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "status": "checked and ingested in Phase 2"
+    "licenceUrl": "https://en.wiktionary.org/wiki/Wiktionary:Copyrights",
+    "changes": "Only the Northern Wu (Shanghai) Wugniu readings with their tones, for words the course uses.",
+    "stream": {
+      "wiktionary/wu.jsonl": "https://kaikki.org/dictionary/Chinese/kaikki.org-dictionary-Chinese.jsonl"
+    }
+  },
+  "font-kai": {
+    "name": "LXGW WenKai (霞鹜文楷), subset and renamed \"Longmen Kai\"",
+    "url": "https://github.com/lxgw/LxgwWenKai",
+    "commit": "f4cc16fa07f7d115135d203065e711d43c3076d3",
+    "licence": "SIL OFL 1.1",
+    "licenceUrl": "https://github.com/lxgw/LxgwWenKai/blob/main/OFL.txt",
+    "changes": "Subset to the characters the app uses (tools/fonts.py) and renamed in every name-table field, since the OFL reserves the names 霞鹜, 霞鶩, 落霞孤鹜, 落霞孤鶩 and LXGW. Copyright notice kept; OFL.txt ships with the fonts.",
+    "files": {
+      "fonts/LXGWWenKai-Regular.ttf": "https://raw.githubusercontent.com/lxgw/LxgwWenKai/{commit}/fonts/TTF/LXGWWenKai-Regular.ttf",
+      "fonts/LXGW-OFL.txt": "https://raw.githubusercontent.com/lxgw/LxgwWenKai/{commit}/OFL.txt"
+    }
+  },
+  "font-song": {
+    "name": "Noto Serif SC, subset and renamed \"Longmen Song\"",
+    "url": "https://github.com/notofonts/noto-cjk",
+    "commit": "f8d157532fbfaeda587e826d4cd5b21a49186f7c",
+    "licence": "SIL OFL 1.1",
+    "licenceUrl": "https://github.com/notofonts/noto-cjk/blob/main/Serif/LICENSE",
+    "changes": "Subset to the characters the app uses (tools/fonts.py) and renamed (no Reserved Font Name is declared; renamed anyway so the subset is never mistaken for the full font). Copyright notice kept; the OFL text ships with the fonts.",
+    "files": {
+      "fonts/NotoSerifSC-Regular.otf": "https://raw.githubusercontent.com/notofonts/noto-cjk/{commit}/Serif/SubsetOTF/SC/NotoSerifSC-Regular.otf",
+      "fonts/Noto-LICENSE.txt": "https://raw.githubusercontent.com/notofonts/noto-cjk/{commit}/Serif/LICENSE"
+    }
   }
 }

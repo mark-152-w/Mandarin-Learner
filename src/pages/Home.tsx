@@ -153,7 +153,7 @@ export default function Home() {
               saying was used of scholars who passed the imperial examinations.
             </p>
             <p className="text-sm text-ink-soft">
-              Every right answer here moves you up the examination ladder, from <Zh py="tóng shēng">童生</Zh> to <Zh py="zhuàng yuan">状元</Zh>. XP
+              Every right answer here moves you up the examination ladder, from <Zh py="tóng shēng">童生</Zh> to <Zh py="zhuàng yuán">状元</Zh>. XP
               comes only from real recall: things you nearly forgot pay most, things you know cold pay little, and repeats pay nothing.
             </p>
           </div>

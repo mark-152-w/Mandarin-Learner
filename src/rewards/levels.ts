@@ -15,7 +15,7 @@ export const RANKS: Rank[] = [
   { minLevel: 19, zh: '进士', py: 'jìn shì', en: 'Palace graduate' },
   { minLevel: 27, zh: '探花', py: 'tàn huā', en: 'Third in the palace exam' },
   { minLevel: 36, zh: '榜眼', py: 'bǎng yǎn', en: 'Second in the palace exam' },
-  { minLevel: 46, zh: '状元', py: 'zhuàng yuan', en: 'First in the palace exam' },
+  { minLevel: 46, zh: '状元', py: 'zhuàng yuán', en: 'First in the palace exam' },
 ]
 
 /** The top rank: reaching it plays the carp-to-dragon animation. */

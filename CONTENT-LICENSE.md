@@ -1,21 +1,70 @@
 # Content and data licences
 
-- **Code** (everything under `src/`, `scripts/`, `tools/`, `e2e/` that isn't data): MIT, see `LICENSE`.
-- **Data and content**: each file under its source's licence. The full map, with every source's pinned version,
-  the changes made to it and the remaining risks, is written in Phase 2 when the data is ingested.
+龙门's **code** is MIT (`LICENSE`): everything under `src/`, `scripts/`, `tools/` and `e2e/` that isn't data. Each
+**data** file stays under the licence of the source it comes from, listed below with what was changed. The app may be
+sold later, so every source shipped allows commercial use; nothing non-commercial (NC), no-derivatives (ND),
+unlicensed or "used with permission" ships. `tools/licenses-audit.mjs` checks every file of the built site against
+these sources at the end of `npm run build`, and fails the build otherwise. Pinned versions are in
+`tools/sources.json`; dated downloads are recorded with their sha256 in `tools/raw/manifest.json` when fetched.
 
-Planned sources and their licences (see `tools/sources.json`):
+## Shipped data
 
-| Source | Licence | Used for |
+| Files | Source | Licence | Changes |
+|---|---|---|---|
+| `src/data/lexicon/*.json` (words, bands, pinyin, parts of speech, frequency) | [Complete HSK Vocabulary](https://github.com/drkameleon/complete-hsk-vocabulary) @ `7ac65bf` | MIT | HSK 3.0 bands kept; readings normalised; malformed numeric pinyin repaired |
+| the same files: glosses, meanings, measure words, readings, traditional forms | [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict), export of 2026-11-26 | **CC BY-SA 4.0** | senses split and de-duplicated; a short gloss chosen per word (`tools/overrides.json` picks among CEDICT's own senses for about 100 HSK 1–2 words); "erhua variant of X" resolved to X's senses |
+| `src/data/syllables.json` (pinyin syllable inventory, one-character example per syllable+tone) | CC-CEDICT, HSK list | CC BY-SA 4.0 | derived lists |
+| `src/data/sentences/*.json`, `src/data/names.json` | [Tatoeba](https://tatoeba.org), export of 2026-11-21 | **CC BY 2.0 FR** (some English translations CC0) | sentences selected, **text unchanged**; pinyin (from the dictionary) and word boundaries added |
+| `src/data/stats/coverage.json` | derived from the Tatoeba sentences and the HSK list | CC BY 2.0 FR | word-token counts |
+| `public/data/chars.json` (decomposition, radical, etymology) | [Make Me a Hanzi](https://github.com/skishore/makemeahanzi) `dictionary.txt` @ `bddc96d` | **LGPL-3.0** | only the 2,970 characters HSK words use; fields renamed. A separate data file, loaded at runtime, so it can be replaced without rebuilding the app. Licence texts: `public/data/LGPL-3.0.txt`, `GPL-3.0.txt` (the LGPL is a set of permissions on top of the GPL), and Make Me a Hanzi's notice `makemeahanzi-COPYING.txt`. Its own sources (Unihan, CJKlib) are permissively licensed |
+| the same file: `wu` (Shanghainese readings of characters) | [Wiktionary](https://en.wiktionary.org) via [Wiktextract / kaikki.org](https://kaikki.org/dictionary/Chinese/), dump of 2026-10-30 | **CC BY-SA 4.0** (and GFDL) | only Shanghai Wugniu readings; credit: Wiktionary contributors |
+| `public/strokes/**` | [hanzi-writer-data](https://github.com/chanind/hanzi-writer-data) 2.0.1, derived from Make Me a Hanzi's `graphics.txt` and Arphic's fonts | **Arphic Public License** | the 2,970 HSK characters, files copied unchanged; licence: `public/strokes/ARPHICPL.TXT`. Credit: Arphic Technology and Make Me a Hanzi |
+| `src/fonts/longmen-kai-*.woff2` | [LXGW WenKai](https://github.com/lxgw/LxgwWenKai) @ `f4cc16f` | **SIL OFL 1.1** | subset to the characters the app shows and renamed "Longmen Kai" in every name field: the OFL reserves the names 霞鹜, 霞鶩, 落霞孤鹜, 落霞孤鶩 and LXGW. Copyright notice kept; licence: `public/fonts/OFL-LongmenKai.txt` |
+| `src/fonts/longmen-song-*.woff2` | [Noto Serif SC](https://github.com/notofonts/noto-cjk) @ `f8d1575` | **SIL OFL 1.1** (no Reserved Font Name) | subset and renamed "Longmen Song"; copyright kept; licence: `public/fonts/OFL-LongmenSong.txt` |
+| EB Garamond (latin and latin-ext subsets, via npm `@fontsource/eb-garamond`) | The EB Garamond Project Authors | SIL OFL 1.1 (no Reserved Font Name) | unchanged |
+| `public/credits/tatoeba.txt` | generated | — | the author of every shipped sentence and translation |
+
+**Share-alike.** The word data derives from CC-CEDICT, so the lexicon files are released under CC BY-SA 4.0 with
+attribution: anyone may reuse them on the same terms. That doesn't extend to the app's code, which stays MIT, and it
+doesn't stop the app being sold.
+
+**The HSK list** was OCR'd from the Ministry of Education's syllabus 《国际中文教育中文水平等级标准》 (GF 0025-2021).
+A list of words is mostly fact, so the risk is low; the syllabus is credited anyway.
+
+**Tatoeba.** Most sentences are CC BY 2.0 FR, but Tatoeba says some carry other licences, and its exports don't list
+a licence per sentence. So: every shipped sentence's author (and each translation's) is credited by name; English
+translations from the CC0 export are preferred where a sentence has one; and no sentence's text was edited (there is
+no traditional → simplified conversion: a sentence in traditional characters is dropped), in case any is ND. No
+Mandarin sentence is in Tatoeba's CC0 export. The remaining risk is a sentence whose author chose a licence other than
+CC BY without the export saying so; any such sentence can be removed by id.
+
+## Used to build, not shipped
+
+| Source | Licence | Use |
 |---|---|---|
-| complete-hsk-vocabulary (HSK 3.0 list) | MIT | words, levels, pinyin, POS, frequency, classifiers |
-| CC-CEDICT | CC BY-SA 4.0 | glosses, meanings, readings outside HSK |
-| Make Me a Hanzi `dictionary.txt` | LGPL-3.0 | character decomposition, radical, etymology |
-| hanzi-writer-data | Arphic Public License | stroke order |
-| Tatoeba | CC BY 2.0 FR | example sentences |
-| rime-yahwe_zaonhe, shanghaineseromanization | CC0 1.0 | Shanghainese word lists |
-| Wiktionary via kaikki.org | CC BY-SA 4.0 + GFDL | Shanghainese tones |
-| EB Garamond (Fontsource) | SIL OFL 1.1, no Reserved Font Name | Latin and pinyin text |
+| [hsk-vocabulary](https://github.com/clem109/hsk-vocabulary) (HSK 2.0 list with pinyin) | MIT | a vote on which CC-CEDICT reading of a polyphonic HSK word is primary |
+| [rime-yahwe_zaonhe](https://github.com/wugniu/rime-yahwe_zaonhe), [shanghaineseromanization](https://github.com/Cathaylaboratory/shanghaineseromanization) | labelled CC0 1.0, provenance doubtful (below) | build-time checks of hand-written Shanghainese |
+| [pinyin-pro](https://github.com/zh-lx/pinyin-pro), [opencc-js](https://github.com/nk2028/opencc-js) | MIT | context readings to check sentence pinyin; the simplified-only test |
 
-Not used, by decision: ZaonheIn's readings and syllable audio (permission was personal to that project),
-rime-wugniu_zaonhe (no licence), rime-wugniu (GPL-3.0), wugniu.com data, the Speech Accent Archive (non-commercial).
+**The two Shanghainese word lists.** Both repos carry a CC0 dedication, but rime-yahwe_zaonhe's README says its
+table is a conversion of `wugniu_lopha.dict.yaml` from [rime/rime-wugniu](https://github.com/rime/rime-wugniu), which
+is GPL-3.0, and both lists credit the same original table makers (上海閒話abc, 吳語越音). A converter can't
+dedicate to the public domain data it doesn't own. So nothing derived from these lists is shipped or committed:
+they're read from `tools/raw/` at build time to check that a hand-written phrase's words exist and how their
+syllables are spelled, and that check is skipped where the raw files aren't present (CI). Per-character Shanghainese
+readings ship from Wiktionary instead.
+
+## Not used, by decision
+
+- ZaonheIn's readings table and its 681 syllable recordings (`yuanhao-chen-nyoeghau/ZaonheIn`): the repo is MIT, but
+  its acknowledgements say the readings come from 吳語學堂 (wugniu.com) and the audio is used with personal
+  permission from 飛德. That permission doesn't pass to anyone else. If written permission from wugniu.com is obtained
+  later, record it here.
+- NGLI/rime-wugniu_zaonhe (no licence), rime/rime-wugniu (GPL-3.0), wugniu.com data (no licence), the Speech Accent
+  Archive (non-commercial).
+
+## Hand-written content
+
+Course content written for the app (grammar explanations, stories, dialogues, Shanghainese phrases, card texts) is
+CC BY-SA 4.0, like the dictionary data it builds on. Recordings, when they exist, will be listed here with each
+speaker's written licence.

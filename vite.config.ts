@@ -32,19 +32,29 @@ export default defineConfig({
         ],
       },
       workbox: {
-        // Precache the app, core lexicon (A1–C2) and A1–B1 sentences; the rare-word tail (chunks and its search index)
-        // and B2/C1 sentences are cached on first use.
-        globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
-        globIgnores: ['**/lex/X*', '**/index-ext-*', '**/sent/B2*', '**/sent/C1*'],
+        // Precache the app, HSK 1–4 words, sentences, characters and strokes, and the core font subsets. HSK 5–9
+        // chunks, their strokes and the ext font subsets are cached on first use (Settings can fetch them all).
+        globPatterns: ['**/*.{js,css,html,svg,png,woff2}', 'data/*.json', 'strokes/core/*.json'],
+        globIgnores: ['**/lex/L[5-7]*', '**/sent/L[5-7]*', '**/*-ext-*.woff2', 'strokes/ext/**'],
         maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
         navigateFallback: 'index.html',
         // the licence and credit files are opened as pages, not the app
         navigateFallbackDenylist: [/\.txt$/],
         runtimeCaching: [
           {
-            urlPattern: /\/assets\/(lex\/X|index-ext-|sent\/(B2|C1)).*\.js$/,
+            urlPattern: /\/assets\/(lex|sent)\/L[5-7].*\.js$/,
             handler: 'CacheFirst',
-            options: { cacheName: 'lexicon-ext', expiration: { maxEntries: 20 } },
+            options: { cacheName: 'data-ext', expiration: { maxEntries: 20 } },
+          },
+          {
+            urlPattern: /\/assets\/.*-ext-.*\.woff2$/,
+            handler: 'CacheFirst',
+            options: { cacheName: 'fonts-ext', expiration: { maxEntries: 8 } },
+          },
+          {
+            urlPattern: /\/strokes\/ext\/.*\.json$/,
+            handler: 'CacheFirst',
+            options: { cacheName: 'strokes-ext', expiration: { maxEntries: 2500 } },
           },
         ],
       },
@@ -54,11 +64,11 @@ export default defineConfig({
     chunkSizeWarningLimit: 4000, // lexicon chunks are large by design and lazy-loaded
     rollupOptions: {
       output: {
-        // keep lexicon chunks recognisable so the service worker can treat them separately
+        // keep data chunks recognisable so the service worker can treat them separately
         chunkFileNames: (chunk) =>
           chunk.facadeModuleId?.includes('/data/sentences/')
             ? 'assets/sent/[name]-[hash].js'
-            : /^[ABCX]\d$/.test(chunk.name)
+            : chunk.facadeModuleId?.includes('/data/lexicon/')
               ? 'assets/lex/[name]-[hash].js'
               : 'assets/[name]-[hash].js',
       },

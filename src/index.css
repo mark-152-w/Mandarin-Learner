@@ -6,10 +6,10 @@
  * Token names are shared with the components (paper, ink, red = the action colour, line…).
  */
 @theme {
-  --font-serif: 'EB Garamond', 'Longmen Song', 'Noto Serif SC', 'Songti SC', 'SimSun', Georgia, serif;
-  --font-sans: 'EB Garamond', 'Longmen Song', 'Noto Serif SC', 'Songti SC', Georgia, serif;
+  --font-serif: 'EB Garamond', 'Longmen Song', 'Longmen Kai', 'Noto Serif SC', 'Songti SC', 'SimSun', Georgia, serif;
+  --font-sans: 'EB Garamond', 'Longmen Song', 'Longmen Kai', 'Noto Serif SC', 'Songti SC', Georgia, serif;
   --font-kai: 'Longmen Kai', 'Kaiti SC', 'STKaiti', 'KaiTi', 'Longmen Song', serif;
-  --font-song: 'Longmen Song', 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
+  --font-song: 'Longmen Song', 'Longmen Kai', 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
   --color-paper: var(--paper);
   --color-paper-2: var(--paper-2);
   --color-ink: var(--ink);

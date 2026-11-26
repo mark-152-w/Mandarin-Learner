@@ -1,0 +1,53 @@
+{
+ "$comment": "Names allowed in example sentences, with their CC-CEDICT reading.",
+ "names": {
+  "汤姆": {
+   "pinyin": "Tāng mǔ",
+   "gloss": "Tom (name)"
+  },
+  "玛丽": {
+   "pinyin": "Mǎ lì",
+   "gloss": "Mary or Marie (name)"
+  },
+  "约翰": {
+   "pinyin": "Yuē hàn",
+   "gloss": "John (name)"
+  },
+  "杰克": {
+   "pinyin": "Jié kè",
+   "gloss": "Jack (name)"
+  },
+  "比尔": {
+   "pinyin": "Bǐ ěr",
+   "gloss": "Bill (name)"
+  },
+  "凯特": {
+   "pinyin": "Kǎi tè",
+   "gloss": "Kate (name)"
+  },
+  "露西": {
+   "pinyin": "Lù xī",
+   "gloss": "Lucy"
+  },
+  "大卫": {
+   "pinyin": "Dà wèi",
+   "gloss": "(name) David"
+  },
+  "安娜": {
+   "pinyin": "Ān nà",
+   "gloss": "Anna (name)"
+  },
+  "保罗": {
+   "pinyin": "Bǎo luó",
+   "gloss": "Paul"
+  },
+  "史密斯": {
+   "pinyin": "Shǐ mì sī",
+   "gloss": "Smith (name)"
+  },
+  "布朗": {
+   "pinyin": "Bù lǎng",
+   "gloss": "(name) Brown"
+  }
+ }
+}

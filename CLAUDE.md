@@ -11,15 +11,38 @@ reward service, SRS, session runner and data-as-JSON approach. Anything Russian-
 
 ```
 tools/                 Node data pipeline (run from repo root; Python only for tools/fonts.py)
-  sources.json         every data source: url, pinned commit/date, licence, changes (the Attributions page reads it;
-                       an entry with "status" isn't in the build yet)
-  validate.mjs         schema + Chinese-text checks; exit 1 on errors
-  lib/schemas.mjs      ajv (draft 2020-12) over schemas/*.schema.json
-  tests/*.test.mjs     node:test suite (`npm run data:test`)
+  sources.json         every source: url, pinned commit (or npm version / dated export), licence, changes, provenance;
+                       `buildOnly` = consulted while building, never shipped (the Attributions page lists both)
+  fetch.mjs            downloads sources into tools/raw/ (gitignored; manifest.json has sizes, dates, sha256)
+  ingest.mjs           HSK + CC-CEDICT → lexicon, index, syllables; Make Me a Hanzi → chars.json; strokes; caches
+  sentences.mjs        Tatoeba → sentences (pinyin-aware segmentation), names.json, coverage.json
+  attribution.mjs      public/credits/tatoeba.txt from tools/reports/tatoeba-shipped.json
+  wu.mjs, lib/wu.mjs   Wiktionary Wu index; yahwe / Qian Nairong → Wugniu converters and their agreement report
+  font-chars.mjs       every CJK character shown (core = UI + HSK 1–4, ext = the rest) → tools/cache/font-chars.json
+  fonts.py             fonttools: subset + rename LXGW WenKai / Noto Serif SC → src/fonts/*.woff2 + fonts.css
+  licenses-audit.mjs   every dist/ file → a source with an allowed licence (last step of `npm run build`)
+  validate.mjs         schemas, lexicon, overrides, sentences, hand-written zh/py pairs; exit 1 on errors
+  overrides.json       hand corrections: `gloss` (must start one of the word's CEDICT senses), `reading`; each with a note
+  cache/               committed build caches for CI: cedict-readings.json, wiktionary-wu.json (CC BY-SA, not shipped);
+                       font-chars.json
+  lib/schemas.mjs      ajv (draft 2020-12) over schemas/*.schema.json; lib/cedict.mjs parser
+  reports/             generated: ingest.md, sentences.md, wu-sources.md, fonts.md
+  tests/*.test.mjs     node:test suite (`npm run data:test`): schemas, fonts, Wu converters, licence audit
 schemas/               JSON Schemas for every data file (source of truth for TS types: `npm run gen:types`)
 scripts/               gen-types, licenses (third-party notices into public/, gitignored), gen-icons (from favicon.svg)
-src/data/              generated + hand-written data (errors.json, tags.json, cards-index.json so far)
-src/lib/               pinyin.ts (tone marks ↔ numbers, ü spellings; no readings), rng, pwa, relearn, forgetting,
+src/data/              generated + hand-written data
+  lexicon/L1…L7.json   HSK words (word.schema.json); index.json = [id, num, gloss, level, freq] for search
+  sentences/L1…L7.json Tatoeba sentences: {id "t:<n>", zh, py (one syllable per Han char), en[], lv, w [[s,e,id]]}
+  syllables.json       toneless syllable inventory + a one-character word per syllable+tone (for TTS)
+  names.json           the few names allowed in sentences (汤姆…), with CEDICT readings
+  stats/coverage.json  share of word tokens covered by the N most frequent HSK words
+  errors.json, tags.json, cards-index.json
+src/fonts/             generated subsets (longmen-{kai,song}-{core,ext}.woff2) + fonts.css; never edit by hand
+public/data/chars.json character data (LGPL, fetched at runtime) + LGPL/GPL texts; public/strokes/{core,ext}/
+                       hanzi-writer-data per character (core = HSK 1–4, precached) + ARPHICPL.TXT; public/fonts/OFL-*;
+                       public/credits/tatoeba.txt
+src/lib/               lexicon.ts (loadLevel, wordsUpTo, loadIndex, loadChars, strokeUrl, SYLLABLES), sentences.ts,
+                       pinyin.ts (tone marks ↔ numbers, ü spellings; no readings; tools import it too), rng, pwa, relearn, forgetting,
                        statsData (calendar, weekly XP, tone accuracy + confusion matrix, weakTags), backupReminder, ics,
                        cards (card index)
 src/engine/grader.ts   Verdict/Response types (Phase 1); the pinyin/tone/hanzi grader lands in Phase 3
@@ -64,8 +87,22 @@ Same as the Russian app: produce `ExerciseItem`s, render with `<SessionRunner>` 
 report every answer through a `RewardSession` (`answer()` per item, `finish()` at the end). Never award XP directly.
 When a section ships, add its flag to `src/features.ts` so its quests, achievements and nav item appear.
 
+## Data rules
+
+- Every reading, gloss and measure word comes from CC-CEDICT (the HSK list supplies bands, POS, frequency and the
+  candidate readings). Fix data in `tools/overrides.json`, never in generated JSON.
+- A sentence ships only if its text is unchanged simplified Tatoeba text, made of HSK words (and names.json), and
+  every word's dictionary reading agrees with pinyin-pro in context. Never convert or edit a sentence.
+- Anything from a `buildOnly` source must not reach `dist/` (the audit fails). The two Wu word lists also stay out of
+  git: read them from tools/raw only; their checks are skipped without the raw files.
+- After changing shipped text (UI strings, content, data): `npm run data:fonts`, or the font coverage test fails.
+- Wiktionary Wugniu format: superscript citation tone on a domain's first syllable, subscript on the others, hyphens
+  join a sandhi domain (`⁶zaon-he₅`); `parseWiktionaryWugniu` reads it.
+
 ## Commands
 
+- `npm run data:fetch && npm run data:ingest`: rebuild all data (a minute plus the 1.2 GB Wiktextract stream).
+- `npm run data:fonts`: re-subset the fonts (needs `pip install fonttools brotli`).
 - `npm run check`: tool tests + validate + lint (oxlint) + typecheck + vitest. Must pass before a phase is done.
 - `npm run build && npm run e2e`: Playwright smoke test at 390 px; page errors and console errors fail it.
 - `npm run dev` / `npm run build` (`BASE=/` for root hosting; default base `/Mandarin-Learner/`).
