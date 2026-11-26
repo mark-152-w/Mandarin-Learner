@@ -1,0 +1,242 @@
+@import 'tailwindcss';
+
+/*
+ * A scholar's desk. 宣纸 rice paper with a faint fibre, 墨 ink and ink-wash greys, 朱砂 cinnabar for actions and seals,
+ * 石青 azurite as the one accent. The dark theme is an ink stone: slate with paper-coloured text.
+ * Token names are shared with the components (paper, ink, red = the action colour, line…).
+ */
+@theme {
+  --font-serif: 'EB Garamond', 'Longmen Song', 'Noto Serif SC', 'Songti SC', 'SimSun', Georgia, serif;
+  --font-sans: 'EB Garamond', 'Longmen Song', 'Noto Serif SC', 'Songti SC', Georgia, serif;
+  --font-kai: 'Longmen Kai', 'Kaiti SC', 'STKaiti', 'KaiTi', 'Longmen Song', serif;
+  --font-song: 'Longmen Song', 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
+  --color-paper: var(--paper);
+  --color-paper-2: var(--paper-2);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-wash: var(--wash);
+  --color-red: var(--red);
+  --color-red-soft: var(--red-soft);
+  --color-accent: var(--accent);
+  --color-line: var(--line);
+  --color-gold: var(--gold);
+  --color-good: var(--good);
+  --color-bad: var(--bad);
+}
+
+:root {
+  --paper: #f5efe3;
+  --paper-2: #ebe2d0;
+  --ink: #1b1a18;
+  --ink-soft: #57524a;
+  --wash: #8c867c;
+  --red: #a8291f;
+  --red-soft: #c9503f;
+  --accent: #2a5d8f;
+  --line: #d5c8b0;
+  --gold: #a87a12;
+  --good: #23694a;
+  --bad: #b03224;
+  /* tone colours: separable under red-green colour blindness, ≥ 4.5:1 on paper; the marks carry the tone anyway */
+  --t1: #1f5fa8;
+  --t2: #1b7a55;
+  --t3: #a65a00;
+  --t4: #9c2f7a;
+  --t5: #6b665e;
+  --fibre: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9 0.06' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 0.35 0 0 0 0 0.3 0 0 0 0 0.22 0 0 0 0.07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E");
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --paper: #1b1e21;
+    --paper-2: #24282c;
+    --ink: #ebe3d2;
+    --ink-soft: #b2aa9a;
+    --wash: #7d7a73;
+    --red: #e7735f;
+    --red-soft: #c8584a;
+    --accent: #8db6e0;
+    --line: #3a3f44;
+    --gold: #e6bd5c;
+    --good: #72c398;
+    --bad: #ee8576;
+    --t1: #8fbaf0;
+    --t2: #7fd2a8;
+    --t3: #f0b061;
+    --t4: #e79ad0;
+    --t5: #a9a497;
+    --fibre: none;
+    color-scheme: dark;
+  }
+}
+:root[data-theme='dark'] {
+  --paper: #1b1e21;
+  --paper-2: #24282c;
+  --ink: #ebe3d2;
+  --ink-soft: #b2aa9a;
+  --wash: #7d7a73;
+  --red: #e7735f;
+  --red-soft: #c8584a;
+  --accent: #8db6e0;
+  --line: #3a3f44;
+  --gold: #e6bd5c;
+  --good: #72c398;
+  --bad: #ee8576;
+  --t1: #8fbaf0;
+  --t2: #7fd2a8;
+  --t3: #f0b061;
+  --t4: #e79ad0;
+  --t5: #a9a497;
+  --fibre: none;
+  color-scheme: dark;
+}
+
+html,
+body {
+  background: var(--fibre), var(--paper);
+  color: var(--ink);
+  font-family: var(--font-serif);
+  font-size: 17px;
+  -webkit-text-size-adjust: 100%;
+}
+
+/* ---------- cosmetic skins (from chests) ---------- */
+:root[data-skin='porcelain'] { --paper: #f3f5f7; --paper-2: #e3e9f0; --red: #1e4c8c; --red-soft: #4a73b0; --accent: #1e4c8c; --line: #c6d2df; }
+:root[data-skin='ink-wash'] { --paper: #f2f0eb; --paper-2: #e4e1d9; --red: #3d3a35; --red-soft: #6b665d; --accent: #8a2f24; --line: #cfcac0; }
+:root[data-skin='palace'] { --paper: #f6ebdf; --paper-2: #edd9c3; --red: #95201a; --red-soft: #b8892e; --accent: #8a6614; --line: #dcc29d; }
+:root[data-skin='bamboo'] { --paper: #f2f3e8; --paper-2: #e2e6d1; --red: #35643a; --red-soft: #5e8a52; --accent: #6b5a2a; --line: #c9cfb4; }
+:root[data-skin='shanghai-nights'] { --paper: #eee8dc; --paper-2: #ddd4c2; --red: #1c4e57; --red-soft: #3f7880; --accent: #8a6a1a; --line: #c3b9a2; }
+:root[data-skin='dunhuang'] { --paper: #f3e6d2; --paper-2: #e8d3b5; --red: #9d4527; --red-soft: #c07a43; --accent: #2f6f5f; --line: #d8bd96; }
+@media (prefers-color-scheme: dark) {
+  :root[data-skin='porcelain']:not([data-theme='light']) { --red: #92b6ec; --red-soft: #6f95d0; --accent: #92b6ec; }
+  :root[data-skin='ink-wash']:not([data-theme='light']) { --red: #d8d2c6; --red-soft: #a9a296; --accent: #e7735f; }
+  :root[data-skin='palace']:not([data-theme='light']) { --red: #ef7a62; --red-soft: #d9b05a; --accent: #e6bd5c; }
+  :root[data-skin='bamboo']:not([data-theme='light']) { --red: #91c98f; --red-soft: #6fa86c; --accent: #d6c28a; }
+  :root[data-skin='shanghai-nights']:not([data-theme='light']) { --paper: #13181d; --paper-2: #1c232a; --red: #e0c068; --red-soft: #b89a4a; --accent: #7fc4c8; }
+  :root[data-skin='dunhuang']:not([data-theme='light']) { --red: #ec9a6c; --red-soft: #d0874f; --accent: #7fc8b0; }
+}
+:root[data-theme='dark'][data-skin='porcelain'] { --red: #92b6ec; --red-soft: #6f95d0; --accent: #92b6ec; }
+:root[data-theme='dark'][data-skin='ink-wash'] { --red: #d8d2c6; --red-soft: #a9a296; --accent: #e7735f; }
+:root[data-theme='dark'][data-skin='palace'] { --red: #ef7a62; --red-soft: #d9b05a; --accent: #e6bd5c; }
+:root[data-theme='dark'][data-skin='bamboo'] { --red: #91c98f; --red-soft: #6fa86c; --accent: #d6c28a; }
+:root[data-theme='dark'][data-skin='shanghai-nights'] { --paper: #13181d; --paper-2: #1c232a; --red: #e0c068; --red-soft: #b89a4a; --accent: #7fc4c8; }
+:root[data-theme='dark'][data-skin='dunhuang'] { --red: #ec9a6c; --red-soft: #d0874f; --accent: #7fc8b0; }
+
+/* ---------- Chinese text ---------- */
+.zh { font-family: var(--font-song); }
+.font-kai { font-family: var(--font-kai); font-weight: normal; }
+.py { font-family: var(--font-serif); }
+ruby { ruby-position: over; }
+rt { font-family: var(--font-serif); font-size: 0.5em; letter-spacing: 0; }
+.tone-1 { color: var(--t1); }
+.tone-2 { color: var(--t2); }
+.tone-3 { color: var(--t3); }
+.tone-4 { color: var(--t4); }
+.tone-5 { color: var(--t5); }
+/* vertical titles are decoration only, never learning content */
+.vertical-title { writing-mode: vertical-rl; text-orientation: upright; letter-spacing: 0.15em; }
+
+/* ---------- motifs ---------- */
+/* 窗棂 lattice frame: a double rule with fretwork corners */
+.lattice {
+  position: relative;
+  border: 1px solid var(--line);
+  box-shadow: inset 0 0 0 3px var(--paper-2), inset 0 0 0 4px var(--line);
+}
+.lattice::before,
+.lattice::after {
+  content: '';
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  pointer-events: none;
+  background:
+    linear-gradient(var(--wash), var(--wash)) 0 0 / 18px 2px no-repeat,
+    linear-gradient(var(--wash), var(--wash)) 0 0 / 2px 18px no-repeat,
+    linear-gradient(var(--wash), var(--wash)) 6px 6px / 8px 2px no-repeat,
+    linear-gradient(var(--wash), var(--wash)) 6px 6px / 2px 8px no-repeat;
+  opacity: 0.7;
+}
+.lattice::before { top: 6px; left: 6px; }
+.lattice::after { bottom: 6px; right: 6px; transform: rotate(180deg); }
+
+/* ink-spread progress: a brush stroke with a soft, ragged leading edge */
+.ink-track { background: color-mix(in srgb, var(--wash) 18%, transparent); border-radius: 999px 60% 999px 70%; }
+.ink-fill {
+  border-radius: 999px 40% 999px 60%;
+  -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 14px), rgba(0, 0, 0, 0.55));
+  mask-image: linear-gradient(90deg, #000 calc(100% - 14px), rgba(0, 0, 0, 0.55));
+}
+
+/* 印章: a seal that stamps in */
+@keyframes stamp {
+  0% { transform: scale(1.7) rotate(-9deg); opacity: 0; }
+  55% { transform: scale(0.92) rotate(-3deg); opacity: 1; }
+  75% { transform: scale(1.03) rotate(-3deg); }
+  100% { transform: scale(1) rotate(-3deg); }
+}
+.anim-stamp { animation: stamp 0.45s cubic-bezier(0.3, 0.7, 0.4, 1) both; }
+.seal { transform: rotate(-3deg); }
+
+/* ---------- juice ---------- */
+@keyframes particle {
+  from { transform: translate(0, 0) scale(1); opacity: 1; }
+  to { transform: translate(var(--dx), var(--dy)) scale(0.3); opacity: 0; }
+}
+@keyframes pop { 0% { transform: scale(0.6); opacity: 0; } 60% { transform: scale(1.15); opacity: 1; } 100% { transform: scale(1); } }
+@keyframes shake { 0%, 100% { transform: translateX(0); } 20%, 60% { transform: translateX(-6px); } 40%, 80% { transform: translateX(6px); } }
+@keyframes float-up { from { transform: translateY(0); opacity: 1; } to { transform: translateY(-48px); opacity: 0; } }
+@keyframes edge-pulse { 0%, 100% { box-shadow: inset 0 0 0 0 transparent; } 50% { box-shadow: inset 0 0 40px 6px var(--edge, var(--gold)); } }
+@keyframes glow { 0%, 100% { filter: drop-shadow(0 0 0 transparent); } 50% { filter: drop-shadow(0 0 8px var(--gold)); } }
+@keyframes chest-wobble { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(-6deg); } 75% { transform: rotate(6deg); } }
+@keyframes shine { from { background-position: -200% 0; } to { background-position: 200% 0; } }
+@keyframes v-walk { from { offset-distance: 0%; } 70%, to { offset-distance: 100%; } }
+@keyframes v-flow { to { stroke-dashoffset: -32; } }
+@keyframes v-draw { from { stroke-dashoffset: 140; } to { stroke-dashoffset: 0; } }
+.v-walk { offset-distance: 100%; offset-rotate: 0deg; animation: v-walk 2.4s ease-in-out infinite; }
+.v-flow { stroke-dasharray: 24 8; animation: v-flow 1.2s linear infinite; }
+.v-draw { stroke-dasharray: 140; animation: v-draw 0.9s ease-out both; }
+.v-pop { transform-box: fill-box; transform-origin: center; animation: pop 0.5s ease-out both; animation-delay: 0.6s; }
+@keyframes rise { from { transform: translateY(16px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+
+.anim-pop { animation: pop 0.35s ease-out both; }
+.anim-shake { animation: shake 0.35s ease-in-out; }
+.anim-float { animation: float-up 0.9s ease-out forwards; }
+.anim-glow { animation: glow 1.2s ease-in-out infinite; }
+.anim-wobble { animation: chest-wobble 0.5s ease-in-out infinite; }
+.anim-rise { animation: rise 0.4s ease-out both; }
+.edge-pulse { animation: edge-pulse 1.6s ease-in-out infinite; }
+.golden-card {
+  background: linear-gradient(110deg, transparent 30%, color-mix(in srgb, var(--gold) 35%, transparent) 50%, transparent 70%) var(--paper-2);
+  background-size: 200% 100%;
+  animation: shine 2.5s linear infinite;
+  border-color: var(--gold) !important;
+}
+
+:root[data-motion='reduce'] *,
+:root[data-motion='reduce'] *::before,
+:root[data-motion='reduce'] *::after {
+  animation: none !important;
+  transition: none !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  :root:not([data-motion='full']) *,
+  :root:not([data-motion='full']) *::before,
+  :root:not([data-motion='full']) *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* the carp leaps the dragon gate (状元 rank) */
+@keyframes carp-leap {
+  0% { offset-distance: 0%; transform: scale(0.9); }
+  70% { offset-distance: 100%; }
+  100% { offset-distance: 100%; transform: scale(1.1); }
+}
+
+button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 2px;
+}

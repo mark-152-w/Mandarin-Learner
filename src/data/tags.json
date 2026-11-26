@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/taxonomy.schema.json",
+  "items": [
+    {"id": "vocab", "family": "vocab", "label": "Vocabulary"},
+    {"id": "pinyin", "family": "sounds", "label": "Pinyin spelling"},
+    {"id": "pinyin.initials", "family": "sounds", "label": "Initials (zh/z/j, ch/c/q, sh/s/x, r)"},
+    {"id": "pinyin.finals", "family": "sounds", "label": "Finals (-n/-ng, ü)"},
+    {"id": "tones", "family": "tones", "label": "The four tones"},
+    {"id": "tones.pairs", "family": "tones", "label": "Two-syllable tone pairs"},
+    {"id": "sandhi.33", "family": "tones", "label": "Third tone + third tone"},
+    {"id": "sandhi.yi", "family": "tones", "label": "The tones of 一"},
+    {"id": "sandhi.bu", "family": "tones", "label": "The tones of 不"},
+    {"id": "strokes", "family": "characters", "label": "Strokes and stroke order"},
+    {"id": "radicals", "family": "characters", "label": "Radicals"},
+    {"id": "write", "family": "characters", "label": "Writing characters"},
+    {"id": "chars.lookalike", "family": "characters", "label": "Look-alike characters"},
+    {"id": "chars.phonetic", "family": "characters", "label": "Phonetic families"},
+    {"id": "mw", "family": "grammar", "label": "Measure words"},
+    {"id": "chengyu", "family": "culture", "label": "成语 idioms"},
+    {"id": "wu", "family": "wu", "label": "Shanghainese"}
+  ]
+}

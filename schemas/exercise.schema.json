@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "exercise.schema.json",
+  "title": "ExerciseFile",
+  "description": "One shared format for lessons, trainers and games. A file holds {items: [...]}.",
+  "type": "object",
+  "required": ["items"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {"type": "string"},
+    "items": {"type": "array", "items": {"$ref": "#/$defs/item"}}
+  },
+  "$defs": {
+    "distractor": {
+      "type": "object",
+      "required": ["zh", "error"],
+      "additionalProperties": false,
+      "properties": {
+        "zh": {"type": "string", "description": "A plausible wrong answer (hanzi, pinyin or a word, depending on the item type)."},
+        "error": {"$ref": "common.schema.json#/$defs/errorType"},
+        "why": {"$ref": "common.schema.json#/$defs/markdown", "description": "Diagnostic shown when this is chosen or typed."}
+      }
+    },
+    "syllable": {
+      "type": "object",
+      "required": ["s", "t"],
+      "additionalProperties": false,
+      "description": "One syllable of a tone item: toneless pinyin and its citation tone (5 = neutral).",
+      "properties": {
+        "s": {"type": "string"},
+        "t": {"enum": [1, 2, 3, 4, 5]},
+        "surface": {"enum": [1, 2, 3, 4, 5], "description": "The tone actually pronounced after sandhi, when it differs."},
+        "hz": {"type": "string", "description": "The character, if any."}
+      }
+    },
+    "item": {
+      "title": "ExerciseItem",
+      "type": "object",
+      "required": ["id", "type", "level", "tags", "prompt"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"$ref": "common.schema.json#/$defs/id"},
+        "type": {"enum": ["choice", "choice-reason", "listen-choose", "tone", "pinyin", "hanzi-pick", "write", "tiles", "match", "cloze", "measure-word", "find-error", "dictation", "self-graded"]},
+        "level": {"$ref": "common.schema.json#/$defs/level"},
+        "tags": {"type": "array", "items": {"$ref": "common.schema.json#/$defs/tag"}, "minItems": 1},
+        "vocab": {"type": "array", "items": {"$ref": "common.schema.json#/$defs/wordId"}, "description": "Words this item practises (the learner model's lex: keys)."},
+        "target": {
+          "type": "object",
+          "description": "The word the answer is. Lets the grader use the word-level reading and diagnose look-alikes and homophones.",
+          "required": ["lex"],
+          "additionalProperties": false,
+          "properties": {
+            "lex": {"$ref": "common.schema.json#/$defs/wordId"},
+            "char": {"type": "string", "description": "write items: the one character to write (a word is written character by character)."}
+          }
+        },
+        "golden": {"type": "boolean", "description": "Runtime only: rolled when the item is presented."},
+        "pretest": {"type": "boolean", "description": "A guess before the answer has been taught (the pretesting effect). A wrong guess costs nothing."},
+        "prompt": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "zh": {"type": "string", "description": "Chinese prompt. '___' marks the gap in cloze items."},
+            "py": {"type": "string", "description": "Pinyin of prompt.zh (shown per the ruby setting)."},
+            "en": {"type": "string"},
+            "instruction": {"type": "string", "description": "English task line."},
+            "audio": {"type": "string", "description": "Hanzi to speak (listen-choose, dictation, tone items)."},
+            "wu": {"type": "string", "description": "Shanghainese prompt text (characters)."},
+            "wuRom": {"type": "string", "description": "Wugniu romanisation of prompt.wu."},
+            "wuAudio": {"type": "string", "description": "Id of a Shanghainese phrase recording (public/wu/phrases/<id>.mp3)."}
+          }
+        },
+        "accept": {"type": "array", "items": {"type": "string"}, "minItems": 1, "description": "Accepted answers. pinyin/dictation-pinyin: pinyin with marks; others: hanzi. For tiles: the full sentence(s), tiles joined without spaces."},
+        "acceptEn": {"type": "array", "items": {"type": "string"}, "description": "Accepted English answers."},
+        "distractors": {"type": "array", "items": {"$ref": "#/$defs/distractor"}},
+        "choices": {"type": "array", "items": {"type": "string"}, "description": "For choice items whose options are not Chinese (e.g. English meanings, reasons)."},
+        "answerIndex": {"type": "integer", "minimum": 0},
+        "pairs": {"type": "array", "items": {"type": "array", "items": {"type": "string"}, "minItems": 2, "maxItems": 2}, "description": "match: [left, right] pairs."},
+        "tiles": {"type": "array", "items": {"type": "string"}, "description": "tiles: the tile bank, including distractor tiles."},
+        "syllables": {"type": "array", "items": {"$ref": "#/$defs/syllable"}, "description": "tone: the syllables whose tones are asked for."},
+        "errorIndex": {"type": "integer", "minimum": 0, "description": "find-error: index of the wrong token in prompt.zh (tokens separated by spaces in `tokens`)."},
+        "tokens": {"type": "array", "items": {"type": "string"}, "description": "find-error / tiles display: the sentence split into words."},
+        "reason": {"$ref": "common.schema.json#/$defs/markdown", "description": "choice-reason: the one-line reason, shown either way."},
+        "model": {"type": "string", "description": "self-graded: the model answer."},
+        "explanation": {"$ref": "common.schema.json#/$defs/markdown"},
+        "source": {"enum": ["handwritten", "generated"]},
+        "review": {"$ref": "common.schema.json#/$defs/review"}
+      },
+      "allOf": [
+        {"if": {"properties": {"type": {"enum": ["cloze", "pinyin", "dictation", "measure-word", "hanzi-pick"]}}}, "then": {"required": ["accept"]}},
+        {"if": {"properties": {"type": {"const": "tiles"}}}, "then": {"required": ["accept", "tiles"]}},
+        {"if": {"properties": {"type": {"const": "match"}}}, "then": {"required": ["pairs"]}},
+        {"if": {"properties": {"type": {"const": "tone"}}}, "then": {"required": ["syllables"]}},
+        {"if": {"properties": {"type": {"const": "write"}}}, "then": {"required": ["target"]}},
+        {"if": {"properties": {"type": {"const": "find-error"}}}, "then": {"required": ["errorIndex", "accept", "tokens"]}},
+        {"if": {"properties": {"type": {"const": "choice-reason"}}}, "then": {"required": ["accept", "distractors", "reason"]}},
+        {"if": {"properties": {"type": {"const": "self-graded"}}}, "then": {"required": ["model"]}}
+      ]
+    }
+  }
+}

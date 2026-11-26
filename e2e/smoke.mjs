@@ -1,0 +1,116 @@
+// End-to-end smoke test against the production build: `npm run build && npm run e2e`.
+// Plain Playwright (no test runner): each check throws on failure, and any page error or console error fails the run.
+// It runs at phone width (390 px).
+import { spawn } from 'node:child_process'
+import { readFile } from 'node:fs/promises'
+import { createRequire } from 'node:module'
+
+// require, not import: it also finds a Playwright installed outside the project (NODE_PATH)
+const { chromium } = createRequire(import.meta.url)('playwright')
+
+const PORT = 4179
+const BASE = `http://localhost:${PORT}/Mandarin-Learner/`
+
+function startServer() {
+  // vite itself, not through npx: killing an npx wrapper leaves the server running
+  const proc = spawn(process.execPath, ['node_modules/vite/bin/vite.js', 'preview', '--port', String(PORT), '--strictPort'], { stdio: 'pipe' })
+  return new Promise((resolve, reject) => {
+    const t = setTimeout(() => reject(new Error('vite preview did not start')), 30000)
+    proc.stdout.on('data', (d) => {
+      if (String(d).includes(String(PORT))) {
+        clearTimeout(t)
+        resolve(proc)
+      }
+    })
+    proc.on('exit', (code) => reject(new Error(`vite preview exited with ${code}`)))
+  })
+}
+
+const assert = (cond, msg) => {
+  if (!cond) throw new Error(msg)
+}
+
+/** Rows of an IndexedDB table in the app's database. */
+const rows = (page, table) =>
+  page.evaluate(
+    (t) =>
+      new Promise((res, rej) => {
+        const r = indexedDB.open('longmen')
+        r.onerror = () => rej(r.error)
+        r.onsuccess = () => {
+          const q = r.result.transaction(t).objectStore(t).getAll()
+          q.onsuccess = () => res(q.result)
+          q.onerror = () => rej(q.error)
+        }
+      }),
+    table,
+  )
+
+const checks = []
+const check = (name, fn) => checks.push([name, fn])
+
+check('home loads with its rank, quests and navigation', async (page) => {
+  await page.goto(BASE)
+  await page.waitForSelector("text=Today's quests")
+  await page.waitForSelector('text=童生')
+  assert((await page.title()).includes('龙门'), 'page title')
+  // nothing wider than the phone: no horizontal scroll
+  const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)
+  assert(overflow <= 0, `horizontal overflow of ${overflow}px`)
+})
+
+check('settings change the display; export, wipe and import round-trip', async (page) => {
+  page.on('dialog', (d) => void d.accept())
+  await page.goto(BASE + '#/settings')
+  await page.waitForSelector('text=Pinyin over characters')
+  await page.selectOption('select:near(:text("Pinyin over characters"))', 'never')
+  await page.waitForFunction(() => !document.querySelector('main ruby'))
+  const [download] = await Promise.all([page.waitForEvent('download'), page.click('button:has-text("Export progress")')])
+  const file = await download.path()
+  const backup = JSON.parse(await readFile(file, 'utf8'))
+  assert(backup.app === 'longmen' && backup.tables.kv.some((r) => r.key === 'settings' && r.value.ruby === 'never'), 'backup contents')
+  await page.click('button:has-text("Delete all progress")')
+  await page.waitForSelector('text=All progress deleted')
+  assert(!(await rows(page, 'kv')).some((r) => r.key === 'settings'), 'reset')
+  await page.setInputFiles('input[type=file]', file)
+  await page.waitForSelector('text=Progress imported')
+  assert((await rows(page, 'kv')).some((r) => r.key === 'settings' && r.value.ruby === 'never'), 'import restored the settings')
+})
+
+check('the main pages render', async (page) => {
+  for (const route of ['trophies', 'stats', 'attributions', 'settings']) {
+    await page.goto(BASE + '#/' + route)
+    await page.waitForFunction(() => !document.body.innerText.includes('Loading…'), null, { timeout: 15000 })
+    assert(!(await page.$("text=This page didn't load")), `${route} showed the error page`)
+  }
+  await page.goto(BASE + '#/trophies')
+  await page.waitForSelector('text=The examination ladder')
+  assert((await page.$$('main svg.seal')).length >= 8, 'seals on the trophy page')
+})
+
+const server = await startServer()
+const browser = await chromium.launch()
+let failed = 0
+try {
+  const context = await browser.newContext({ viewport: { width: 390, height: 844 }, acceptDownloads: true })
+  const page = await context.newPage()
+  const errors = []
+  page.on('pageerror', (e) => errors.push(e.message))
+  page.on('console', (m) => m.type() === 'error' && errors.push(`console: ${m.text()}`))
+  for (const [name, fn] of checks) {
+    errors.length = 0
+    try {
+      await fn(page)
+      assert(!errors.length, `page errors: ${errors.join(' | ')}`)
+      console.log(`✓ ${name}`)
+    } catch (e) {
+      failed++
+      console.log(`✗ ${name}\n  ${e.message}`)
+    }
+  }
+} finally {
+  await browser.close()
+  server.kill()
+}
+console.log(failed ? `${failed} of ${checks.length} failed` : `all ${checks.length} passed`)
+process.exit(failed ? 1 : 0)

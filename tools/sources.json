@@ -1,0 +1,58 @@
+{
+  "hsk": {
+    "name": "Complete HSK Vocabulary (HSK 3.0 word list)",
+    "url": "https://github.com/drkameleon/complete-hsk-vocabulary",
+    "licence": "MIT",
+    "licenceUrl": "https://github.com/drkameleon/complete-hsk-vocabulary/blob/main/LICENSE",
+    "status": "pinned and ingested in Phase 2"
+  },
+  "cedict": {
+    "name": "CC-CEDICT",
+    "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "status": "pinned and ingested in Phase 2"
+  },
+  "makemeahanzi": {
+    "name": "Make Me a Hanzi (character dictionary)",
+    "url": "https://github.com/skishore/makemeahanzi",
+    "licence": "LGPL-3.0",
+    "licenceUrl": "https://www.gnu.org/licenses/lgpl-3.0.html",
+    "status": "pinned and ingested in Phase 2"
+  },
+  "strokes": {
+    "name": "hanzi-writer-data (stroke order, from Make Me a Hanzi and Arphic fonts)",
+    "url": "https://github.com/chanind/hanzi-writer-data",
+    "licence": "Arphic Public License",
+    "licenceUrl": "https://github.com/chanind/hanzi-writer-data/blob/master/ARPHICPL.TXT",
+    "status": "pinned and ingested in Phase 2"
+  },
+  "tatoeba": {
+    "name": "Tatoeba (example sentences)",
+    "url": "https://tatoeba.org",
+    "licence": "CC BY 2.0 FR",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+    "status": "pinned and ingested in Phase 2"
+  },
+  "yahwe": {
+    "name": "rime-yahwe_zaonhe (Shanghainese word list, Wu Chinese Society romanisation)",
+    "url": "https://github.com/wugniu/rime-yahwe_zaonhe",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "status": "pinned and ingested in Phase 2"
+  },
+  "qiannairong": {
+    "name": "shanghaineseromanization (Shanghainese word list, Qian Nairong romanisation)",
+    "url": "https://github.com/Cathaylaboratory/shanghaineseromanization",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "status": "pinned and ingested in Phase 2"
+  },
+  "wiktionary": {
+    "name": "Wiktionary (Shanghainese pronunciations), via Wiktextract / kaikki.org",
+    "url": "https://en.wiktionary.org",
+    "licence": "CC BY-SA 4.0 and GFDL",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "status": "checked and ingested in Phase 2"
+  }
+}
