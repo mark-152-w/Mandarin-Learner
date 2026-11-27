@@ -1,0 +1,298 @@
+{
+  "$schema": "../../../../schemas/wu-phrase.schema.json",
+  "items": [
+    {
+      "id": "wu-s1-people-01",
+      "level": "S1",
+      "tags": [
+        "wu.pronoun"
+      ],
+      "kind": "word",
+      "wu": "我",
+      "rom": "⁶ngu",
+      "pick": {
+        "我": "ngu"
+      },
+      "en": "I, me",
+      "mandarin": {
+        "zh": "我",
+        "py": "wǒ"
+      },
+      "note": "Younger speakers often say *wu*; *ngu* is the traditional reading.",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 我 (ngu, ngo, wu); this uses ngu"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-people-02",
+      "level": "S1",
+      "tags": [
+        "wu.pronoun"
+      ],
+      "kind": "word",
+      "wu": "侬",
+      "rom": "⁶non",
+      "en": "you (one person)",
+      "mandarin": {
+        "zh": "你",
+        "py": "nǐ"
+      }
+    },
+    {
+      "id": "wu-s1-people-03",
+      "level": "S1",
+      "tags": [
+        "wu.pronoun"
+      ],
+      "kind": "word",
+      "wu": "伊",
+      "rom": "⁶yi",
+      "pick": {
+        "伊": "yi"
+      },
+      "en": "he, she, it",
+      "mandarin": {
+        "zh": "他",
+        "py": "tā"
+      },
+      "note": "One word for *he*, *she* and *it*.",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 伊 (i, yi); this uses yi"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-people-04",
+      "level": "S1",
+      "tags": [
+        "wu.pronoun"
+      ],
+      "kind": "word",
+      "wu": "阿拉",
+      "rom": "⁷aq-laq₈",
+      "en": "we, us",
+      "mandarin": {
+        "zh": "我们",
+        "py": "wǒ men"
+      },
+      "note": "The usual *we* today; it came from Ningbo speech.",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 阿拉 (aq laq, aq la); this uses aq laq"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-people-05",
+      "level": "S1",
+      "tags": [
+        "wu.pronoun"
+      ],
+      "kind": "word",
+      "wu": "我伲",
+      "rom": "⁶ngu-gni",
+      "en": "we (older)",
+      "mandarin": {
+        "zh": "我们",
+        "py": "wǒ men"
+      },
+      "note": "The older Shanghai word for *we*.",
+      "review": true,
+      "why": [
+        {
+          "check": "qian",
+          "text": "Qian Nairong spells 我伲 differently"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-people-06",
+      "level": "S1",
+      "tags": [
+        "wu.pronoun"
+      ],
+      "kind": "word",
+      "wu": "㑚",
+      "rom": "⁶na",
+      "en": "you (more than one)",
+      "mandarin": {
+        "zh": "你们",
+        "py": "nǐ men"
+      }
+    },
+    {
+      "id": "wu-s1-people-07",
+      "level": "S1",
+      "tags": [
+        "wu.pronoun"
+      ],
+      "kind": "word",
+      "wu": "伊拉",
+      "rom": "⁶yi-la",
+      "en": "they, them",
+      "mandarin": {
+        "zh": "他们",
+        "py": "tā men"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 伊拉 (yi la, yi laq); this uses yi la"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-people-08",
+      "level": "S1",
+      "tags": [
+        "wu.pronoun"
+      ],
+      "kind": "word",
+      "wu": "自家",
+      "rom": "⁶zy-ka₁",
+      "en": "oneself",
+      "mandarin": {
+        "zh": "自己",
+        "py": "zì jǐ"
+      }
+    },
+    {
+      "id": "wu-s1-people-09",
+      "level": "S1",
+      "tags": [
+        "wu.pronoun"
+      ],
+      "kind": "word",
+      "wu": "大家",
+      "rom": "⁶da-ka₁",
+      "en": "everybody",
+      "mandarin": {
+        "zh": "大家",
+        "py": "dà jiā"
+      }
+    },
+    {
+      "id": "wu-s1-people-10",
+      "level": "S1",
+      "tags": [
+        "wu.pronoun"
+      ],
+      "kind": "word",
+      "wu": "啥人",
+      "rom": "⁵sa-gnin₆",
+      "en": "who",
+      "mandarin": {
+        "zh": "谁",
+        "py": "shéi"
+      },
+      "note": "**啥** *what* + **人** *person*."
+    },
+    {
+      "id": "wu-s1-people-11",
+      "level": "S1",
+      "tags": [
+        "wu.pronoun"
+      ],
+      "kind": "phrase",
+      "wu": "我个书",
+      "rom": "⁶ngu ⁸gheq ¹sy",
+      "pick": {
+        "我": "ngu",
+        "个": "gheq"
+      },
+      "en": "my book",
+      "mandarin": {
+        "zh": "我的书",
+        "py": "wǒ de shū"
+      },
+      "note": "**个** joins owner and thing, where Mandarin has 的.",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 我 (ngu, ngo, wu); this uses ngu"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 4 readings for 个 (geq, gheq, eq, ku); this uses gheq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "我个书: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-people-12",
+      "level": "S1",
+      "tags": [
+        "wu.pronoun"
+      ],
+      "kind": "sentence",
+      "wu": "伊是啥人？",
+      "rom": "⁶yi ⁶zy ⁵sa-gnin₆",
+      "pick": {
+        "伊": "yi"
+      },
+      "en": "who is he?",
+      "mandarin": {
+        "zh": "他是谁？",
+        "py": "tā shì shéi"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 伊 (i, yi); this uses yi"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-people-13",
+      "level": "S1",
+      "tags": [
+        "wu.pronoun"
+      ],
+      "kind": "sentence",
+      "wu": "阿拉是上海人。",
+      "rom": "⁷aq-laq₈ ⁶zy ⁶zaon-he₅-gnin₆",
+      "en": "we're Shanghainese.",
+      "mandarin": {
+        "zh": "我们是上海人。",
+        "py": "wǒ men shì Shàng hǎi rén"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 阿拉 (aq laq, aq la); this uses aq laq"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-people-14",
+      "level": "S1",
+      "tags": [
+        "wu.pronoun"
+      ],
+      "kind": "sentence",
+      "wu": "㑚好！",
+      "rom": "⁶na ⁵hau",
+      "en": "hello, everyone!",
+      "mandarin": {
+        "zh": "你们好！",
+        "py": "nǐ men hǎo"
+      }
+    }
+  ]
+}

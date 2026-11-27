@@ -1,0 +1,362 @@
+{
+  "$schema": "../../../../schemas/wu-phrase.schema.json",
+  "items": [
+    {
+      "id": "wu-s2-aspect-01",
+      "level": "S2",
+      "tags": [
+        "wu.aspect"
+      ],
+      "kind": "word",
+      "wu": "辣辣",
+      "rom": "⁸laq ⁸laq",
+      "en": "is …ing (before a verb)",
+      "mandarin": {
+        "zh": "在",
+        "py": "zài"
+      },
+      "note": "Before a verb: an action going on (progressive).",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary doesn't have 辣辣 as one word: its tones and sandhi are per character"
+        }
+      ]
+    },
+    {
+      "id": "wu-s2-aspect-02",
+      "level": "S2",
+      "tags": [
+        "wu.aspect"
+      ],
+      "kind": "sentence",
+      "wu": "伊辣辣吃饭。",
+      "rom": "⁶yi ⁸laq ⁸laq ⁷chiq ⁶ve",
+      "pick": {
+        "伊": "yi"
+      },
+      "en": "he's eating.",
+      "mandarin": {
+        "zh": "他在吃饭。",
+        "py": "tā zài chī fàn"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 伊 (i, yi); this uses yi"
+        },
+        {
+          "check": "wiktionary",
+          "text": "伊辣辣: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    },
+    {
+      "id": "wu-s2-aspect-03",
+      "level": "S2",
+      "tags": [
+        "wu.aspect"
+      ],
+      "kind": "sentence",
+      "wu": "我辣辣看书。",
+      "rom": "⁶ngu ⁸laq ⁸laq ⁵khoe ¹sy",
+      "pick": {
+        "我": "ngu"
+      },
+      "en": "I'm reading.",
+      "mandarin": {
+        "zh": "我在看书。",
+        "py": "wǒ zài kàn shū"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 我 (ngu, ngo, wu); this uses ngu"
+        },
+        {
+          "check": "wiktionary",
+          "text": "我辣辣: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    },
+    {
+      "id": "wu-s2-aspect-04",
+      "level": "S2",
+      "tags": [
+        "wu.aspect"
+      ],
+      "kind": "sentence",
+      "wu": "伊辣做功课伐？",
+      "rom": "⁶yi ⁸laq ⁵tsu ¹kon-khu₅ ⁰va",
+      "pick": {
+        "伊": "yi",
+        "伐": "va"
+      },
+      "en": "is he doing his homework?",
+      "mandarin": {
+        "zh": "他在做作业吗？",
+        "py": "tā zài zuò zuò yè ma"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 伊 (i, yi); this uses yi"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 伐 (vaq, va, veq); this uses va"
+        },
+        {
+          "check": "wiktionary",
+          "text": "伊辣做: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    },
+    {
+      "id": "wu-s2-aspect-05",
+      "level": "S2",
+      "tags": [
+        "wu.aspect"
+      ],
+      "kind": "word",
+      "wu": "仔",
+      "rom": "⁵tsy",
+      "en": "(perfective: done), older speech",
+      "mandarin": {
+        "zh": "了",
+        "py": "le"
+      },
+      "note": "After a verb, like Mandarin 了; younger speakers say 了.",
+      "pick": {
+        "仔": "tsy"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 仔 (tse, tsy); this uses tsy"
+        }
+      ]
+    },
+    {
+      "id": "wu-s2-aspect-06",
+      "level": "S2",
+      "tags": [
+        "wu.aspect"
+      ],
+      "kind": "sentence",
+      "wu": "我吃仔饭了。",
+      "rom": "⁶ngu ⁷chiq ⁵tsy ⁶ve ⁸leq",
+      "pick": {
+        "我": "ngu",
+        "仔": "tsy"
+      },
+      "en": "I've eaten.",
+      "mandarin": {
+        "zh": "我吃了饭了。",
+        "py": "wǒ chī le fàn le"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 我 (ngu, ngo, wu); this uses ngu"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 吃 (chiq, ciq, keq); this uses chiq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 仔 (tse, tsy); this uses tsy"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 了 (leq, liau); this uses leq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "我吃仔饭了: tones are per character (Wiktionary has no word for it)"
+        },
+        {
+          "check": "author",
+          "text": "written for the app: is 仔 + final 了 natural here, or would a speaker say 我吃过饭了?"
+        }
+      ]
+    },
+    {
+      "id": "wu-s2-aspect-07",
+      "level": "S2",
+      "tags": [
+        "wu.aspect"
+      ],
+      "kind": "sentence",
+      "wu": "衣裳买来了。",
+      "rom": "¹i-zaon₆ ⁶ma ⁶le ⁸leq",
+      "en": "the clothes have been bought.",
+      "mandarin": {
+        "zh": "衣服买来了。",
+        "py": "yī fu mǎi lái le"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 了 (leq, liau); this uses leq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "买来了: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    },
+    {
+      "id": "wu-s2-aspect-08",
+      "level": "S2",
+      "tags": [
+        "wu.aspect"
+      ],
+      "kind": "word",
+      "wu": "过",
+      "rom": "⁵ku",
+      "en": "(experience) have ever",
+      "mandarin": {
+        "zh": "过",
+        "py": "guò"
+      },
+      "note": "As in Mandarin: after the verb."
+    },
+    {
+      "id": "wu-s2-aspect-09",
+      "level": "S2",
+      "tags": [
+        "wu.aspect"
+      ],
+      "kind": "sentence",
+      "wu": "侬去过北京伐？",
+      "rom": "⁶non ⁵chi ⁵ku ⁷poq-cin ⁰va",
+      "pick": {
+        "伐": "va"
+      },
+      "en": "have you been to Beijing?",
+      "mandarin": {
+        "zh": "你去过北京吗？",
+        "py": "nǐ qù guò Běi jīng ma"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 去 (chi, chiu); this uses chi"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 伐 (vaq, va, veq); this uses va"
+        },
+        {
+          "check": "wiktionary",
+          "text": "侬去过: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    },
+    {
+      "id": "wu-s2-aspect-10",
+      "level": "S2",
+      "tags": [
+        "wu.aspect"
+      ],
+      "kind": "sentence",
+      "wu": "我呒没去过。",
+      "rom": "⁶ngu ⁶m-meq ⁵chi ⁵ku",
+      "pick": {
+        "我": "ngu"
+      },
+      "en": "I haven't been.",
+      "mandarin": {
+        "zh": "我没去过。",
+        "py": "wǒ méi qù guò"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 我 (ngu, ngo, wu); this uses ngu"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 去 (chi, chiu); this uses chi"
+        }
+      ]
+    },
+    {
+      "id": "wu-s2-aspect-11",
+      "level": "S2",
+      "tags": [
+        "wu.aspect"
+      ],
+      "kind": "sentence",
+      "wu": "明朝要落雨个。",
+      "rom": "⁶min-tsau₁ ¹iau ⁸loq ⁶yu ⁸gheq",
+      "en": "it's going to rain tomorrow.",
+      "mandarin": {
+        "zh": "明天要下雨。",
+        "py": "míng tiān yào xià yǔ"
+      },
+      "note": "**落雨** *rain* (Mandarin 下雨); **要** marks what is going to happen.",
+      "pick": {
+        "明朝": "min tsau",
+        "个": "gheq"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 明朝 (min zau, min tsau, men tsau); this uses min tsau"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 4 readings for 个 (geq, gheq, eq, ku); this uses gheq"
+        },
+        {
+          "check": "yahwe",
+          "text": "yahwe spells 明朝 differently"
+        },
+        {
+          "check": "qian",
+          "text": "Qian Nairong spells 明朝 differently"
+        }
+      ]
+    },
+    {
+      "id": "wu-s2-aspect-12",
+      "level": "S2",
+      "tags": [
+        "wu.aspect"
+      ],
+      "kind": "sentence",
+      "wu": "电影散场快了。",
+      "rom": "⁶di-in ⁵se ⁶zan ⁵khua ⁸leq",
+      "en": "the film is about to finish.",
+      "mandarin": {
+        "zh": "电影快散场了。",
+        "py": "diàn yǐng kuài sàn chǎng le"
+      },
+      "note": "**快了** after the verb: *about to*.",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 了 (leq, liau); this uses leq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "散场快了: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    }
+  ]
+}

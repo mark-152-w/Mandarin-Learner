@@ -1,0 +1,4 @@
+{
+  "$comment": "Licensed whole-phrase recordings: phrase id → {file, speaker, licence, date}. The licence text or permission note goes in CONTENT-LICENSE.md. Empty until a native speaker records them (Settings → Record Shanghainese).",
+  "recordings": {}
+}

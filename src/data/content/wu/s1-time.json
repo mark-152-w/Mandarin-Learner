@@ -1,0 +1,242 @@
+{
+  "$schema": "../../../../schemas/wu-phrase.schema.json",
+  "items": [
+    {
+      "id": "wu-s1-time-01",
+      "level": "S1",
+      "tags": [
+        "wu.time"
+      ],
+      "kind": "word",
+      "wu": "今朝",
+      "rom": "¹cin-tsau₁",
+      "en": "today",
+      "mandarin": {
+        "zh": "今天",
+        "py": "jīn tiān"
+      }
+    },
+    {
+      "id": "wu-s1-time-02",
+      "level": "S1",
+      "tags": [
+        "wu.time"
+      ],
+      "kind": "word",
+      "wu": "明朝",
+      "rom": "⁶min-tsau₁",
+      "en": "tomorrow",
+      "mandarin": {
+        "zh": "明天",
+        "py": "míng tiān"
+      },
+      "pick": {
+        "明朝": "min tsau"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 明朝 (min zau, min tsau, men tsau); this uses min tsau"
+        },
+        {
+          "check": "yahwe",
+          "text": "yahwe spells 明朝 differently"
+        },
+        {
+          "check": "qian",
+          "text": "Qian Nairong spells 明朝 differently"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-time-03",
+      "level": "S1",
+      "tags": [
+        "wu.time"
+      ],
+      "kind": "word",
+      "wu": "昨日",
+      "rom": "⁸zoq-gniq₈",
+      "en": "yesterday",
+      "mandarin": {
+        "zh": "昨天",
+        "py": "zuó tiān"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 昨日 (zoq gniq, zo gniq); this uses zoq gniq"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-time-04",
+      "level": "S1",
+      "tags": [
+        "wu.time"
+      ],
+      "kind": "word",
+      "wu": "辰光",
+      "rom": "⁶zen-kuaon₁",
+      "en": "time",
+      "mandarin": {
+        "zh": "时间",
+        "py": "shí jiān"
+      }
+    },
+    {
+      "id": "wu-s1-time-05",
+      "level": "S1",
+      "tags": [
+        "wu.time"
+      ],
+      "kind": "word",
+      "wu": "现在",
+      "rom": "⁶yi-ze",
+      "en": "now",
+      "mandarin": {
+        "zh": "现在",
+        "py": "xiàn zài"
+      }
+    },
+    {
+      "id": "wu-s1-time-06",
+      "level": "S1",
+      "tags": [
+        "wu.time"
+      ],
+      "kind": "word",
+      "wu": "礼拜",
+      "rom": "⁶li-pa₅",
+      "en": "week",
+      "mandarin": {
+        "zh": "星期",
+        "py": "xīng qī"
+      },
+      "note": "Mandarin 星期; Shanghainese keeps 礼拜, *(church) service*."
+    },
+    {
+      "id": "wu-s1-time-07",
+      "level": "S1",
+      "tags": [
+        "wu.time"
+      ],
+      "kind": "word",
+      "wu": "礼拜天",
+      "rom": "⁶li-pa-thi",
+      "en": "Sunday",
+      "mandarin": {
+        "zh": "星期天",
+        "py": "Xīng qī tiān"
+      }
+    },
+    {
+      "id": "wu-s1-time-08",
+      "level": "S1",
+      "tags": [
+        "wu.time"
+      ],
+      "kind": "word",
+      "wu": "几点钟",
+      "rom": "⁵ci-ti₅-tson₁",
+      "en": "what time?",
+      "mandarin": {
+        "zh": "几点",
+        "py": "jǐ diǎn"
+      }
+    },
+    {
+      "id": "wu-s1-time-09",
+      "level": "S1",
+      "tags": [
+        "wu.time"
+      ],
+      "kind": "sentence",
+      "wu": "现在几点钟？",
+      "rom": "⁶yi-ze ⁵ci-ti₅-tson₁",
+      "en": "what time is it now?",
+      "mandarin": {
+        "zh": "现在几点？",
+        "py": "xiàn zài jǐ diǎn"
+      }
+    },
+    {
+      "id": "wu-s1-time-10",
+      "level": "S1",
+      "tags": [
+        "wu.time"
+      ],
+      "kind": "word",
+      "wu": "夜里",
+      "rom": "⁶ya-li",
+      "en": "at night",
+      "mandarin": {
+        "zh": "晚上",
+        "py": "wǎn shang"
+      }
+    },
+    {
+      "id": "wu-s1-time-11",
+      "level": "S1",
+      "tags": [
+        "wu.time"
+      ],
+      "kind": "word",
+      "wu": "上半天",
+      "rom": "⁶zaon-poe-thi",
+      "en": "morning",
+      "mandarin": {
+        "zh": "上午",
+        "py": "shàng wǔ"
+      }
+    },
+    {
+      "id": "wu-s1-time-12",
+      "level": "S1",
+      "tags": [
+        "wu.time"
+      ],
+      "kind": "word",
+      "wu": "下半天",
+      "rom": "⁶gho-poe-thi",
+      "en": "afternoon",
+      "mandarin": {
+        "zh": "下午",
+        "py": "xià wǔ"
+      }
+    },
+    {
+      "id": "wu-s1-time-13",
+      "level": "S1",
+      "tags": [
+        "wu.time"
+      ],
+      "kind": "word",
+      "wu": "啥辰光",
+      "rom": "⁵sa-zen-kuaon",
+      "en": "when",
+      "mandarin": {
+        "zh": "什么时候",
+        "py": "shén me shí hou"
+      },
+      "note": "**啥** *what* + **辰光** *time*."
+    },
+    {
+      "id": "wu-s1-time-14",
+      "level": "S1",
+      "tags": [
+        "wu.time"
+      ],
+      "kind": "sentence",
+      "wu": "侬啥辰光来？",
+      "rom": "⁶non ⁵sa-zen-kuaon ⁶le",
+      "en": "when are you coming?",
+      "mandarin": {
+        "zh": "你什么时候来？",
+        "py": "nǐ shén me shí hou lái"
+      }
+    }
+  ]
+}

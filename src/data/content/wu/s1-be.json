@@ -1,0 +1,329 @@
+{
+  "$schema": "../../../../schemas/wu-phrase.schema.json",
+  "items": [
+    {
+      "id": "wu-s1-be-01",
+      "level": "S1",
+      "tags": [
+        "wu.be"
+      ],
+      "kind": "word",
+      "wu": "是",
+      "rom": "⁶zy",
+      "en": "to be",
+      "mandarin": {
+        "zh": "是",
+        "py": "shì"
+      }
+    },
+    {
+      "id": "wu-s1-be-02",
+      "level": "S1",
+      "tags": [
+        "wu.be"
+      ],
+      "kind": "word",
+      "wu": "勿是",
+      "rom": "⁶veq₈-zy₆",
+      "en": "not to be",
+      "mandarin": {
+        "zh": "不是",
+        "py": "bù shì"
+      }
+    },
+    {
+      "id": "wu-s1-be-03",
+      "level": "S1",
+      "tags": [
+        "wu.be"
+      ],
+      "kind": "word",
+      "wu": "有",
+      "rom": "⁶yeu",
+      "en": "to have; there is",
+      "mandarin": {
+        "zh": "有",
+        "py": "yǒu"
+      }
+    },
+    {
+      "id": "wu-s1-be-04",
+      "level": "S1",
+      "tags": [
+        "wu.be"
+      ],
+      "kind": "word",
+      "wu": "呒没",
+      "rom": "⁶m-meq",
+      "en": "not to have; there isn't",
+      "mandarin": {
+        "zh": "没有",
+        "py": "méi yǒu"
+      },
+      "note": "Mandarin 没有 is **呒没** in Shanghainese."
+    },
+    {
+      "id": "wu-s1-be-05",
+      "level": "S1",
+      "tags": [
+        "wu.be"
+      ],
+      "kind": "word",
+      "wu": "辣海",
+      "rom": "⁸laq ⁵he",
+      "en": "to be (at a place); to be in",
+      "mandarin": {
+        "zh": "在",
+        "py": "zài"
+      },
+      "note": "辣海 says that someone or something is there.",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary doesn't have 辣海 as one word: its tones and sandhi are per character"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-be-06",
+      "level": "S1",
+      "tags": [
+        "wu.be"
+      ],
+      "kind": "sentence",
+      "wu": "我是上海人。",
+      "rom": "⁶ngu ⁶zy ⁶zaon-he₅-gnin₆",
+      "pick": {
+        "我": "ngu"
+      },
+      "en": "I'm from Shanghai.",
+      "mandarin": {
+        "zh": "我是上海人。",
+        "py": "wǒ shì Shàng hǎi rén"
+      },
+      "note": "上海人 *person of Shanghai*: 人 has its everyday reading here (see the reading drill).",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 我 (ngu, ngo, wu); this uses ngu"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-be-07",
+      "level": "S1",
+      "tags": [
+        "wu.be"
+      ],
+      "kind": "sentence",
+      "wu": "伊勿是老师。",
+      "rom": "⁶yi ⁶veq₈-zy₆ ¹lau-sy",
+      "pick": {
+        "伊": "yi"
+      },
+      "en": "he isn't a teacher.",
+      "mandarin": {
+        "zh": "他不是老师。",
+        "py": "tā bù shì lǎo shī"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 伊 (i, yi); this uses yi"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-be-08",
+      "level": "S1",
+      "tags": [
+        "wu.be"
+      ],
+      "kind": "sentence",
+      "wu": "侬有辰光伐？",
+      "rom": "⁶non ⁶yeu-zen-kuaon ⁰va",
+      "pick": {
+        "伐": "va"
+      },
+      "en": "do you have time?",
+      "mandarin": {
+        "zh": "你有时间吗？",
+        "py": "nǐ yǒu shí jiān ma"
+      },
+      "note": "**辰光** *time* (Mandarin 时间).",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 伐 (vaq, va, veq); this uses va"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-be-09",
+      "level": "S1",
+      "tags": [
+        "wu.be"
+      ],
+      "kind": "sentence",
+      "wu": "我呒没辰光。",
+      "rom": "⁶ngu ⁶m-meq ⁶zen-kuaon₁",
+      "pick": {
+        "我": "ngu"
+      },
+      "en": "I don't have time.",
+      "mandarin": {
+        "zh": "我没有时间。",
+        "py": "wǒ méi yǒu shí jiān"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 我 (ngu, ngo, wu); this uses ngu"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-be-10",
+      "level": "S1",
+      "tags": [
+        "wu.be"
+      ],
+      "kind": "sentence",
+      "wu": "伊辣海伐？",
+      "rom": "⁶yi ⁸laq ⁵he ⁰va",
+      "pick": {
+        "伊": "yi",
+        "伐": "va"
+      },
+      "en": "is he in?",
+      "mandarin": {
+        "zh": "他在吗？",
+        "py": "tā zài ma"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 伊 (i, yi); this uses yi"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 伐 (vaq, va, veq); this uses va"
+        },
+        {
+          "check": "wiktionary",
+          "text": "伊辣海伐: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-be-11",
+      "level": "S1",
+      "tags": [
+        "wu.be"
+      ],
+      "kind": "sentence",
+      "wu": "伊勿辣海。",
+      "rom": "⁶yi ⁸veq ⁸laq ⁵he",
+      "pick": {
+        "伊": "yi"
+      },
+      "en": "he isn't here.",
+      "mandarin": {
+        "zh": "他不在。",
+        "py": "tā bù zài"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 伊 (i, yi); this uses yi"
+        },
+        {
+          "check": "wiktionary",
+          "text": "伊勿辣海: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-be-12",
+      "level": "S1",
+      "tags": [
+        "wu.be"
+      ],
+      "kind": "sentence",
+      "wu": "搿是啥？",
+      "rom": "⁸geq ⁶zy ⁵sa",
+      "en": "what's this?",
+      "mandarin": {
+        "zh": "这是什么？",
+        "py": "zhè shì shén me"
+      },
+      "note": "**搿** *this* (Mandarin 这).",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "搿是啥: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-be-13",
+      "level": "S1",
+      "tags": [
+        "wu.be"
+      ],
+      "kind": "word",
+      "wu": "搿个",
+      "rom": "⁸geq-geq",
+      "en": "this one",
+      "mandarin": {
+        "zh": "这个",
+        "py": "zhè gè"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 搿个 (geq geq, geq eq, geq gheq); this uses geq geq"
+        },
+        {
+          "check": "yahwe",
+          "text": "yahwe spells 搿个 differently"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-be-14",
+      "level": "S1",
+      "tags": [
+        "wu.be"
+      ],
+      "kind": "word",
+      "wu": "埃个",
+      "rom": "¹e-geq",
+      "en": "that one",
+      "mandarin": {
+        "zh": "那个",
+        "py": "nà gè"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 埃个 (e geq, e eq, e gheq); this uses e geq"
+        },
+        {
+          "check": "yahwe",
+          "text": "yahwe has no reading of 个 like this one"
+        }
+      ]
+    }
+  ]
+}

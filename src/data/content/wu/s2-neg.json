@@ -1,0 +1,234 @@
+{
+  "$schema": "../../../../schemas/wu-phrase.schema.json",
+  "items": [
+    {
+      "id": "wu-s2-neg-01",
+      "level": "S2",
+      "tags": [
+        "wu.neg"
+      ],
+      "kind": "word",
+      "wu": "勿",
+      "rom": "⁸veq",
+      "en": "not",
+      "mandarin": {
+        "zh": "不",
+        "py": "bù"
+      },
+      "note": "The basic negator, before verbs and adjectives."
+    },
+    {
+      "id": "wu-s2-neg-02",
+      "level": "S2",
+      "tags": [
+        "wu.neg"
+      ],
+      "kind": "word",
+      "wu": "勿要",
+      "rom": "⁸veq-iau",
+      "en": "don't",
+      "mandarin": {
+        "zh": "不要",
+        "py": "bù yào"
+      }
+    },
+    {
+      "id": "wu-s2-neg-03",
+      "level": "S2",
+      "tags": [
+        "wu.neg"
+      ],
+      "kind": "sentence",
+      "wu": "我勿去。",
+      "rom": "⁶ngu ⁸veq ⁵chi",
+      "pick": {
+        "我": "ngu"
+      },
+      "en": "I'm not going.",
+      "mandarin": {
+        "zh": "我不去。",
+        "py": "wǒ bù qù"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 我 (ngu, ngo, wu); this uses ngu"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 去 (chi, chiu); this uses chi"
+        },
+        {
+          "check": "wiktionary",
+          "text": "我勿去: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    },
+    {
+      "id": "wu-s2-neg-04",
+      "level": "S2",
+      "tags": [
+        "wu.neg"
+      ],
+      "kind": "sentence",
+      "wu": "伊勿欢喜吃鱼。",
+      "rom": "⁶yi ⁸veq ¹huoe-shi₅ ⁷chiq ⁶ng",
+      "pick": {
+        "伊": "yi"
+      },
+      "en": "she doesn't like fish.",
+      "mandarin": {
+        "zh": "她不喜欢吃鱼。",
+        "py": "tā bù xǐ huan chī yú"
+      },
+      "note": "**欢喜** *like* (Mandarin 喜欢, the other way round).",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 伊 (i, yi); this uses yi"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 吃 (chiq, ciq, keq); this uses chiq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 鱼 (ng, yu); this uses ng"
+        }
+      ]
+    },
+    {
+      "id": "wu-s2-neg-05",
+      "level": "S2",
+      "tags": [
+        "wu.neg"
+      ],
+      "kind": "sentence",
+      "wu": "勿要讲了！",
+      "rom": "⁸veq-iau ⁵kaon ⁸leq",
+      "en": "stop talking!",
+      "mandarin": {
+        "zh": "别说了！",
+        "py": "bié shuō le"
+      },
+      "note": "Often run together into one syllable, written 覅 (Wiktionary has no reading for it yet).",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 讲 (kaon, cian); this uses kaon"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 了 (leq, liau); this uses leq"
+        },
+        {
+          "check": "author",
+          "text": "written for the app: check the wording"
+        }
+      ]
+    },
+    {
+      "id": "wu-s2-neg-06",
+      "level": "S2",
+      "tags": [
+        "wu.neg"
+      ],
+      "kind": "sentence",
+      "wu": "我呒没钞票。",
+      "rom": "⁶ngu ⁶m-meq ⁵tshau-phiau",
+      "pick": {
+        "我": "ngu"
+      },
+      "en": "I don't have any money.",
+      "mandarin": {
+        "zh": "我没有钱。",
+        "py": "wǒ méi yǒu qián"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 我 (ngu, ngo, wu); this uses ngu"
+        }
+      ]
+    },
+    {
+      "id": "wu-s2-neg-07",
+      "level": "S2",
+      "tags": [
+        "wu.neg"
+      ],
+      "kind": "sentence",
+      "wu": "搿勿是我个。",
+      "rom": "⁸geq ⁶veq₈-zy₆ ⁶ngu ⁸gheq",
+      "pick": {
+        "我": "ngu",
+        "个": "gheq"
+      },
+      "en": "this isn't mine.",
+      "mandarin": {
+        "zh": "这不是我的。",
+        "py": "zhè bù shì wǒ de"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 我 (ngu, ngo, wu); this uses ngu"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 4 readings for 个 (geq, gheq, eq, ku); this uses gheq"
+        }
+      ]
+    },
+    {
+      "id": "wu-s2-neg-08",
+      "level": "S2",
+      "tags": [
+        "wu.neg"
+      ],
+      "kind": "sentence",
+      "wu": "勿好意思。",
+      "rom": "⁸veq-hau-i-sy",
+      "en": "excuse me; sorry to bother you",
+      "mandarin": {
+        "zh": "不好意思。",
+        "py": "bù hǎo yì si"
+      }
+    },
+    {
+      "id": "wu-s2-neg-09",
+      "level": "S2",
+      "tags": [
+        "wu.neg"
+      ],
+      "kind": "sentence",
+      "wu": "侬勿要急。",
+      "rom": "⁶non ⁸veq-iau ⁷ciq",
+      "en": "don't worry.",
+      "mandarin": {
+        "zh": "你不要着急。",
+        "py": "nǐ bù yào zháo jí"
+      }
+    },
+    {
+      "id": "wu-s2-neg-10",
+      "level": "S2",
+      "tags": [
+        "wu.neg"
+      ],
+      "kind": "sentence",
+      "wu": "勿晓得。",
+      "rom": "⁸veq ⁵shiau-teq₇",
+      "en": "no idea.",
+      "mandarin": {
+        "zh": "不知道。",
+        "py": "bù zhī dào"
+      }
+    }
+  ]
+}

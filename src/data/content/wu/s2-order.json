@@ -1,0 +1,199 @@
+{
+  "$schema": "../../../../schemas/wu-phrase.schema.json",
+  "items": [
+    {
+      "id": "wu-s2-order-01",
+      "level": "S2",
+      "tags": [
+        "wu.order"
+      ],
+      "kind": "sentence",
+      "wu": "侬先走。",
+      "rom": "⁶non ¹shi ⁵tseu",
+      "en": "you go first.",
+      "mandarin": {
+        "zh": "你先走。",
+        "py": "nǐ xiān zǒu"
+      },
+      "note": "Younger speakers put the adverb first, like Mandarin; older speakers can say 侬走先.",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "侬先走: tones are per character (Wiktionary has no word for it)"
+        },
+        {
+          "check": "author",
+          "text": "the note on older word order (侬走先) follows Wikipedia’s description; check it"
+        }
+      ]
+    },
+    {
+      "id": "wu-s2-order-02",
+      "level": "S2",
+      "tags": [
+        "wu.order"
+      ],
+      "kind": "sentence",
+      "wu": "拨我一杯茶。",
+      "rom": "⁷peq ⁶ngu ⁷iq ¹pe ⁶zo",
+      "pick": {
+        "我": "ngu"
+      },
+      "en": "give me a cup of tea.",
+      "mandarin": {
+        "zh": "给我一杯茶。",
+        "py": "gěi wǒ yī bēi chá"
+      },
+      "note": "**拨** *give* (Mandarin 给).",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 我 (ngu, ngo, wu); this uses ngu"
+        },
+        {
+          "check": "wiktionary",
+          "text": "拨我一杯茶: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    },
+    {
+      "id": "wu-s2-order-03",
+      "level": "S2",
+      "tags": [
+        "wu.order"
+      ],
+      "kind": "sentence",
+      "wu": "饼干拨人家吃脱了。",
+      "rom": "⁵pin-koe ⁷peq ⁶gnin-ka ⁷chiq ⁷theq-leq",
+      "en": "the biscuits were eaten by someone.",
+      "mandarin": {
+        "zh": "饼干被人吃掉了。",
+        "py": "bǐng gān bèi rén chī diào le"
+      },
+      "note": "**拨** also marks the passive, like Mandarin 被; **脱** after the verb is *off, away* (Mandarin 掉).",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 吃 (chiq, ciq, keq); this uses chiq"
+        },
+        {
+          "check": "yahwe",
+          "text": "yahwe spells 脱了 differently"
+        },
+        {
+          "check": "qian",
+          "text": "Qian Nairong spells 脱了 differently"
+        }
+      ]
+    },
+    {
+      "id": "wu-s2-order-04",
+      "level": "S2",
+      "tags": [
+        "wu.order"
+      ],
+      "kind": "sentence",
+      "wu": "伊伊讲，讲勿好。",
+      "rom": "⁶yi ⁶yi ⁵kaon ⁵kaon ⁸veq ⁵hau",
+      "pick": {
+        "伊": "yi"
+      },
+      "en": "unexpectedly, he says no.",
+      "mandarin": {
+        "zh": "他说不行。",
+        "py": "tā shuō bù xíng"
+      },
+      "note": "伊讲 at the end of a sentence (here at the start of the second clause) marks something the speaker didn’t expect.",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 伊 (i, yi); this uses yi"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 讲 (kaon, cian); this uses kaon"
+        },
+        {
+          "check": "wiktionary",
+          "text": "讲勿好: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    },
+    {
+      "id": "wu-s2-order-05",
+      "level": "S2",
+      "tags": [
+        "wu.order"
+      ],
+      "kind": "sentence",
+      "wu": "侬就让伊做下去好了。",
+      "rom": "⁶non ⁶zhieu ⁶gnian ⁶yi ⁵tsu ⁶gho-chi₅ ⁵hau ⁸leq",
+      "pick": {
+        "伊": "yi"
+      },
+      "en": "just let him carry on.",
+      "mandarin": {
+        "zh": "你就让他做下去吧。",
+        "py": "nǐ jiù ràng tā zuò xià qù ba"
+      },
+      "note": "**下去** after the verb: *carry on doing*.",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 就 (zhieu, jieu, zeu); this uses zhieu"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 伊 (i, yi); this uses yi"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 了 (leq, liau); this uses leq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "侬就让伊做: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    },
+    {
+      "id": "wu-s2-order-06",
+      "level": "S2",
+      "tags": [
+        "wu.order"
+      ],
+      "kind": "phrase",
+      "wu": "学生拉个书",
+      "rom": "⁸ghoq-san₁ ¹la ⁸gheq ¹sy",
+      "en": "the students' books",
+      "mandarin": {
+        "zh": "学生们的书",
+        "py": "xué sheng men de shū"
+      },
+      "note": "**拉** after a word for people: *that group* (a plural).",
+      "pick": {
+        "个": "gheq"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 拉 (la, laq); this uses la"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 4 readings for 个 (geq, gheq, eq, ku); this uses gheq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "拉个书: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    }
+  ]
+}

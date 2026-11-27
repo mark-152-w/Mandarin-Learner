@@ -1,0 +1,307 @@
+{
+  "$schema": "../../../../schemas/wu-phrase.schema.json",
+  "items": [
+    {
+      "id": "wu-s1-place-01",
+      "level": "S1",
+      "tags": [
+        "wu.place"
+      ],
+      "kind": "word",
+      "wu": "何里垯",
+      "rom": "⁶gha ⁶li ⁷taq",
+      "en": "where",
+      "mandarin": {
+        "zh": "哪里",
+        "py": "nǎ lǐ"
+      },
+      "pick": {
+        "何": "gha"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 何 (wu, gha); this uses gha"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary doesn't have 何里垯 as one word: its tones and sandhi are per character"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-place-02",
+      "level": "S1",
+      "tags": [
+        "wu.place"
+      ],
+      "kind": "word",
+      "wu": "啥地方",
+      "rom": "⁵sa-di-faon",
+      "en": "what place, where",
+      "mandarin": {
+        "zh": "什么地方",
+        "py": "shén me dì fang"
+      }
+    },
+    {
+      "id": "wu-s1-place-03",
+      "level": "S1",
+      "tags": [
+        "wu.place"
+      ],
+      "kind": "word",
+      "wu": "搿垯",
+      "rom": "⁸geq ⁷taq",
+      "en": "here",
+      "mandarin": {
+        "zh": "这里",
+        "py": "zhè lǐ"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary doesn't have 搿垯 as one word: its tones and sandhi are per character"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-place-04",
+      "level": "S1",
+      "tags": [
+        "wu.place"
+      ],
+      "kind": "word",
+      "wu": "埃垯",
+      "rom": "¹e ⁷taq",
+      "en": "there",
+      "mandarin": {
+        "zh": "那里",
+        "py": "nà li"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 埃 (e, i); this uses e"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary doesn't have 埃垯 as one word: its tones and sandhi are per character"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-place-05",
+      "level": "S1",
+      "tags": [
+        "wu.place"
+      ],
+      "kind": "word",
+      "wu": "屋里",
+      "rom": "⁷oq-li₆",
+      "en": "home",
+      "mandarin": {
+        "zh": "家里",
+        "py": "jiā lǐ"
+      }
+    },
+    {
+      "id": "wu-s1-place-06",
+      "level": "S1",
+      "tags": [
+        "wu.place"
+      ],
+      "kind": "word",
+      "wu": "里向",
+      "rom": "⁶li-shian",
+      "en": "inside",
+      "mandarin": {
+        "zh": "里面",
+        "py": "lǐ miàn"
+      }
+    },
+    {
+      "id": "wu-s1-place-07",
+      "level": "S1",
+      "tags": [
+        "wu.place"
+      ],
+      "kind": "word",
+      "wu": "外头",
+      "rom": "⁶nga-deu₆",
+      "en": "outside",
+      "mandarin": {
+        "zh": "外面",
+        "py": "wài miàn"
+      }
+    },
+    {
+      "id": "wu-s1-place-08",
+      "level": "S1",
+      "tags": [
+        "wu.place"
+      ],
+      "kind": "word",
+      "wu": "前头",
+      "rom": "⁶zhi-deu₆",
+      "en": "in front",
+      "mandarin": {
+        "zh": "前面",
+        "py": "qián miàn"
+      }
+    },
+    {
+      "id": "wu-s1-place-09",
+      "level": "S1",
+      "tags": [
+        "wu.place"
+      ],
+      "kind": "word",
+      "wu": "后头",
+      "rom": "⁶gheu-deu",
+      "en": "behind",
+      "mandarin": {
+        "zh": "后面",
+        "py": "hòu mian"
+      }
+    },
+    {
+      "id": "wu-s1-place-10",
+      "level": "S1",
+      "tags": [
+        "wu.place"
+      ],
+      "kind": "word",
+      "wu": "马路",
+      "rom": "⁶mo-lu",
+      "en": "street, road",
+      "mandarin": {
+        "zh": "马路",
+        "py": "mǎ lù"
+      }
+    },
+    {
+      "id": "wu-s1-place-11",
+      "level": "S1",
+      "tags": [
+        "wu.place"
+      ],
+      "kind": "word",
+      "wu": "远",
+      "rom": "⁶yoe",
+      "en": "far",
+      "mandarin": {
+        "zh": "远",
+        "py": "yuǎn"
+      }
+    },
+    {
+      "id": "wu-s1-place-12",
+      "level": "S1",
+      "tags": [
+        "wu.place"
+      ],
+      "kind": "word",
+      "wu": "近",
+      "rom": "⁶jin",
+      "en": "near",
+      "mandarin": {
+        "zh": "近",
+        "py": "jìn"
+      }
+    },
+    {
+      "id": "wu-s1-place-13",
+      "level": "S1",
+      "tags": [
+        "wu.place"
+      ],
+      "kind": "sentence",
+      "wu": "侬屋里辣海何里垯？",
+      "rom": "⁶non ⁷oq-li₆ ⁸laq ⁵he ⁶gha ⁶li ⁷taq",
+      "en": "where is your home?",
+      "mandarin": {
+        "zh": "你家在哪里？",
+        "py": "nǐ jiā zài nǎ lǐ"
+      },
+      "pick": {
+        "何": "gha"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 何 (wu, gha); this uses gha"
+        },
+        {
+          "check": "wiktionary",
+          "text": "辣海何里垯: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-place-14",
+      "level": "S1",
+      "tags": [
+        "wu.place"
+      ],
+      "kind": "sentence",
+      "wu": "汏手间辣辣何里垯？",
+      "rom": "⁶da ⁵seu ¹ke ⁸laq ⁸laq ⁶gha ⁶li ⁷taq",
+      "en": "where is the toilet?",
+      "mandarin": {
+        "zh": "洗手间在哪里？",
+        "py": "xǐ shǒu jiān zài nǎ lǐ"
+      },
+      "note": "**汏** *wash* (Mandarin 洗).",
+      "pick": {
+        "何": "gha"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 间 (ke, ci); this uses ke"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 何 (wu, gha); this uses gha"
+        },
+        {
+          "check": "wiktionary",
+          "text": "间辣辣何里垯: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-place-15",
+      "level": "S1",
+      "tags": [
+        "wu.place"
+      ],
+      "kind": "sentence",
+      "wu": "到阿拉屋里来白相！",
+      "rom": "⁵tau ⁷aq-laq₈ ⁷oq-li₆ ⁶le ⁸beq-shian₅",
+      "en": "come and visit us at home!",
+      "mandarin": {
+        "zh": "到我们家来玩！",
+        "py": "dào wǒ men jiā lái wán"
+      },
+      "note": "**白相** *play, have fun* (Mandarin 玩).",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 阿拉 (aq laq, aq la); this uses aq laq"
+        },
+        {
+          "check": "yahwe",
+          "text": "yahwe has no reading of 白 like this one"
+        }
+      ]
+    }
+  ]
+}

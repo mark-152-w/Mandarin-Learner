@@ -1,0 +1,219 @@
+{
+  "$schema": "../../../../schemas/wu-phrase.schema.json",
+  "items": [
+    {
+      "id": "wu-s2-question-01",
+      "level": "S2",
+      "tags": [
+        "wu.question"
+      ],
+      "kind": "word",
+      "wu": "伐",
+      "rom": "⁰va",
+      "pick": {
+        "伐": "va"
+      },
+      "en": "(yes-or-no question)",
+      "mandarin": {
+        "zh": "吗",
+        "py": "ma"
+      },
+      "note": "Often written 𠲎. At the end of a statement, it makes a question.",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 伐 (vaq, va, veq); this uses va"
+        }
+      ]
+    },
+    {
+      "id": "wu-s2-question-02",
+      "level": "S2",
+      "tags": [
+        "wu.question"
+      ],
+      "kind": "sentence",
+      "wu": "侬是上海人伐？",
+      "rom": "⁶non ⁶zy ⁶zaon-he₅-gnin₆ ⁰va",
+      "pick": {
+        "伐": "va"
+      },
+      "en": "are you from Shanghai?",
+      "mandarin": {
+        "zh": "你是上海人吗？",
+        "py": "nǐ shì Shàng hǎi rén ma"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 伐 (vaq, va, veq); this uses va"
+        }
+      ]
+    },
+    {
+      "id": "wu-s2-question-03",
+      "level": "S2",
+      "tags": [
+        "wu.question"
+      ],
+      "kind": "word",
+      "wu": "啥",
+      "rom": "⁵sa",
+      "en": "what",
+      "mandarin": {
+        "zh": "什么",
+        "py": "shén me"
+      }
+    },
+    {
+      "id": "wu-s2-question-04",
+      "level": "S2",
+      "tags": [
+        "wu.question"
+      ],
+      "kind": "word",
+      "wu": "为啥",
+      "rom": "⁶we-sa",
+      "en": "why",
+      "mandarin": {
+        "zh": "为什么",
+        "py": "wèi shén me"
+      }
+    },
+    {
+      "id": "wu-s2-question-05",
+      "level": "S2",
+      "tags": [
+        "wu.question"
+      ],
+      "kind": "word",
+      "wu": "哪能",
+      "rom": "⁶na-nen₆",
+      "en": "how",
+      "mandarin": {
+        "zh": "怎么",
+        "py": "zěn me"
+      }
+    },
+    {
+      "id": "wu-s2-question-06",
+      "level": "S2",
+      "tags": [
+        "wu.question"
+      ],
+      "kind": "sentence",
+      "wu": "侬为啥勿去？",
+      "rom": "⁶non ⁶we-sa ⁸veq ⁵chi",
+      "en": "why aren't you going?",
+      "mandarin": {
+        "zh": "你为什么不去？",
+        "py": "nǐ wèi shén me bù qù"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 去 (chi, chiu); this uses chi"
+        }
+      ]
+    },
+    {
+      "id": "wu-s2-question-07",
+      "level": "S2",
+      "tags": [
+        "wu.question"
+      ],
+      "kind": "sentence",
+      "wu": "哪能办？",
+      "rom": "⁶na-nen-be",
+      "en": "what shall we do?",
+      "mandarin": {
+        "zh": "怎么办？",
+        "py": "zěn me bàn"
+      }
+    },
+    {
+      "id": "wu-s2-question-08",
+      "level": "S2",
+      "tags": [
+        "wu.question"
+      ],
+      "kind": "sentence",
+      "wu": "侬讲啥？",
+      "rom": "⁶non ⁵kaon ⁵sa",
+      "en": "what did you say?",
+      "mandarin": {
+        "zh": "你说什么？",
+        "py": "nǐ shuō shén me"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 讲 (kaon, cian); this uses kaon"
+        },
+        {
+          "check": "wiktionary",
+          "text": "侬讲啥: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    },
+    {
+      "id": "wu-s2-question-09",
+      "level": "S2",
+      "tags": [
+        "wu.question"
+      ],
+      "kind": "sentence",
+      "wu": "侬英文讲得来伐？",
+      "rom": "⁶non ¹in-ven ⁵kaon ⁷teq-le₆ ⁰va",
+      "pick": {
+        "伐": "va"
+      },
+      "en": "do you speak English?",
+      "mandarin": {
+        "zh": "你会说英文吗？",
+        "py": "nǐ huì shuō Yīng wén ma"
+      },
+      "note": "**讲得来** *can speak* (a potential complement, like Mandarin 说得来).",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 讲 (kaon, cian); this uses kaon"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 伐 (vaq, va, veq); this uses va"
+        }
+      ]
+    },
+    {
+      "id": "wu-s2-question-10",
+      "level": "S2",
+      "tags": [
+        "wu.question"
+      ],
+      "kind": "sentence",
+      "wu": "侬欢喜伐？",
+      "rom": "⁶non ¹huoe-shi₅ ⁰va",
+      "pick": {
+        "伐": "va"
+      },
+      "en": "do you like it?",
+      "mandarin": {
+        "zh": "你喜欢吗？",
+        "py": "nǐ xǐ huan ma"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 伐 (vaq, va, veq); this uses va"
+        }
+      ]
+    }
+  ]
+}

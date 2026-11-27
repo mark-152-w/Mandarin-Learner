@@ -1,0 +1,342 @@
+{
+  "$schema": "../../../../schemas/wu-phrase.schema.json",
+  "items": [
+    {
+      "id": "wu-s1-greet-01",
+      "level": "S1",
+      "tags": [
+        "wu.greet"
+      ],
+      "kind": "word",
+      "wu": "侬好",
+      "rom": "⁶non ⁵hau",
+      "en": "hello",
+      "mandarin": {
+        "zh": "你好",
+        "py": "nǐ hǎo"
+      },
+      "note": "Literally *you good*, like Mandarin {{zh:你好|nǐ hǎo}}: Shanghainese says 侬 for 你."
+    },
+    {
+      "id": "wu-s1-greet-02",
+      "level": "S1",
+      "tags": [
+        "wu.greet"
+      ],
+      "kind": "sentence",
+      "wu": "侬好伐？",
+      "rom": "⁶non ⁵hau ⁰va",
+      "pick": {
+        "伐": "va"
+      },
+      "en": "how are you?",
+      "mandarin": {
+        "zh": "你好吗？",
+        "py": "nǐ hǎo ma"
+      },
+      "note": "**伐** ends a yes-or-no question, where Mandarin has 吗 (often written 𠲎).",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 伐 (vaq, va, veq); this uses va"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-greet-03",
+      "level": "S1",
+      "tags": [
+        "wu.greet"
+      ],
+      "kind": "sentence",
+      "wu": "我蛮好。",
+      "rom": "⁶ngu ¹me ⁵hau",
+      "pick": {
+        "我": "ngu"
+      },
+      "en": "I'm quite well.",
+      "mandarin": {
+        "zh": "我挺好。",
+        "py": "wǒ tǐng hǎo"
+      },
+      "note": "**蛮** is *quite, rather*."
+    },
+    {
+      "id": "wu-s1-greet-04",
+      "level": "S1",
+      "tags": [
+        "wu.greet"
+      ],
+      "kind": "word",
+      "wu": "再会",
+      "rom": "¹tse-we₆",
+      "en": "goodbye",
+      "mandarin": {
+        "zh": "再见",
+        "py": "zài jiàn"
+      },
+      "note": "Mandarin {{zh:再见|zài jiàn}} *see you again*; Shanghainese *meet again*."
+    },
+    {
+      "id": "wu-s1-greet-05",
+      "level": "S1",
+      "tags": [
+        "wu.greet"
+      ],
+      "kind": "word",
+      "wu": "谢谢",
+      "rom": "⁶zhia-zhia",
+      "en": "thank you",
+      "mandarin": {
+        "zh": "谢谢",
+        "py": "xiè xie"
+      }
+    },
+    {
+      "id": "wu-s1-greet-06",
+      "level": "S1",
+      "tags": [
+        "wu.greet"
+      ],
+      "kind": "sentence",
+      "wu": "谢谢侬。",
+      "rom": "⁶zhia-zhia ⁶non",
+      "en": "thank you (to you)",
+      "mandarin": {
+        "zh": "谢谢你。",
+        "py": "xiè xie nǐ"
+      },
+      "note": "Shanghainese usually adds 侬: *thank you you*.",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 谢谢侬 (zhia zhia non, zhia ya non); this uses zhia zhia non"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-greet-07",
+      "level": "S1",
+      "tags": [
+        "wu.greet"
+      ],
+      "kind": "word",
+      "wu": "对勿起",
+      "rom": "⁵te-veq-chi",
+      "en": "sorry",
+      "mandarin": {
+        "zh": "对不起",
+        "py": "duì bu qǐ"
+      },
+      "note": "Mandarin 不 is **勿** in Shanghainese: 对**勿**起."
+    },
+    {
+      "id": "wu-s1-greet-08",
+      "level": "S1",
+      "tags": [
+        "wu.greet"
+      ],
+      "kind": "sentence",
+      "wu": "勿要客气。",
+      "rom": "⁶veq₈-iau ⁷khaq-chi",
+      "en": "you're welcome; don't mention it",
+      "mandarin": {
+        "zh": "不要客气。",
+        "py": "bù yào kè qi"
+      }
+    },
+    {
+      "id": "wu-s1-greet-09",
+      "level": "S1",
+      "tags": [
+        "wu.greet"
+      ],
+      "kind": "sentence",
+      "wu": "请坐。",
+      "rom": "⁵chin ⁶zu",
+      "en": "please sit down",
+      "mandarin": {
+        "zh": "请坐。",
+        "py": "qǐng zuò"
+      }
+    },
+    {
+      "id": "wu-s1-greet-10",
+      "level": "S1",
+      "tags": [
+        "wu.greet"
+      ],
+      "kind": "sentence",
+      "wu": "侬叫啥名字？",
+      "rom": "⁶non ⁵ciau ⁵sa ⁶min-zy₆",
+      "en": "what's your name?",
+      "mandarin": {
+        "zh": "你叫什么名字？",
+        "py": "nǐ jiào shén me míng zi"
+      },
+      "note": "**啥** is *what* (Mandarin 什么).",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "侬叫啥: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-greet-11",
+      "level": "S1",
+      "tags": [
+        "wu.greet"
+      ],
+      "kind": "sentence",
+      "wu": "我叫小王。",
+      "rom": "⁶ngu ⁵ciau ⁵shiau ⁶waon",
+      "pick": {
+        "我": "ngu"
+      },
+      "en": "I'm called Xiao Wang.",
+      "mandarin": {
+        "zh": "我叫小王。",
+        "py": "wǒ jiào xiǎo wáng"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 我 (ngu, ngo, wu); this uses ngu"
+        },
+        {
+          "check": "wiktionary",
+          "text": "我叫小王: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-greet-12",
+      "level": "S1",
+      "tags": [
+        "wu.greet"
+      ],
+      "kind": "word",
+      "wu": "上海闲话",
+      "rom": "⁶zaon-he ⁶ghe-gho",
+      "en": "Shanghainese (the language)",
+      "mandarin": {
+        "zh": "上海话",
+        "py": "Shàng hǎi huà"
+      },
+      "note": "**闲话** is *talk, speech*: the Shanghai way of speaking."
+    },
+    {
+      "id": "wu-s1-greet-13",
+      "level": "S1",
+      "tags": [
+        "wu.greet"
+      ],
+      "kind": "sentence",
+      "wu": "侬会讲上海闲话伐？",
+      "rom": "⁶non ⁵ue ⁵kaon ⁶zaon-he ⁶ghe-gho ⁰va",
+      "pick": {
+        "伐": "va",
+        "会": "ue"
+      },
+      "en": "can you speak Shanghainese?",
+      "mandarin": {
+        "zh": "你会说上海话吗？",
+        "py": "nǐ huì shuō Shàng hǎi huà ma"
+      },
+      "note": "讲 *speak* (Mandarin 说).",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 会 (we, ue, kue); this uses ue"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 讲 (kaon, cian); this uses kaon"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 伐 (vaq, va, veq); this uses va"
+        },
+        {
+          "check": "wiktionary",
+          "text": "侬会讲: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-greet-14",
+      "level": "S1",
+      "tags": [
+        "wu.greet"
+      ],
+      "kind": "sentence",
+      "wu": "我会讲一眼眼。",
+      "rom": "⁶ngu ⁵ue ⁵kaon ⁷iq-nge-nge",
+      "pick": {
+        "我": "ngu",
+        "会": "ue"
+      },
+      "en": "I can speak a little.",
+      "mandarin": {
+        "zh": "我会说一点点。",
+        "py": "wǒ huì shuō yī diǎn diǎn"
+      },
+      "note": "**一眼眼** *a tiny bit* (Mandarin 一点点).",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 我 (ngu, ngo, wu); this uses ngu"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 会 (we, ue, kue); this uses ue"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 讲 (kaon, cian); this uses kaon"
+        },
+        {
+          "check": "wiktionary",
+          "text": "我会讲: tones are per character (Wiktionary has no word for it)"
+        },
+        {
+          "check": "author",
+          "text": "written for the app: check the wording"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-greet-15",
+      "level": "S1",
+      "tags": [
+        "wu.greet"
+      ],
+      "kind": "sentence",
+      "wu": "我勿晓得。",
+      "rom": "⁶ngu ⁸veq ⁵shiau-teq₇",
+      "pick": {
+        "我": "ngu"
+      },
+      "en": "I don't know.",
+      "mandarin": {
+        "zh": "我不知道。",
+        "py": "wǒ bù zhī dào"
+      },
+      "note": "**晓得** *know* (Mandarin 知道).",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 我 (ngu, ngo, wu); this uses ngu"
+        }
+      ]
+    }
+  ]
+}

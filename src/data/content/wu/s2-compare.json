@@ -1,0 +1,210 @@
+{
+  "$schema": "../../../../schemas/wu-phrase.schema.json",
+  "items": [
+    {
+      "id": "wu-s2-compare-01",
+      "level": "S2",
+      "tags": [
+        "wu.compare"
+      ],
+      "kind": "sentence",
+      "wu": "伊比我长。",
+      "rom": "⁶yi ⁵pi ⁶ngu ⁶zan",
+      "pick": {
+        "伊": "yi",
+        "我": "ngu"
+      },
+      "en": "he's taller than me.",
+      "mandarin": {
+        "zh": "他比我高。",
+        "py": "tā bǐ wǒ gāo"
+      },
+      "note": "The same 比 pattern as Mandarin; 长 is *tall*.",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 伊 (i, yi); this uses yi"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 我 (ngu, ngo, wu); this uses ngu"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 长 (zan, tsan); this uses zan"
+        },
+        {
+          "check": "wiktionary",
+          "text": "伊比我长: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    },
+    {
+      "id": "wu-s2-compare-02",
+      "level": "S2",
+      "tags": [
+        "wu.compare"
+      ],
+      "kind": "sentence",
+      "wu": "我呒没伊长。",
+      "rom": "⁶ngu ⁶m-meq ⁶yi ⁶zan",
+      "pick": {
+        "伊": "yi",
+        "我": "ngu"
+      },
+      "en": "I'm not as tall as him.",
+      "mandarin": {
+        "zh": "我没有他高。",
+        "py": "wǒ méi yǒu tā gāo"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 我 (ngu, ngo, wu); this uses ngu"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 伊 (i, yi); this uses yi"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 长 (zan, tsan); this uses zan"
+        }
+      ]
+    },
+    {
+      "id": "wu-s2-compare-03",
+      "level": "S2",
+      "tags": [
+        "wu.compare"
+      ],
+      "kind": "sentence",
+      "wu": "今朝比昨日冷。",
+      "rom": "¹cin-tsau₁ ⁵pi ⁸zoq-gniq₈ ⁶lan",
+      "en": "today is colder than yesterday.",
+      "mandarin": {
+        "zh": "今天比昨天冷。",
+        "py": "jīn tiān bǐ zuó tiān lěng"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 昨日 (zoq gniq, zo gniq); this uses zoq gniq"
+        }
+      ]
+    },
+    {
+      "id": "wu-s2-compare-04",
+      "level": "S2",
+      "tags": [
+        "wu.compare"
+      ],
+      "kind": "sentence",
+      "wu": "搿个比埃个便宜。",
+      "rom": "⁸geq-geq ⁵pi ¹e-geq ⁶bi-gni",
+      "en": "this one is cheaper than that one.",
+      "mandarin": {
+        "zh": "这个比那个便宜。",
+        "py": "zhè gè bǐ nà gè pián yi"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 搿个 (geq geq, geq eq, geq gheq); this uses geq geq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 埃个 (e geq, e eq, e gheq); this uses e geq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 便宜 (bi gni, bi gniq); this uses bi gni"
+        },
+        {
+          "check": "yahwe",
+          "text": "yahwe spells 搿个 differently"
+        },
+        {
+          "check": "yahwe",
+          "text": "yahwe has no reading of 个 like this one"
+        }
+      ]
+    },
+    {
+      "id": "wu-s2-compare-05",
+      "level": "S2",
+      "tags": [
+        "wu.compare"
+      ],
+      "kind": "sentence",
+      "wu": "两个一样长。",
+      "rom": "⁶lian ⁸geq ⁷iq-yan ⁶zan",
+      "en": "they're the same height.",
+      "mandarin": {
+        "zh": "两个一样高。",
+        "py": "liǎng gè yī yàng gāo"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 4 readings for 个 (geq, gheq, eq, ku); this uses geq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 长 (zan, tsan); this uses zan"
+        },
+        {
+          "check": "yahwe",
+          "text": "yahwe spells 个 differently"
+        },
+        {
+          "check": "author",
+          "text": "written for the app: check the wording"
+        }
+      ]
+    },
+    {
+      "id": "wu-s2-compare-06",
+      "level": "S2",
+      "tags": [
+        "wu.compare"
+      ],
+      "kind": "sentence",
+      "wu": "伊比我大三岁。",
+      "rom": "⁶yi ⁵pi ⁶ngu ⁶du ¹se ⁵soe",
+      "pick": {
+        "伊": "yi",
+        "我": "ngu"
+      },
+      "en": "he's three years older than me.",
+      "mandarin": {
+        "zh": "他比我大三岁。",
+        "py": "tā bǐ wǒ dà sān suì"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 伊 (i, yi); this uses yi"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 我 (ngu, ngo, wu); this uses ngu"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 大 (du, da); this uses du"
+        },
+        {
+          "check": "wiktionary",
+          "text": "伊比我大三岁: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    }
+  ]
+}

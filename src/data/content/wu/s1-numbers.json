@@ -1,0 +1,279 @@
+{
+  "$schema": "../../../../schemas/wu-phrase.schema.json",
+  "items": [
+    {
+      "id": "wu-s1-numbers-01",
+      "level": "S1",
+      "tags": [
+        "wu.number"
+      ],
+      "kind": "word",
+      "wu": "一",
+      "rom": "⁷iq",
+      "en": "one",
+      "mandarin": {
+        "zh": "一",
+        "py": "yī"
+      }
+    },
+    {
+      "id": "wu-s1-numbers-02",
+      "level": "S1",
+      "tags": [
+        "wu.number"
+      ],
+      "kind": "word",
+      "wu": "两",
+      "rom": "⁶lian",
+      "en": "two (of something)",
+      "mandarin": {
+        "zh": "两",
+        "py": "liǎng"
+      }
+    },
+    {
+      "id": "wu-s1-numbers-03",
+      "level": "S1",
+      "tags": [
+        "wu.number"
+      ],
+      "kind": "word",
+      "wu": "三",
+      "rom": "¹se",
+      "en": "three",
+      "mandarin": {
+        "zh": "三",
+        "py": "sān"
+      }
+    },
+    {
+      "id": "wu-s1-numbers-04",
+      "level": "S1",
+      "tags": [
+        "wu.number"
+      ],
+      "kind": "word",
+      "wu": "四",
+      "rom": "⁵sy",
+      "en": "four",
+      "mandarin": {
+        "zh": "四",
+        "py": "sì"
+      }
+    },
+    {
+      "id": "wu-s1-numbers-05",
+      "level": "S1",
+      "tags": [
+        "wu.number"
+      ],
+      "kind": "word",
+      "wu": "五",
+      "rom": "⁶ng",
+      "en": "five",
+      "mandarin": {
+        "zh": "五",
+        "py": "wǔ"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 五 (ng, u); this uses ng"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-numbers-06",
+      "level": "S1",
+      "tags": [
+        "wu.number"
+      ],
+      "kind": "word",
+      "wu": "六",
+      "rom": "⁸loq",
+      "en": "six",
+      "mandarin": {
+        "zh": "六",
+        "py": "liù"
+      }
+    },
+    {
+      "id": "wu-s1-numbers-07",
+      "level": "S1",
+      "tags": [
+        "wu.number"
+      ],
+      "kind": "word",
+      "wu": "七",
+      "rom": "⁷chiq",
+      "en": "seven",
+      "mandarin": {
+        "zh": "七",
+        "py": "qī"
+      }
+    },
+    {
+      "id": "wu-s1-numbers-08",
+      "level": "S1",
+      "tags": [
+        "wu.number"
+      ],
+      "kind": "word",
+      "wu": "八",
+      "rom": "⁷paq",
+      "en": "eight",
+      "mandarin": {
+        "zh": "八",
+        "py": "bā"
+      }
+    },
+    {
+      "id": "wu-s1-numbers-09",
+      "level": "S1",
+      "tags": [
+        "wu.number"
+      ],
+      "kind": "word",
+      "wu": "九",
+      "rom": "⁵cieu",
+      "en": "nine",
+      "mandarin": {
+        "zh": "九",
+        "py": "jiǔ"
+      }
+    },
+    {
+      "id": "wu-s1-numbers-10",
+      "level": "S1",
+      "tags": [
+        "wu.number"
+      ],
+      "kind": "word",
+      "wu": "十",
+      "rom": "⁸zeq",
+      "en": "ten",
+      "mandarin": {
+        "zh": "十",
+        "py": "shí"
+      },
+      "pick": {
+        "十": "zeq"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 十 (seq, so, zeq); this uses zeq"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-numbers-11",
+      "level": "S1",
+      "tags": [
+        "wu.number"
+      ],
+      "kind": "word",
+      "wu": "廿",
+      "rom": "⁶gnie",
+      "en": "twenty",
+      "mandarin": {
+        "zh": "二十",
+        "py": "èr shí"
+      },
+      "note": "Shanghainese has one syllable for *twenty*: 廿.",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 廿 (gnie, ne); this uses gnie"
+        },
+        {
+          "check": "yahwe",
+          "text": "yahwe spells 廿 differently"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-numbers-12",
+      "level": "S1",
+      "tags": [
+        "wu.number"
+      ],
+      "kind": "word",
+      "wu": "一百",
+      "rom": "⁷iq-paq",
+      "en": "a hundred",
+      "mandarin": {
+        "zh": "一百",
+        "py": "yī bǎi"
+      }
+    },
+    {
+      "id": "wu-s1-numbers-13",
+      "level": "S1",
+      "tags": [
+        "wu.number"
+      ],
+      "kind": "word",
+      "wu": "一千",
+      "rom": "⁷iq-chi",
+      "en": "a thousand",
+      "mandarin": {
+        "zh": "一千",
+        "py": "yī qiān"
+      }
+    },
+    {
+      "id": "wu-s1-numbers-14",
+      "level": "S1",
+      "tags": [
+        "wu.number"
+      ],
+      "kind": "word",
+      "wu": "一万",
+      "rom": "⁷iq-ve",
+      "en": "ten thousand",
+      "mandarin": {
+        "zh": "一万",
+        "py": "yī wàn"
+      }
+    },
+    {
+      "id": "wu-s1-numbers-15",
+      "level": "S1",
+      "tags": [
+        "wu.number"
+      ],
+      "kind": "sentence",
+      "wu": "几个人？",
+      "rom": "⁵ci ⁸geq ⁶gnin",
+      "en": "how many people?",
+      "mandarin": {
+        "zh": "几个人？",
+        "py": "jǐ gè rén"
+      },
+      "seg": "几|个|人？",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 4 readings for 个 (geq, gheq, eq, ku); this uses geq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 人 (gnin, zen); this uses gnin"
+        },
+        {
+          "check": "wiktionary",
+          "text": "几个人: tones are per character (Wiktionary has no word for it)"
+        },
+        {
+          "check": "yahwe",
+          "text": "yahwe spells 个 differently"
+        }
+      ]
+    }
+  ]
+}

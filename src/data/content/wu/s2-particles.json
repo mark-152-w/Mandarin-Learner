@@ -1,0 +1,149 @@
+{
+  "$schema": "../../../../schemas/wu-phrase.schema.json",
+  "items": [
+    {
+      "id": "wu-s2-particles-01",
+      "level": "S2",
+      "tags": [
+        "wu.particle"
+      ],
+      "kind": "word",
+      "wu": "个",
+      "rom": "⁸gheq",
+      "en": "(possessive; and at the end, it's so)",
+      "mandarin": {
+        "zh": "的",
+        "py": "de"
+      },
+      "note": "Between owner and thing (我个书), or at the end of a sentence to state a fact (老好个).",
+      "pick": {
+        "个": "gheq"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 4 readings for 个 (geq, gheq, eq, ku); this uses gheq"
+        }
+      ]
+    },
+    {
+      "id": "wu-s2-particles-02",
+      "level": "S2",
+      "tags": [
+        "wu.particle"
+      ],
+      "kind": "word",
+      "wu": "了",
+      "rom": "⁸leq",
+      "en": "(change, completion)",
+      "mandarin": {
+        "zh": "了",
+        "py": "le"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 了 (leq, liau); this uses leq"
+        }
+      ]
+    },
+    {
+      "id": "wu-s2-particles-03",
+      "level": "S2",
+      "tags": [
+        "wu.particle"
+      ],
+      "kind": "sentence",
+      "wu": "落雨了。",
+      "rom": "⁸loq ⁶yu ⁰leq",
+      "en": "it's started raining.",
+      "mandarin": {
+        "zh": "下雨了。",
+        "py": "xià yǔ le"
+      }
+    },
+    {
+      "id": "wu-s2-particles-04",
+      "level": "S2",
+      "tags": [
+        "wu.particle"
+      ],
+      "kind": "sentence",
+      "wu": "好了，好了。",
+      "rom": "⁵hau ⁸leq ⁵hau ⁸leq",
+      "en": "all right, that will do.",
+      "mandarin": {
+        "zh": "好了，好了。",
+        "py": "hǎo le hǎo le"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 了 (leq, liau); this uses leq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 了 (leq, liau); this uses leq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "好了好了: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    },
+    {
+      "id": "wu-s2-particles-05",
+      "level": "S2",
+      "tags": [
+        "wu.particle"
+      ],
+      "kind": "sentence",
+      "wu": "侬好伐？",
+      "rom": "⁶non ⁵hau ⁰va",
+      "pick": {
+        "伐": "va"
+      },
+      "en": "are you well?",
+      "mandarin": {
+        "zh": "你好吗？",
+        "py": "nǐ hǎo ma"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 伐 (vaq, va, veq); this uses va"
+        }
+      ]
+    },
+    {
+      "id": "wu-s2-particles-06",
+      "level": "S2",
+      "tags": [
+        "wu.particle"
+      ],
+      "kind": "sentence",
+      "wu": "老欢喜侬个！",
+      "rom": "⁶lau ¹huoe-shi₅ ⁶non ⁸gheq",
+      "en": "I really like you!",
+      "mandarin": {
+        "zh": "很喜欢你！",
+        "py": "hěn xǐ huan nǐ"
+      },
+      "note": "老 … 个: *really* (warmly).",
+      "pick": {
+        "个": "gheq"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 4 readings for 个 (geq, gheq, eq, ku); this uses gheq"
+        }
+      ]
+    }
+  ]
+}

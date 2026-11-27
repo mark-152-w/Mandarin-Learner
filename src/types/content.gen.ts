@@ -148,6 +148,7 @@ export interface ContentFiles {
   taxonomy?: Taxonomy
   unit?: Unit
   word?: WordFile
+  'wu-phrase'?: WuPhraseFile
 }
 /**
  * A hand-written explanation (src/data/content/articles/*.json): Unit 0's sounds and strokes, and the grammar points. Every {{zh:汉字|pīn yīn}} and every example is checked by tools/validate.mjs.
@@ -224,6 +225,16 @@ export interface CharFile {
   $schema?: string
   source?: string
   chars: HanChar[]
+  /**
+   * The radicals HSK characters use most (by number of characters), with Make Me a Hanzi's meaning.
+   */
+  radicals?: {
+    r: string
+    def: string
+    pinyin: string[]
+    count: number
+    examples: string[]
+  }[]
 }
 export interface HanChar {
   c: string
@@ -471,4 +482,70 @@ export interface Word {
    * How the primary reading was chosen among several: the only plausible one, the HSK 2.0 list's, pinyin-pro's, or (least sure) CC-CEDICT's first.
    */
   confidence?: 'single' | 'hsk2' | 'pinyin-pro' | 'first'
+}
+/**
+ * Shanghainese phrases (src/data/content/wu/*.json). Hand-written characters, English and notes; `rom` is filled from Wiktionary by tools/fill-wu.mjs and every check that fails is listed in `why`.
+ */
+export interface WuPhraseFile {
+  $schema?: string
+  items: Phrase[]
+}
+export interface Phrase {
+  id: string
+  level: 'S1' | 'S2' | 'S3'
+  /**
+   * @minItems 1
+   *
+   * Items: Grammar tag from src/data/tags.json.
+   */
+  tags: [string, ...string[]]
+  /**
+   * The phrase in characters (simplified where a simplified form exists).
+   */
+  wu: string
+  /**
+   * Wugniu in Wiktionary's notation (⁶zaon-he₅): filled by tools/fill-wu.mjs, never by hand.
+   */
+  rom?: string
+  /**
+   * word → which of Wiktionary's toneless spellings to use, where it lists several (伊 → yi).
+   */
+  pick?: {
+    [k: string]: string
+  }
+  /**
+   * Word boundaries for the Wiktionary lookup when the fewest-words split is wrong: 几|个|人 (not 几 + 个人).
+   */
+  seg?: string
+  en: string
+  /**
+   * Word-for-word English, when it helps.
+   */
+  literal?: string
+  /**
+   * The Mandarin equivalent (pinyin filled by tools/fill-pinyin.mjs and checked by validate).
+   */
+  mandarin?: {
+    zh: string
+    py?: string
+  }
+  /**
+   * Limited markdown: **bold**, *italic*, ~~wrong~~, `code`, '- ' bullets, line breaks, [text](#/route) links, and {{zh:汉字|hàn zì}} for inline Chinese with its pinyin.
+   */
+  note?: string
+  /**
+   * Words make Mandarin → Shanghainese and reading drills; sentences make meaning drills.
+   */
+  kind?: 'word' | 'phrase' | 'sentence'
+  /**
+   * Set by tools/fill-wu.mjs when any check in `why` failed.
+   */
+  review?: boolean
+  /**
+   * Why it needs a native speaker's check. `check` says which source raised it.
+   */
+  why?: {
+    check: 'wiktionary' | 'yahwe' | 'qian' | 'lists' | 'author'
+    text: string
+  }[]
 }

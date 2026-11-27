@@ -1,0 +1,261 @@
+{
+  "$schema": "../../../../schemas/wu-phrase.schema.json",
+  "items": [
+    {
+      "id": "wu-s1-family-01",
+      "level": "S1",
+      "tags": [
+        "wu.family"
+      ],
+      "kind": "word",
+      "wu": "姆妈",
+      "rom": "¹m-ma₁",
+      "en": "mum",
+      "mandarin": {
+        "zh": "妈妈",
+        "py": "mā ma"
+      }
+    },
+    {
+      "id": "wu-s1-family-02",
+      "level": "S1",
+      "tags": [
+        "wu.family"
+      ],
+      "kind": "word",
+      "wu": "爸爸",
+      "rom": "¹pa-pa",
+      "en": "dad",
+      "mandarin": {
+        "zh": "爸爸",
+        "py": "bà ba"
+      }
+    },
+    {
+      "id": "wu-s1-family-03",
+      "level": "S1",
+      "tags": [
+        "wu.family"
+      ],
+      "kind": "word",
+      "wu": "阿哥",
+      "rom": "⁷aq-ku₁",
+      "en": "older brother",
+      "mandarin": {
+        "zh": "哥哥",
+        "py": "gē ge"
+      }
+    },
+    {
+      "id": "wu-s1-family-04",
+      "level": "S1",
+      "tags": [
+        "wu.family"
+      ],
+      "kind": "word",
+      "wu": "阿姐",
+      "rom": "⁷aq-cia₅",
+      "en": "older sister",
+      "mandarin": {
+        "zh": "姐姐",
+        "py": "jiě jie"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 阿姐 (aq cia, aq ci); this uses aq cia"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-family-05",
+      "level": "S1",
+      "tags": [
+        "wu.family"
+      ],
+      "kind": "word",
+      "wu": "阿弟",
+      "rom": "⁷aq-di₆",
+      "en": "younger brother",
+      "mandarin": {
+        "zh": "弟弟",
+        "py": "dì di"
+      }
+    },
+    {
+      "id": "wu-s1-family-06",
+      "level": "S1",
+      "tags": [
+        "wu.family"
+      ],
+      "kind": "word",
+      "wu": "阿妹",
+      "rom": "⁷aq-me",
+      "en": "younger sister",
+      "mandarin": {
+        "zh": "妹妹",
+        "py": "mèi mei"
+      }
+    },
+    {
+      "id": "wu-s1-family-07",
+      "level": "S1",
+      "tags": [
+        "wu.family"
+      ],
+      "kind": "word",
+      "wu": "外婆",
+      "rom": "⁶nga-bu₆",
+      "en": "grandma (mother's mother)",
+      "mandarin": {
+        "zh": "外婆",
+        "py": "wài pó"
+      }
+    },
+    {
+      "id": "wu-s1-family-08",
+      "level": "S1",
+      "tags": [
+        "wu.family"
+      ],
+      "kind": "word",
+      "wu": "外公",
+      "rom": "⁶nga-kon₁",
+      "en": "grandpa (mother's father)",
+      "mandarin": {
+        "zh": "外公",
+        "py": "wài gōng"
+      }
+    },
+    {
+      "id": "wu-s1-family-09",
+      "level": "S1",
+      "tags": [
+        "wu.family"
+      ],
+      "kind": "word",
+      "wu": "小囡",
+      "rom": "⁵shiau-noe",
+      "en": "child",
+      "mandarin": {
+        "zh": "小孩儿",
+        "py": "xiǎo hái r"
+      }
+    },
+    {
+      "id": "wu-s1-family-10",
+      "level": "S1",
+      "tags": [
+        "wu.family"
+      ],
+      "kind": "word",
+      "wu": "老公",
+      "rom": "⁶lau-kon₁",
+      "en": "husband",
+      "mandarin": {
+        "zh": "老公",
+        "py": "lǎo gōng"
+      }
+    },
+    {
+      "id": "wu-s1-family-11",
+      "level": "S1",
+      "tags": [
+        "wu.family"
+      ],
+      "kind": "word",
+      "wu": "老婆",
+      "rom": "⁶lau-bu₆",
+      "en": "wife",
+      "mandarin": {
+        "zh": "老婆",
+        "py": "lǎo pó"
+      }
+    },
+    {
+      "id": "wu-s1-family-12",
+      "level": "S1",
+      "tags": [
+        "wu.family"
+      ],
+      "kind": "word",
+      "wu": "朋友",
+      "rom": "⁶ban-yeu₆",
+      "en": "friend",
+      "mandarin": {
+        "zh": "朋友",
+        "py": "péng you"
+      }
+    },
+    {
+      "id": "wu-s1-family-13",
+      "level": "S1",
+      "tags": [
+        "wu.family"
+      ],
+      "kind": "sentence",
+      "wu": "侬屋里有几个人？",
+      "rom": "⁶non ⁷oq-li₆ ⁶yeu ⁵ci ⁸geq ⁶gnin",
+      "en": "how many people are in your family?",
+      "mandarin": {
+        "zh": "你家有几口人？",
+        "py": "nǐ jiā yǒu jǐ kǒu rén"
+      },
+      "seg": "侬|屋里|有|几|个|人？",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 4 readings for 个 (geq, gheq, eq, ku); this uses geq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 人 (gnin, zen); this uses gnin"
+        },
+        {
+          "check": "wiktionary",
+          "text": "有几个人: tones are per character (Wiktionary has no word for it)"
+        },
+        {
+          "check": "yahwe",
+          "text": "yahwe spells 个 differently"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-family-14",
+      "level": "S1",
+      "tags": [
+        "wu.family"
+      ],
+      "kind": "sentence",
+      "wu": "伊是我阿哥。",
+      "rom": "⁶yi ⁶zy ⁶ngu ⁷aq-ku₁",
+      "pick": {
+        "伊": "yi",
+        "我": "ngu"
+      },
+      "en": "he's my older brother.",
+      "mandarin": {
+        "zh": "他是我哥哥。",
+        "py": "tā shì wǒ gē ge"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 伊 (i, yi); this uses yi"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 我 (ngu, ngo, wu); this uses ngu"
+        },
+        {
+          "check": "wiktionary",
+          "text": "伊是我: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    }
+  ]
+}

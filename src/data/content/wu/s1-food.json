@@ -1,0 +1,277 @@
+{
+  "$schema": "../../../../schemas/wu-phrase.schema.json",
+  "items": [
+    {
+      "id": "wu-s1-food-01",
+      "level": "S1",
+      "tags": [
+        "wu.food"
+      ],
+      "kind": "word",
+      "wu": "吃饭",
+      "rom": "⁷chiq ⁶ve",
+      "en": "to eat (a meal)",
+      "mandarin": {
+        "zh": "吃饭",
+        "py": "chī fàn"
+      }
+    },
+    {
+      "id": "wu-s1-food-02",
+      "level": "S1",
+      "tags": [
+        "wu.food"
+      ],
+      "kind": "word",
+      "wu": "吃茶",
+      "rom": "⁷chiq ⁶zo",
+      "en": "to drink tea",
+      "mandarin": {
+        "zh": "喝茶",
+        "py": "hē chá"
+      },
+      "note": "Shanghainese *eats* drinks too: 吃茶, 吃水, 吃老酒."
+    },
+    {
+      "id": "wu-s1-food-03",
+      "level": "S1",
+      "tags": [
+        "wu.food"
+      ],
+      "kind": "word",
+      "wu": "吃老酒",
+      "rom": "⁷chiq ⁶lau-cieu₅",
+      "en": "to drink (alcohol)",
+      "mandarin": {
+        "zh": "喝酒",
+        "py": "hē jiǔ"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 吃 (chiq, ciq, keq); this uses chiq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary doesn't have 吃老酒 as one word: its tones and sandhi are per character"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-food-04",
+      "level": "S1",
+      "tags": [
+        "wu.food"
+      ],
+      "kind": "word",
+      "wu": "早饭",
+      "rom": "⁵tsau-ve",
+      "en": "breakfast",
+      "mandarin": {
+        "zh": "早饭",
+        "py": "zǎo fàn"
+      }
+    },
+    {
+      "id": "wu-s1-food-05",
+      "level": "S1",
+      "tags": [
+        "wu.food"
+      ],
+      "kind": "word",
+      "wu": "中饭",
+      "rom": "¹tson-ve₆",
+      "en": "lunch",
+      "mandarin": {
+        "zh": "午饭",
+        "py": "wǔ fàn"
+      }
+    },
+    {
+      "id": "wu-s1-food-06",
+      "level": "S1",
+      "tags": [
+        "wu.food"
+      ],
+      "kind": "word",
+      "wu": "夜饭",
+      "rom": "⁶ya-ve₆",
+      "en": "dinner",
+      "mandarin": {
+        "zh": "晚饭",
+        "py": "wǎn fàn"
+      }
+    },
+    {
+      "id": "wu-s1-food-07",
+      "level": "S1",
+      "tags": [
+        "wu.food"
+      ],
+      "kind": "word",
+      "wu": "馄饨",
+      "rom": "⁶wen-den₆",
+      "en": "wontons",
+      "mandarin": {
+        "zh": "馄饨",
+        "py": "hún tun"
+      }
+    },
+    {
+      "id": "wu-s1-food-08",
+      "level": "S1",
+      "tags": [
+        "wu.food"
+      ],
+      "kind": "word",
+      "wu": "汤团",
+      "rom": "¹thaon-doe",
+      "en": "sweet rice balls",
+      "mandarin": {
+        "zh": "汤圆",
+        "py": "tāng yuán"
+      }
+    },
+    {
+      "id": "wu-s1-food-09",
+      "level": "S1",
+      "tags": [
+        "wu.food"
+      ],
+      "kind": "word",
+      "wu": "面",
+      "rom": "⁶mi",
+      "en": "noodles",
+      "mandarin": {
+        "zh": "面条",
+        "py": "miàn tiáo"
+      }
+    },
+    {
+      "id": "wu-s1-food-10",
+      "level": "S1",
+      "tags": [
+        "wu.food"
+      ],
+      "kind": "word",
+      "wu": "好吃",
+      "rom": "⁵hau-chiq",
+      "en": "tasty",
+      "mandarin": {
+        "zh": "好吃",
+        "py": "hǎo chī"
+      }
+    },
+    {
+      "id": "wu-s1-food-11",
+      "level": "S1",
+      "tags": [
+        "wu.food"
+      ],
+      "kind": "sentence",
+      "wu": "夜饭吃过了伐？",
+      "rom": "⁶ya-ve₆ ⁷chiq ⁵ku ⁸leq ⁰va",
+      "pick": {
+        "伐": "va"
+      },
+      "en": "have you had dinner?",
+      "mandarin": {
+        "zh": "晚饭吃过了吗？",
+        "py": "wǎn fàn chī guò le ma"
+      },
+      "note": "A greeting as much as a question.",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 吃 (chiq, ciq, keq); this uses chiq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 了 (leq, liau); this uses leq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 伐 (vaq, va, veq); this uses va"
+        },
+        {
+          "check": "wiktionary",
+          "text": "吃过了伐: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-food-12",
+      "level": "S1",
+      "tags": [
+        "wu.food"
+      ],
+      "kind": "sentence",
+      "wu": "吃过了。",
+      "rom": "⁷chiq ⁵ku ⁸leq",
+      "en": "yes, I've eaten.",
+      "mandarin": {
+        "zh": "吃过了。",
+        "py": "chī guò le"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 吃 (chiq, ciq, keq); this uses chiq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 了 (leq, liau); this uses leq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "吃过了: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-food-13",
+      "level": "S1",
+      "tags": [
+        "wu.food"
+      ],
+      "kind": "sentence",
+      "wu": "阿拉一道去吃饭。",
+      "rom": "⁷aq-laq₈ ⁷iq-dau₆ ⁵chi ⁷chiq ⁶ve",
+      "en": "let's go and eat together.",
+      "mandarin": {
+        "zh": "我们一起去吃饭。",
+        "py": "wǒ men yī qǐ qù chī fàn"
+      },
+      "note": "**一道** *together* (Mandarin 一起).",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 阿拉 (aq laq, aq la); this uses aq laq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 去 (chi, chiu); this uses chi"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-food-14",
+      "level": "S1",
+      "tags": [
+        "wu.food"
+      ],
+      "kind": "sentence",
+      "wu": "交关好吃！",
+      "rom": "¹ciau-kue₁ ⁵hau-chiq",
+      "en": "really delicious!",
+      "mandarin": {
+        "zh": "非常好吃！",
+        "py": "fēi cháng hǎo chī"
+      }
+    }
+  ]
+}

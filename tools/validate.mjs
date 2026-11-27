@@ -14,6 +14,7 @@ import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import { join } from 'node:path'
 import * as OpenCC from 'opencc-js'
 import { isHan, toMarked, toNumeric } from '../src/lib/pinyin.ts'
+import { isWiktionaryReading, loadWiktionaryCache, wiktionaryChecks, wuReading } from './lib/wuphrase.mjs'
 import { declaredSchema, loadValidator } from './lib/schemas.mjs'
 import { allowedTones, expectedSyllables } from '../src/engine/pinyinGrade.ts'
 
@@ -234,6 +235,46 @@ function walk(file, v) {
   }
 }
 for (const file of files('src/data/content', ['.json'])) walk(file, readJson(file))
+
+// ------------------------------------------------------------------ Shanghainese
+{
+  const wk = loadWiktionaryCache()
+  const ids = new Set()
+  for (const f of files('src/data/content/wu', ['.json'])) {
+    for (const p of readJson(f).items) {
+      if (ids.has(p.id)) err(f, `duplicate phrase id ${p.id}`)
+      ids.add(p.id)
+      if (p.seg && p.seg.replaceAll('|', '') !== p.wu) err(f, `${p.id}: seg ${p.seg} doesn't spell ${p.wu}`)
+      const r = wuReading(p.wu, wk, p.pick, p.seg)
+      if (r.missing.length) err(f, `${p.id}: no Wiktionary reading for ${r.missing.join(' ')}`)
+      for (const b of r.badPicks) err(f, `${p.id}: ${b}`)
+      if (p.rom !== r.rom) err(f, `${p.id}: rom ${p.rom} isn't Wiktionary's ${r.rom} (run node tools/fill-wu.mjs)`)
+      const want = wiktionaryChecks(p, r).map((x) => x.text)
+      const have = (p.why ?? []).filter((x) => x.check === 'wiktionary').map((x) => x.text)
+      if (want.join('\n') !== have.join('\n')) err(f, `${p.id}: the Wiktionary review notes are stale (run node tools/fill-wu.mjs)`)
+      if (!!p.review !== !!p.why?.length) err(f, `${p.id}: review must be set exactly when there are notes`)
+    }
+  }
+  // {{wu:X|rom}} in any content: one of Wiktionary's readings per word
+  const wuMd = (file, v) => {
+    if (typeof v === 'string') {
+      for (const m of v.matchAll(/\{\{wu:([^|}]+)(?:\|([^}]+))?\}\}/g)) {
+        if (!m[2]) err(file, `{{wu:${m[1]}}} has no romanisation (run node tools/fill-wu.mjs)`)
+        else if (!isWiktionaryReading(m[1], m[2], wk)) err(file, `{{wu:${m[1]}|${m[2]}}} isn't a Wiktionary reading`)
+      }
+    } else if (Array.isArray(v)) v.forEach((x) => wuMd(file, x))
+    else if (v && typeof v === 'object') Object.values(v).forEach((x) => wuMd(file, x))
+  }
+  for (const f of files('src/data/content', ['.json'])) wuMd(f, readJson(f))
+  // recordings: every listed file exists, belongs to a phrase and names its speaker and licence
+  const manifest = 'public/wu/phrases/manifest.json'
+  if (existsSync(manifest))
+    for (const [id, rec] of Object.entries(readJson(manifest).recordings ?? {})) {
+      if (!ids.has(id)) err(manifest, `${id} isn't a phrase`)
+      if (!existsSync(`public/wu/phrases/${rec.file}`)) err(manifest, `${id}: no file ${rec.file}`)
+      if (!rec.speaker || !rec.licence) err(manifest, `${id}: a recording needs its speaker and licence`)
+    }
+}
 
 // ------------------------------------------------------------------ references between content files
 {

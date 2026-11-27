@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "wu-phrase.schema.json",
+  "title": "WuPhraseFile",
+  "description": "Shanghainese phrases (src/data/content/wu/*.json). Hand-written characters, English and notes; `rom` is filled from Wiktionary by tools/fill-wu.mjs and every check that fails is listed in `why`.",
+  "type": "object",
+  "required": ["items"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {"type": "string"},
+    "items": {"type": "array", "items": {"$ref": "#/$defs/phrase"}}
+  },
+  "$defs": {
+    "phrase": {
+      "type": "object",
+      "required": ["id", "level", "wu", "en", "tags"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"$ref": "common.schema.json#/$defs/id"},
+        "level": {"enum": ["S1", "S2", "S3"]},
+        "tags": {"type": "array", "items": {"$ref": "common.schema.json#/$defs/tag"}, "minItems": 1},
+        "wu": {"type": "string", "description": "The phrase in characters (simplified where a simplified form exists)."},
+        "rom": {"type": "string", "description": "Wugniu in Wiktionary's notation (⁶zaon-he₅): filled by tools/fill-wu.mjs, never by hand."},
+        "pick": {"type": "object", "additionalProperties": {"type": "string"}, "description": "word → which of Wiktionary's toneless spellings to use, where it lists several (伊 → yi)."},
+        "seg": {"type": "string", "description": "Word boundaries for the Wiktionary lookup when the fewest-words split is wrong: 几|个|人 (not 几 + 个人)."},
+        "en": {"type": "string"},
+        "literal": {"type": "string", "description": "Word-for-word English, when it helps."},
+        "mandarin": {
+          "type": "object",
+          "required": ["zh"],
+          "additionalProperties": false,
+          "description": "The Mandarin equivalent (pinyin filled by tools/fill-pinyin.mjs and checked by validate).",
+          "properties": {"zh": {"type": "string"}, "py": {"type": "string"}}
+        },
+        "note": {"$ref": "common.schema.json#/$defs/markdown"},
+        "kind": {"enum": ["word", "phrase", "sentence"], "description": "Words make Mandarin → Shanghainese and reading drills; sentences make meaning drills."},
+        "review": {"type": "boolean", "description": "Set by tools/fill-wu.mjs when any check in `why` failed."},
+        "why": {
+          "type": "array",
+          "description": "Why it needs a native speaker's check. `check` says which source raised it.",
+          "items": {
+            "type": "object",
+            "required": ["check", "text"],
+            "additionalProperties": false,
+            "properties": {"check": {"enum": ["wiktionary", "yahwe", "qian", "lists", "author"]}, "text": {"type": "string"}}
+          }
+        }
+      }
+    }
+  }
+}

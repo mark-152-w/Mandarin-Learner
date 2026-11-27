@@ -1,0 +1,210 @@
+{
+  "$schema": "../../../../schemas/wu-phrase.schema.json",
+  "items": [
+    {
+      "id": "wu-s1-degree-01",
+      "level": "S1",
+      "tags": [
+        "wu.degree"
+      ],
+      "kind": "word",
+      "wu": "交关",
+      "rom": "¹ciau-kue₁",
+      "en": "very, a lot",
+      "mandarin": {
+        "zh": "非常",
+        "py": "fēi cháng"
+      }
+    },
+    {
+      "id": "wu-s1-degree-02",
+      "level": "S1",
+      "tags": [
+        "wu.degree"
+      ],
+      "kind": "word",
+      "wu": "老",
+      "rom": "⁶lau",
+      "en": "very (before an adjective)",
+      "mandarin": {
+        "zh": "很",
+        "py": "hěn"
+      },
+      "note": "老 + adjective (+ 个): *really* …"
+    },
+    {
+      "id": "wu-s1-degree-03",
+      "level": "S1",
+      "tags": [
+        "wu.degree"
+      ],
+      "kind": "word",
+      "wu": "蛮",
+      "rom": "⁶me",
+      "en": "quite, rather",
+      "mandarin": {
+        "zh": "挺",
+        "py": "tǐng"
+      }
+    },
+    {
+      "id": "wu-s1-degree-04",
+      "level": "S1",
+      "tags": [
+        "wu.degree"
+      ],
+      "kind": "word",
+      "wu": "邪气",
+      "rom": "⁶zhia-chi₅",
+      "en": "extremely",
+      "mandarin": {
+        "zh": "非常",
+        "py": "fēi cháng"
+      },
+      "note": "An older, strong *very*."
+    },
+    {
+      "id": "wu-s1-degree-05",
+      "level": "S1",
+      "tags": [
+        "wu.degree"
+      ],
+      "kind": "sentence",
+      "wu": "今朝天气交关好。",
+      "rom": "¹cin-tsau₁ ¹thi-chi₅ ¹ciau-kue₁ ⁵hau",
+      "en": "the weather is lovely today.",
+      "mandarin": {
+        "zh": "今天天气非常好。",
+        "py": "jīn tiān tiān qì fēi cháng hǎo"
+      }
+    },
+    {
+      "id": "wu-s1-degree-06",
+      "level": "S1",
+      "tags": [
+        "wu.degree"
+      ],
+      "kind": "sentence",
+      "wu": "老好个！",
+      "rom": "⁶lau ⁵hau ⁸gheq",
+      "en": "great!",
+      "mandarin": {
+        "zh": "很好！",
+        "py": "hěn hǎo"
+      },
+      "pick": {
+        "个": "gheq"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 4 readings for 个 (geq, gheq, eq, ku); this uses gheq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "老好个: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-degree-07",
+      "level": "S1",
+      "tags": [
+        "wu.degree"
+      ],
+      "kind": "sentence",
+      "wu": "蛮好。",
+      "rom": "⁶me ⁵hau",
+      "en": "pretty good.",
+      "mandarin": {
+        "zh": "挺好。",
+        "py": "tǐng hǎo"
+      }
+    },
+    {
+      "id": "wu-s1-degree-08",
+      "level": "S1",
+      "tags": [
+        "wu.degree"
+      ],
+      "kind": "sentence",
+      "wu": "勿大好。",
+      "rom": "⁶veq₈-da ⁵hau",
+      "en": "not very good.",
+      "mandarin": {
+        "zh": "不太好。",
+        "py": "bù tài hǎo"
+      },
+      "note": "**勿大** *not very* (Mandarin 不太)."
+    },
+    {
+      "id": "wu-s1-degree-09",
+      "level": "S1",
+      "tags": [
+        "wu.degree"
+      ],
+      "kind": "word",
+      "wu": "冷",
+      "rom": "⁶lan",
+      "en": "cold",
+      "mandarin": {
+        "zh": "冷",
+        "py": "lěng"
+      }
+    },
+    {
+      "id": "wu-s1-degree-10",
+      "level": "S1",
+      "tags": [
+        "wu.degree"
+      ],
+      "kind": "word",
+      "wu": "热",
+      "rom": "⁸gniq",
+      "en": "hot",
+      "mandarin": {
+        "zh": "热",
+        "py": "rè"
+      }
+    },
+    {
+      "id": "wu-s1-degree-11",
+      "level": "S1",
+      "tags": [
+        "wu.degree"
+      ],
+      "kind": "word",
+      "wu": "长",
+      "rom": "⁶zan",
+      "en": "tall; long",
+      "mandarin": {
+        "zh": "高",
+        "py": "gāo"
+      },
+      "note": "Shanghainese uses 长 for a tall person, where Mandarin says 高.",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 长 (zan, tsan); this uses zan"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-degree-12",
+      "level": "S1",
+      "tags": [
+        "wu.degree"
+      ],
+      "kind": "word",
+      "wu": "好看",
+      "rom": "⁵hau-khoe",
+      "en": "good-looking",
+      "mandarin": {
+        "zh": "好看",
+        "py": "hǎo kàn"
+      }
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "$schema": "../../../../schemas/wu-phrase.schema.json",
+  "items": [
+    {
+      "id": "wu-s1-money-01",
+      "level": "S1",
+      "tags": [
+        "wu.money"
+      ],
+      "kind": "word",
+      "wu": "钞票",
+      "rom": "⁵tshau-phiau",
+      "en": "money",
+      "mandarin": {
+        "zh": "钱",
+        "py": "qián"
+      },
+      "note": "Mandarin 钱; Shanghainese *notes*: 钞票."
+    },
+    {
+      "id": "wu-s1-money-02",
+      "level": "S1",
+      "tags": [
+        "wu.money"
+      ],
+      "kind": "word",
+      "wu": "几钿",
+      "rom": "⁵ci-di",
+      "en": "how much (money)?",
+      "mandarin": {
+        "zh": "多少钱",
+        "py": "duō shao qián"
+      }
+    },
+    {
+      "id": "wu-s1-money-03",
+      "level": "S1",
+      "tags": [
+        "wu.money"
+      ],
+      "kind": "sentence",
+      "wu": "搿个几钿？",
+      "rom": "⁸geq-geq ⁵ci-di",
+      "en": "how much is this?",
+      "mandarin": {
+        "zh": "这个多少钱？",
+        "py": "zhè gè duō shao qián"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 搿个 (geq geq, geq eq, geq gheq); this uses geq geq"
+        },
+        {
+          "check": "yahwe",
+          "text": "yahwe spells 搿个 differently"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-money-04",
+      "level": "S1",
+      "tags": [
+        "wu.money"
+      ],
+      "kind": "word",
+      "wu": "块",
+      "rom": "⁵khue",
+      "en": "yuan (in speech)",
+      "mandarin": {
+        "zh": "块",
+        "py": "kuài"
+      }
+    },
+    {
+      "id": "wu-s1-money-05",
+      "level": "S1",
+      "tags": [
+        "wu.money"
+      ],
+      "kind": "word",
+      "wu": "贵",
+      "rom": "⁵ciu",
+      "en": "expensive",
+      "mandarin": {
+        "zh": "贵",
+        "py": "guì"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 贵 (ciu, kue); this uses ciu"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-money-06",
+      "level": "S1",
+      "tags": [
+        "wu.money"
+      ],
+      "kind": "word",
+      "wu": "便宜",
+      "rom": "⁶bi-gni",
+      "en": "cheap",
+      "mandarin": {
+        "zh": "便宜",
+        "py": "pián yi"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 便宜 (bi gni, bi gniq); this uses bi gni"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-money-07",
+      "level": "S1",
+      "tags": [
+        "wu.money"
+      ],
+      "kind": "sentence",
+      "wu": "老贵个！",
+      "rom": "⁶lau ⁵ciu ⁸gheq",
+      "en": "that's really expensive!",
+      "mandarin": {
+        "zh": "太贵了！",
+        "py": "tài guì le"
+      },
+      "note": "**老** + adjective + **个**: *really …*",
+      "pick": {
+        "个": "gheq"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 贵 (ciu, kue); this uses ciu"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 4 readings for 个 (geq, gheq, eq, ku); this uses gheq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "老贵个: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-money-08",
+      "level": "S1",
+      "tags": [
+        "wu.money"
+      ],
+      "kind": "sentence",
+      "wu": "便宜一眼好伐？",
+      "rom": "⁶bi-gni ⁷iq-nge₆ ⁵hau ⁰va",
+      "pick": {
+        "伐": "va"
+      },
+      "en": "could you make it a bit cheaper?",
+      "mandarin": {
+        "zh": "便宜一点好吗？",
+        "py": "pián yi yī diǎn hǎo ma"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 便宜 (bi gni, bi gniq); this uses bi gni"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 伐 (vaq, va, veq); this uses va"
+        },
+        {
+          "check": "author",
+          "text": "written for the app: check the wording"
+        }
+      ]
+    },
+    {
+      "id": "wu-s1-money-09",
+      "level": "S1",
+      "tags": [
+        "wu.money"
+      ],
+      "kind": "word",
+      "wu": "买",
+      "rom": "⁶ma",
+      "en": "to buy",
+      "mandarin": {
+        "zh": "买",
+        "py": "mǎi"
+      }
+    },
+    {
+      "id": "wu-s1-money-10",
+      "level": "S1",
+      "tags": [
+        "wu.money"
+      ],
+      "kind": "word",
+      "wu": "卖",
+      "rom": "⁶ma",
+      "en": "to sell",
+      "mandarin": {
+        "zh": "卖",
+        "py": "mài"
+      }
+    },
+    {
+      "id": "wu-s1-money-11",
+      "level": "S1",
+      "tags": [
+        "wu.money"
+      ],
+      "kind": "word",
+      "wu": "物事",
+      "rom": "⁸meq-zy₆",
+      "en": "thing(s)",
+      "mandarin": {
+        "zh": "东西",
+        "py": "dōng xi"
+      },
+      "note": "Mandarin 东西 *thing* is **物事** in Shanghainese."
+    },
+    {
+      "id": "wu-s1-money-12",
+      "level": "S1",
+      "tags": [
+        "wu.money"
+      ],
+      "kind": "sentence",
+      "wu": "我要买物事。",
+      "rom": "⁶ngu ¹iau ⁶ma ⁸meq-zy₆",
+      "pick": {
+        "我": "ngu"
+      },
+      "en": "I want to buy some things.",
+      "mandarin": {
+        "zh": "我要买东西。",
+        "py": "wǒ yào mǎi dōng xi"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 我 (ngu, ngo, wu); this uses ngu"
+        },
+        {
+          "check": "wiktionary",
+          "text": "我要买: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    }
+  ]
+}
