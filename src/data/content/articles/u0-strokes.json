@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "u0-strokes",
+  "level": "L1",
+  "title": "Strokes and stroke order",
+  "zh": "笔画",
+  "py": "bǐ huà",
+  "summary": "Every character is built from a small set of strokes, written in a fixed order. The order isn't etiquette: it makes characters faster to write, easier to read when handwritten, and easier to remember.",
+  "tags": ["strokes", "write"],
+  "sections": [
+    {
+      "heading": "The basic strokes",
+      "body": "Eight strokes, and combinations of them, make up almost every character:",
+      "table": [
+        ["Stroke", "Name", "Seen in"],
+        ["horizontal, left to right", "{{zh:横|héng}}", "{{zh:一|yī}}, {{zh:三|sān}}"],
+        ["vertical, top to bottom", "{{zh:竖|shù}}", "{{zh:十|shí}}, {{zh:中|zhōng}}"],
+        ["falling to the left", "{{zh:撇|piě}}", "{{zh:人|rén}}, {{zh:八|bā}}"],
+        ["falling to the right", "{{zh:捺|nà}}", "{{zh:人|rén}}, {{zh:大|dà}}"],
+        ["dot", "{{zh:点|diǎn}}", "{{zh:六|liù}}, {{zh:小|xiǎo}}"],
+        ["rising, bottom left to top right", "{{zh:提|tí}}", "{{zh:打|dǎ}} (the hand radical)"],
+        ["turn, one stroke changing direction", "{{zh:折|zhé}}", "{{zh:口|kǒu}} (its top right)"],
+        ["hook, a flick at the end", "{{zh:钩|gōu}}", "{{zh:小|xiǎo}} (the middle)"]
+      ],
+      "show": "strokes"
+    },
+    {
+      "heading": "The rules of order",
+      "body": "- **Top before bottom**: {{zh:三|sān}}.\n- **Left before right**: {{zh:人|rén}}, the left-falling stroke first.\n- **Horizontal before vertical** where they cross: {{zh:十|shí}}.\n- **Left-falling before right-falling**: {{zh:八|bā}}, {{zh:人|rén}}.\n- **Outside before inside, then close the box**: in {{zh:国|guó}}, the left and the top-right turn, then what's inside, then the bottom.\n- **Middle before the sides** when the sides are small: {{zh:小|xiǎo}}.\nWhen a rule seems to clash, watch the animation: the app shows every character's order."
+    },
+    {
+      "heading": "Writing in this app",
+      "body": "On a character's page, tap the animation to replay it. In a writing exercise, draw each stroke in the grid with your finger, mouse or pen. A stroke in the wrong place or order doesn't count, and the grid hints after three misses. Two small slips still pass; **Show me** plays it through, and the card comes back sooner."
+    }
+  ]
+}

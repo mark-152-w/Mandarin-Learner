@@ -249,3 +249,19 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
     linear-gradient(45deg, transparent calc(50% - 0.5px), color-mix(in srgb, var(--red) 12%, transparent) calc(50% - 0.5px), color-mix(in srgb, var(--red) 12%, transparent) calc(50% + 0.5px), transparent calc(50% + 0.5px)),
     linear-gradient(-45deg, transparent calc(50% - 0.5px), color-mix(in srgb, var(--red) 12%, transparent) calc(50% - 0.5px), color-mix(in srgb, var(--red) 12%, transparent) calc(50% + 0.5px), transparent calc(50% + 0.5px));
 }
+
+/* 手卷: the course path, an ink line threading the units (down on phones, across on wide screens) */
+.scroll-path { position: relative; }
+.scroll-path::before {
+  content: '';
+  position: absolute;
+  left: 1.25rem;
+  top: 0.5rem;
+  bottom: 0.5rem;
+  width: 2px;
+  background: linear-gradient(var(--wash), color-mix(in srgb, var(--wash) 20%, transparent));
+  z-index: -1;
+}
+@media (min-width: 768px) {
+  .scroll-path::before { left: 0.5rem; right: 0.5rem; top: 50%; bottom: auto; width: auto; height: 2px; background: linear-gradient(90deg, var(--wash), color-mix(in srgb, var(--wash) 20%, transparent)); }
+}

@@ -15,6 +15,7 @@ import { join } from 'node:path'
 import * as OpenCC from 'opencc-js'
 import { isHan, toMarked, toNumeric } from '../src/lib/pinyin.ts'
 import { declaredSchema, loadValidator } from './lib/schemas.mjs'
+import { allowedTones, expectedSyllables } from '../src/engine/pinyinGrade.ts'
 
 const errors = []
 const warnings = []
@@ -200,6 +201,15 @@ function walk(file, v) {
     if (typeof v.zh === 'string' && typeof v.py === 'string' && !v.wu) {
       pairs++
       checkPair(file, v.zh, v.py)
+      // "said *ní hǎo*": the spoken form must be one the sandhi rules allow for this reading
+      const said = typeof v.note === 'string' ? /said \*([^*]+)\*/.exec(v.note)?.[1] : undefined
+      if (said) {
+        const exp = expectedSyllables(toNumeric(v.py))
+        const got = expectedSyllables(toNumeric(said))
+        const allowed = allowedTones(exp, [...v.zh].filter(isHan))
+        const ok = got.length === exp.length && got.every((g, i) => g.s === exp[i].s && allowed[i].has(g.t ?? 5))
+        if (!ok) err(file, `"said ${said}" isn't what the tone rules give for ${v.zh} ${v.py}`)
+      }
     }
     for (const x of Object.values(v)) walk(file, x)
   }

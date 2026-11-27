@@ -45,22 +45,38 @@ src/lib/               lexicon.ts (loadLevel, wordsUpTo, loadIndex, loadChars, s
                        pinyin.ts (tone marks ↔ numbers, ü spellings; no readings; tools import it too), rng, pwa, relearn, forgetting,
                        statsData (calendar, weekly XP, tone accuracy + confusion matrix, weakTags), backupReminder, ics,
                        cards (card index)
-src/engine/grader.ts   Verdict/Response types (Phase 1); the pinyin/tone/hanzi grader lands in Phase 3
+src/engine/            grader.ts (all item types; Response kinds text/choice/tiles/tones/index/match/write/self),
+                       pinyinGrade.ts (parse typed pinyin with the syllable inventory, sandhi allowedTones, diagnoses;
+                       tools import it), generators.ts (meaning, listen, en→zh among look-alikes/homophones, pinyin, tone,
+                       write, guess, pair, match, dictation), tones.ts (single, 20 pairs, sandhi surface forms, weak tones),
+                       drills.ts (registry for unit JSON: contrasts, tone-marks, tone-single, tone-pairs, tone-words,
+                       sandhi, write, radicals, meaning-part, type-pinyin, pinyin, meaning, listen, en-zh, match)
 src/srs/               fsrs.ts (directions zh-en, en-zh, audio, py, tone, write, wu, pair; ratingFor, writeRating),
-                       leech.ts, memory.ts (fitted forgetting curve)
+                       deck.ts (tiers: zh-en+audio, en-zh, py, tone, write unlock at stability 5; cardToItem; recordReview),
+                       confusion.ts (a picked deck word = a mix-up; pair card on the 2nd occasion), leech.ts, memory.ts
 src/db/                Dexie database `longmen` v1, settings, backup (export/import/reset; app id 'longmen')
 src/rewards/           pure: xp, levels (科举 ranks), chest (红包/宝箱 tiers), streak, quests, achievements, goals;
                        service.ts persists them
 src/audio/             sound.ts (Web Audio, pentatonic), haptics.ts, tts.ts (zh-CN voices, speaks hanzi), speech.ts
-src/components/        ui.tsx (Button, Card[lattice], Bar = ink-spread brush stroke, Seal = 印章, Icon, Toggle),
+src/components/        exercises.tsx (all views), SessionRunner.tsx (`words` map, grades with SYLLABLES), Strokes.tsx
+                       (StrokeAnimation, WriteQuiz via hanzi-writer, fetchStrokes core→ext), ToneContour.tsx (Chao letters),
+                       Article.tsx (+ panels tones/strokes/radicals/contrasts), ExampleList.tsx (SentenceText: linked
+                       words with per-word ruby), LeechRescue.tsx,
+                       ui.tsx (Button, Card[lattice], Bar = ink-spread brush stroke, Seal = 印章, Icon, Toggle),
                        Zh.tsx (<Zh py> ruby + tone colours, <Py>), Md.tsx (markdown-lite with {{zh:汉字|hàn zì}}),
                        juice.tsx, SessionSummary.tsx (red envelope / box chest), ForgettingCurve, VoiceHelp, ErrorBoundary
-src/pages/             Home (placeholder until Phase 3), Trophies, Stats, Settings, Attributions
+src/pages/             Home (plan + coverage), Course (/course, /unit/:id, /lesson/:id/{read,practice,checkpoint}), Review,
+                       Word (/word/:id), Dictionary (/dictionary?q=), Write (/write/:id), Trainers (/trainers,
+                       /trainer/tones, /trainer/tones/:mode), Trophies, Stats, Settings, Attributions
+src/data/content/      articles/*.json (article.schema: sections with markdown, pattern, table, examples, `show` panel),
+                       units/*.json (unit.schema: lessons with article + drills, checkpoint), exercises/*.json
 src/features.ts        features that exist; quests, achievements and nav items for anything else stay hidden
 ```
 
-Modules waiting for their phase (SessionRunner, LeechRescue, Review, Town, Cards, the Russian memory tests) are not in
-the repo; port them from Russian-learner when their dependencies exist.
+Modules waiting for their phase (Town → garden, Cards, Placement, Reader, Listening, games) are not in the repo yet;
+port them from Russian-learner when their dependencies exist. `src/lib/`: also content.ts (UNITS, loadArticle,
+loadHandwritten), course.ts (progress in kv `course`, PASS_MARK 0.8), drillContext.ts, plan.ts (daily plan,
+coverageOf), search.ts (dictionary search), learner.ts (level: placement or L1).
 
 ## Conventions
 
@@ -89,6 +105,11 @@ When a section ships, add its flag to `src/features.ts` so its quests, achieveme
 
 ## Data rules
 
+- A sentence word's reading: a CC-CEDICT compound formed by consecutive words wins over pinyin-pro (教书 jiāo shū),
+  except for the grammar words in `GRAMMAR_WORDS` (sentences.mjs), which keep their everyday reading.
+- Files tools import from `src/` must use explicit `.ts` import extensions (`allowImportingTsExtensions` is on).
+- An article example's "said *…*" note is checked against the sandhi rules.
+
 - Every reading, gloss and measure word comes from CC-CEDICT (the HSK list supplies bands, POS, frequency and the
   candidate readings). Fix data in `tools/overrides.json`, never in generated JSON.
 - A sentence ships only if its text is unchanged simplified Tatoeba text, made of HSK words (and names.json), and
@@ -116,7 +137,12 @@ seals), azurite `accent`. Dark = ink stone. Headings `font-kai`, Chinese body `.
 `<Bar>`, vertical titles (`.vertical-title`) as decoration only. Skins: porcelain, ink-wash, palace, bamboo,
 shanghai-nights, dunhuang (`[data-skin]` in index.css).
 
-## Gotchas (carried over from the Russian app)
+## Gotchas
+
+- A new word's first card is a guess (pretest): a wrong guess isn't counted, so a session of only wrong guesses has no
+  summary and returns Home.
+- The red envelope animates continuously; Playwright needs `{ force: true }` to click it.
+- Heredocs with long scripts can trip the shell safety check; write such scripts with the editor instead.
 
 - An effect that sets state (or shows a toast) must not re-run on every render: endless updates starve
   react-router's navigation. Keep app-wide events in module stores (`src/lib/pwa.ts`) and give effects stable deps.

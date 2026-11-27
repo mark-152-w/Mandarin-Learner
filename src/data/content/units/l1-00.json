@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l1-00",
+  "level": "L1",
+  "number": 0,
+  "title": "Sounds and strokes",
+  "zh": "发音和笔画",
+  "py": "fā yīn hé bǐ huà",
+  "theme": "Pinyin, the tones and how characters are written",
+  "summary": "Everything before the first word: how the sounds are spelled, the four tones and how they change, the strokes and their order, the parts characters are built from, and how to type it all. Quick if you know it already: the checkpoint tests you out.",
+  "lessons": [
+    {
+      "id": "l1-00-1", "title": "Pinyin and the hard sounds", "article": "u0-pinyin",
+      "drills": [{"generator": "contrasts", "count": 12}, {"generator": "tone-marks", "count": 4}]
+    },
+    {
+      "id": "l1-00-2", "title": "The four tones", "article": "u0-tones",
+      "drills": [{"generator": "tone-marks", "count": 6}, {"generator": "tone-single", "count": 12}, {"generator": "tone-pairs", "params": {"level": "L1"}, "count": 6}]
+    },
+    {
+      "id": "l1-00-3", "title": "When tones change", "article": "u0-sandhi",
+      "drills": [{"generator": "sandhi", "params": {"level": "L1"}, "count": 12}]
+    },
+    {
+      "id": "l1-00-4", "title": "Strokes and stroke order", "article": "u0-strokes",
+      "drills": [{"generator": "write", "params": {"words": ["一", "二", "三", "十", "人", "大", "口", "中", "八", "小"]}, "count": 6}]
+    },
+    {
+      "id": "l1-00-5", "title": "Radicals and character parts", "article": "u0-radicals",
+      "drills": [{"generator": "radicals", "params": {"top": 24}, "count": 8}, {"generator": "meaning-part", "count": 6}]
+    },
+    {
+      "id": "l1-00-6", "title": "Typing pinyin", "article": "u0-typing",
+      "drills": [{"generator": "type-pinyin", "params": {"words": ["你", "我", "好", "是", "绿", "女", "谢谢", "中国", "朋友", "学生"]}, "count": 8}]
+    }
+  ],
+  "checkpoint": [
+    {"generator": "tone-marks", "count": 3},
+    {"generator": "tone-single", "count": 5},
+    {"generator": "contrasts", "count": 4},
+    {"generator": "sandhi", "params": {"level": "L1"}, "count": 3},
+    {"generator": "radicals", "params": {"top": 24}, "count": 3},
+    {"generator": "meaning-part", "count": 2}
+  ]
+}

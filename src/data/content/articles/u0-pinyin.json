@@ -1,0 +1,52 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "u0-pinyin",
+  "level": "L1",
+  "title": "Pinyin: the sounds and how they're spelled",
+  "zh": "拼音",
+  "py": "pīn yīn",
+  "summary": "Every Mandarin syllable is an **initial** (a consonant), a **final** (the rest) and a **tone**. There are only about 400 syllables. Most letters sound roughly as in English; a handful don't, and those are what this lesson is about.",
+  "tags": ["pinyin", "pinyin.initials", "pinyin.finals"],
+  "sections": [
+    {
+      "heading": "Initial + final + tone",
+      "body": "{{zh:妈|mā}} is the initial **m**, the final **a** and the first tone (the mark over the a). {{zh:中|zhōng}} is **zh** + **ong** + first tone. Pinyin is a spelling of sounds: it tells you how to say a character, never what it means.",
+      "pattern": "syllable = initial + final + tone"
+    },
+    {
+      "heading": "b, d, g are not voiced",
+      "body": "Pinyin **b d g** are unvoiced: like the p in *spin*, the t in *stop*, the k in *skin*. **p t k** are the same sounds with a strong puff of air, as at the start of *pin*, *top*, *kin*. So the difference you need to hear is the puff, not the voicing: {{zh:八|bā}} and {{zh:怕|pà}}, {{zh:大|dà}} and {{zh:他|tā}}."
+    },
+    {
+      "heading": "Three sets that sound alike to English ears",
+      "body": "**z c s** are said with the tongue flat behind the teeth (**c** is *ts* as in *cats*). **zh ch sh r** have the tongue curled back. **j q x** have the tongue flat against the front of the palate, and only ever come before *i* or *ü*. **q** is never *kw*, and **x** is never *ks*.",
+      "table": [
+        ["", "flat, behind the teeth", "curled back", "front of the palate"],
+        ["like *dz* / *j*", "{{zh:字|zì}}", "{{zh:知|zhī}}", "{{zh:鸡|jī}}"],
+        ["like *ts* / *ch*", "{{zh:次|cì}}", "{{zh:吃|chī}}", "{{zh:七|qī}}"],
+        ["like *s* / *sh*", "{{zh:四|sì}}", "{{zh:是|shì}}", "{{zh:西|xī}}"]
+      ],
+      "show": "contrasts"
+    },
+    {
+      "heading": "The i that isn't an ee",
+      "body": "After **z c s** and **zh ch sh r**, the letter *i* is not *ee*: it's a buzzing continuation of the consonant. {{zh:四|sì}} is not *see*, and {{zh:是|shì}} is not *she*. After any other initial, *i* is a clear *ee*: {{zh:你|nǐ}}, {{zh:鸡|jī}}."
+    },
+    {
+      "heading": "r",
+      "body": "Mandarin **r** is close to the *s* in *pleasure*, said with the tongue curled back: {{zh:日|rì}}, {{zh:热|rè}}, {{zh:人|rén}}."
+    },
+    {
+      "heading": "ü",
+      "body": "**ü** is *ee* said with rounded lips, as in German *über*. {{zh:绿|lǜ}} (green) and {{zh:路|lù}} (road) differ only in that vowel. After **j q x** and **y**, ü is written plain *u*, because *u* can't follow those letters: {{zh:去|qù}} and {{zh:鱼|yú}} have the ü sound. When you type, write ü as **v** or **u:**."
+    },
+    {
+      "heading": "-n and -ng",
+      "body": "**-n** ends with the tongue touching the ridge behind the top teeth; **-ng** ends at the back of the mouth, as in *sing*. They make different words: {{zh:山|shān}} (mountain) and {{zh:商|shāng}} (trade), {{zh:心|xīn}} (heart) and {{zh:星|xīng}} (star)."
+    },
+    {
+      "heading": "Spelling rules you'll see everywhere",
+      "body": "- A syllable that starts with *i*, *u* or *ü* is written with **y** or **w**: i → yi, u → wu, ü → yu.\n- Three finals are shortened after an initial: *iou* → **-iu** ({{zh:六|liù}}), *uei* → **-ui** ({{zh:对|duì}}), *uen* → **-un** ({{zh:春|chūn}}).\n- The tone mark sits on **a** or **e** if there is one; on the **o** of *ou*; otherwise on the last vowel: {{zh:好|hǎo}}, {{zh:谢|xiè}}, {{zh:多|duō}}, {{zh:六|liù}}.\n- In a word, syllables run together: {{zh:中国|zhōng guó}} is written *Zhōngguó*. An apostrophe marks a boundary that could be misread: *Xī'ān* is two syllables, *xiān* one."
+    }
+  ]
+}

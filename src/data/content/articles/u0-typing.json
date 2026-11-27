@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "u0-typing",
+  "level": "L1",
+  "title": "Typing pinyin and Chinese",
+  "zh": "打字",
+  "py": "dǎ zì",
+  "summary": "Answers in pinyin can be typed with tone numbers or tone marks. To type characters, a pinyin keyboard turns what you type into characters to choose from.",
+  "tags": ["pinyin"],
+  "sections": [
+    {
+      "heading": "Pinyin answers",
+      "body": "- Put the tone number after each syllable: `ni3 hao3` shows as nǐ hǎo while you type.\n- Or use the tone buttons under the box: each adds its number to the syllable you've just typed.\n- **5**, **0** or nothing marks the neutral tone: `xie4 xie5`, `xie4 xie0` and `xie4 xie` all work.\n- Type ü as **v** or **u:** (`lv4`, `nu:3`).\n- Spaces, apostrophes and capitals don't matter.",
+      "examples": [
+        {"zh": "你好", "py": "nǐ hǎo", "en": "ni3 hao3, ni3hao3 or nǐhǎo"},
+        {"zh": "绿", "py": "lǜ", "en": "lv4 or lu:4"}
+      ]
+    },
+    {
+      "heading": "Characters",
+      "body": "On a phone or computer, add a Chinese (Simplified) pinyin keyboard: Settings → Typing in this app says how for each system. Type the pinyin without tones, and pick the characters you mean from the list. That's how almost everyone types Chinese, and it trains you to recognise characters. Handwriting keyboards exist too; in this app, writing exercises use the drawing grid instead."
+    }
+  ]
+}

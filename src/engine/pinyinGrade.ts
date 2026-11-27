@@ -1,6 +1,6 @@
 // Grading typed pinyin. Pure. The expected answer always comes from the data (a word's reading, a sentence's
 // pinyin); this module only parses what the learner typed and explains how it differs.
-import { normalizeU, toneOf } from '../lib/pinyin'
+import { normalizeU, toneOf } from '../lib/pinyin.ts'
 
 export interface Syl {
   /** Toneless, lowercase, ü kept. */

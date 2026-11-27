@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "u0-tones",
+  "level": "L1",
+  "title": "The four tones, and the neutral tone",
+  "zh": "声调",
+  "py": "shēng diào",
+  "summary": "Pitch is part of every Mandarin syllable. The same syllable with a different tone is a different word, so a tone is as much a part of a word as its consonants.",
+  "tags": ["tones"],
+  "sections": [
+    {
+      "heading": "One syllable, five words",
+      "body": "The syllable *ma* with each tone:",
+      "table": [
+        ["Tone", "Mark", "Pitch", "Example"],
+        ["First", "ā", "high and level (5 → 5)", "{{zh:妈|mā}} mother"],
+        ["Second", "á", "rising, like a surprised *what?* (3 → 5)", "{{zh:麻|má}} hemp"],
+        ["Third", "ǎ", "low, dipping (2 → 1 → 4)", "{{zh:马|mǎ}} horse"],
+        ["Fourth", "à", "falling sharply, like a firm *No!* (5 → 1)", "{{zh:骂|mà}} to scold"],
+        ["Neutral", "(none)", "short and light", "{{zh:吗|ma}} question particle"]
+      ],
+      "show": "tones"
+    },
+    {
+      "heading": "Pitch is relative to your own voice",
+      "body": "The numbers describe pitch on a scale from 1 (your lowest comfortable note) to 5 (your highest). A deep voice and a high voice both say a first tone at the top of their own range. What matters is the shape."
+    },
+    {
+      "heading": "The third tone is mostly low",
+      "body": "In a dictionary the third tone dips and rises again. In speech it does that only at the end of a phrase, or when said slowly on its own. Before other syllables it stays low and doesn't rise: {{zh:很|hěn}} in {{zh:很多|hěn duō}} is just low. Aim for low first; the rise is the exception. (Before another third tone it changes altogether: see the next lesson.)"
+    },
+    {
+      "heading": "The neutral tone",
+      "body": "A neutral syllable is unstressed, short and light, and takes its pitch from the syllable before it. Particles have it ({{zh:吗|ma}}, {{zh:呢|ne}}, {{zh:的|de}}), and so does the second syllable of many common words: {{zh:妈妈|mā ma}}, {{zh:谢谢|xiè xie}}, {{zh:朋友|péng you}}. It has no mark. When you type it, write **5**, **0**, or nothing."
+    },
+    {
+      "heading": "How to practise",
+      "body": "- Exaggerate at first: a long, high, flat first tone; a fourth tone that falls all the way down.\n- Hum the shape, then say the syllable.\n- Most words have two syllables, so the tone trainer's **pairs** matter more than single syllables. Second and third tones are the classic confusion: both go low before going up, but the second rises from the middle and the third starts low and stays there."
+    }
+  ]
+}

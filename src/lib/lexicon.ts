@@ -56,15 +56,28 @@ export interface HanChar {
   wu?: { r: string; note?: string }[]
   inWords: string[]
 }
+export interface Radical {
+  r: string
+  def: string
+  pinyin: string[]
+  count: number
+  examples: string[]
+}
+let fileP: Promise<{ chars: HanChar[]; radicals: Radical[] }> | null = null
+const charFile = () => {
+  fileP ??= fetch(`${import.meta.env.BASE_URL}data/chars.json`).then((r) => r.json() as Promise<{ chars: HanChar[]; radicals: Radical[] }>)
+  fileP.catch(() => (fileP = null))
+  return fileP
+}
 let charsP: Promise<Map<string, HanChar>> | null = null
 /** Character data, fetched as a separate file (Make Me a Hanzi is LGPL: it stays replaceable). */
 export function loadChars(): Promise<Map<string, HanChar>> {
-  charsP ??= fetch(`${import.meta.env.BASE_URL}data/chars.json`)
-    .then((r) => r.json() as Promise<{ chars: HanChar[] }>)
-    .then((d) => new Map(d.chars.map((c) => [c.c, c])))
+  charsP ??= charFile().then((d) => new Map(d.chars.map((c) => [c.c, c])))
   charsP.catch(() => (charsP = null))
   return charsP
 }
+/** The radicals HSK characters use most, with their meanings. */
+export const loadRadicals = (): Promise<Radical[]> => charFile().then((d) => d.radicals)
 
 /** Where a character's stroke data lives (HSK 1–4 precached in core/, the rest cached on first use). */
 export const strokeUrl = (c: string, level: string) =>

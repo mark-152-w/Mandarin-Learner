@@ -1,0 +1,37 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "u0-radicals",
+  "level": "L1",
+  "title": "Radicals, and how characters are built",
+  "zh": "部首",
+  "py": "bù shǒu",
+  "summary": "Most characters aren't pictures: they're built from parts. One part usually points to the meaning (the **radical**, which dictionaries sort by), and in most characters another part hints at the sound.",
+  "tags": ["radicals", "chars.phonetic"],
+  "sections": [
+    {
+      "heading": "Radicals",
+      "body": "A radical is the part a dictionary files a character under, and it often says what area of meaning the character belongs to. Many radicals have a squeezed form when they sit at the side: water is {{zh:水|shuǐ}} on its own and **氵** on the left; a person is {{zh:人|rén}} and **亻**; speech is **讠**, a hand **扌**. These are the radicals the HSK characters use most, with examples:",
+      "show": "radicals"
+    },
+    {
+      "heading": "Meaning part + sound part",
+      "body": "Most characters combine a part for the meaning with a part for the sound (形声字). {{zh:妈|mā}} is **女** (woman) for the meaning and **马** ({{zh:马|mǎ}}) for the sound. The sound part is a hint, not a guarantee: the tone often differs, and sounds have shifted over the centuries.",
+      "pattern": "meaning part + sound part → character"
+    },
+    {
+      "heading": "A family: 青",
+      "body": "**青** ({{zh:青|qīng}}) gives the sound to a family of characters, each with its own meaning part:",
+      "table": [
+        ["Character", "Meaning part", "Means"],
+        ["{{zh:清|qīng}}", "氵 water", "clear"],
+        ["{{zh:晴|qíng}}", "日 sun", "sunny"],
+        ["{{zh:请|qǐng}}", "讠 speech", "please; to invite"],
+        ["{{zh:情|qíng}}", "忄 heart", "feeling"]
+      ]
+    },
+    {
+      "heading": "Why it matters",
+      "body": "Parts turn three thousand characters into combinations of a few hundred pieces you already know, and give every new character a story to hang it on. Each word's page shows its characters' parts, what they mean, and which part gives the sound."
+    }
+  ]
+}

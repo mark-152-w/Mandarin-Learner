@@ -256,7 +256,7 @@ export default function WordPage() {
         </Card>
       )}
 
-      {(history.n > 0 || mixups.length > 0 || state?.cards.length) && (
+      {(history.n > 0 || mixups.length > 0 || !!state?.cards.length) && (
         <Card className="space-y-2 text-sm">
           <h2 className="font-kai text-2xl">You and this word</h2>
           {history.n > 0 && (

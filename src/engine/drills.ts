@@ -7,13 +7,8 @@ import type { HanChar } from '../lib/lexicon'
 import { componentsOf, enZhItem, listenItem, matchItem, meaningItem, pinyinItem, toneItem, writeItem } from './generators'
 import { pairItems, sandhiItems, singleSyllableItems } from './tones'
 
-export interface Radical {
-  r: string
-  def: string
-  pinyin: string[]
-  count: number
-  examples: string[]
-}
+import type { Radical } from '../lib/lexicon'
+export type { Radical }
 
 export interface DrillContext {
   rng: Rng
@@ -117,6 +112,25 @@ export function radicalItems(radicals: Radical[], rng: Rng, count: number, top =
     })
 }
 
+/** Read a tone mark: a syllable from the data with its mark → which contour? (Works without a voice.) */
+export function toneMarkItems(examples: Record<string, string>, rng: Rng, count: number): ExerciseItem[] {
+  const keys = shuffle(rng, Object.keys(examples).filter((k) => /[1-4]$/.test(k)))
+  return keys.slice(0, count).map((k) => ({
+    id: `tone:mark:${k}`, type: 'tone' as const, level: 'L1' as const, tags: ['tones'] as [string], source: 'generated' as const,
+    prompt: { en: numToMark(k), instruction: 'Which tone does this mark show?' },
+    syllables: [{ s: k.slice(0, -1), t: Number(k.slice(-1)) as 1 | 2 | 3 | 4 }],
+  }))
+}
+
+/** Typing practice: the pinyin is shown, type it any way (marks, numbers, v for ü). */
+export function typePinyinItem(w: Word): ExerciseItem {
+  return {
+    id: `gen:type:${w.id}`, type: 'pinyin', level: w.level as ExerciseItem['level'], tags: ['pinyin'], vocab: [w.id], target: { lex: w.id }, source: 'generated',
+    prompt: { zh: w.hanzi, en: `${w.pinyin} · ${w.gloss}`, instruction: 'Type this pinyin: tone numbers or marks' },
+    accept: [w.pinyin],
+  }
+}
+
 const wordsFrom = (ctx: DrillContext, p: Params): Word[] => {
   if (Array.isArray(p.words)) return (p.words as string[]).flatMap((id) => (ctx.words.get(id) ? [ctx.words.get(id)!] : []))
   if (typeof p.level === 'string') return [...ctx.words.values()].filter((w) => w.level === p.level)
@@ -127,6 +141,8 @@ const take = <T,>(rng: Rng, xs: T[], n: number) => shuffle(rng, xs).slice(0, n)
 const nonNull = <T,>(xs: (T | null)[]) => xs.filter((x): x is T => !!x)
 
 export const GENERATORS: Record<string, Gen> = {
+  'tone-marks': (ctx, _p, n) => toneMarkItems(ctx.examples, ctx.rng, n),
+  'type-pinyin': (ctx, p, n) => take(ctx.rng, wordsFrom(ctx, p), n).map(typePinyinItem),
   'tone-single': (ctx, p, n) => singleSyllableItems(ctx.examples, ctx.rng, n, ctx.audio, p.tones as number[] | undefined),
   'tone-pairs': (ctx, p, n) => pairItems(wordsFrom(ctx, p).length ? wordsFrom(ctx, p) : pool(ctx), ctx.rng, n, ctx.audio),
   'tone-words': (ctx, p, n) => nonNull(take(ctx.rng, wordsFrom(ctx, p), n * 2).map((w) => toneItem(w))).slice(0, n),

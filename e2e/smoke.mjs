@@ -46,17 +46,109 @@ const rows = (page, table) =>
     table,
   )
 
+/** Answer whatever item is showing (right or wrong doesn't matter), then continue. Returns false at the summary. */
+async function answerOne(page) {
+  if (await page.$('text=Session complete')) return false
+  // a level-up celebration covers the session until tapped
+  const celebration = await page.$('text=Tap to continue')
+  if (celebration) {
+    await celebration.click()
+    await page.waitForTimeout(200)
+  }
+  const toneGroups = await page.$$('main [role=group][aria-label^="Tone of syllable"]')
+  if (toneGroups.length) {
+    for (const g of toneGroups) await (await g.$('button:not([disabled])'))?.click()
+  } else if (await page.$('input[aria-label="Your answer"]:not([readonly])')) {
+    await page.fill('input[aria-label="Your answer"]', 'ni3')
+    await page.keyboard.press('Enter')
+  } else if (await page.$('button:has-text("Show me")')) {
+    await page.click('button:has-text("Show me")')
+  } else {
+    const choice = await page.$('main .rounded-2xl .grid button:not([disabled])')
+    if (choice) await choice.click()
+    else {
+      const any = await page.$('main .rounded-2xl button:not([disabled])')
+      if (!any) return false
+      await any.click()
+      const check = await page.$('main button:has-text("Check"):not([disabled])')
+      if (check) await check.click()
+    }
+  }
+  const next = await page.waitForSelector('[role=status] button:has-text("Continue")', { timeout: 15000 }).catch(() => null)
+  if (!next) return true
+  const after = await page.$('text=Tap to continue')
+  if (after) await after.click()
+  await next.click()
+  return true
+}
+
+/** Answer until the summary shows (or `max` items), ending the session by hand if needed. */
+async function playSession(page, max = 60) {
+  await page.waitForSelector('button[aria-label="End session"]', { timeout: 30000 })
+  for (let i = 0; i < max; i++) {
+    await page.waitForTimeout(150)
+    if (await page.$('text=Session complete')) return
+    if (!(await answerOne(page))) break
+  }
+  if (!(await page.$('text=Session complete'))) await page.click('button[aria-label="End session"]')
+  await page.waitForSelector('text=Session complete', { timeout: 10000 })
+}
+
 const checks = []
 const check = (name, fn) => checks.push([name, fn])
 
-check('home loads with its rank, quests and navigation', async (page) => {
+check('home loads with its rank, plan and navigation', async (page) => {
   await page.goto(BASE)
-  await page.waitForSelector("text=Today's quests")
+  await page.waitForSelector("text=Today's plan")
   await page.waitForSelector('text=童生')
   assert((await page.title()).includes('龙门'), 'page title')
   // nothing wider than the phone: no horizontal scroll
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)
   assert(overflow <= 0, `horizontal overflow of ${overflow}px`)
+})
+
+check('Unit 0: read a lesson, practise it, and it counts', async (page) => {
+  await page.goto(BASE + '#/course')
+  await page.click('text=Sounds and strokes')
+  await page.waitForSelector('text=The four tones')
+  await page.goto(BASE + '#/lesson/l1-00-2/read')
+  await page.waitForSelector('text=One syllable, five words')
+  await page.click('button:has-text("Practise")')
+  await playSession(page)
+  const course = (await rows(page, 'kv')).find((r) => r.key === 'course')
+  assert(course?.value.lessons['l1-00-2'], 'lesson marked done')
+})
+
+check('review: new words join the deck and their cards play', async (page) => {
+  await page.goto(BASE + '#/review')
+  await page.waitForSelector('button[aria-label="End session"]', { timeout: 30000 })
+  for (let i = 0; i < 4; i++) await answerOne(page)
+  await page.click('button[aria-label="End session"]')
+  // a new word's first card is a guess: a session of only wrong guesses has nothing to sum up and goes Home
+  const shown = await Promise.race([page.waitForSelector('text=Session complete', { timeout: 10000 }).catch(() => null), page.waitForSelector("text=Today's plan", { timeout: 10000 }).catch(() => null)])
+  assert(shown, 'neither the summary nor Home showed')
+  assert((await rows(page, 'srs')).length >= 10, 'cards added')
+  assert((await rows(page, 'reviews')).length >= 1, 'reviews recorded')
+})
+
+check('a word page shows the stroke animation, meanings and examples; search finds words', async (page) => {
+  await page.goto(BASE + '#/word/' + encodeURIComponent('书'))
+  await page.waitForSelector('text=Examples')
+  await page.waitForSelector('button[aria-label^="Stroke order of 书"] svg', { timeout: 10000 })
+  await page.waitForSelector('li:has-text("book")')
+  await page.goto(BASE + '#/dictionary?q=xue2sheng5')
+  await page.waitForSelector('main a[href*="word"]')
+})
+
+check('the tone trainer runs to a summary with a red envelope', async (page) => {
+  await page.goto(BASE + '#/trainer/tones')
+  await page.waitForSelector('text=Tone pairs')
+  await page.goto(BASE + '#/trainer/tones/pairs')
+  await playSession(page)
+  await page.waitForSelector('button[aria-label^="Open the"]', { timeout: 5000 })
+  // the envelope wobbles to invite a tap, so it is never "stable" for Playwright
+  await page.click('button[aria-label^="Open the"]', { force: true })
+  await page.waitForSelector('text=XP')
 })
 
 check('settings change the display; export, wipe and import round-trip', async (page) => {
@@ -78,7 +170,7 @@ check('settings change the display; export, wipe and import round-trip', async (
 })
 
 check('the main pages render', async (page) => {
-  for (const route of ['trophies', 'stats', 'attributions', 'settings']) {
+  for (const route of ['trophies', 'stats', 'attributions', 'settings', 'course', 'trainers', 'dictionary']) {
     await page.goto(BASE + '#/' + route)
     await page.waitForFunction(() => !document.body.innerText.includes('Loading…'), null, { timeout: 15000 })
     assert(!(await page.$("text=This page didn't load")), `${route} showed the error page`)
@@ -113,6 +205,8 @@ try {
       console.log(`✓ ${name}`)
     } catch (e) {
       failed++
+      // what the page looked like, for debugging (gitignored)
+      await page.screenshot({ path: `e2e-failure-${failed}.png` }).catch(() => {})
       console.log(`✗ ${name}\n  ${e.message}`)
     }
   }

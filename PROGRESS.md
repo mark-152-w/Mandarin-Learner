@@ -6,20 +6,75 @@
 |---|---|
 | 1: scaffold and port | **Done** |
 | 2: data pipeline, licence audit, fonts, credits | **Done** |
-| 3: Unit 0, SRS, Word page, dictionary, tone trainer | Next |
-| 4: course HSK 1–3, grammar, placement, trainers | |
+| 3: Unit 0, SRS, Word page, dictionary, tone trainer | **Done** |
+| 4: course HSK 1–3, grammar, placement, trainers | Next |
 | 5: Shanghainese S0–S2 + validator + review report | |
 | 6: reader + listening | |
 | 7: games, bosses, cards, garden | |
 | 8: HSK 4–6, S3, HSK 7–9 domains, 成语 | |
 | 9: polish, offline audit, deploy | |
 
-`npm run check` passes: 12 tool tests, validate (10,969 words, 21,484 sentences, 98 hand-written zh/py pairs, 0 errors,
-0 warnings), lint, typecheck, 82 Vitest tests. `npm run build` ends with the licence audit (0 problems): precache 1,227
-files, 5.6 MB today. The lexicon and sentence chunks join the precache in Phase 3, when the app first imports them:
-HSK 1–4 adds 4.1 MB, so about **9.7 MB** in all, against the 25 MB budget. HSK 5–9 (lexicon, sentences, strokes,
-font subsets) is 14 MB, cached on first use. `npm run e2e`: 3 checks at 390 px, including that both Chinese fonts
-load; no page or console errors.
+`npm run check` passes: 12 tool tests, validate (10,969 words, 21,484 sentences, 210 hand-written zh/py pairs, 0 errors,
+0 warnings), lint, typecheck, 120 Vitest tests. `npm run build`: precache **9.3 MB** (1,256 files) against the 25 MB
+budget; licence audit 0 problems. `npm run e2e`, 7 checks at 390 px, no page or console errors: Home → a Unit 0 lesson
+(read, practise, marked done) → review (new words join the deck) → the Word page with its stroke animation and a
+dictionary search → the tone trainer to a summary, opening the red envelope → settings export/import → the main pages.
+
+## Phase 3: what's built
+
+The first usable app: Unit 0, flashcard review, the Word page, the dictionary and the tone trainer.
+
+**Grader** (`src/engine/grader.ts`, `pinyinGrade.ts`, 15 tests). Typed pinyin with marks or numbers, `v`/`u:` for ü,
+spaces and apostrophes optional, any case; split into syllables with the CC-CEDICT inventory, guided by the expected
+answer (so *xian* grades as *xi an* when that's what was asked). The neutral tone accepts 5, 0 or nothing. Sandhi:
+3-3, 不 and 一 surface tones are accepted with the rule explained. Diagnoses name the syllable and the tone given
+(*the second syllable is hǎo (third tone); you wrote the fourth tone*), a missing tone, a wrong initial (zh/z, ch/q),
+a wrong final (-n/-ng, ü/u), a different syllable, or **another reading** of the same characters (长 zhǎng where
+cháng is meant). Tone buttons, hanzi picks (carrying look-alike / homophone / same-radical / meaning-neighbour
+diagnoses), handwriting (≤ 2 stroke slips pass; more, or *Show me*, fail), tiles, dictation in characters or pinyin.
+
+**Generators and deck.** Meaning, listening, English → characters among homophones and look-alikes (from the
+character data: shared parts or the same radical with almost the same strokes), pinyin, tones, writing, a guess
+from a sentence for a new word's first card, pair cards for mix-ups. The deck starts each word with its meaning (and
+audio with a voice); English → characters, pinyin, tones and writing unlock tier by tier as stability passes 5 days.
+One card per word a day, the backlog throttle and leech rescue (with the characters' parts and etymology hints to
+build a hook) are ported. Handwriting reviews use `writeRating`.
+
+**Exercise views**: tone buttons with contour glyphs (Chao tone letters) and tone colours; pinyin input with a live
+mark preview and tone buttons; a hanzi-writer quiz on a 米字格 grid; hanzi typing for any IME; choice, match,
+tiles, find-error, self-graded.
+
+**Word page**: big hanzi, pinyin and audio, every meaning, measure words, other readings, a stroke animation per
+character (tap to replay), the character's strokes, radical, how it's built (pictographic, ideographic, or meaning
+part + sound part with each part's meaning and reading), other HSK words with the character, the traditional form
+(setting), Shanghainese readings from Wiktionary marked *no recording yet*, five examples with tappable words, your
+history, mix-ups and memory hook. **Write it** runs a writing session for the word.
+
+**Dictionary**: all 10,969 words by characters, pinyin with or without tones (marks or numbers, spaces optional) or
+English. Tap a word in any example sentence to open it.
+
+**Tone trainer** (`/trainer/tones`): single syllables (spoken through an HSK one-character word, tones spread
+evenly), all 20 two-syllable pairs in HSK 1–3 words, tone changes in context (surface tones derived by rule from the
+dictionary readings), and your weak tones; accuracy per tone and the *heard as* confusion matrix.
+
+**Unit 0, Sounds and strokes** (`content/units/l1-00.json`, six articles in `content/articles/`): pinyin and the hard
+contrasts (with audio pairs), the four tones and the neutral tone, tone changes, strokes and stroke order, radicals
+and 形声字 (the radical list comes from the data), typing. Drills come from the registry (`src/engine/drills.ts`):
+contrasts, tone marks, single syllables, pairs, sandhi, writing, radicals, meaning parts, typing. A checkpoint (80%)
+passes the unit, so someone who knows it can test out. Without a voice, every lesson still has items.
+
+**Course and plan**: the course is a hand scroll of units; a unit lists its lessons and checkpoint; a lesson is its
+article, then its drills. Home's plan: reviews due → the next lesson → a tone drill → a weak tone. The coverage card
+says "about X% of the words in everyday example sentences".
+
+**Data fix found while building.** 我教书 was read *jiào* shū: split into 教 + 书, pinyin-pro's context guess was
+one of 教's real readings. Now a run of words that forms a CC-CEDICT compound with a single reading takes that
+reading (教书 jiāo shū, 好好 hǎo, 长得 zhǎng, 一打 dá, 有空 kòng, 鞋子 zi): 499 readings changed. Grammar words
+(了 着 得 过 都 的 地 会 还) are never changed this way, since 到了 *dào liǎo* "at last" or 穿着 *chuān zhuó* "attire"
+would otherwise turn 春天到了 and 她穿着 wrong; I checked samples in every band.
+
+**Validator**: a "said *ní hǎo*" note in an example must be a surface form the sandhi rules allow for its dictionary
+reading (proved to fire on a wrong one).
 
 ## Phase 2: what's built
 
@@ -154,6 +209,11 @@ features; in Phase 1 that's Home and Trophies.
 - **Fonts**: LXGW WenKai's OFL grants an extra permission to keep its name in web-only subsets; renamed anyway, as
   briefed. The Song stack falls back to Longmen Kai for the one component glyph Noto Serif SC lacks (𦰩).
 - **Shipped pinyin** uses citation tones everywhere; the sentence pinyin is the dictionary's reading of each word.
+- **Ruby "auto"** currently shows pinyin everywhere except where a caller hides it; fading by level arrives with the
+  course levels in Phase 4.
+- **Unit 0 needs a voice for its listening drills**; tone marks, sandhi, writing, radicals and typing work without one.
+- **e2e**: the envelope wobbles to invite a tap, so the smoke test clicks it with `force` (Playwright waits for stable
+  elements). Failures save `e2e-failure-N.png` (gitignored).
 
 ## Review queue
 
@@ -163,4 +223,8 @@ features; in Phase 1 that's Home and Trophies.
 - **Polyphone choices without a second source**: none (every one was settled by the HSK 2.0 list or pinyin-pro),
   but pinyin-pro's 158 choices are listed nowhere for review yet; Phase 3's Word page shows all readings.
 - 车上 has the gloss "Car" (from the HSK list; CC-CEDICT doesn't list it). To fix by hand.
+- **Unit 0 articles** were written for the app and every pinyin pair is machine-checked; the phonetic descriptions
+  (how zh, j, r and ü are made) and the stroke-order rules are standard textbook material, but worth a native
+  teacher's read.
+- **Sound-contrast explanations** (`CONTRASTS` in drills.ts) are hand-written English; the audio pairs are real words.
 - The Shanghainese achievement title 侬好 shows no romanisation until the Wu track exists (Phase 5).

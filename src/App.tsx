@@ -19,6 +19,16 @@ const Trophies = lazy(() => import('./pages/Trophies'))
 const Settings = lazy(() => import('./pages/Settings'))
 const Attributions = lazy(() => import('./pages/Attributions'))
 const Stats = lazy(() => import('./pages/Stats'))
+const Review = lazy(() => import('./pages/Review'))
+const WordPage = lazy(() => import('./pages/Word'))
+const Dictionary = lazy(() => import('./pages/Dictionary'))
+const Write = lazy(() => import('./pages/Write'))
+const CoursePage = lazy(() => import('./pages/Course').then((m) => ({ default: m.CoursePage })))
+const UnitPage = lazy(() => import('./pages/Course').then((m) => ({ default: m.UnitPage })))
+const LessonPage = lazy(() => import('./pages/Course').then((m) => ({ default: m.LessonPage })))
+const TrainersHub = lazy(() => import('./pages/Trainers').then((m) => ({ default: m.TrainersHub })))
+const TrainerPage = lazy(() => import('./pages/Trainers').then((m) => ({ default: m.TrainerPage })))
+const TrainerRun = lazy(() => import('./pages/Trainers').then((m) => ({ default: m.TrainerRun })))
 
 /** The main sections; one shows once its feature ships (src/features.ts). */
 const NAV: { to: string; label: string; icon: string; feature?: string }[] = [
@@ -32,10 +42,10 @@ const NAV: { to: string; label: string; icon: string; feature?: string }[] = [
 ].filter((n) => !n.feature || FEATURES.has(n.feature))
 // the bottom bar holds six at most; Trophies is also one tap away in the header
 const BOTTOM = NAV.length > 6 ? NAV.filter((n) => n.to !== '/trophies') : NAV
-const IN_SESSION = ['/practice', '/review', '/drill', '/lesson', '/placement', '/listen/']
+const IN_SESSION = ['/practice', '/review', '/drill', '/lesson', '/placement', '/listen/', '/write/']
 /** Full-screen sessions hide the navigation and the update banner. */
 export const inSessionPath = (p: string) =>
-  IN_SESSION.some((x) => p.startsWith(x)) || /^\/trainer\/[^/]+\/[^/]+|\/quiz$|^\/arcade|^\/crossword\/.|^\/speed|^\/boss\/|^\/adventure\/\d|^\/idioms\/practice|^\/wu\/lesson/.test(p)
+  (IN_SESSION.some((x) => p.startsWith(x)) && !/^\/lesson\/[^/]+\/read$/.test(p)) || /^\/trainer\/[^/]+\/[^/]+|\/quiz$|^\/arcade|^\/crossword\/.|^\/speed|^\/boss\/|^\/adventure\/\d|^\/idioms\/practice|^\/wu\/lesson/.test(p)
 
 /** Applies theme, skin, motion and audio preferences to the document. */
 function Preferences() {
@@ -108,7 +118,7 @@ function Header() {
 const TITLES: [RegExp, string][] = [
   [/^\/$/, 'Today'], [/^\/course/, 'Course'], [/^\/unit\//, 'Unit'], [/^\/lesson\//, 'Lesson'], [/^\/review/, 'Review'],
   [/^\/practice/, 'Practice session'], [/^\/placement/, 'Placement test'], [/^\/grammar\/./, 'Grammar point'], [/^\/grammar/, 'Grammar'],
-  [/^\/dictionary/, 'Dictionary'], [/^\/word\//, 'Word'], [/^\/drill/, 'Drill'], [/^\/trainers?/, 'Practice'],
+  [/^\/dictionary/, 'Dictionary'], [/^\/word\//, 'Word'], [/^\/write\//, 'Write'], [/^\/drill/, 'Drill'], [/^\/trainers?/, 'Practice'],
   [/^\/reader/, 'Read'], [/^\/story\//, 'Story'], [/^\/dialogue\//, 'Dialogue'], [/^\/listen/, 'Listening'],
   [/^\/games/, 'Games'], [/^\/arcade/, 'Character arcade'], [/^\/crossword/, 'Component puzzle'], [/^\/speed/, 'Speed match'], [/^\/boss\//, 'Boss battle'],
   [/^\/cards?/, 'Cards'], [/^\/garden/, 'Your garden'], [/^\/adventure/, 'Adventure'], [/^\/idioms/, 'Idioms'], [/^\/wu/, 'Shanghainese'],
@@ -195,6 +205,16 @@ function Pages() {
           <Route path="/settings" element={<Settings />} />
           <Route path="/attributions" element={<Attributions />} />
           <Route path="/stats" element={<Stats />} />
+          <Route path="/review" element={<Review />} />
+          <Route path="/word/:id" element={<WordPage />} />
+          <Route path="/dictionary" element={<Dictionary />} />
+          <Route path="/write/:id" element={<Write />} />
+          <Route path="/course" element={<CoursePage />} />
+          <Route path="/unit/:id" element={<UnitPage />} />
+          <Route path="/lesson/:id/:mode" element={<LessonPage />} />
+          <Route path="/trainers" element={<TrainersHub />} />
+          <Route path="/trainer/:id" element={<TrainerPage />} />
+          <Route path="/trainer/:id/:mode" element={<TrainerRun />} />
         </Routes>
       </Suspense>
     </ErrorBoundary>

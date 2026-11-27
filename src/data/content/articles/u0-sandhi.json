@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "u0-sandhi",
+  "level": "L1",
+  "title": "When tones change",
+  "zh": "变调",
+  "py": "biàn diào",
+  "summary": "A few tones change in speech depending on the next syllable. Dictionaries, textbooks and this app write the **original** tone; you say the changed one. Type either: the changed tone is accepted, with the rule.",
+  "tags": ["tones", "sandhi.33", "sandhi.yi", "sandhi.bu"],
+  "sections": [
+    {
+      "heading": "Third tone + third tone",
+      "body": "When two third tones come together, the first is said as a **second tone**. {{zh:你好|nǐ hǎo}} is said *ní hǎo*; {{zh:可以|kě yǐ}} is said *ké yǐ*. In a longer run of third tones, all but the last usually rise, grouped by meaning.",
+      "pattern": "3 + 3 → 2 + 3",
+      "examples": [
+        {"zh": "你好", "py": "nǐ hǎo", "en": "hello", "note": "said *ní hǎo*"},
+        {"zh": "可以", "py": "kě yǐ", "en": "can; may", "note": "said *ké yǐ*"},
+        {"zh": "我很好。", "py": "wǒ hěn hǎo", "en": "I'm fine.", "note": "said *wó hén hǎo*"}
+      ]
+    },
+    {
+      "heading": "不 bù",
+      "body": "{{zh:不|bù}} is a fourth tone, but before another fourth tone it's said as a **second tone**: *bú*. Before the other tones it stays *bù*.",
+      "pattern": "不 bù + 4th tone → bú",
+      "examples": [
+        {"zh": "不要", "py": "bù yào", "en": "don't", "note": "said *bú yào*"},
+        {"zh": "不客气", "py": "bù kè qi", "en": "you're welcome", "note": "said *bú kè qi*"},
+        {"zh": "不好", "py": "bù hǎo", "en": "not good", "note": "stays *bù*"}
+      ]
+    },
+    {
+      "heading": "一 yī",
+      "body": "{{zh:一|yī}} is first tone on its own, at the end of a word, and in numbers and dates ({{zh:第一|dì yī}}, {{zh:十一|shí yī}}). Before a fourth tone it's said **yí**; before the other tones, **yì**.",
+      "pattern": "一 yī + 4th → yí · 一 yī + 1st/2nd/3rd → yì",
+      "examples": [
+        {"zh": "一样", "py": "yī yàng", "en": "the same", "note": "said *yí yàng*"},
+        {"zh": "一起", "py": "yī qǐ", "en": "together", "note": "said *yì qǐ*"},
+        {"zh": "第一", "py": "dì yī", "en": "first", "note": "stays *yī*"}
+      ]
+    },
+    {
+      "heading": "In this app",
+      "body": "Everything is written with the original tones, as in any dictionary. When you type or choose the tone you hear, the changed one counts too, and the feedback names the rule. The tone trainer's **tone changes** drill asks how words are said."
+    }
+  ]
+}

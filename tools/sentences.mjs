@@ -12,7 +12,7 @@ import { createInterface } from 'node:readline'
 import * as OpenCC from 'opencc-js'
 import { pinyin as pinyinPro } from 'pinyin-pro'
 import { isHan, toMarked } from '../src/lib/pinyin.ts'
-import { loadCedict } from './lib/cedict.mjs'
+import { isJunkMeaning, loadCedict } from './lib/cedict.mjs'
 
 const RAW = 'tools/raw/tatoeba'
 const LEVELS = ['L1', 'L2', 'L3', 'L4', 'L5', 'L6', 'L7']
@@ -91,6 +91,55 @@ function segment(chars, pp) {
   return best[n]
 }
 
+/**
+ * Dictionary compounds beat pinyin-pro: where consecutive words together make a CC-CEDICT word with a single
+ * reading (教 + 书 = 教书 jiāo shū), each word takes its share of that reading, provided it is one of the word's own
+ * readings. Returns how many words changed reading. Mutates `seg`.
+ */
+// grammar words keep their everyday reading: a compound like 到了 dào liǎo "at last" or 穿着 chuān zhuó "attire"
+// mustn't turn the 了 of 春天到了 or the 着 of 她穿着 into liǎo or zhuó
+const GRAMMAR_WORDS = new Set(['了', '着', '得', '过', '都', '的', '地', '会', '还'])
+
+function preferCompounds(chars, seg) {
+  let changed = 0
+  for (let a = 0; a < seg.length; a++) {
+    for (let b = a + 1; b < Math.min(seg.length, a + 4); b++) {
+      const [s] = seg[a]
+      const e = seg[b][1]
+      if (seg.slice(a, b + 1).some((t, i, xs) => i && xs[i - 1][1] !== t[0])) break // punctuation in between
+      const compound = chars.slice(s, e).join('')
+      const lines = (cedict.get(compound) ?? []).filter((x) => x.num === x.num.toLowerCase() && !x.defs.every(isJunkMeaning))
+      const nums = [...new Set(lines.map((x) => x.num.toLowerCase()))]
+      if (nums.length !== 1) continue
+      const parts = nums[0].split(' ')
+      let k = 0
+      const next = []
+      let ok = true
+      for (const t of seg.slice(a, b + 1)) {
+        const n = t[1] - t[0]
+        const share = parts.slice(k, k + n).join(' ')
+        k += n
+        const w = byId.get(t[2])
+        const own = w ? [w.num, ...(w.readings ?? []).map((r) => r.num)] : []
+        const hit = own.find((r) => r.toLowerCase() === share)
+        if (!hit || (GRAMMAR_WORDS.has(t[2]) && hit !== t[3])) {
+          ok = false
+          break
+        }
+        next.push(hit)
+      }
+      if (!ok || k !== parts.length) continue
+      seg.slice(a, b + 1).forEach((t, i) => {
+        if (t[3] !== next[i]) {
+          t[3] = next[i]
+          changed++
+        }
+      })
+    }
+  }
+  return changed
+}
+
 /** Why a sentence has no segmentation: no HSK cover at all, or only covers whose readings disagree. */
 function coverable(chars) {
   const n = chars.length
@@ -107,7 +156,7 @@ function coverable(chars) {
   return reach[n]
 }
 
-const stats = { read: 0, traditional: 0, script: 0, long: 0, unknown: 0, conflict: 0, noEnglish: 0, capped: 0, kept: 0 }
+const stats = { compound: 0, read: 0, traditional: 0, script: 0, long: 0, unknown: 0, conflict: 0, noEnglish: 0, capped: 0, kept: 0 }
 const conflicts = []
 
 // English translations, CC0 first
@@ -157,6 +206,7 @@ for (const line of readFileSync(`${RAW}/cmn_sentences_detailed.tsv`, 'utf8').spl
     }
     continue
   }
+  stats.compound += preferCompounds(chars, seg)
   const syl = seg.flatMap((x) => x[3].split(' '))
   const ens = (links.get(id) ?? []).map((x) => ({ id: x, ...eng.get(x) })).filter((x) => x.text).sort((a, b) => Number(cc0.has(b.id)) - Number(cc0.has(a.id)))
   if (!ens.length) {
@@ -241,6 +291,8 @@ const rep = [
   '',
   `Read ${stats.read} Mandarin sentences. Dropped: ${stats.traditional} in traditional characters (t2s would change them), ${stats.script} with digits or Latin letters, ${stats.long} longer than ${MAX_LEN} characters, ${stats.unknown} with a word outside HSK, ${stats.conflict} where pinyin-pro's reading of a word isn't one of its dictionary readings, ${stats.noEnglish} with no English translation, ${stats.capped} only repeating words that already had ${MAX_PER_WORD} examples.`,
   '',
+  `${stats.compound} word readings were set by a CC-CEDICT compound they form (教 + 书 → 教书 jiāo shū) instead of pinyin-pro’s guess; grammar words (了 着 得 过 都 的 地 会 还) are never changed this way.`,
+  "",
   `Kept ${stats.kept}: ${LEVELS.map((l) => `${l} ${shipped.filter((s) => s.lv === l).length}`).join(' · ')}. ${covered} of ${words.length} HSK words have at least one example. ${shipped.filter((s) => s.enIds.some((x) => cc0.has(x))).length} sentences have a CC0 English translation first.`,
   '',
   '## Reading conflicts (first 300)',
