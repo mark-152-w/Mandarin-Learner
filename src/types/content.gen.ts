@@ -122,7 +122,7 @@ export type ExerciseItem = {
    */
   tokens?: string[]
   /**
-   * choice-reason: the one-line reason, shown either way.
+   * Limited markdown: **bold**, *italic*, ~~wrong~~, `code`, '- ' bullets, line breaks, [text](#/route) links, and {{zh:汉字|hàn zì}} for inline Chinese with its pinyin.
    */
   reason?: string
   /**
@@ -141,11 +141,81 @@ export type ExerciseItem = {
 }
 
 export interface ContentFiles {
+  article?: Article
   char?: CharFile
   exercise?: ExerciseFile
   sentences?: SentenceFile
   taxonomy?: Taxonomy
+  unit?: Unit
   word?: WordFile
+}
+/**
+ * A hand-written explanation (src/data/content/articles/*.json): Unit 0's sounds and strokes, and the grammar points. Every {{zh:汉字|pīn yīn}} and every example is checked by tools/validate.mjs.
+ */
+export interface Article {
+  $schema?: string
+  id: string
+  /**
+   * L1–L6 = HSK 3.0 bands 1–6, L7 = bands 7–9, S1–S3 = Shanghainese.
+   */
+  level: 'L1' | 'L2' | 'L3' | 'L4' | 'L5' | 'L6' | 'L7' | 'S1' | 'S2' | 'S3'
+  title: string
+  /**
+   * A Chinese title (with py).
+   */
+  zh?: string
+  py?: string
+  /**
+   * Limited markdown: **bold**, *italic*, ~~wrong~~, `code`, '- ' bullets, line breaks, [text](#/route) links, and {{zh:汉字|hàn zì}} for inline Chinese with its pinyin.
+   */
+  summary: string
+  /**
+   * Items: Grammar tag from src/data/tags.json.
+   */
+  tags?: string[]
+  sections: {
+    heading: string
+    /**
+     * Limited markdown: **bold**, *italic*, ~~wrong~~, `code`, '- ' bullets, line breaks, [text](#/route) links, and {{zh:汉字|hàn zì}} for inline Chinese with its pinyin.
+     */
+    body: string
+    /**
+     * A pattern box, e.g. 'Subject + 是 + noun'.
+     */
+    pattern?: string
+    /**
+     * Rows of cells (markdown-lite); the first row is the header.
+     */
+    table?: string[][]
+    examples?: Example[]
+    /**
+     * A generated panel: the tone contours, the basic strokes, the commonest radicals from the data, or the sound contrasts with audio.
+     */
+    show?: 'tones' | 'strokes' | 'radicals' | 'contrasts'
+  }[]
+  /**
+   * true = hand-written content the author is not fully confident about; listed in tools/reports/review.md.
+   */
+  review?: boolean
+}
+export interface Example {
+  /**
+   * Simplified Chinese shown to the learner.
+   */
+  zh: string
+  /**
+   * Pinyin with tone marks, syllables of a word written together, words separated by spaces.
+   */
+  py: string
+  en: string
+  /**
+   * Limited markdown: **bold**, *italic*, ~~wrong~~, `code`, '- ' bullets, line breaks, [text](#/route) links, and {{zh:汉字|hàn zì}} for inline Chinese with its pinyin.
+   */
+  note?: string
+  /**
+   * true = hand-written content the author is not fully confident about; listed in tools/reports/review.md.
+   */
+  review?: boolean
 }
 /**
  * public/data/chars.json: every character HSK words use. From Make Me a Hanzi (LGPL-3.0), kept as a separate data file so it can be replaced; Shanghainese readings from Wiktionary (CC BY-SA 4.0).
@@ -158,7 +228,7 @@ export interface CharFile {
 export interface HanChar {
   c: string
   /**
-   * The lowest HSK band of a word using it.
+   * L1–L6 = HSK 3.0 bands 1–6, L7 = bands 7–9, S1–S3 = Shanghainese.
    */
   level: 'L1' | 'L2' | 'L3' | 'L4' | 'L5' | 'L6' | 'L7' | 'S1' | 'S2' | 'S3'
   pinyin: string[]
@@ -204,7 +274,7 @@ export interface Distractor {
    */
   error: string
   /**
-   * Diagnostic shown when this is chosen or typed.
+   * Limited markdown: **bold**, *italic*, ~~wrong~~, `code`, '- ' bullets, line breaks, [text](#/route) links, and {{zh:汉字|hàn zì}} for inline Chinese with its pinyin.
    */
   why?: string
 }
@@ -275,6 +345,59 @@ export interface Taxonomy {
   }[]
 }
 /**
+ * A course unit (src/data/content/units/*.json): lessons of words, an article and drills, then a checkpoint. Drills are data: a generator from src/engine/drills.ts with params, or ids of hand-written items.
+ */
+export interface Unit {
+  $schema?: string
+  id: string
+  /**
+   * L1–L6 = HSK 3.0 bands 1–6, L7 = bands 7–9, S1–S3 = Shanghainese.
+   */
+  level: 'L1' | 'L2' | 'L3' | 'L4' | 'L5' | 'L6' | 'L7' | 'S1' | 'S2' | 'S3'
+  number: number
+  title: string
+  zh?: string
+  py?: string
+  theme?: string
+  /**
+   * Limited markdown: **bold**, *italic*, ~~wrong~~, `code`, '- ' bullets, line breaks, [text](#/route) links, and {{zh:汉字|hàn zì}} for inline Chinese with its pinyin.
+   */
+  summary?: string
+  /**
+   * @minItems 1
+   */
+  lessons: [Lesson, ...Lesson[]]
+  /**
+   * The unit test: passing it (80%) completes the unit.
+   */
+  checkpoint?: Drill[]
+  /**
+   * Boss art id (Phase 7).
+   */
+  boss?: string
+}
+export interface Lesson {
+  id: string
+  title: string
+  /**
+   * An article to read first.
+   */
+  article?: string
+  /**
+   * New words, each introduced on a card, then added to the deck.
+   *
+   * Items: Word id: the simplified form, plus ':2', ':3' for further HSK entries with the same characters.
+   */
+  words?: string[]
+  drills: Drill[]
+}
+export interface Drill {
+  generator?: string
+  params?: {}
+  count?: number
+  items?: string[]
+}
+/**
  * A lexicon chunk: src/data/lexicon/{L1..L7}.json. Generated by tools/ingest.mjs from the HSK 3.0 list (MIT) and CC-CEDICT (CC BY-SA 4.0).
  */
 export interface WordFile {
@@ -299,7 +422,7 @@ export interface Word {
    */
   trad?: string
   /**
-   * Tone marks, syllables separated by spaces (nǐ hǎo).
+   * Pinyin with tone marks, syllables of a word written together, words separated by spaces.
    */
   pinyin: string
   /**

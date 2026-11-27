@@ -1,26 +1,137 @@
 {
-  "$schema": "../../schemas/taxonomy.schema.json",
-  "items": [
-    {"id": "pinyin.wrong-tone", "family": "pinyin", "label": "Wrong tone", "description": "The syllables are right but at least one tone isn't. Tone changes the word: mǎi 买 buy, mài 卖 sell."},
-    {"id": "pinyin.missing-tone", "family": "pinyin", "label": "Tone left out", "description": "A syllable has no tone mark or number where the word has a full tone."},
-    {"id": "pinyin.wrong-initial", "family": "pinyin", "label": "Wrong initial", "description": "The consonant at the start of a syllable is off, often one of the hard contrasts: zh/z/j, ch/c/q, sh/s/x, r/l."},
-    {"id": "pinyin.wrong-final", "family": "pinyin", "label": "Wrong final", "description": "The rest of the syllable is off, often -n/-ng or ü/u."},
-    {"id": "pinyin.sandhi", "family": "pinyin", "label": "Wrote the spoken tone", "description": "The answer gives the tone as pronounced after a tone change (sandhi), not the dictionary tone. Accepted, with the rule."},
-    {"id": "pinyin.wrong-syllable", "family": "pinyin", "label": "Different syllable", "description": "The syllable doesn't match the expected one at all."},
-    {"id": "tone.wrong", "family": "tone", "label": "Tone misheard", "description": "A tone was heard or chosen as a different tone."},
-    {"id": "hanzi.look-alike", "family": "hanzi", "label": "Look-alike character", "description": "A character that looks similar (己/已, 未/末, 人/入) was chosen."},
-    {"id": "hanzi.homophone", "family": "hanzi", "label": "Same sound, different character", "description": "A character with the same pinyin was chosen. Writing is how Chinese tells homophones apart."},
-    {"id": "hanzi.same-radical", "family": "hanzi", "label": "Same radical", "description": "A character sharing the radical (and so often the meaning area) was chosen."},
-    {"id": "hanzi.meaning-neighbour", "family": "hanzi", "label": "Related meaning", "description": "A word with a nearby meaning was chosen."},
-    {"id": "write.strokes", "family": "write", "label": "Stroke mistakes", "description": "Strokes were drawn in the wrong order, direction or shape."},
-    {"id": "vocab.wrong-word", "family": "vocab", "label": "Different word", "description": "Another word altogether."},
-    {"id": "grammar.word-order", "family": "grammar", "label": "Word order", "description": "Chinese word order carries grammar: time and place come before the verb, and the topic comes first."},
-    {"id": "grammar.particle", "family": "grammar", "label": "Wrong particle", "description": "了, 过, 着, 的, 地 or 得 in the wrong place, or the wrong one."},
-    {"id": "grammar.measure-word", "family": "grammar", "label": "Wrong measure word", "description": "Each noun takes its own measure word (一本书, 一张纸); 个 doesn't fit everywhere."},
-    {"id": "grammar.complement", "family": "grammar", "label": "Wrong complement", "description": "A result, direction or potential complement that doesn't fit."},
-    {"id": "grammar.wrong", "family": "grammar", "label": "Grammar", "description": "A grammar point not covered by a more specific type."},
-    {"id": "listening.misheard", "family": "listening", "label": "Misheard", "description": "A word was heard as something else."},
-    {"id": "wu.wrong-word", "family": "wu", "label": "Shanghainese word", "description": "A different Shanghainese word, or the Mandarin word where Shanghainese uses its own."},
-    {"id": "wu.romanisation", "family": "wu", "label": "Wugniu spelling", "description": "The Shanghainese romanisation is off."}
-  ]
+ "$schema": "../../schemas/taxonomy.schema.json",
+ "items": [
+  {
+   "id": "pinyin.wrong-tone",
+   "family": "pinyin",
+   "label": "Wrong tone",
+   "description": "The syllables are right but at least one tone isn't. Tone changes the word: mǎi 买 buy, mài 卖 sell."
+  },
+  {
+   "id": "pinyin.missing-tone",
+   "family": "pinyin",
+   "label": "Tone left out",
+   "description": "A syllable has no tone mark or number where the word has a full tone."
+  },
+  {
+   "id": "pinyin.wrong-initial",
+   "family": "pinyin",
+   "label": "Wrong initial",
+   "description": "The consonant at the start of a syllable is off, often one of the hard contrasts: zh/z/j, ch/c/q, sh/s/x, r/l."
+  },
+  {
+   "id": "pinyin.wrong-final",
+   "family": "pinyin",
+   "label": "Wrong final",
+   "description": "The rest of the syllable is off, often -n/-ng or ü/u."
+  },
+  {
+   "id": "pinyin.sandhi",
+   "family": "pinyin",
+   "label": "Wrote the spoken tone",
+   "description": "The answer gives the tone as pronounced after a tone change (sandhi), not the dictionary tone. Accepted, with the rule."
+  },
+  {
+   "id": "pinyin.wrong-syllable",
+   "family": "pinyin",
+   "label": "Different syllable",
+   "description": "The syllable doesn't match the expected one at all."
+  },
+  {
+   "id": "pinyin.other-reading",
+   "family": "pinyin",
+   "label": "Another reading",
+   "description": "The pinyin is a real reading of these characters, but not the one this word or meaning uses (长 cháng long, zhǎng grow)."
+  },
+  {
+   "id": "tone.wrong",
+   "family": "tone",
+   "label": "Tone misheard",
+   "description": "A tone was heard or chosen as a different tone."
+  },
+  {
+   "id": "hanzi.look-alike",
+   "family": "hanzi",
+   "label": "Look-alike character",
+   "description": "A character that looks similar (己/已, 未/末, 人/入) was chosen."
+  },
+  {
+   "id": "hanzi.homophone",
+   "family": "hanzi",
+   "label": "Same sound, different character",
+   "description": "A character with the same pinyin was chosen. Writing is how Chinese tells homophones apart."
+  },
+  {
+   "id": "hanzi.same-radical",
+   "family": "hanzi",
+   "label": "Same radical",
+   "description": "A character sharing the radical (and so often the meaning area) was chosen."
+  },
+  {
+   "id": "hanzi.meaning-neighbour",
+   "family": "hanzi",
+   "label": "Related meaning",
+   "description": "A word with a nearby meaning was chosen."
+  },
+  {
+   "id": "write.strokes",
+   "family": "write",
+   "label": "Stroke mistakes",
+   "description": "Strokes were drawn in the wrong order, direction or shape."
+  },
+  {
+   "id": "vocab.wrong-word",
+   "family": "vocab",
+   "label": "Different word",
+   "description": "Another word altogether."
+  },
+  {
+   "id": "grammar.word-order",
+   "family": "grammar",
+   "label": "Word order",
+   "description": "Chinese word order carries grammar: time and place come before the verb, and the topic comes first."
+  },
+  {
+   "id": "grammar.particle",
+   "family": "grammar",
+   "label": "Wrong particle",
+   "description": "了, 过, 着, 的, 地 or 得 in the wrong place, or the wrong one."
+  },
+  {
+   "id": "grammar.measure-word",
+   "family": "grammar",
+   "label": "Wrong measure word",
+   "description": "Each noun takes its own measure word (一本书, 一张纸); 个 doesn't fit everywhere."
+  },
+  {
+   "id": "grammar.complement",
+   "family": "grammar",
+   "label": "Wrong complement",
+   "description": "A result, direction or potential complement that doesn't fit."
+  },
+  {
+   "id": "grammar.wrong",
+   "family": "grammar",
+   "label": "Grammar",
+   "description": "A grammar point not covered by a more specific type."
+  },
+  {
+   "id": "listening.misheard",
+   "family": "listening",
+   "label": "Misheard",
+   "description": "A word was heard as something else."
+  },
+  {
+   "id": "wu.wrong-word",
+   "family": "wu",
+   "label": "Shanghainese word",
+   "description": "A different Shanghainese word, or the Mandarin word where Shanghainese uses its own."
+  },
+  {
+   "id": "wu.romanisation",
+   "family": "wu",
+   "label": "Wugniu spelling",
+   "description": "The Shanghainese romanisation is off."
+  }
+ ]
 }

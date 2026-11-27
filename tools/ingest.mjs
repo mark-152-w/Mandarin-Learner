@@ -324,7 +324,15 @@ for (const [c, lv] of [...charLevel].sort((a, b) => LEVELS.indexOf(a[1]) - LEVEL
     inWords: ex,
   })
 }
-writeJson('public/data/chars.json', { $schema: '../../schemas/char.schema.json', source: 'Make Me a Hanzi (LGPL-3.0); Shanghainese readings from Wiktionary (CC BY-SA 4.0)', chars }, true)
+// the radicals HSK characters use most, with Make Me a Hanzi's meaning for each (Unit 0's radical list and drills)
+const radicalCount = new Map()
+for (const c of chars) if (c.radical) radicalCount.set(c.radical, [...(radicalCount.get(c.radical) ?? []), c])
+const radicals = [...radicalCount]
+  .filter(([r]) => hanzi.get(r)?.definition)
+  .sort((a, b) => b[1].length - a[1].length || (a[0] < b[0] ? -1 : 1))
+  .slice(0, 60)
+  .map(([r, cs]) => ({ r, def: hanzi.get(r).definition, pinyin: hanzi.get(r).pinyin ?? [], count: cs.length, examples: cs.filter((c) => ['L1', 'L2'].includes(c.level)).slice(0, 6).map((c) => c.c) }))
+writeJson('public/data/chars.json', { $schema: '../../schemas/char.schema.json', source: 'Make Me a Hanzi (LGPL-3.0); Shanghainese readings from Wiktionary (CC BY-SA 4.0)', chars, radicals }, true)
 note(`## Characters\n`)
 note(`${chars.length} characters (${chars.filter((c) => CORE.has(c.level)).length} in HSK 1–4, precached with their strokes). ${wuByChar.size} characters have Wiktionary Shanghainese readings; ${chars.filter((c) => c.wu).length} of the HSK characters.\n`)
 note(`Characters without stroke data: ${missingStrokes.length ? missingStrokes.join(' ') : 'none'}. Without a Make Me a Hanzi entry: ${missingHanzi.length ? missingHanzi.join(' ') : 'none'}.\n`)

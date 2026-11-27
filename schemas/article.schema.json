@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "article.schema.json",
+  "title": "Article",
+  "description": "A hand-written explanation (src/data/content/articles/*.json): Unit 0's sounds and strokes, and the grammar points. Every {{zh:汉字|pīn yīn}} and every example is checked by tools/validate.mjs.",
+  "type": "object",
+  "required": ["id", "level", "title", "summary", "sections"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {"type": "string"},
+    "id": {"$ref": "common.schema.json#/$defs/id"},
+    "level": {"$ref": "common.schema.json#/$defs/level"},
+    "title": {"type": "string"},
+    "zh": {"type": "string", "description": "A Chinese title (with py)."},
+    "py": {"type": "string"},
+    "summary": {"$ref": "common.schema.json#/$defs/markdown"},
+    "tags": {"type": "array", "items": {"$ref": "common.schema.json#/$defs/tag"}},
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["heading", "body"],
+        "additionalProperties": false,
+        "properties": {
+          "heading": {"type": "string"},
+          "body": {"$ref": "common.schema.json#/$defs/markdown"},
+          "pattern": {"type": "string", "description": "A pattern box, e.g. 'Subject + 是 + noun'."},
+          "table": {"type": "array", "items": {"type": "array", "items": {"type": "string"}}, "description": "Rows of cells (markdown-lite); the first row is the header."},
+          "examples": {"type": "array", "items": {"$ref": "#/$defs/example"}},
+          "show": {"enum": ["tones", "strokes", "radicals", "contrasts"], "description": "A generated panel: the tone contours, the basic strokes, the commonest radicals from the data, or the sound contrasts with audio."}
+        }
+      }
+    },
+    "review": {"$ref": "common.schema.json#/$defs/review"}
+  },
+  "$defs": {
+    "example": {
+      "type": "object",
+      "required": ["zh", "py", "en"],
+      "additionalProperties": false,
+      "properties": {
+        "zh": {"$ref": "common.schema.json#/$defs/zhText"},
+        "py": {"$ref": "common.schema.json#/$defs/pinyin"},
+        "en": {"$ref": "common.schema.json#/$defs/enText"},
+        "note": {"$ref": "common.schema.json#/$defs/markdown"},
+        "review": {"$ref": "common.schema.json#/$defs/review"}
+      }
+    }
+  }
+}

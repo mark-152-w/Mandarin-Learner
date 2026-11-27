@@ -240,3 +240,12 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
   outline: 2px solid var(--red);
   outline-offset: 2px;
 }
+
+/* 米字格: the practice grid behind written characters */
+.mi-grid {
+  background-image:
+    linear-gradient(to right, transparent calc(50% - 0.5px), color-mix(in srgb, var(--red) 22%, transparent) calc(50% - 0.5px), color-mix(in srgb, var(--red) 22%, transparent) calc(50% + 0.5px), transparent calc(50% + 0.5px)),
+    linear-gradient(to bottom, transparent calc(50% - 0.5px), color-mix(in srgb, var(--red) 22%, transparent) calc(50% - 0.5px), color-mix(in srgb, var(--red) 22%, transparent) calc(50% + 0.5px), transparent calc(50% + 0.5px)),
+    linear-gradient(45deg, transparent calc(50% - 0.5px), color-mix(in srgb, var(--red) 12%, transparent) calc(50% - 0.5px), color-mix(in srgb, var(--red) 12%, transparent) calc(50% + 0.5px), transparent calc(50% + 0.5px)),
+    linear-gradient(-45deg, transparent calc(50% - 0.5px), color-mix(in srgb, var(--red) 12%, transparent) calc(50% - 0.5px), color-mix(in srgb, var(--red) 12%, transparent) calc(50% + 0.5px), transparent calc(50% + 0.5px));
+}

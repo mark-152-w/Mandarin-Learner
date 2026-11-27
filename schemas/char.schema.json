@@ -4,40 +4,157 @@
   "title": "CharFile",
   "description": "public/data/chars.json: every character HSK words use. From Make Me a Hanzi (LGPL-3.0), kept as a separate data file so it can be replaced; Shanghainese readings from Wiktionary (CC BY-SA 4.0).",
   "type": "object",
-  "required": ["chars"],
+  "required": [
+    "chars"
+  ],
   "additionalProperties": false,
   "properties": {
-    "$schema": {"type": "string"},
-    "source": {"type": "string"},
-    "chars": {"type": "array", "items": {"$ref": "#/$defs/char"}}
+    "$schema": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string"
+    },
+    "chars": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/char"
+      }
+    },
+    "radicals": {
+      "type": "array",
+      "description": "The radicals HSK characters use most (by number of characters), with Make Me a Hanzi's meaning.",
+      "items": {
+        "type": "object",
+        "required": [
+          "r",
+          "def",
+          "pinyin",
+          "count",
+          "examples"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "r": {
+            "type": "string"
+          },
+          "def": {
+            "type": "string"
+          },
+          "pinyin": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "count": {
+            "type": "integer"
+          },
+          "examples": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
   },
   "$defs": {
     "char": {
       "title": "HanChar",
       "type": "object",
-      "required": ["c", "level", "pinyin", "def", "decomp", "radical", "strokes", "inWords"],
+      "required": [
+        "c",
+        "level",
+        "pinyin",
+        "def",
+        "decomp",
+        "radical",
+        "strokes",
+        "inWords"
+      ],
       "additionalProperties": false,
       "properties": {
-        "c": {"type": "string", "minLength": 1, "maxLength": 2},
-        "level": {"$ref": "common.schema.json#/$defs/level", "description": "The lowest HSK band of a word using it."},
-        "pinyin": {"type": "array", "items": {"type": "string"}},
-        "def": {"type": "string"},
-        "decomp": {"type": "string", "description": "Ideographic description sequence (⿰⿱…); ？ marks an unknown part."},
-        "radical": {"type": "string"},
-        "etym": {
-          "type": "object",
-          "required": ["type"],
-          "additionalProperties": false,
-          "properties": {
-            "type": {"enum": ["ideographic", "pictographic", "pictophonetic"]},
-            "hint": {"type": "string"},
-            "semantic": {"type": "string"},
-            "phonetic": {"type": "string"}
+        "c": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2
+        },
+        "level": {
+          "$ref": "common.schema.json#/$defs/level",
+          "description": "The lowest HSK band of a word using it."
+        },
+        "pinyin": {
+          "type": "array",
+          "items": {
+            "type": "string"
           }
         },
-        "strokes": {"type": "integer", "minimum": 1},
-        "wu": {"type": "array", "items": {"type": "object", "required": ["r"], "additionalProperties": false, "properties": {"r": {"type": "string", "description": "Wugniu with tone (Wiktionary style, e.g. ⁶non)."}, "note": {"type": "string"}}}},
-        "inWords": {"type": "array", "items": {"$ref": "common.schema.json#/$defs/wordId"}}
+        "def": {
+          "type": "string"
+        },
+        "decomp": {
+          "type": "string",
+          "description": "Ideographic description sequence (⿰⿱…); ？ marks an unknown part."
+        },
+        "radical": {
+          "type": "string"
+        },
+        "etym": {
+          "type": "object",
+          "required": [
+            "type"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "type": {
+              "enum": [
+                "ideographic",
+                "pictographic",
+                "pictophonetic"
+              ]
+            },
+            "hint": {
+              "type": "string"
+            },
+            "semantic": {
+              "type": "string"
+            },
+            "phonetic": {
+              "type": "string"
+            }
+          }
+        },
+        "strokes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "wu": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "r"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "r": {
+                "type": "string",
+                "description": "Wugniu with tone (Wiktionary style, e.g. ⁶non)."
+              },
+              "note": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "inWords": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/wordId"
+          }
+        }
       }
     }
   }
