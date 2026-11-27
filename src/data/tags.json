@@ -34,10 +34,10 @@
     {"id": "g.conj", "family": "grammar", "label": "Paired conjunctions", "level": "L3", "article": "g-conj"},
     {"id": "chengyu", "family": "culture", "label": "成语 idioms"},
     {"id": "wu", "family": "wu", "label": "Shanghainese"},
-    {"id": "wu.sounds", "family": "wu", "label": "Shanghainese sounds (voiced initials, -q, nasal vowels)", "level": "S1"},
-    {"id": "wu.tones", "family": "wu", "label": "Shanghainese tones", "level": "S1"},
-    {"id": "wu.sandhi", "family": "wu", "label": "Shanghainese tone sandhi", "level": "S1"},
-    {"id": "wu.reading", "family": "wu", "label": "Literary and colloquial readings", "level": "S1"},
+    {"id": "wu.sounds", "family": "wu", "label": "Shanghainese sounds (voiced initials, -q, nasal vowels)", "level": "S1", "article": "s0-wugniu"},
+    {"id": "wu.tones", "family": "wu", "label": "Shanghainese tones", "level": "S1", "article": "s0-tones"},
+    {"id": "wu.sandhi", "family": "wu", "label": "Shanghainese tone sandhi", "level": "S1", "article": "s0-sandhi"},
+    {"id": "wu.reading", "family": "wu", "label": "Literary and colloquial readings", "level": "S1", "article": "s0-reading"},
     {"id": "wu.greet", "family": "wu", "label": "Greetings", "level": "S1"},
     {"id": "wu.pronoun", "family": "wu", "label": "Pronouns", "level": "S1"},
     {"id": "wu.be", "family": "wu", "label": "是, 有, 呒没, 辣海", "level": "S1"},
@@ -48,11 +48,11 @@
     {"id": "wu.place", "family": "wu", "label": "Places and directions", "level": "S1"},
     {"id": "wu.family", "family": "wu", "label": "Family", "level": "S1"},
     {"id": "wu.degree", "family": "wu", "label": "交关, 老, 蛮: very", "level": "S1"},
-    {"id": "wu.neg", "family": "wu", "label": "Negation with 勿", "level": "S2"},
-    {"id": "wu.aspect", "family": "wu", "label": "Aspect: 辣辣, 仔, 过", "level": "S2"},
-    {"id": "wu.question", "family": "wu", "label": "Questions with 伐", "level": "S2"},
-    {"id": "wu.compare", "family": "wu", "label": "Comparisons", "level": "S2"},
-    {"id": "wu.order", "family": "wu", "label": "Word order, 拨", "level": "S2"},
-    {"id": "wu.particle", "family": "wu", "label": "Sentence-final particles", "level": "S2"}
+    {"id": "wu.neg", "family": "wu", "label": "Negation with 勿", "level": "S2", "article": "s2-neg"},
+    {"id": "wu.aspect", "family": "wu", "label": "Aspect: 辣辣, 仔, 过", "level": "S2", "article": "s2-aspect"},
+    {"id": "wu.question", "family": "wu", "label": "Questions with 伐", "level": "S2", "article": "s2-question"},
+    {"id": "wu.compare", "family": "wu", "label": "Comparisons", "level": "S2", "article": "s2-compare"},
+    {"id": "wu.order", "family": "wu", "label": "Word order, 拨", "level": "S2", "article": "s2-order"},
+    {"id": "wu.particle", "family": "wu", "label": "Sentence-final particles", "level": "S2", "article": "s2-particles"}
   ]
 }

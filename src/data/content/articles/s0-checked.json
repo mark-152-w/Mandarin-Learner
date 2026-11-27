@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "s0-checked",
+  "level": "S1",
+  "title": "Checked syllables and nasal vowels",
+  "zh": "入声",
+  "py": "rù shēng",
+  "summary": "Two kinds of final that Mandarin doesn’t have: syllables cut short by a **glottal stop**, written **-q**, and **nasal vowels**.",
+  "tags": [
+    "wu.sounds"
+  ],
+  "sections": [
+    {
+      "heading": "-q: the glottal stop",
+      "body": "A syllable ending in **-q** stops abruptly in the throat, like the catch in *uh-oh*. These are the old *entering-tone* (入声) syllables, which Mandarin spread over its four tones: {{wu:一|⁷iq}}, {{wu:七|⁷chiq}}, {{wu:吃|⁷chiq}}, {{wu:北|⁷poq}}, {{wu:辣|⁸laq}}. They have their own short tones, 7 and 8.",
+      "pattern": "-aq · -oq · -eq · -iq · -iaq · -ioq · -uaq · -ueq"
+    },
+    {
+      "heading": "Nasal vowels",
+      "body": "**an** and **aon** are nasal vowels, not a vowel plus n: {{wu:冷|⁶lan}}, {{wu:忙|⁶maon}}. **on**, **en** and **in** end in a nasal: {{wu:风|¹fon}}, {{wu:登|¹ten}}. Mandarin’s -n and -ng have merged in several places, so {{zh:冷|lěng}} and {{zh:忙|máng}} rhyme less than you’d think."
+    },
+    {
+      "heading": "A syllable that is only m",
+      "body": "Some syllables are a bare **m** or **ng**: {{wu:呒没|⁶m-meq}} *haven’t*, {{wu:五|⁶ng}} *five*.",
+      "phrases": [
+        "wu-s1-be-04",
+        "wu-s1-numbers-05"
+      ]
+    },
+    {
+      "heading": "Sources",
+      "body": "**Sources.** Tone values and sandhi patterns: Xu Baohua & Tang Zhenzhu, *上海市区方言志* (1988), pp. 15–25; Zhu Xiaonong, *A Grammar of Shanghai Wu* (Lincom, 2006), pp. 17 and 38–47; as tabulated in Wikipedia's *Shanghainese* article. Readings: Wiktionary (Wugniu), CC BY-SA."
+    }
+  ]
+}

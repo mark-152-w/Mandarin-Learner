@@ -1,0 +1,265 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "s1-00",
+  "level": "S1",
+  "number": 0,
+  "title": "Sounds of Shanghainese",
+  "zh": "上海闲话",
+  "wu": true,
+  "theme": "Wugniu, voiced initials, -q, the five tones, sandhi, two kinds of reading",
+  "summary": "Shanghainese is taught **relative to Mandarin**: start here once you know HSK 1–2. No voice can speak Shanghainese yet, so the phrases show their romanisation and a drawn pitch curve instead; recordings by a native speaker will appear as they are made.",
+  "lessons": [
+    {
+      "id": "s1-00-1",
+      "title": "Reading Wugniu",
+      "article": "s0-wugniu",
+      "phrases": [
+        "wu-s1-greet-01",
+        "wu-s1-greet-04"
+      ],
+      "drills": [
+        {
+          "generator": "wu-meaning",
+          "params": {
+            "tags": [
+              "wu.greet"
+            ]
+          },
+          "count": 4
+        },
+        {
+          "generator": "wu-type",
+          "params": {
+            "phrases": [
+              "wu-s1-numbers-01",
+              "wu-s1-numbers-02",
+              "wu-s1-numbers-03",
+              "wu-s1-numbers-04",
+              "wu-s1-numbers-05",
+              "wu-s1-numbers-06",
+              "wu-s1-numbers-07",
+              "wu-s1-numbers-08",
+              "wu-s1-numbers-09",
+              "wu-s1-numbers-10"
+            ]
+          },
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "s1-00-2",
+      "title": "Voiced initials",
+      "article": "s0-voiced",
+      "phrases": [
+        "wu-s1-money-09",
+        "wu-s1-money-10"
+      ],
+      "drills": [
+        {
+          "generator": "wu-tone",
+          "params": {
+            "phrases": [
+              "wu-s1-numbers-01",
+              "wu-s1-numbers-02",
+              "wu-s1-numbers-03",
+              "wu-s1-numbers-04",
+              "wu-s1-numbers-05",
+              "wu-s1-numbers-06",
+              "wu-s1-numbers-07",
+              "wu-s1-numbers-08",
+              "wu-s1-numbers-09",
+              "wu-s1-numbers-10",
+              "wu-s1-be-01",
+              "wu-s1-money-09",
+              "wu-s1-money-10",
+              "wu-s1-degree-09",
+              "wu-s1-degree-10"
+            ]
+          },
+          "count": 6
+        },
+        {
+          "generator": "wu-type",
+          "params": {
+            "phrases": [
+              "wu-s1-money-09",
+              "wu-s1-money-10",
+              "wu-s1-be-01",
+              "wu-s1-degree-09",
+              "wu-s1-degree-11"
+            ]
+          },
+          "count": 3
+        }
+      ]
+    },
+    {
+      "id": "s1-00-3",
+      "title": "Checked syllables and nasal vowels",
+      "article": "s0-checked",
+      "phrases": [
+        "wu-s1-be-04",
+        "wu-s1-numbers-05"
+      ],
+      "drills": [
+        {
+          "generator": "wu-tone",
+          "params": {
+            "phrases": [
+              "wu-s1-numbers-01",
+              "wu-s1-numbers-02",
+              "wu-s1-numbers-03",
+              "wu-s1-numbers-04",
+              "wu-s1-numbers-05",
+              "wu-s1-numbers-06",
+              "wu-s1-numbers-07",
+              "wu-s1-numbers-08",
+              "wu-s1-numbers-09",
+              "wu-s1-numbers-10"
+            ]
+          },
+          "count": 6
+        },
+        {
+          "generator": "wu-type",
+          "params": {
+            "phrases": [
+              "wu-s1-numbers-01",
+              "wu-s1-numbers-02",
+              "wu-s1-numbers-03",
+              "wu-s1-numbers-04",
+              "wu-s1-numbers-05",
+              "wu-s1-numbers-06",
+              "wu-s1-numbers-07",
+              "wu-s1-numbers-08",
+              "wu-s1-numbers-09",
+              "wu-s1-numbers-10"
+            ]
+          },
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "s1-00-4",
+      "title": "The five tones",
+      "article": "s0-tones",
+      "phrases": [
+        "wu-s1-numbers-03",
+        "wu-s1-numbers-04"
+      ],
+      "drills": [
+        {
+          "generator": "wu-tone",
+          "params": {
+            "phrases": [
+              "wu-s1-numbers-01",
+              "wu-s1-numbers-02",
+              "wu-s1-numbers-03",
+              "wu-s1-numbers-04",
+              "wu-s1-numbers-05",
+              "wu-s1-numbers-06",
+              "wu-s1-numbers-07",
+              "wu-s1-numbers-08",
+              "wu-s1-numbers-09",
+              "wu-s1-numbers-10",
+              "wu-s1-degree-09",
+              "wu-s1-degree-10",
+              "wu-s1-degree-11",
+              "wu-s1-money-05",
+              "wu-s1-money-09",
+              "wu-s1-money-10",
+              "wu-s1-place-11",
+              "wu-s1-place-12"
+            ]
+          },
+          "count": 10
+        }
+      ]
+    },
+    {
+      "id": "s1-00-5",
+      "title": "Words share one contour",
+      "article": "s0-sandhi",
+      "drills": [
+        {
+          "generator": "wu-sandhi",
+          "params": {
+            "tags": [
+              "wu.time",
+              "wu.place",
+              "wu.family",
+              "wu.food"
+            ]
+          },
+          "count": 10
+        }
+      ]
+    },
+    {
+      "id": "s1-00-6",
+      "title": "Literary and colloquial readings",
+      "article": "s0-reading",
+      "drills": [
+        {
+          "generator": "wu-reading",
+          "count": 10
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "wu-tone",
+      "params": {
+        "phrases": [
+          "wu-s1-numbers-01",
+          "wu-s1-numbers-02",
+          "wu-s1-numbers-03",
+          "wu-s1-numbers-04",
+          "wu-s1-numbers-05",
+          "wu-s1-numbers-06",
+          "wu-s1-numbers-07",
+          "wu-s1-numbers-08",
+          "wu-s1-numbers-09",
+          "wu-s1-numbers-10"
+        ]
+      },
+      "count": 4
+    },
+    {
+      "generator": "wu-sandhi",
+      "params": {
+        "tags": [
+          "wu.time",
+          "wu.place",
+          "wu.family"
+        ]
+      },
+      "count": 4
+    },
+    {
+      "generator": "wu-reading",
+      "count": 3
+    },
+    {
+      "generator": "wu-type",
+      "params": {
+        "phrases": [
+          "wu-s1-numbers-01",
+          "wu-s1-numbers-02",
+          "wu-s1-numbers-03",
+          "wu-s1-numbers-04",
+          "wu-s1-numbers-05",
+          "wu-s1-numbers-06",
+          "wu-s1-numbers-07",
+          "wu-s1-numbers-08",
+          "wu-s1-numbers-09",
+          "wu-s1-numbers-10"
+        ]
+      },
+      "count": 3
+    }
+  ]
+}

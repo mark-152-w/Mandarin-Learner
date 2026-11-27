@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "s0-wugniu",
+  "level": "S1",
+  "title": "Reading Wugniu",
+  "zh": "吴语拼音",
+  "py": "Wú yǔ pīn yīn",
+  "summary": "Shanghainese is written here in **Wugniu**, the romanisation Wiktionary uses. Much of it reads like pinyin, but a few letters work differently, and every syllable shows its tone as a small number before it.",
+  "tags": [
+    "wu.sounds"
+  ],
+  "sections": [
+    {
+      "heading": "Like pinyin, with a few differences",
+      "body": "Most consonants are pinyin’s, but **aspiration is written with h**: p, t, k, ts, c are plain, and ph, th, kh, tsh, ch are breathy (pinyin’s p, t, k, c, q). The palatals are **c, ch, sh** (pinyin j, q, x).\n\n- {{wu:布|⁵pu}} *cloth* (plain p) and {{wu:怕|⁵pho}} *afraid* (aspirated ph)\n- {{wu:精|¹cin}} c, like pinyin j; {{wu:轻|¹chin}} ch, like pinyin q; {{wu:修|¹shieu}} sh, like pinyin x\n- **gn** is the *ny* of *canyon* ({{wu:牛|⁶gnieu}}); **ng** can start a syllable ({{wu:我|⁶ngu}})"
+    },
+    {
+      "heading": "Vowels",
+      "body": "**y** after ts, tsh, s, z is the buzzing vowel of pinyin *zi*, *ci*, *si*: {{wu:是|⁶zy}}, {{wu:四|⁵sy}}. **au** is like *aw* ({{wu:好|⁵hau}}), **eu** a short *uh-oo* ({{wu:狗|⁵keu}}), **oe** a rounded *eu* ({{wu:最|¹tsoe}}), **e** as in *bed* ({{wu:来|⁶le}})."
+    },
+    {
+      "heading": "Tones in the spelling",
+      "body": "The small number before a syllable is its tone: {{wu:侬|⁶non}}. In a word said as one unit, the syllables are joined by hyphens and **only the first number counts** (the small numbers after later syllables are their own tones, which the word overrides): {{wu:上海|⁶zaon-he₅}}. Tones come in the next lessons.",
+      "phrases": [
+        "wu-s1-greet-01",
+        "wu-s1-greet-04"
+      ]
+    },
+    {
+      "heading": "Typing it",
+      "body": "In answers, type the letters with spaces between syllables: *non hau*. Tone numbers are optional and hyphens don’t matter."
+    }
+  ]
+}

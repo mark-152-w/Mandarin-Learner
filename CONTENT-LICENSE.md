@@ -18,6 +18,9 @@ these sources at the end of `npm run build`, and fails the build otherwise. Pinn
 | `src/data/stats/coverage.json` | derived from the Tatoeba sentences and the HSK list | CC BY 2.0 FR | word-token counts |
 | `public/data/chars.json` (decomposition, radical, etymology) | [Make Me a Hanzi](https://github.com/skishore/makemeahanzi) `dictionary.txt` @ `bddc96d` | **LGPL-3.0** | only the 2,970 characters HSK words use; fields renamed. A separate data file, loaded at runtime, so it can be replaced without rebuilding the app. Licence texts: `public/data/LGPL-3.0.txt`, `GPL-3.0.txt` (the LGPL is a set of permissions on top of the GPL), and Make Me a Hanzi's notice `makemeahanzi-COPYING.txt`. Its own sources (Unihan, CJKlib) are permissively licensed |
 | the same file: `wu` (Shanghainese readings of characters) | [Wiktionary](https://en.wiktionary.org) via [Wiktextract / kaikki.org](https://kaikki.org/dictionary/Chinese/), dump of 2026-10-30 | **CC BY-SA 4.0** (and GFDL) | only Shanghai Wugniu readings; credit: Wiktionary contributors |
+| `src/data/content/wu/*.json` (Shanghainese phrases): the Wugniu | [Wiktionary](https://en.wiktionary.org) (as above) | **CC BY-SA 4.0** | each phrase's romanisation is Wiktionary's, word by word (`tools/fill-wu.mjs`); the characters, English, notes and Mandarin equivalents are written for the app. Review flags record which checks failed against the two build-only word lists; nothing from those lists is written out |
+| `src/data/wu-readings.json` | Wiktionary | **CC BY-SA 4.0** | characters with several Shanghainese readings, each in HSK words (for the reading drill) |
+| Shanghainese articles (`content/articles/s0-*`, `s2-*`), `src/lib/wugniu.ts` tone tables | facts from Xu & Tang (1988), Zhu (2006), Qian (1997), Shen (2016), via Wikipedia's *Shanghainese* article (CC BY-SA 4.0, consulted, `buildOnly`) | written for the app | the sources are cited in each article; no text is copied |
 | `public/strokes/**` | [hanzi-writer-data](https://github.com/chanind/hanzi-writer-data) 2.0.1, derived from Make Me a Hanzi's `graphics.txt` and Arphic's fonts | **Arphic Public License** | the 2,970 HSK characters, files copied unchanged; licence: `public/strokes/ARPHICPL.TXT`. Credit: Arphic Technology and Make Me a Hanzi |
 | `src/fonts/longmen-kai-*.woff2` | [LXGW WenKai](https://github.com/lxgw/LxgwWenKai) @ `f4cc16f` | **SIL OFL 1.1** | subset to the characters the app shows and renamed "Longmen Kai" in every name field: the OFL reserves the names 霞鹜, 霞鶩, 落霞孤鹜, 落霞孤鶩 and LXGW. Copyright notice kept; licence: `public/fonts/OFL-LongmenKai.txt` |
 | `src/fonts/longmen-song-*.woff2` | [Noto Serif SC](https://github.com/notofonts/noto-cjk) @ `f8d1575` | **SIL OFL 1.1** (no Reserved Font Name) | subset and renamed "Longmen Song"; copyright kept; licence: `public/fonts/OFL-LongmenSong.txt` |
@@ -66,5 +69,18 @@ readings ship from Wiktionary instead.
 ## Hand-written content
 
 Course content written for the app (grammar explanations, stories, dialogues, Shanghainese phrases, card texts) is
-CC BY-SA 4.0, like the dictionary data it builds on. Recordings, when they exist, will be listed here with each
-speaker's written licence.
+CC BY-SA 4.0, like the dictionary data it builds on.
+
+## Shanghainese recordings
+
+None yet. No browser or open speech engine speaks Shanghainese, and no openly licensed syllable set was found, so
+every phrase shows "no recording yet" and is never read by a Mandarin voice. Recordings come from a native speaker
+through the app's own helper (Settings → Record Shanghainese): it exports WAV files, `manifest.json` and a
+`LICENCE.txt` with the speaker's name and chosen licence (CC BY 4.0 or CC0). To add them: copy the files to
+`public/wu/phrases/`, merge the manifest entries into `public/wu/phrases/manifest.json`, add a `wu-recordings` entry
+to `tools/sources.json` naming the speaker and licence, and list them below with the date of the permission.
+validate.mjs checks every manifest entry; the licence audit maps the audio files to `wu-recordings`.
+
+| Recordings | Speaker | Licence | Date |
+|---|---|---|---|
+| (none yet) | | | |

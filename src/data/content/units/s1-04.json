@@ -1,0 +1,458 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "s1-04",
+  "level": "S1",
+  "number": 4,
+  "title": "Time and food",
+  "zh": "吃饭",
+  "wu": true,
+  "theme": "Days and hours; meals and eating out",
+  "lessons": [
+    {
+      "id": "s1-04-1",
+      "title": "今朝、明朝、昨日…",
+      "phrases": [
+        "wu-s1-time-01",
+        "wu-s1-time-02",
+        "wu-s1-time-03",
+        "wu-s1-time-04",
+        "wu-s1-time-05",
+        "wu-s1-time-06",
+        "wu-s1-time-07"
+      ],
+      "drills": [
+        {
+          "generator": "wu-meaning",
+          "params": {
+            "phrases": [
+              "wu-s1-time-01",
+              "wu-s1-time-02",
+              "wu-s1-time-03",
+              "wu-s1-time-04",
+              "wu-s1-time-05",
+              "wu-s1-time-06",
+              "wu-s1-time-07"
+            ]
+          },
+          "count": 6
+        },
+        {
+          "generator": "wu-from-zh",
+          "params": {
+            "phrases": [
+              "wu-s1-time-01",
+              "wu-s1-time-02",
+              "wu-s1-time-03",
+              "wu-s1-time-04",
+              "wu-s1-time-05",
+              "wu-s1-time-06",
+              "wu-s1-time-07"
+            ]
+          },
+          "count": 4
+        },
+        {
+          "generator": "wu-type",
+          "params": {
+            "phrases": [
+              "wu-s1-time-01",
+              "wu-s1-time-02",
+              "wu-s1-time-03",
+              "wu-s1-time-04",
+              "wu-s1-time-05",
+              "wu-s1-time-06",
+              "wu-s1-time-07"
+            ]
+          },
+          "count": 3
+        },
+        {
+          "generator": "wu-sandhi",
+          "params": {
+            "phrases": [
+              "wu-s1-time-01",
+              "wu-s1-time-02",
+              "wu-s1-time-03",
+              "wu-s1-time-04",
+              "wu-s1-time-05",
+              "wu-s1-time-06",
+              "wu-s1-time-07"
+            ]
+          },
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "s1-04-2",
+      "title": "几点钟、现在几点钟、夜里…",
+      "phrases": [
+        "wu-s1-time-08",
+        "wu-s1-time-09",
+        "wu-s1-time-10",
+        "wu-s1-time-11",
+        "wu-s1-time-12",
+        "wu-s1-time-13",
+        "wu-s1-time-14"
+      ],
+      "drills": [
+        {
+          "generator": "wu-meaning",
+          "params": {
+            "phrases": [
+              "wu-s1-time-08",
+              "wu-s1-time-09",
+              "wu-s1-time-10",
+              "wu-s1-time-11",
+              "wu-s1-time-12",
+              "wu-s1-time-13",
+              "wu-s1-time-14"
+            ]
+          },
+          "count": 6
+        },
+        {
+          "generator": "wu-from-zh",
+          "params": {
+            "phrases": [
+              "wu-s1-time-08",
+              "wu-s1-time-09",
+              "wu-s1-time-10",
+              "wu-s1-time-11",
+              "wu-s1-time-12",
+              "wu-s1-time-13",
+              "wu-s1-time-14"
+            ]
+          },
+          "count": 4
+        },
+        {
+          "generator": "wu-type",
+          "params": {
+            "phrases": [
+              "wu-s1-time-08",
+              "wu-s1-time-09",
+              "wu-s1-time-10",
+              "wu-s1-time-11",
+              "wu-s1-time-12",
+              "wu-s1-time-13",
+              "wu-s1-time-14"
+            ]
+          },
+          "count": 3
+        },
+        {
+          "generator": "wu-sandhi",
+          "params": {
+            "phrases": [
+              "wu-s1-time-08",
+              "wu-s1-time-09",
+              "wu-s1-time-10",
+              "wu-s1-time-11",
+              "wu-s1-time-12",
+              "wu-s1-time-13",
+              "wu-s1-time-14"
+            ]
+          },
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "s1-04-3",
+      "title": "吃饭、吃茶、吃老酒…",
+      "phrases": [
+        "wu-s1-food-01",
+        "wu-s1-food-02",
+        "wu-s1-food-03",
+        "wu-s1-food-04",
+        "wu-s1-food-05",
+        "wu-s1-food-06",
+        "wu-s1-food-07"
+      ],
+      "drills": [
+        {
+          "generator": "wu-meaning",
+          "params": {
+            "phrases": [
+              "wu-s1-food-01",
+              "wu-s1-food-02",
+              "wu-s1-food-03",
+              "wu-s1-food-04",
+              "wu-s1-food-05",
+              "wu-s1-food-06",
+              "wu-s1-food-07"
+            ]
+          },
+          "count": 6
+        },
+        {
+          "generator": "wu-from-zh",
+          "params": {
+            "phrases": [
+              "wu-s1-food-01",
+              "wu-s1-food-02",
+              "wu-s1-food-03",
+              "wu-s1-food-04",
+              "wu-s1-food-05",
+              "wu-s1-food-06",
+              "wu-s1-food-07"
+            ]
+          },
+          "count": 4
+        },
+        {
+          "generator": "wu-type",
+          "params": {
+            "phrases": [
+              "wu-s1-food-01",
+              "wu-s1-food-02",
+              "wu-s1-food-03",
+              "wu-s1-food-04",
+              "wu-s1-food-05",
+              "wu-s1-food-06",
+              "wu-s1-food-07"
+            ]
+          },
+          "count": 3
+        },
+        {
+          "generator": "wu-sandhi",
+          "params": {
+            "phrases": [
+              "wu-s1-food-01",
+              "wu-s1-food-02",
+              "wu-s1-food-03",
+              "wu-s1-food-04",
+              "wu-s1-food-05",
+              "wu-s1-food-06",
+              "wu-s1-food-07"
+            ]
+          },
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "s1-04-4",
+      "title": "汤团、面、好吃…",
+      "phrases": [
+        "wu-s1-food-08",
+        "wu-s1-food-09",
+        "wu-s1-food-10",
+        "wu-s1-food-11",
+        "wu-s1-food-12",
+        "wu-s1-food-13",
+        "wu-s1-food-14"
+      ],
+      "drills": [
+        {
+          "generator": "wu-meaning",
+          "params": {
+            "phrases": [
+              "wu-s1-food-08",
+              "wu-s1-food-09",
+              "wu-s1-food-10",
+              "wu-s1-food-11",
+              "wu-s1-food-12",
+              "wu-s1-food-13",
+              "wu-s1-food-14"
+            ]
+          },
+          "count": 6
+        },
+        {
+          "generator": "wu-from-zh",
+          "params": {
+            "phrases": [
+              "wu-s1-food-08",
+              "wu-s1-food-09",
+              "wu-s1-food-10",
+              "wu-s1-food-11",
+              "wu-s1-food-12",
+              "wu-s1-food-13",
+              "wu-s1-food-14"
+            ]
+          },
+          "count": 4
+        },
+        {
+          "generator": "wu-type",
+          "params": {
+            "phrases": [
+              "wu-s1-food-08",
+              "wu-s1-food-09",
+              "wu-s1-food-10",
+              "wu-s1-food-11",
+              "wu-s1-food-12",
+              "wu-s1-food-13",
+              "wu-s1-food-14"
+            ]
+          },
+          "count": 3
+        },
+        {
+          "generator": "wu-sandhi",
+          "params": {
+            "phrases": [
+              "wu-s1-food-08",
+              "wu-s1-food-09",
+              "wu-s1-food-10",
+              "wu-s1-food-11",
+              "wu-s1-food-12",
+              "wu-s1-food-13",
+              "wu-s1-food-14"
+            ]
+          },
+          "count": 2
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "wu-meaning",
+      "params": {
+        "phrases": [
+          "wu-s1-time-01",
+          "wu-s1-time-02",
+          "wu-s1-time-03",
+          "wu-s1-time-04",
+          "wu-s1-time-05",
+          "wu-s1-time-06",
+          "wu-s1-time-07",
+          "wu-s1-time-08",
+          "wu-s1-time-09",
+          "wu-s1-time-10",
+          "wu-s1-time-11",
+          "wu-s1-time-12",
+          "wu-s1-time-13",
+          "wu-s1-time-14",
+          "wu-s1-food-01",
+          "wu-s1-food-02",
+          "wu-s1-food-03",
+          "wu-s1-food-04",
+          "wu-s1-food-05",
+          "wu-s1-food-06",
+          "wu-s1-food-07",
+          "wu-s1-food-08",
+          "wu-s1-food-09",
+          "wu-s1-food-10",
+          "wu-s1-food-11",
+          "wu-s1-food-12",
+          "wu-s1-food-13",
+          "wu-s1-food-14"
+        ]
+      },
+      "count": 6
+    },
+    {
+      "generator": "wu-from-zh",
+      "params": {
+        "phrases": [
+          "wu-s1-time-01",
+          "wu-s1-time-02",
+          "wu-s1-time-03",
+          "wu-s1-time-04",
+          "wu-s1-time-05",
+          "wu-s1-time-06",
+          "wu-s1-time-07",
+          "wu-s1-time-08",
+          "wu-s1-time-09",
+          "wu-s1-time-10",
+          "wu-s1-time-11",
+          "wu-s1-time-12",
+          "wu-s1-time-13",
+          "wu-s1-time-14",
+          "wu-s1-food-01",
+          "wu-s1-food-02",
+          "wu-s1-food-03",
+          "wu-s1-food-04",
+          "wu-s1-food-05",
+          "wu-s1-food-06",
+          "wu-s1-food-07",
+          "wu-s1-food-08",
+          "wu-s1-food-09",
+          "wu-s1-food-10",
+          "wu-s1-food-11",
+          "wu-s1-food-12",
+          "wu-s1-food-13",
+          "wu-s1-food-14"
+        ]
+      },
+      "count": 4
+    },
+    {
+      "generator": "wu-type",
+      "params": {
+        "phrases": [
+          "wu-s1-time-01",
+          "wu-s1-time-02",
+          "wu-s1-time-03",
+          "wu-s1-time-04",
+          "wu-s1-time-05",
+          "wu-s1-time-06",
+          "wu-s1-time-07",
+          "wu-s1-time-08",
+          "wu-s1-time-09",
+          "wu-s1-time-10",
+          "wu-s1-time-11",
+          "wu-s1-time-12",
+          "wu-s1-time-13",
+          "wu-s1-time-14",
+          "wu-s1-food-01",
+          "wu-s1-food-02",
+          "wu-s1-food-03",
+          "wu-s1-food-04",
+          "wu-s1-food-05",
+          "wu-s1-food-06",
+          "wu-s1-food-07",
+          "wu-s1-food-08",
+          "wu-s1-food-09",
+          "wu-s1-food-10",
+          "wu-s1-food-11",
+          "wu-s1-food-12",
+          "wu-s1-food-13",
+          "wu-s1-food-14"
+        ]
+      },
+      "count": 3
+    },
+    {
+      "generator": "wu-sandhi",
+      "params": {
+        "phrases": [
+          "wu-s1-time-01",
+          "wu-s1-time-02",
+          "wu-s1-time-03",
+          "wu-s1-time-04",
+          "wu-s1-time-05",
+          "wu-s1-time-06",
+          "wu-s1-time-07",
+          "wu-s1-time-08",
+          "wu-s1-time-09",
+          "wu-s1-time-10",
+          "wu-s1-time-11",
+          "wu-s1-time-12",
+          "wu-s1-time-13",
+          "wu-s1-time-14",
+          "wu-s1-food-01",
+          "wu-s1-food-02",
+          "wu-s1-food-03",
+          "wu-s1-food-04",
+          "wu-s1-food-05",
+          "wu-s1-food-06",
+          "wu-s1-food-07",
+          "wu-s1-food-08",
+          "wu-s1-food-09",
+          "wu-s1-food-10",
+          "wu-s1-food-11",
+          "wu-s1-food-12",
+          "wu-s1-food-13",
+          "wu-s1-food-14"
+        ]
+      },
+      "count": 2
+    }
+  ]
+}

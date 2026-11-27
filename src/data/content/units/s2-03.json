@@ -1,0 +1,303 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "s2-03",
+  "level": "S2",
+  "number": 3,
+  "title": "Comparing, word order, little words",
+  "zh": "比",
+  "wu": true,
+  "theme": "比 and 一样; 拨; 个, 了",
+  "lessons": [
+    {
+      "id": "s2-03-1",
+      "title": "Comparisons",
+      "article": "s2-compare",
+      "phrases": [
+        "wu-s2-compare-01",
+        "wu-s2-compare-02",
+        "wu-s2-compare-03",
+        "wu-s2-compare-04",
+        "wu-s2-compare-05",
+        "wu-s2-compare-06"
+      ],
+      "drills": [
+        {
+          "generator": "wu-meaning",
+          "params": {
+            "phrases": [
+              "wu-s2-compare-01",
+              "wu-s2-compare-02",
+              "wu-s2-compare-03",
+              "wu-s2-compare-04",
+              "wu-s2-compare-05",
+              "wu-s2-compare-06"
+            ]
+          },
+          "count": 6
+        },
+        {
+          "generator": "wu-from-zh",
+          "params": {
+            "phrases": [
+              "wu-s2-compare-01",
+              "wu-s2-compare-02",
+              "wu-s2-compare-03",
+              "wu-s2-compare-04",
+              "wu-s2-compare-05",
+              "wu-s2-compare-06"
+            ]
+          },
+          "count": 4
+        },
+        {
+          "generator": "wu-sandhi",
+          "params": {
+            "phrases": [
+              "wu-s2-compare-01",
+              "wu-s2-compare-02",
+              "wu-s2-compare-03",
+              "wu-s2-compare-04",
+              "wu-s2-compare-05",
+              "wu-s2-compare-06"
+            ]
+          },
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "s2-03-2",
+      "title": "Word order and 拨",
+      "article": "s2-order",
+      "phrases": [
+        "wu-s2-order-01",
+        "wu-s2-order-02",
+        "wu-s2-order-03",
+        "wu-s2-order-04",
+        "wu-s2-order-05",
+        "wu-s2-order-06"
+      ],
+      "drills": [
+        {
+          "generator": "wu-meaning",
+          "params": {
+            "phrases": [
+              "wu-s2-order-01",
+              "wu-s2-order-02",
+              "wu-s2-order-03",
+              "wu-s2-order-04",
+              "wu-s2-order-05",
+              "wu-s2-order-06"
+            ]
+          },
+          "count": 6
+        },
+        {
+          "generator": "wu-from-zh",
+          "params": {
+            "phrases": [
+              "wu-s2-order-01",
+              "wu-s2-order-02",
+              "wu-s2-order-03",
+              "wu-s2-order-04",
+              "wu-s2-order-05",
+              "wu-s2-order-06"
+            ]
+          },
+          "count": 4
+        },
+        {
+          "generator": "wu-sandhi",
+          "params": {
+            "phrases": [
+              "wu-s2-order-01",
+              "wu-s2-order-02",
+              "wu-s2-order-03",
+              "wu-s2-order-04",
+              "wu-s2-order-05",
+              "wu-s2-order-06"
+            ]
+          },
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "s2-03-3",
+      "title": "Little words: 个, 了, 伐",
+      "article": "s2-particles",
+      "phrases": [
+        "wu-s2-particles-01",
+        "wu-s2-particles-02",
+        "wu-s2-particles-03",
+        "wu-s2-particles-04",
+        "wu-s2-particles-05",
+        "wu-s2-particles-06"
+      ],
+      "drills": [
+        {
+          "generator": "wu-meaning",
+          "params": {
+            "phrases": [
+              "wu-s2-particles-01",
+              "wu-s2-particles-02",
+              "wu-s2-particles-03",
+              "wu-s2-particles-04",
+              "wu-s2-particles-05",
+              "wu-s2-particles-06"
+            ]
+          },
+          "count": 6
+        },
+        {
+          "generator": "wu-from-zh",
+          "params": {
+            "phrases": [
+              "wu-s2-particles-01",
+              "wu-s2-particles-02",
+              "wu-s2-particles-03",
+              "wu-s2-particles-04",
+              "wu-s2-particles-05",
+              "wu-s2-particles-06"
+            ]
+          },
+          "count": 4
+        },
+        {
+          "generator": "wu-type",
+          "params": {
+            "phrases": [
+              "wu-s2-particles-01",
+              "wu-s2-particles-02",
+              "wu-s2-particles-03",
+              "wu-s2-particles-04",
+              "wu-s2-particles-05",
+              "wu-s2-particles-06"
+            ]
+          },
+          "count": 3
+        },
+        {
+          "generator": "wu-sandhi",
+          "params": {
+            "phrases": [
+              "wu-s2-particles-01",
+              "wu-s2-particles-02",
+              "wu-s2-particles-03",
+              "wu-s2-particles-04",
+              "wu-s2-particles-05",
+              "wu-s2-particles-06"
+            ]
+          },
+          "count": 2
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "wu-meaning",
+      "params": {
+        "phrases": [
+          "wu-s2-compare-01",
+          "wu-s2-compare-02",
+          "wu-s2-compare-03",
+          "wu-s2-compare-04",
+          "wu-s2-compare-05",
+          "wu-s2-compare-06",
+          "wu-s2-order-01",
+          "wu-s2-order-02",
+          "wu-s2-order-03",
+          "wu-s2-order-04",
+          "wu-s2-order-05",
+          "wu-s2-order-06",
+          "wu-s2-particles-01",
+          "wu-s2-particles-02",
+          "wu-s2-particles-03",
+          "wu-s2-particles-04",
+          "wu-s2-particles-05",
+          "wu-s2-particles-06"
+        ]
+      },
+      "count": 6
+    },
+    {
+      "generator": "wu-from-zh",
+      "params": {
+        "phrases": [
+          "wu-s2-compare-01",
+          "wu-s2-compare-02",
+          "wu-s2-compare-03",
+          "wu-s2-compare-04",
+          "wu-s2-compare-05",
+          "wu-s2-compare-06",
+          "wu-s2-order-01",
+          "wu-s2-order-02",
+          "wu-s2-order-03",
+          "wu-s2-order-04",
+          "wu-s2-order-05",
+          "wu-s2-order-06",
+          "wu-s2-particles-01",
+          "wu-s2-particles-02",
+          "wu-s2-particles-03",
+          "wu-s2-particles-04",
+          "wu-s2-particles-05",
+          "wu-s2-particles-06"
+        ]
+      },
+      "count": 4
+    },
+    {
+      "generator": "wu-type",
+      "params": {
+        "phrases": [
+          "wu-s2-compare-01",
+          "wu-s2-compare-02",
+          "wu-s2-compare-03",
+          "wu-s2-compare-04",
+          "wu-s2-compare-05",
+          "wu-s2-compare-06",
+          "wu-s2-order-01",
+          "wu-s2-order-02",
+          "wu-s2-order-03",
+          "wu-s2-order-04",
+          "wu-s2-order-05",
+          "wu-s2-order-06",
+          "wu-s2-particles-01",
+          "wu-s2-particles-02",
+          "wu-s2-particles-03",
+          "wu-s2-particles-04",
+          "wu-s2-particles-05",
+          "wu-s2-particles-06"
+        ]
+      },
+      "count": 3
+    },
+    {
+      "generator": "wu-sandhi",
+      "params": {
+        "phrases": [
+          "wu-s2-compare-01",
+          "wu-s2-compare-02",
+          "wu-s2-compare-03",
+          "wu-s2-compare-04",
+          "wu-s2-compare-05",
+          "wu-s2-compare-06",
+          "wu-s2-order-01",
+          "wu-s2-order-02",
+          "wu-s2-order-03",
+          "wu-s2-order-04",
+          "wu-s2-order-05",
+          "wu-s2-order-06",
+          "wu-s2-particles-01",
+          "wu-s2-particles-02",
+          "wu-s2-particles-03",
+          "wu-s2-particles-04",
+          "wu-s2-particles-05",
+          "wu-s2-particles-06"
+        ]
+      },
+      "count": 2
+    }
+  ]
+}

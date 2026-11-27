@@ -1,0 +1,195 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "s2-02",
+  "level": "S2",
+  "number": 2,
+  "title": "Aspect",
+  "zh": "辣辣",
+  "wu": true,
+  "theme": "Going on, done, ever done, about to",
+  "lessons": [
+    {
+      "id": "s2-02-1",
+      "title": "Aspect: 辣辣, 仔 and 过",
+      "article": "s2-aspect",
+      "phrases": [
+        "wu-s2-aspect-01",
+        "wu-s2-aspect-02",
+        "wu-s2-aspect-03",
+        "wu-s2-aspect-04",
+        "wu-s2-aspect-05",
+        "wu-s2-aspect-06",
+        "wu-s2-aspect-07",
+        "wu-s2-aspect-08",
+        "wu-s2-aspect-09",
+        "wu-s2-aspect-10",
+        "wu-s2-aspect-11",
+        "wu-s2-aspect-12"
+      ],
+      "drills": [
+        {
+          "generator": "wu-meaning",
+          "params": {
+            "phrases": [
+              "wu-s2-aspect-01",
+              "wu-s2-aspect-02",
+              "wu-s2-aspect-03",
+              "wu-s2-aspect-04",
+              "wu-s2-aspect-05",
+              "wu-s2-aspect-06",
+              "wu-s2-aspect-07",
+              "wu-s2-aspect-08",
+              "wu-s2-aspect-09",
+              "wu-s2-aspect-10",
+              "wu-s2-aspect-11",
+              "wu-s2-aspect-12"
+            ]
+          },
+          "count": 6
+        },
+        {
+          "generator": "wu-from-zh",
+          "params": {
+            "phrases": [
+              "wu-s2-aspect-01",
+              "wu-s2-aspect-02",
+              "wu-s2-aspect-03",
+              "wu-s2-aspect-04",
+              "wu-s2-aspect-05",
+              "wu-s2-aspect-06",
+              "wu-s2-aspect-07",
+              "wu-s2-aspect-08",
+              "wu-s2-aspect-09",
+              "wu-s2-aspect-10",
+              "wu-s2-aspect-11",
+              "wu-s2-aspect-12"
+            ]
+          },
+          "count": 4
+        },
+        {
+          "generator": "wu-type",
+          "params": {
+            "phrases": [
+              "wu-s2-aspect-01",
+              "wu-s2-aspect-02",
+              "wu-s2-aspect-03",
+              "wu-s2-aspect-04",
+              "wu-s2-aspect-05",
+              "wu-s2-aspect-06",
+              "wu-s2-aspect-07",
+              "wu-s2-aspect-08",
+              "wu-s2-aspect-09",
+              "wu-s2-aspect-10",
+              "wu-s2-aspect-11",
+              "wu-s2-aspect-12"
+            ]
+          },
+          "count": 3
+        },
+        {
+          "generator": "wu-sandhi",
+          "params": {
+            "phrases": [
+              "wu-s2-aspect-01",
+              "wu-s2-aspect-02",
+              "wu-s2-aspect-03",
+              "wu-s2-aspect-04",
+              "wu-s2-aspect-05",
+              "wu-s2-aspect-06",
+              "wu-s2-aspect-07",
+              "wu-s2-aspect-08",
+              "wu-s2-aspect-09",
+              "wu-s2-aspect-10",
+              "wu-s2-aspect-11",
+              "wu-s2-aspect-12"
+            ]
+          },
+          "count": 2
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "wu-meaning",
+      "params": {
+        "phrases": [
+          "wu-s2-aspect-01",
+          "wu-s2-aspect-02",
+          "wu-s2-aspect-03",
+          "wu-s2-aspect-04",
+          "wu-s2-aspect-05",
+          "wu-s2-aspect-06",
+          "wu-s2-aspect-07",
+          "wu-s2-aspect-08",
+          "wu-s2-aspect-09",
+          "wu-s2-aspect-10",
+          "wu-s2-aspect-11",
+          "wu-s2-aspect-12"
+        ]
+      },
+      "count": 6
+    },
+    {
+      "generator": "wu-from-zh",
+      "params": {
+        "phrases": [
+          "wu-s2-aspect-01",
+          "wu-s2-aspect-02",
+          "wu-s2-aspect-03",
+          "wu-s2-aspect-04",
+          "wu-s2-aspect-05",
+          "wu-s2-aspect-06",
+          "wu-s2-aspect-07",
+          "wu-s2-aspect-08",
+          "wu-s2-aspect-09",
+          "wu-s2-aspect-10",
+          "wu-s2-aspect-11",
+          "wu-s2-aspect-12"
+        ]
+      },
+      "count": 4
+    },
+    {
+      "generator": "wu-type",
+      "params": {
+        "phrases": [
+          "wu-s2-aspect-01",
+          "wu-s2-aspect-02",
+          "wu-s2-aspect-03",
+          "wu-s2-aspect-04",
+          "wu-s2-aspect-05",
+          "wu-s2-aspect-06",
+          "wu-s2-aspect-07",
+          "wu-s2-aspect-08",
+          "wu-s2-aspect-09",
+          "wu-s2-aspect-10",
+          "wu-s2-aspect-11",
+          "wu-s2-aspect-12"
+        ]
+      },
+      "count": 3
+    },
+    {
+      "generator": "wu-sandhi",
+      "params": {
+        "phrases": [
+          "wu-s2-aspect-01",
+          "wu-s2-aspect-02",
+          "wu-s2-aspect-03",
+          "wu-s2-aspect-04",
+          "wu-s2-aspect-05",
+          "wu-s2-aspect-06",
+          "wu-s2-aspect-07",
+          "wu-s2-aspect-08",
+          "wu-s2-aspect-09",
+          "wu-s2-aspect-10",
+          "wu-s2-aspect-11",
+          "wu-s2-aspect-12"
+        ]
+      },
+      "count": 2
+    }
+  ]
+}

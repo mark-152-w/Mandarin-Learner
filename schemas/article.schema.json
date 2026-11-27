@@ -27,7 +27,8 @@
           "pattern": {"type": "string", "description": "A pattern box, e.g. 'Subject + 是 + noun'."},
           "table": {"type": "array", "items": {"type": "array", "items": {"type": "string"}}, "description": "Rows of cells (markdown-lite); the first row is the header."},
           "examples": {"type": "array", "items": {"$ref": "#/$defs/example"}},
-          "show": {"enum": ["tones", "strokes", "radicals", "contrasts"], "description": "A generated panel: the tone contours, the basic strokes, the commonest radicals from the data, or the sound contrasts with audio."}
+          "phrases": {"type": "array", "items": {"$ref": "common.schema.json#/$defs/id"}, "description": "Shanghainese examples: ids of phrases in content/wu (shown with their Wiktionary Wugniu, contour and recording)."},
+          "show": {"enum": ["tones", "strokes", "radicals", "contrasts", "wu-tones", "wu-sandhi"], "description": "A generated panel: the tone contours, the basic strokes, the commonest radicals from the data, the sound contrasts with audio, or the Shanghainese tone and sandhi tables (Xu & Tang 1988)."}
         }
       }
     },

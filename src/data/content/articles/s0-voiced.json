@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "s0-voiced",
+  "level": "S1",
+  "title": "Voiced initials",
+  "zh": "浊音",
+  "py": "zhuó yīn",
+  "summary": "Shanghainese keeps a set of **voiced** consonants that Mandarin lost: **b, d, g, v, z, zh, j** and **gh**. They decide the tone too: voiced initials only ever take the low (light) tones.",
+  "tags": [
+    "wu.sounds"
+  ],
+  "sections": [
+    {
+      "heading": "Three kinds of p",
+      "body": "Mandarin has two kinds of stop, plain and aspirated. Shanghainese has three: plain {{wu:布|⁵pu}}, aspirated {{wu:怕|⁵pho}} and voiced {{wu:步|⁶bu}}. The same goes for t / th / d ({{wu:懂|⁵ton}}, {{wu:听|¹thin}}, {{wu:动|⁶don}}) and k / kh / g.",
+      "pattern": "p ph b · t th d · k kh g · ts tsh · c ch j"
+    },
+    {
+      "heading": "Voiced fricatives",
+      "body": "Mandarin has f, s, x; Shanghainese adds their voiced partners **v**, **z**, **zh**: {{wu:扶|⁶vu}}, {{wu:树|⁶zy}}, {{wu:徐|⁶zhi}}. **gh** is a breathy *h* sound before the vowel: {{wu:鞋|⁶gha}}."
+    },
+    {
+      "heading": "How they really sound",
+      "body": "At the start of a word said with stress, the \"voiced\" stops are not fully voiced as in English *b*: they are said with a slack, breathy voice (often called *murmur*), and the pitch is low. Between vowels they are truly voiced. So the clearest cue is the low tone, then the breathiness."
+    },
+    {
+      "heading": "Voicing and tone go together",
+      "body": "The light tones (6 and 8) only occur after voiced initials, and the dark tones (1, 5, 7) only after voiceless ones. Know the initial and you know the tone’s register: {{wu:买|⁶ma}} *buy* (voiced m, light) vs {{wu:卖|⁶ma}} *sell*.",
+      "phrases": [
+        "wu-s1-money-09",
+        "wu-s1-money-10"
+      ]
+    },
+    {
+      "heading": "Sources",
+      "body": "**Sources.** Tone values and sandhi patterns: Xu Baohua & Tang Zhenzhu, *上海市区方言志* (1988), pp. 15–25; Zhu Xiaonong, *A Grammar of Shanghai Wu* (Lincom, 2006), pp. 17 and 38–47; as tabulated in Wikipedia's *Shanghainese* article. Readings: Wiktionary (Wugniu), CC BY-SA."
+    }
+  ]
+}

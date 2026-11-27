@@ -20,12 +20,17 @@ const BUILT_IN = {
 export const RULES = [
   [/^assets\/lex\/.*\.js$/, ['hsk', 'cedict']],
   [/^assets\/sent\/.*\.js$/, ['tatoeba', 'hsk', 'cedict']],
+  // hand-written content: Mandarin pinyin from CC-CEDICT, Shanghainese Wugniu from Wiktionary
+  [/^assets\/content\/.*\.js$/, ['app', 'cedict', 'wiktionary']],
   [/^assets\/longmen-kai-.*\.woff2$/, ['font-kai']],
   [/^assets\/longmen-song-.*\.woff2$/, ['font-song']],
   [/^assets\/eb-garamond-.*\.woff2?$/, ['font-latin']],
   [/^assets\/index-.*\.js$/, ['app', 'packages', 'hsk', 'cedict']], // the search index and syllable list can be inlined
   [/^assets\/.*\.(js|css)$/, ['app', 'packages']],
   [/^data\/chars\.json$/, ['makemeahanzi', 'wiktionary']],
+  [/^wu\/phrases\/manifest\.json$/, ['app']],
+  // native-speaker recordings: their own entry in tools/sources.json (speaker, licence) once there are any
+  [/^wu\/phrases\/.+\.(mp3|m4a|ogg|wav|webm)$/, ['wu-recordings']],
   [/^strokes\/(core|ext)\/.+\.json$/, ['strokes']],
   [/^strokes\/ARPHICPL\.TXT$/, ['notices']],
   [/^data\/.*\.txt$/, ['notices']],

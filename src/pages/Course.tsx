@@ -5,6 +5,8 @@ import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import type { Article, ExerciseItem, Sentence, Unit, Word } from '../types/content.gen'
 import { db, setKV } from '../db/db'
+import { useSettings } from '../db/settings'
+import { FEATURES } from '../features'
 import { useMandarinVoices } from '../audio/tts'
 import { lessonById, loadArticle, unitById, UNITS } from '../lib/content'
 import { canTestOut, getProgress, markLesson, markUnit, nextLesson, nextUnit, PASS_MARK, type CourseProgress } from '../lib/course'
@@ -12,25 +14,30 @@ import { getPlacement } from '../lib/learner'
 import { drillContext } from '../lib/drillContext'
 import { HSK_LEVELS, levelLabel, loadChars, wordsUpTo, type HanChar, type HskLevel } from '../lib/lexicon'
 import { examplesFor, sentencesUpTo } from '../lib/sentences'
-import { addWord, isCardWorthy } from '../srs/deck'
+import { addWord, addWuPhrase, isCardWorthy } from '../srs/deck'
 import { GENERATORS, itemsForDrills, interleave } from '../engine/drills'
 import { ArticleView } from '../components/Article'
 import { SessionRunner } from '../components/SessionRunner'
 import { VoiceHelp } from '../components/VoiceHelp'
 import { WordIntro } from '../components/WordIntro'
+import { WuPhraseList } from '../components/Wu'
 import { Zh } from '../components/Zh'
 import { Button, Card, Icon, Seal } from '../components/ui'
 
+const MANDARIN = UNITS.filter((u) => u.level.startsWith('L'))
+const WU_UNITS = UNITS.filter((u) => u.level.startsWith('S'))
+
 const useProgress = (): CourseProgress => useLiveQuery(async () => ((await db.kv.get('course'))?.value as CourseProgress) ?? { lessons: {}, units: {} }, [], { lessons: {}, units: {} })
 
-const unitLabel = (u: Unit) => (u.number === 0 && u.level === 'L1' ? 'Unit 0' : `${levelLabel(u.level)} · unit ${u.number}`)
+const unitLabel = (u: Unit) => (u.number === 0 && u.level === 'L1' ? 'Unit 0' : u.number === 0 && u.level === 'S1' ? 'Shanghainese · S0' : `${levelLabel(u.level)} · unit ${u.number}`)
 
 const usePlaced = () => useLiveQuery(async () => (await getPlacement())?.level, [])
 
 export function CoursePage() {
   const p = useProgress()
   const placed = usePlaced()
-  const next = nextUnit(UNITS, p, placed)
+  const settings = useSettings()
+  const next = nextUnit(MANDARIN, p, placed)
   return (
     <div className="space-y-4">
       <h1 className="font-kai text-3xl">Course</h1>
@@ -44,9 +51,26 @@ export function CoursePage() {
           </Link>
         </Card>
       )}
-      {/* 手卷: the units unroll like a hand scroll, the path drawn in ink between them */}
-      <ol className="scroll-path flex flex-col gap-4 md:flex-row md:overflow-x-auto md:pb-4" aria-label="Units">
-        {UNITS.map((u) => {
+      <UnitScroll units={MANDARIN} next={next} p={p} placed={placed} label="Mandarin units" />
+      {FEATURES.has('wu') && settings.wu && (
+        <section className="space-y-3" aria-labelledby="wu-track">
+          <h2 id="wu-track" className="font-kai text-3xl">
+            上海闲话 <span className="text-ink-soft">· Shanghainese</span>
+          </h2>
+          <p className="text-sm text-ink-soft">A parallel track, taught relative to Mandarin: best after HSK 1–2. Turn it off in Settings.</p>
+          <UnitScroll units={WU_UNITS} next={nextUnit(WU_UNITS, p)} p={p} label="Shanghainese units" />
+        </section>
+      )}
+    </div>
+  )
+}
+
+/** 手卷: the units unroll like a hand scroll, the path drawn in ink between them. */
+function UnitScroll({ units, next, p, placed, label }: { units: Unit[]; next?: Unit; p: CourseProgress; placed?: string; label: string }) {
+  return (
+    <>
+      <ol className="scroll-path flex flex-col gap-4 md:flex-row md:overflow-x-auto md:pb-4" aria-label={label}>
+        {units.map((u) => {
           const done = !!p.units[u.id]
           const lessonsDone = u.lessons.filter((l) => p.lessons[l.id]).length
           const current = u === next
@@ -60,6 +84,11 @@ export function CoursePage() {
                       <p className="text-xs uppercase tracking-wide text-ink-soft">{unitLabel(u)}</p>
                       <h2 className="font-kai text-2xl">{u.title}</h2>
                       {u.zh && u.py && <Zh py={u.py} className="text-lg text-ink-soft">{u.zh}</Zh>}
+                      {u.zh && u.wu && (
+                        <span lang="wuu-Hans" className="zh text-lg text-ink-soft">
+                          {u.zh}
+                        </span>
+                      )}
                     </div>
                     {done ? (
                       <Seal text="成" size="md" label="Unit passed" />
@@ -76,7 +105,7 @@ export function CoursePage() {
           )
         })}
       </ol>
-    </div>
+    </>
   )
 }
 
@@ -173,7 +202,13 @@ export function LessonPage() {
     if (mode === 'read' || !unit || !ready) return
     let alive = true
     void (async () => {
-      const ctx = await drillContext(unit, mode === 'checkpoint' ? unit.lessons.flatMap((l) => l.words ?? []) : (lesson?.words ?? []))
+      const checkpoint = mode === 'checkpoint'
+      const ctx = await drillContext(
+        unit,
+        checkpoint ? unit.lessons.flatMap((l) => l.words ?? []) : (lesson?.words ?? []),
+        Date.now(),
+        checkpoint ? unit.lessons.flatMap((l) => l.phrases ?? []) : (lesson?.phrases ?? []),
+      )
       const items =
         mode === 'guess'
           ? GENERATORS.guess!(ctx, {}, GUESSES)
@@ -211,6 +246,14 @@ export function LessonPage() {
     return (
       <div className="space-y-4">
         {article ? <ArticleView a={article} /> : <h1 className="font-kai text-3xl">{lesson!.title}</h1>}
+        {lesson!.phrases?.length ? (
+          <section className="space-y-2" aria-label="New phrases">
+            <h2 className="font-kai text-2xl">New phrases</h2>
+            <Card>
+              <WuPhraseList ids={lesson!.phrases} />
+            </Card>
+          </section>
+        ) : null}
         {words.length > 0 && (
           <section className="space-y-2" aria-label="New words">
             <h2 className="font-kai text-2xl">New words</h2>
@@ -260,7 +303,7 @@ export function LessonPage() {
       key={round}
       items={built.items}
       words={built.words}
-      kind={checkpoint ? 'checkpoint' : 'lesson'}
+      kind={unit.level.startsWith('S') ? (checkpoint ? 'wu-checkpoint' : 'wu-lesson') : checkpoint ? 'checkpoint' : 'lesson'}
       onFinish={async (end) => {
         if (checkpoint) {
           if (end.accuracy >= PASS_MARK) await markUnit(unit, Date.now())
@@ -272,6 +315,8 @@ export function LessonPage() {
             const word = built.words.get(w)
             if (word && isCardWorthy(word)) await addWord(w, now, voices.length > 0, true)
           }
+          // Shanghainese phrases become wu cards
+          for (const id of lesson!.phrases ?? []) await addWuPhrase(id, now)
         }
       }}
       summaryNote={(end) =>

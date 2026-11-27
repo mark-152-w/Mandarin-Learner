@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import type { Word } from '../types/content.gen'
 import { loadHandwritten, UNITS } from '../lib/content'
+import { loadWuPhrases } from '../lib/wu'
 import { HSK_LEVELS, SYLLABLE_EXAMPLES, SYLLABLES, wordsUpTo, type HanChar, type HskLevel, type Radical } from '../lib/lexicon'
 import { sentencesUpTo } from '../lib/sentences'
 import { mulberry32 } from '../lib/rng'
@@ -17,6 +18,7 @@ async function ctxFor(level: string, audio: boolean): Promise<DrillContext> {
   return {
     rng: mulberry32(7), words: new Map<string, Word>(words.map((w) => [w.id, w])), chars: new Map(file.chars.map((c) => [c.c, c])), radicals: file.radicals,
     sentences: await sentencesUpTo(lv), examples: SYLLABLE_EXAMPLES, audio, handwritten: await loadHandwritten(), lessonWords: [],
+    wu: await loadWuPhrases(), wuReadings: (await import('../data/wu-readings.json')).default.chars, recorded: new Set(),
   }
 }
 
@@ -26,12 +28,13 @@ describe('course units', () => {
     for (const u of UNITS) {
       const ctx = await ctxFor(u.level, true)
       const all = u.lessons.flatMap((l) => l.words ?? [])
-      for (const [name, drills, ids] of [...u.lessons.map((l) => [l.id, l.drills, l.words ?? []] as const), [`${u.id} checkpoint`, u.checkpoint ?? [], all] as const]) {
+      const allWu = u.lessons.flatMap((l) => l.phrases ?? [])
+      for (const [name, drills, ids, wuIds] of [...u.lessons.map((l) => [l.id, l.drills, l.words ?? [], l.phrases ?? []] as const), [`${u.id} checkpoint`, u.checkpoint ?? [], all, allWu] as const]) {
         const lessonWords = ids.map((id) => ctx.words.get(id)!)
         expect(lessonWords.every(Boolean), `${name}: every word is in the lexicon up to ${u.level}`).toBe(true)
         for (const d of drills) {
           if (d.generator) expect(GENERATORS[d.generator], `${name}: unknown generator ${d.generator}`).toBeTruthy()
-          const items = itemsForDrills([d], { ...ctx, lessonWords })
+          const items = itemsForDrills([d], { ...ctx, lessonWords, lessonWu: [...wuIds] })
           expect(items.length, `${name}: ${d.generator ?? d.items}`).toBeGreaterThan(0)
           for (const it of items) expect(grade(it, rightAnswer(it), { syllables: SYLLABLES, words: ctx.words }).correct, `${name} ${it.id}`).toBe(true)
         }

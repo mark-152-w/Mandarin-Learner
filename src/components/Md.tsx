@@ -1,9 +1,10 @@
-// Markdown-lite renderer for explanations: **bold**, *italic*, ~~wrong~~, `code`, {{zh:汉字|hàn zì}}, '- ' bullets,
+// Markdown-lite renderer for explanations: **bold**, *italic*, ~~wrong~~, `code`, {{zh:汉字|hàn zì}}, {{wu:侬|⁶non}}, '- ' bullets,
 // line breaks. Inline Chinese with pinyin goes through <Zh>, so the ruby and tone-colour settings apply.
 import type { ReactNode } from 'react'
 import { Zh } from './Zh'
+import { WuText } from './Wu'
 
-const TOKEN = /(\*\*[^*]+\*\*|\*[^*]+\*|~~[^~]+~~|`[^`]+`|\{\{zh:[^}]+\}\})/g
+const TOKEN = /(\*\*[^*]+\*\*|\*[^*]+\*|~~[^~]+~~|`[^`]+`|\{\{zh:[^}]+\}\}|\{\{wu:[^}]+\}\})/g
 
 export function renderInline(text: string): ReactNode[] {
   const out: ReactNode[] = []
@@ -14,6 +15,10 @@ export function renderInline(text: string): ReactNode[] {
     else if (part.startsWith('{{zh:')) {
       const [zh, py] = part.slice(5, -2).split('|')
       out.push(<Zh key={i} py={py}>{zh!}</Zh>)
+    } else if (part.startsWith('{{wu:')) {
+      // Shanghainese inline: the characters with their Wiktionary Wugniu (filled and checked by the tools)
+      const [wu, rom] = part.slice(5, -2).split('|')
+      out.push(<WuText key={i} wu={wu!} rom={rom} />)
     } else if (part.startsWith('`')) out.push(<code key={i} className="rounded bg-paper px-1">{part.slice(1, -1)}</code>)
     else if (part.startsWith('*') && part.length > 2) out.push(<em key={i}>{part.slice(1, -1)}</em>)
     else out.push(part)

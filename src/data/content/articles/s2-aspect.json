@@ -1,0 +1,53 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "s2-aspect",
+  "level": "S2",
+  "title": "Aspect: 辣辣, 仔 and 过",
+  "zh": "体",
+  "py": "tǐ",
+  "summary": "Shanghainese verbs don’t change, but small words around them say whether an action is going on, done, or has been experienced. Zhu (2006) counts six aspects; these are the ones you need first.",
+  "tags": [
+    "wu.aspect"
+  ],
+  "sections": [
+    {
+      "heading": "Going on: 辣 / 辣辣 / 辣海 before the verb",
+      "body": "Where Mandarin puts {{zh:在|zài}} before a verb, Shanghainese puts {{wu:辣辣|⁸laq ⁸laq}} (or 辣, 辣海). After the verb, the same words mean a state that results from the action.",
+      "pattern": "辣辣 + verb: is …ing",
+      "phrases": [
+        "wu-s2-aspect-02",
+        "wu-s2-aspect-03",
+        "wu-s2-aspect-04"
+      ]
+    },
+    {
+      "heading": "Done: 了, and the older 仔",
+      "body": "The perfective can be {{wu:了|⁸leq}}, {{wu:仔|⁵tsy}}, 好 or 唻. 仔 sounds dated now; younger speakers say 了, under Mandarin’s influence.",
+      "phrases": [
+        "wu-s2-aspect-06",
+        "wu-s2-aspect-07"
+      ]
+    },
+    {
+      "heading": "Experienced: 过",
+      "body": "As in Mandarin, {{wu:过|⁵ku}} after the verb: *have (ever) done*.",
+      "phrases": [
+        "wu-s2-aspect-09",
+        "wu-s2-aspect-10"
+      ]
+    },
+    {
+      "heading": "About to, going to, carrying on",
+      "body": "{{wu:要|¹iau}} before the verb marks what is going to happen; 快了 after the verb (Qian 1997) is *about to*; 下去 after the verb is *carry on doing*.",
+      "phrases": [
+        "wu-s2-aspect-11",
+        "wu-s2-aspect-12",
+        "wu-s2-order-05"
+      ]
+    },
+    {
+      "heading": "Sources",
+      "body": "**Sources.** Zhu Xiaonong, *A Grammar of Shanghai Wu* (2006); Qian Nairong, *上海话语法* (1997); Xu & Tang (1988); Shen (2016) on 拨; as summarised in Wikipedia's *Shanghainese* article. Readings: Wiktionary."
+    }
+  ]
+}

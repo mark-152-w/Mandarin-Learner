@@ -7,6 +7,8 @@ type Source = {
   licence: string
   licenceUrl: string
   commit?: string
+  /** a reference page: the revision read */
+  revised?: string
   /** what was done to the source (CC licences ask for changes to be indicated) */
   changes?: string
   /** where the copy we used came from, when it isn't the source itself */
@@ -113,6 +115,7 @@ export default function Attributions() {
               </div>
             )}
             {s.commit && <div className="text-xs text-ink-soft">Version: {s.commit.slice(0, 10)}</div>}
+            {s.revised && <div className="text-xs text-ink-soft">Revision: {s.revised}</div>}
           </li>
         ))}
         {build.length > 0 && (

@@ -40,7 +40,7 @@
       "additionalProperties": false,
       "properties": {
         "id": {"$ref": "common.schema.json#/$defs/id"},
-        "type": {"enum": ["choice", "choice-reason", "listen-choose", "tone", "pinyin", "hanzi-pick", "write", "tiles", "match", "cloze", "measure-word", "find-error", "dictation", "self-graded"]},
+        "type": {"enum": ["choice", "choice-reason", "listen-choose", "tone", "pinyin", "hanzi-pick", "write", "tiles", "match", "cloze", "measure-word", "find-error", "dictation", "self-graded", "wugniu"]},
         "level": {"$ref": "common.schema.json#/$defs/level"},
         "tags": {"type": "array", "items": {"$ref": "common.schema.json#/$defs/tag"}, "minItems": 1},
         "vocab": {"type": "array", "items": {"$ref": "common.schema.json#/$defs/wordId"}, "description": "Words this item practises (the learner model's lex: keys)."},
@@ -87,7 +87,7 @@
         "review": {"$ref": "common.schema.json#/$defs/review"}
       },
       "allOf": [
-        {"if": {"properties": {"type": {"enum": ["cloze", "pinyin", "dictation", "measure-word", "hanzi-pick"]}}}, "then": {"required": ["accept"]}},
+        {"if": {"properties": {"type": {"enum": ["cloze", "pinyin", "dictation", "measure-word", "hanzi-pick", "wugniu"]}}}, "then": {"required": ["accept"]}},
         {"if": {"properties": {"type": {"const": "tiles"}}}, "then": {"required": ["accept", "tiles"]}},
         {"if": {"properties": {"type": {"const": "match"}}}, "then": {"required": ["pairs"]}},
         {"if": {"properties": {"type": {"const": "tone"}}}, "then": {"required": ["syllables"]}},

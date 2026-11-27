@@ -9,6 +9,7 @@ import { sound } from '../audio/sound'
 import { isHan, numToMark, toneOf } from '../lib/pinyin'
 import { seeded, shuffle } from '../lib/rng'
 import { Md } from './Md'
+import { WuAudio, WuContour, WuText } from './Wu'
 import { Zh } from './Zh'
 import { ToneContour, TONE_LABEL } from './ToneContour'
 import { WriteQuiz } from './Strokes'
@@ -86,6 +87,15 @@ export function Prompt({ item }: { item: ExerciseItem }) {
           </p>
         ))}
       {item.type === 'write' && p.py && <p className="text-2xl">{p.py}</p>}
+      {p.wu && (
+        <div className="space-y-1">
+          <p className={[...p.wu].filter(isHan).length <= 4 ? 'text-5xl leading-snug' : 'text-3xl leading-relaxed'}>
+            <WuText wu={p.wu} rom={p.wuRom} showRom={item.type !== 'wugniu'} />
+          </p>
+          {p.wuRom && item.type !== 'wugniu' && <WuContour rom={p.wuRom} />}
+          <WuAudio id={p.wuAudio} />
+        </div>
+      )}
       {p.en && <p className="text-lg text-ink-soft">{p.en}</p>}
     </div>
   )
@@ -220,12 +230,14 @@ function HanziTypedView({ item, verdict, onSubmit, audio }: ViewProps & { audio?
       >
         <input
           ref={ref}
-          lang="zh-CN"
+          lang={item.type === 'wugniu' ? 'wuu-Latn' : 'zh-CN'}
+          autoCapitalize="none"
+          spellCheck={false}
           value={text}
           onChange={(e) => setText(e.target.value)}
           readOnly={!!verdict}
           autoComplete="off"
-          placeholder={item.type === 'dictation' ? 'characters (any keyboard) or pinyin' : 'type in Chinese'}
+          placeholder={item.type === 'dictation' ? 'characters (any keyboard) or pinyin' : item.type === 'wugniu' ? 'Wugniu, e.g. non hau' : 'type in Chinese'}
           aria-label="Your answer"
           className={`zh w-full rounded-lg border-2 bg-paper px-4 py-3 text-center text-2xl outline-none ${verdict ? (verdict.correct ? 'border-good' : 'border-bad') : 'border-line focus:border-red'}`}
         />
@@ -454,6 +466,7 @@ export function ExerciseView(props: ViewProps) {
       {t === 'listen-choose' ? <ChoiceView {...props} audio /> : null}
       {t === 'pinyin' ? <PinyinView {...props} /> : null}
       {t === 'cloze' ? (props.item.distractors?.length ? <ChoiceView {...props} /> : <HanziTypedView {...props} />) : null}
+      {t === 'wugniu' ? <HanziTypedView {...props} /> : null}
       {t === 'dictation' ? <HanziTypedView {...props} audio /> : null}
       {t === 'tone' ? <ToneView {...props} /> : null}
       {t === 'write' ? <WriteView {...props} /> : null}

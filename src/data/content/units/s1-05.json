@@ -1,0 +1,467 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "s1-05",
+  "level": "S1",
+  "number": 5,
+  "title": "Places and family",
+  "zh": "屋里",
+  "wu": true,
+  "theme": "Where things are; the family",
+  "lessons": [
+    {
+      "id": "s1-05-1",
+      "title": "何里垯、啥地方、搿垯…",
+      "phrases": [
+        "wu-s1-place-01",
+        "wu-s1-place-02",
+        "wu-s1-place-03",
+        "wu-s1-place-04",
+        "wu-s1-place-05",
+        "wu-s1-place-06",
+        "wu-s1-place-07",
+        "wu-s1-place-08"
+      ],
+      "drills": [
+        {
+          "generator": "wu-meaning",
+          "params": {
+            "phrases": [
+              "wu-s1-place-01",
+              "wu-s1-place-02",
+              "wu-s1-place-03",
+              "wu-s1-place-04",
+              "wu-s1-place-05",
+              "wu-s1-place-06",
+              "wu-s1-place-07",
+              "wu-s1-place-08"
+            ]
+          },
+          "count": 6
+        },
+        {
+          "generator": "wu-from-zh",
+          "params": {
+            "phrases": [
+              "wu-s1-place-01",
+              "wu-s1-place-02",
+              "wu-s1-place-03",
+              "wu-s1-place-04",
+              "wu-s1-place-05",
+              "wu-s1-place-06",
+              "wu-s1-place-07",
+              "wu-s1-place-08"
+            ]
+          },
+          "count": 4
+        },
+        {
+          "generator": "wu-type",
+          "params": {
+            "phrases": [
+              "wu-s1-place-01",
+              "wu-s1-place-02",
+              "wu-s1-place-03",
+              "wu-s1-place-04",
+              "wu-s1-place-05",
+              "wu-s1-place-06",
+              "wu-s1-place-07",
+              "wu-s1-place-08"
+            ]
+          },
+          "count": 3
+        },
+        {
+          "generator": "wu-sandhi",
+          "params": {
+            "phrases": [
+              "wu-s1-place-01",
+              "wu-s1-place-02",
+              "wu-s1-place-03",
+              "wu-s1-place-04",
+              "wu-s1-place-05",
+              "wu-s1-place-06",
+              "wu-s1-place-07",
+              "wu-s1-place-08"
+            ]
+          },
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "s1-05-2",
+      "title": "后头、马路、远…",
+      "phrases": [
+        "wu-s1-place-09",
+        "wu-s1-place-10",
+        "wu-s1-place-11",
+        "wu-s1-place-12",
+        "wu-s1-place-13",
+        "wu-s1-place-14",
+        "wu-s1-place-15"
+      ],
+      "drills": [
+        {
+          "generator": "wu-meaning",
+          "params": {
+            "phrases": [
+              "wu-s1-place-09",
+              "wu-s1-place-10",
+              "wu-s1-place-11",
+              "wu-s1-place-12",
+              "wu-s1-place-13",
+              "wu-s1-place-14",
+              "wu-s1-place-15"
+            ]
+          },
+          "count": 6
+        },
+        {
+          "generator": "wu-from-zh",
+          "params": {
+            "phrases": [
+              "wu-s1-place-09",
+              "wu-s1-place-10",
+              "wu-s1-place-11",
+              "wu-s1-place-12",
+              "wu-s1-place-13",
+              "wu-s1-place-14",
+              "wu-s1-place-15"
+            ]
+          },
+          "count": 4
+        },
+        {
+          "generator": "wu-type",
+          "params": {
+            "phrases": [
+              "wu-s1-place-09",
+              "wu-s1-place-10",
+              "wu-s1-place-11",
+              "wu-s1-place-12",
+              "wu-s1-place-13",
+              "wu-s1-place-14",
+              "wu-s1-place-15"
+            ]
+          },
+          "count": 3
+        },
+        {
+          "generator": "wu-sandhi",
+          "params": {
+            "phrases": [
+              "wu-s1-place-09",
+              "wu-s1-place-10",
+              "wu-s1-place-11",
+              "wu-s1-place-12",
+              "wu-s1-place-13",
+              "wu-s1-place-14",
+              "wu-s1-place-15"
+            ]
+          },
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "s1-05-3",
+      "title": "姆妈、爸爸、阿哥…",
+      "phrases": [
+        "wu-s1-family-01",
+        "wu-s1-family-02",
+        "wu-s1-family-03",
+        "wu-s1-family-04",
+        "wu-s1-family-05",
+        "wu-s1-family-06",
+        "wu-s1-family-07"
+      ],
+      "drills": [
+        {
+          "generator": "wu-meaning",
+          "params": {
+            "phrases": [
+              "wu-s1-family-01",
+              "wu-s1-family-02",
+              "wu-s1-family-03",
+              "wu-s1-family-04",
+              "wu-s1-family-05",
+              "wu-s1-family-06",
+              "wu-s1-family-07"
+            ]
+          },
+          "count": 6
+        },
+        {
+          "generator": "wu-from-zh",
+          "params": {
+            "phrases": [
+              "wu-s1-family-01",
+              "wu-s1-family-02",
+              "wu-s1-family-03",
+              "wu-s1-family-04",
+              "wu-s1-family-05",
+              "wu-s1-family-06",
+              "wu-s1-family-07"
+            ]
+          },
+          "count": 4
+        },
+        {
+          "generator": "wu-type",
+          "params": {
+            "phrases": [
+              "wu-s1-family-01",
+              "wu-s1-family-02",
+              "wu-s1-family-03",
+              "wu-s1-family-04",
+              "wu-s1-family-05",
+              "wu-s1-family-06",
+              "wu-s1-family-07"
+            ]
+          },
+          "count": 3
+        },
+        {
+          "generator": "wu-sandhi",
+          "params": {
+            "phrases": [
+              "wu-s1-family-01",
+              "wu-s1-family-02",
+              "wu-s1-family-03",
+              "wu-s1-family-04",
+              "wu-s1-family-05",
+              "wu-s1-family-06",
+              "wu-s1-family-07"
+            ]
+          },
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "s1-05-4",
+      "title": "外公、小囡、老公…",
+      "phrases": [
+        "wu-s1-family-08",
+        "wu-s1-family-09",
+        "wu-s1-family-10",
+        "wu-s1-family-11",
+        "wu-s1-family-12",
+        "wu-s1-family-13",
+        "wu-s1-family-14"
+      ],
+      "drills": [
+        {
+          "generator": "wu-meaning",
+          "params": {
+            "phrases": [
+              "wu-s1-family-08",
+              "wu-s1-family-09",
+              "wu-s1-family-10",
+              "wu-s1-family-11",
+              "wu-s1-family-12",
+              "wu-s1-family-13",
+              "wu-s1-family-14"
+            ]
+          },
+          "count": 6
+        },
+        {
+          "generator": "wu-from-zh",
+          "params": {
+            "phrases": [
+              "wu-s1-family-08",
+              "wu-s1-family-09",
+              "wu-s1-family-10",
+              "wu-s1-family-11",
+              "wu-s1-family-12",
+              "wu-s1-family-13",
+              "wu-s1-family-14"
+            ]
+          },
+          "count": 4
+        },
+        {
+          "generator": "wu-type",
+          "params": {
+            "phrases": [
+              "wu-s1-family-08",
+              "wu-s1-family-09",
+              "wu-s1-family-10",
+              "wu-s1-family-11",
+              "wu-s1-family-12",
+              "wu-s1-family-13",
+              "wu-s1-family-14"
+            ]
+          },
+          "count": 3
+        },
+        {
+          "generator": "wu-sandhi",
+          "params": {
+            "phrases": [
+              "wu-s1-family-08",
+              "wu-s1-family-09",
+              "wu-s1-family-10",
+              "wu-s1-family-11",
+              "wu-s1-family-12",
+              "wu-s1-family-13",
+              "wu-s1-family-14"
+            ]
+          },
+          "count": 2
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "wu-meaning",
+      "params": {
+        "phrases": [
+          "wu-s1-place-01",
+          "wu-s1-place-02",
+          "wu-s1-place-03",
+          "wu-s1-place-04",
+          "wu-s1-place-05",
+          "wu-s1-place-06",
+          "wu-s1-place-07",
+          "wu-s1-place-08",
+          "wu-s1-place-09",
+          "wu-s1-place-10",
+          "wu-s1-place-11",
+          "wu-s1-place-12",
+          "wu-s1-place-13",
+          "wu-s1-place-14",
+          "wu-s1-place-15",
+          "wu-s1-family-01",
+          "wu-s1-family-02",
+          "wu-s1-family-03",
+          "wu-s1-family-04",
+          "wu-s1-family-05",
+          "wu-s1-family-06",
+          "wu-s1-family-07",
+          "wu-s1-family-08",
+          "wu-s1-family-09",
+          "wu-s1-family-10",
+          "wu-s1-family-11",
+          "wu-s1-family-12",
+          "wu-s1-family-13",
+          "wu-s1-family-14"
+        ]
+      },
+      "count": 6
+    },
+    {
+      "generator": "wu-from-zh",
+      "params": {
+        "phrases": [
+          "wu-s1-place-01",
+          "wu-s1-place-02",
+          "wu-s1-place-03",
+          "wu-s1-place-04",
+          "wu-s1-place-05",
+          "wu-s1-place-06",
+          "wu-s1-place-07",
+          "wu-s1-place-08",
+          "wu-s1-place-09",
+          "wu-s1-place-10",
+          "wu-s1-place-11",
+          "wu-s1-place-12",
+          "wu-s1-place-13",
+          "wu-s1-place-14",
+          "wu-s1-place-15",
+          "wu-s1-family-01",
+          "wu-s1-family-02",
+          "wu-s1-family-03",
+          "wu-s1-family-04",
+          "wu-s1-family-05",
+          "wu-s1-family-06",
+          "wu-s1-family-07",
+          "wu-s1-family-08",
+          "wu-s1-family-09",
+          "wu-s1-family-10",
+          "wu-s1-family-11",
+          "wu-s1-family-12",
+          "wu-s1-family-13",
+          "wu-s1-family-14"
+        ]
+      },
+      "count": 4
+    },
+    {
+      "generator": "wu-type",
+      "params": {
+        "phrases": [
+          "wu-s1-place-01",
+          "wu-s1-place-02",
+          "wu-s1-place-03",
+          "wu-s1-place-04",
+          "wu-s1-place-05",
+          "wu-s1-place-06",
+          "wu-s1-place-07",
+          "wu-s1-place-08",
+          "wu-s1-place-09",
+          "wu-s1-place-10",
+          "wu-s1-place-11",
+          "wu-s1-place-12",
+          "wu-s1-place-13",
+          "wu-s1-place-14",
+          "wu-s1-place-15",
+          "wu-s1-family-01",
+          "wu-s1-family-02",
+          "wu-s1-family-03",
+          "wu-s1-family-04",
+          "wu-s1-family-05",
+          "wu-s1-family-06",
+          "wu-s1-family-07",
+          "wu-s1-family-08",
+          "wu-s1-family-09",
+          "wu-s1-family-10",
+          "wu-s1-family-11",
+          "wu-s1-family-12",
+          "wu-s1-family-13",
+          "wu-s1-family-14"
+        ]
+      },
+      "count": 3
+    },
+    {
+      "generator": "wu-sandhi",
+      "params": {
+        "phrases": [
+          "wu-s1-place-01",
+          "wu-s1-place-02",
+          "wu-s1-place-03",
+          "wu-s1-place-04",
+          "wu-s1-place-05",
+          "wu-s1-place-06",
+          "wu-s1-place-07",
+          "wu-s1-place-08",
+          "wu-s1-place-09",
+          "wu-s1-place-10",
+          "wu-s1-place-11",
+          "wu-s1-place-12",
+          "wu-s1-place-13",
+          "wu-s1-place-14",
+          "wu-s1-place-15",
+          "wu-s1-family-01",
+          "wu-s1-family-02",
+          "wu-s1-family-03",
+          "wu-s1-family-04",
+          "wu-s1-family-05",
+          "wu-s1-family-06",
+          "wu-s1-family-07",
+          "wu-s1-family-08",
+          "wu-s1-family-09",
+          "wu-s1-family-10",
+          "wu-s1-family-11",
+          "wu-s1-family-12",
+          "wu-s1-family-13",
+          "wu-s1-family-14"
+        ]
+      },
+      "count": 2
+    }
+  ]
+}

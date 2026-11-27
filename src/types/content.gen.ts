@@ -17,6 +17,7 @@ export type ExerciseItem = {
     | 'find-error'
     | 'dictation'
     | 'self-graded'
+    | 'wugniu'
   /**
    * L1–L6 = HSK 3.0 bands 1–6, L7 = bands 7–9, S1–S3 = Shanghainese.
    */
@@ -190,9 +191,13 @@ export interface Article {
     table?: string[][]
     examples?: Example[]
     /**
-     * A generated panel: the tone contours, the basic strokes, the commonest radicals from the data, or the sound contrasts with audio.
+     * Shanghainese examples: ids of phrases in content/wu (shown with their Wiktionary Wugniu, contour and recording).
      */
-    show?: 'tones' | 'strokes' | 'radicals' | 'contrasts'
+    phrases?: string[]
+    /**
+     * A generated panel: the tone contours, the basic strokes, the commonest radicals from the data, the sound contrasts with audio, or the Shanghainese tone and sandhi tables (Xu & Tang 1988).
+     */
+    show?: 'tones' | 'strokes' | 'radicals' | 'contrasts' | 'wu-tones' | 'wu-sandhi'
   }[]
   /**
    * true = hand-written content the author is not fully confident about; listed in tools/reports/review.md.
@@ -369,6 +374,10 @@ export interface Unit {
   title: string
   zh?: string
   py?: string
+  /**
+   * The Chinese title is Shanghainese: shown without pinyin (and never given one).
+   */
+  wu?: boolean
   theme?: string
   /**
    * Limited markdown: **bold**, *italic*, ~~wrong~~, `code`, '- ' bullets, line breaks, [text](#/route) links, and {{zh:汉字|hàn zì}} for inline Chinese with its pinyin.
@@ -400,6 +409,10 @@ export interface Lesson {
    * Items: Word id: the simplified form, plus ':2', ':3' for further HSK entries with the same characters.
    */
   words?: string[]
+  /**
+   * Shanghainese phrases (content/wu ids) introduced in the lesson, then added to the deck as wu cards.
+   */
+  phrases?: string[]
   drills: Drill[]
 }
 export interface Drill {

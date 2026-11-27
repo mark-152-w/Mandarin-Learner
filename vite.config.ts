@@ -70,7 +70,9 @@ export default defineConfig({
             ? 'assets/sent/[name]-[hash].js'
             : chunk.facadeModuleId?.includes('/data/lexicon/')
               ? 'assets/lex/[name]-[hash].js'
-              : 'assets/[name]-[hash].js',
+              : chunk.facadeModuleId?.includes('/data/content/') || chunk.facadeModuleId?.includes('/data/wu-')
+                ? 'assets/content/[name]-[hash].js'
+                : 'assets/[name]-[hash].js',
       },
     },
   },

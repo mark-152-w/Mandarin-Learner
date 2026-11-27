@@ -8,18 +8,77 @@
 | 2: data pipeline, licence audit, fonts, credits | **Done** |
 | 3: Unit 0, SRS, Word page, dictionary, tone trainer | **Done** |
 | 4: course HSK 1–3, grammar, placement, trainers | **Done** |
-| 5: Shanghainese S0–S2 + validator + review report | Next |
-| 6: reader + listening | |
+| 5: Shanghainese S0–S2 + validator + review report | **Done** |
+| 6: reader + listening | Next |
 | 7: games, bosses, cards, garden | |
 | 8: HSK 4–6, S3, HSK 7–9 domains, 成语 | |
 | 9: polish, offline audit, deploy | |
 
-`npm run check` passes: 12 tool tests, validate (10,969 words, 21,394 sentences, 469 hand-written zh/py pairs, 0
-errors, 0 warnings), lint, typecheck, 129 Vitest tests. `npm run build`: precache **9.3 MB** (1,276 files) against the
-25 MB budget; licence audit 0 problems. `npm run e2e`, 10 checks at 390 px, no page or console errors: Home → a Unit 0
-lesson → an HSK 1 lesson (guess first, the word cards and the grammar article, practise, the words join the deck as
-taught) → the placement test to a result → the measure-word, particle and character trainers → review → the Word page
-and a dictionary search → the tone trainer and its red envelope → settings export/import → the main pages.
+`npm run check` passes: 17 tool tests, validate (10,969 words, 21,394 sentences, 685 hand-written zh/py pairs, 189
+Shanghainese phrases, 0 errors, 0 warnings), lint, typecheck, 139 Vitest tests. `npm run build`: precache **9.4 MB**
+(1,308 files) against the 25 MB budget; licence audit 0 problems. `npm run e2e`, 11 checks at 390 px, no page or
+console errors, now including a Shanghainese lesson (phrases with their Wugniu and "no recording yet", practice to a
+summary and a chest, phrases into the deck), the sandhi article's table and the recorder page. The site deploys to
+https://mark-152-w.github.io/Mandarin-Learner/ on every push to `main`.
+
+## Phase 5: what's built
+
+The Shanghainese (上海闲话) track: S0 sounds, S1 survival, S2 grammar differences, taught relative to Mandarin.
+
+**Readings come from data, not memory.** I wrote 189 phrases as characters, English, notes and their Mandarin
+equivalents. `tools/fill-wu.mjs` fills each one's Wugniu from Wiktionary (the kaikki.org dump already used for
+characters), splitting the phrase into the fewest Wiktionary words. Where Wiktionary lists several readings, a
+`pick` names one of them; I only picked where Wikipedia's sourced phrase table shows the reading (伊 *yi*, 伐 *va*,
+何里垯 *gha-li-taq*, 仔 *tsy*, 明朝 *min-tsau*, possessive 个 *gheq*). A `seg` hint fixes a wrong split (几|个|人, not
+几 + 个人 "individual"). One word Wiktionary lacks (覅) was rephrased, with a note.
+
+**Review checks (brief §10)**, written into each phrase as `review` + `why`, and listed in
+`tools/reports/wu-review.md` (phrase | Wugniu | English | why flagged):
+- *Wiktionary*: several readings for a word (each such word is listed once in the report, with the phrases using it,
+  so the report stays short); a word or a run of 3+ characters that Wiktionary has no entry for, so its tones are
+  per character and its sandhi unknown.
+- *Both word lists* (yahwe and Qian Nairong, converted to Wugniu): missing or spelled differently. The lists hold
+  Shanghainese vocabulary over a base dictionary, so a common word missing from a list (朋友) is checked character by
+  character. Nothing from the lists is written out, only that a check failed; their licence is still doubtful.
+- *Literary vs colloquial*: the two lists disagree on a word.
+- *Author*: six sentences I composed without a source.
+91 of 189 phrases are flagged. In CI (no raw lists), validate.mjs recomputes the Wiktionary part and fails if a
+`rom` or its notes are stale, checks inline `{{wu:…|…}}` against Wiktionary's readings, and checks the recordings
+manifest.
+
+**Sounds and tones.** Six S0 articles: Wugniu, voiced initials, checked syllables and nasal vowels, the five tones,
+sandhi, literary and colloquial readings. The tone values and the left-/right-prominent sandhi tables are Xu & Tang
+(1988), as tabulated in Wikipedia's *Shanghainese* article, cited in each article and in `src/lib/wugniu.ts`. Every
+phrase shows its characters with Wugniu above them, the drawn contour of each sandhi domain with its pitch numbers,
+and each syllable's own tone. Wiktionary's own data shows the theory at work: 炒面 is ⁵tshau-mi as a word *fried
+noodles* and ⁵tshau ⁶mi as verb + object *fry noodles*.
+
+**Grammar.** Six S2 articles (勿 / 呒没, aspect 辣辣 仔 过 快了 下去, 伐 and question words, comparison, word order and
+拨, particles 个 了), after Zhu (2006), Qian (1997), Shen (2016) and Hashimoto (1971) as summarised on Wikipedia.
+
+**Units**: S0 (six lessons), S1 units 1–5 (greetings and pronouns, 是 / 有 / 呒没 / 辣海 and intensifiers, numbers and
+money, time and food, places and family), S2 units 1–3. A separate Shanghainese track on the course page and its own
+step in the daily plan (session kinds `wu-lesson`, `wu-checkpoint`), shown while the Settings toggle is on.
+
+**Drills** (`src/engine/wu.ts`): meaning; Mandarin → Shanghainese; typing Wugniu (new item type `wugniu`, graded
+without tones, with diagnoses for voicing, the glottal stop and aspiration); which tone a syllable has; which contour
+a word takes; and which reading a character has in a word (人 *zen* in 人民, *gnin* in 病人), from
+`src/data/wu-readings.json`: 12 characters whose readings split across HSK words in Wiktionary. Finished lessons add
+their phrases to the deck as `wu` cards, which rotate meaning → from Mandarin → typing.
+
+**Audio, honestly.** No browser or open engine speaks Shanghainese and no licensed syllable set exists, so every phrase
+says **no recording yet** and is never read by a Mandarin voice. **Settings → Record Shanghainese** is the helper the
+brief asks for: a native speaker records each phrase (MediaRecorder; silence trimmed), takes stay in their own
+IndexedDB database, and the export is a zip of WAV files, `manifest.json` and `LICENCE.txt` (speaker, CC BY 4.0 or
+CC0). `CONTENT-LICENSE.md` says how to add them; the licence audit maps the audio to a `wu-recordings` source.
+
+**Rewards**: the Shanghainese quest and achievements appear with the `wu` feature; a new one for the first unit;
+the dialogue achievement waits for S3 (`wu-dialogues`).
+
+**Fonts**: all Shanghainese characters are in the Kai subset; the Song subset lacks 𠲎, which falls back to Kai.
+
+**Network**: `en.wikipedia.org`, `en.wiktionary.org` and `arxiv.org` were added to the environment (with your
+approval) to read the sources; Wikipedia is recorded in `tools/sources.json` as a consulted, build-only reference.
 
 ## Phase 4: what's built
 
@@ -270,10 +329,22 @@ features; in Phase 1 that's Home and Trophies.
 - **Placement grammar** above HSK 3 uses generated 的/地/得 gaps from that level's sentences: the hand-written grammar
   stops at HSK 3 until Phase 8.
 - **Unit 0 needs a voice for its listening drills**; tone marks, sandhi, writing, radicals and typing work without one.
+- **Shanghainese readings** are Wiktionary's, word by word; a phrase's sentence-level intonation isn't modelled.
+  Unit titles in Shanghainese carry `wu: true` and no pinyin (fill-pinyin would otherwise give them a Mandarin reading).
+- **Typed Wugniu** is graded without tones: typing tone numbers is optional, because the tones of a phrase depend on
+  sandhi and Wiktionary's notation, and the tone and sandhi drills test them separately.
 - **e2e**: the envelope wobbles to invite a tap, so the smoke test clicks it with `force` (Playwright waits for stable
   elements). Failures save `e2e-failure-N.png` (gitignored).
 
 ## Review queue
+
+- **Shanghainese: everything in `tools/reports/wu-review.md`** (91 of 189 phrases). Worth a native speaker's hour:
+  the multi-reading words table first (我 ngu, 个 geq/gheq, 大 du/da…), then the phrases. Recordings by the same
+  speaker would remove the biggest limitation (Settings → Record Shanghainese).
+- **Shanghainese articles** follow Wikipedia's summaries of the published sources; the sandhi section's claim about
+  phrases between words, and the descriptions of murmur and of 伊讲, deserve a specialist's read.
+- **The wu-readings drill** relies on Wiktionary's word readings (e.g. 家人 *zen*, 长大 *du*): a native speaker
+  should confirm the 12 characters' examples.
 
 - **Grammar articles and exercises** (`content/articles/g-*.json`, `content/exercises/grammar.json`): written for the
   app; the pinyin is machine-filled and checked, the explanations and the choice of wrong answers deserve a teacher's

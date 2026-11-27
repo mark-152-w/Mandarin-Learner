@@ -7,6 +7,7 @@ import { BACKLOG_PAUSE, BACKLOG_SLOW, countDue, knownLexemes, newWordsAddedToday
 import { UNITS } from './content'
 import { getProgress, nextLesson, nextUnit, type CourseProgress } from './course'
 import { getPlacement } from './learner'
+import { loadSettings } from '../db/settings'
 import { modeForTag } from './trainers'
 import { recallScore } from './forgetting'
 import { weakTags } from './statsData'
@@ -14,7 +15,7 @@ import tagsJson from '../data/tags.json'
 import coverage from '../data/stats/coverage.json'
 
 export interface PlanStep {
-  id: 'review' | 'course' | 'tones' | 'weak'
+  id: 'review' | 'course' | 'wu' | 'tones' | 'weak'
   title: string
   detail: string
   to: string
@@ -25,6 +26,8 @@ export interface PlanInput {
   due: number
   doneKinds: Set<string>
   next?: Unit
+  /** The next Shanghainese unit, when the track is on. */
+  nextWu?: Unit
   progress: CourseProgress
   tagMastery: Mastery[]
   features: ReadonlySet<string>
@@ -59,6 +62,16 @@ export function planSteps(x: PlanInput): PlanStep[] {
       done: did('lesson') || did('checkpoint'),
     })
   }
+  if (x.features.has('wu') && x.nextWu) {
+    const l = nextLesson(x.nextWu, x.progress)
+    steps.push({
+      id: 'wu',
+      title: l ? `上海闲话: ${l.title}` : `上海闲话 checkpoint: ${x.nextWu.title}`,
+      detail: 'Shanghainese, a lesson a day.',
+      to: l ? `/lesson/${l.id}/read` : `/lesson/${x.nextWu.id}/checkpoint`,
+      done: did('wu-lesson') || did('wu-checkpoint'),
+    })
+  }
   if (x.features.has('trainers')) steps.push({ id: 'tones', title: 'Tone drill', detail: 'Two minutes of tone pairs: the four tones in real words.', to: '/trainer/tones/pairs', done: did('trainer-tones') })
   const weak = weakTags(x.tagMastery)
     .map((m) => ({ ...m, recall: x.now === undefined ? m.score : recallScore(m, x.now) }))
@@ -81,7 +94,10 @@ export async function loadPlan(now: number, features: ReadonlySet<string>): Prom
     db.mastery.where('kind').equals('tag').toArray(),
     newWordsAddedToday(now),
   ])
-  return planSteps({ due, doneKinds: new Set(sessions.map((s) => s.kind)), next: nextUnit(UNITS, progress, (await getPlacement())?.level), progress, tagMastery, features, now, newToday })
+  const mandarin = UNITS.filter((u) => u.level.startsWith('L'))
+  const wuOn = (await loadSettings()).wu
+  const nextWu = wuOn ? nextUnit(UNITS.filter((u) => u.level.startsWith('S')), progress) : undefined
+  return planSteps({ due, doneKinds: new Set(sessions.map((s) => s.kind)), next: nextUnit(mandarin, progress, (await getPlacement())?.level), nextWu, progress, tagMastery, features, now, newToday })
 }
 
 /** Share of word tokens in everyday example sentences that the N most frequent HSK words cover. */

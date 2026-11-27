@@ -122,9 +122,10 @@ export const ACHIEVEMENTS: AchievementDef[] = [
   def('set-complete', '收藏家', 'shōu cáng jiā', 'Collector', 'Complete a card set.', 'cardSets', 1, { feature: 'cards', xp: 200 }),
   def('garden-25', '园丁', 'yuán dīng', 'Gardener', 'Reach 25 feature levels in your garden.', 'gardenLevels', 25, { feature: 'garden', xp: 300 }),
   // Shanghainese
-  def('wu-first', '侬好', '', 'Nong ho!', 'Answer your first Shanghainese question.', 'wuCorrect', 1, { feature: 'wu', wu: true, xp: 30 }),
+  def('wu-first', '侬好', '', 'Hello!', 'Answer your first Shanghainese question.', 'wuCorrect', 1, { feature: 'wu', wu: true, xp: 30 }),
+  def('wu-unit', '开口', 'kāi kǒu', 'First words of Shanghainese', 'Pass your first Shanghainese unit.', 'unitsS1', 1, { feature: 'wu', xp: 100 }),
   def('wu-100', '上海话', 'shàng hǎi huà', 'Shanghainese', 'Answer 100 Shanghainese questions correctly.', 'wuCorrect', 100, { feature: 'wu', xp: 200 }),
-  def('wu-dialogue', '闲话', 'xián huà', 'First conversation', 'Finish a Shanghainese dialogue.', 'wuDialogues', 1, { feature: 'wu', xp: 100 }),
+  def('wu-dialogue', '闲话', 'xián huà', 'First conversation', 'Finish a Shanghainese dialogue.', 'wuDialogues', 1, { feature: 'wu-dialogues', xp: 100 }),
 ]
 
 export const isUnlocked = (a: AchievementDef, s: Stats) => {

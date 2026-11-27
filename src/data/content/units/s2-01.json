@@ -1,0 +1,308 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "s2-01",
+  "level": "S2",
+  "number": 1,
+  "title": "Saying no, asking questions",
+  "zh": "勿",
+  "wu": true,
+  "theme": "勿, 勿要, 呒没; 伐 and the question words",
+  "lessons": [
+    {
+      "id": "s2-01-1",
+      "title": "Negation: 勿 and 呒没",
+      "article": "s2-neg",
+      "phrases": [
+        "wu-s2-neg-01",
+        "wu-s2-neg-02",
+        "wu-s2-neg-03",
+        "wu-s2-neg-04",
+        "wu-s2-neg-05",
+        "wu-s2-neg-06",
+        "wu-s2-neg-07",
+        "wu-s2-neg-08",
+        "wu-s2-neg-09",
+        "wu-s2-neg-10"
+      ],
+      "drills": [
+        {
+          "generator": "wu-meaning",
+          "params": {
+            "phrases": [
+              "wu-s2-neg-01",
+              "wu-s2-neg-02",
+              "wu-s2-neg-03",
+              "wu-s2-neg-04",
+              "wu-s2-neg-05",
+              "wu-s2-neg-06",
+              "wu-s2-neg-07",
+              "wu-s2-neg-08",
+              "wu-s2-neg-09",
+              "wu-s2-neg-10"
+            ]
+          },
+          "count": 6
+        },
+        {
+          "generator": "wu-from-zh",
+          "params": {
+            "phrases": [
+              "wu-s2-neg-01",
+              "wu-s2-neg-02",
+              "wu-s2-neg-03",
+              "wu-s2-neg-04",
+              "wu-s2-neg-05",
+              "wu-s2-neg-06",
+              "wu-s2-neg-07",
+              "wu-s2-neg-08",
+              "wu-s2-neg-09",
+              "wu-s2-neg-10"
+            ]
+          },
+          "count": 4
+        },
+        {
+          "generator": "wu-type",
+          "params": {
+            "phrases": [
+              "wu-s2-neg-01",
+              "wu-s2-neg-02",
+              "wu-s2-neg-03",
+              "wu-s2-neg-04",
+              "wu-s2-neg-05",
+              "wu-s2-neg-06",
+              "wu-s2-neg-07",
+              "wu-s2-neg-08",
+              "wu-s2-neg-09",
+              "wu-s2-neg-10"
+            ]
+          },
+          "count": 3
+        },
+        {
+          "generator": "wu-sandhi",
+          "params": {
+            "phrases": [
+              "wu-s2-neg-01",
+              "wu-s2-neg-02",
+              "wu-s2-neg-03",
+              "wu-s2-neg-04",
+              "wu-s2-neg-05",
+              "wu-s2-neg-06",
+              "wu-s2-neg-07",
+              "wu-s2-neg-08",
+              "wu-s2-neg-09",
+              "wu-s2-neg-10"
+            ]
+          },
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "s2-01-2",
+      "title": "Questions: 伐 and the question words",
+      "article": "s2-question",
+      "phrases": [
+        "wu-s2-question-01",
+        "wu-s2-question-02",
+        "wu-s2-question-03",
+        "wu-s2-question-04",
+        "wu-s2-question-05",
+        "wu-s2-question-06",
+        "wu-s2-question-07",
+        "wu-s2-question-08",
+        "wu-s2-question-09",
+        "wu-s2-question-10"
+      ],
+      "drills": [
+        {
+          "generator": "wu-meaning",
+          "params": {
+            "phrases": [
+              "wu-s2-question-01",
+              "wu-s2-question-02",
+              "wu-s2-question-03",
+              "wu-s2-question-04",
+              "wu-s2-question-05",
+              "wu-s2-question-06",
+              "wu-s2-question-07",
+              "wu-s2-question-08",
+              "wu-s2-question-09",
+              "wu-s2-question-10"
+            ]
+          },
+          "count": 6
+        },
+        {
+          "generator": "wu-from-zh",
+          "params": {
+            "phrases": [
+              "wu-s2-question-01",
+              "wu-s2-question-02",
+              "wu-s2-question-03",
+              "wu-s2-question-04",
+              "wu-s2-question-05",
+              "wu-s2-question-06",
+              "wu-s2-question-07",
+              "wu-s2-question-08",
+              "wu-s2-question-09",
+              "wu-s2-question-10"
+            ]
+          },
+          "count": 4
+        },
+        {
+          "generator": "wu-type",
+          "params": {
+            "phrases": [
+              "wu-s2-question-01",
+              "wu-s2-question-02",
+              "wu-s2-question-03",
+              "wu-s2-question-04",
+              "wu-s2-question-05",
+              "wu-s2-question-06",
+              "wu-s2-question-07",
+              "wu-s2-question-08",
+              "wu-s2-question-09",
+              "wu-s2-question-10"
+            ]
+          },
+          "count": 3
+        },
+        {
+          "generator": "wu-sandhi",
+          "params": {
+            "phrases": [
+              "wu-s2-question-01",
+              "wu-s2-question-02",
+              "wu-s2-question-03",
+              "wu-s2-question-04",
+              "wu-s2-question-05",
+              "wu-s2-question-06",
+              "wu-s2-question-07",
+              "wu-s2-question-08",
+              "wu-s2-question-09",
+              "wu-s2-question-10"
+            ]
+          },
+          "count": 2
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "wu-meaning",
+      "params": {
+        "phrases": [
+          "wu-s2-neg-01",
+          "wu-s2-neg-02",
+          "wu-s2-neg-03",
+          "wu-s2-neg-04",
+          "wu-s2-neg-05",
+          "wu-s2-neg-06",
+          "wu-s2-neg-07",
+          "wu-s2-neg-08",
+          "wu-s2-neg-09",
+          "wu-s2-neg-10",
+          "wu-s2-question-01",
+          "wu-s2-question-02",
+          "wu-s2-question-03",
+          "wu-s2-question-04",
+          "wu-s2-question-05",
+          "wu-s2-question-06",
+          "wu-s2-question-07",
+          "wu-s2-question-08",
+          "wu-s2-question-09",
+          "wu-s2-question-10"
+        ]
+      },
+      "count": 6
+    },
+    {
+      "generator": "wu-from-zh",
+      "params": {
+        "phrases": [
+          "wu-s2-neg-01",
+          "wu-s2-neg-02",
+          "wu-s2-neg-03",
+          "wu-s2-neg-04",
+          "wu-s2-neg-05",
+          "wu-s2-neg-06",
+          "wu-s2-neg-07",
+          "wu-s2-neg-08",
+          "wu-s2-neg-09",
+          "wu-s2-neg-10",
+          "wu-s2-question-01",
+          "wu-s2-question-02",
+          "wu-s2-question-03",
+          "wu-s2-question-04",
+          "wu-s2-question-05",
+          "wu-s2-question-06",
+          "wu-s2-question-07",
+          "wu-s2-question-08",
+          "wu-s2-question-09",
+          "wu-s2-question-10"
+        ]
+      },
+      "count": 4
+    },
+    {
+      "generator": "wu-type",
+      "params": {
+        "phrases": [
+          "wu-s2-neg-01",
+          "wu-s2-neg-02",
+          "wu-s2-neg-03",
+          "wu-s2-neg-04",
+          "wu-s2-neg-05",
+          "wu-s2-neg-06",
+          "wu-s2-neg-07",
+          "wu-s2-neg-08",
+          "wu-s2-neg-09",
+          "wu-s2-neg-10",
+          "wu-s2-question-01",
+          "wu-s2-question-02",
+          "wu-s2-question-03",
+          "wu-s2-question-04",
+          "wu-s2-question-05",
+          "wu-s2-question-06",
+          "wu-s2-question-07",
+          "wu-s2-question-08",
+          "wu-s2-question-09",
+          "wu-s2-question-10"
+        ]
+      },
+      "count": 3
+    },
+    {
+      "generator": "wu-sandhi",
+      "params": {
+        "phrases": [
+          "wu-s2-neg-01",
+          "wu-s2-neg-02",
+          "wu-s2-neg-03",
+          "wu-s2-neg-04",
+          "wu-s2-neg-05",
+          "wu-s2-neg-06",
+          "wu-s2-neg-07",
+          "wu-s2-neg-08",
+          "wu-s2-neg-09",
+          "wu-s2-neg-10",
+          "wu-s2-question-01",
+          "wu-s2-question-02",
+          "wu-s2-question-03",
+          "wu-s2-question-04",
+          "wu-s2-question-05",
+          "wu-s2-question-06",
+          "wu-s2-question-07",
+          "wu-s2-question-08",
+          "wu-s2-question-09",
+          "wu-s2-question-10"
+        ]
+      },
+      "count": 2
+    }
+  ]
+}

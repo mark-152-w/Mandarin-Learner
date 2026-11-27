@@ -6,11 +6,14 @@ import { loadHandwritten } from './content'
 import { sentencesUpTo } from './sentences'
 import { mulberry32 } from './rng'
 import type { DrillContext } from '../engine/drills'
+import { loadRecordings, loadWuPhrases } from './wu'
 
-export async function drillContext(unit: Unit, lessonWords: string[] = [], seed = Date.now()): Promise<DrillContext> {
+export async function drillContext(unit: Unit, lessonWords: string[] = [], seed = Date.now(), lessonWu: string[] = []): Promise<DrillContext> {
   const lv = (HSK_LEVELS.includes(unit.level as HskLevel) ? unit.level : 'L2') as HskLevel
   const [words, chars, radicals, sentences, handwritten] = await Promise.all([wordsUpTo(lv), loadChars(), loadRadicals(), sentencesUpTo(lv), loadHandwritten()])
   const map = new Map<string, Word>(words.map((w) => [w.id, w]))
+  const isWu = unit.level.startsWith('S')
+  const [wu, wuReadings, recordings] = isWu ? await Promise.all([loadWuPhrases(), import('../data/wu-readings.json').then((m) => m.default.chars), loadRecordings()]) : [undefined, undefined, undefined]
   return {
     rng: mulberry32(seed),
     words: map,
@@ -21,5 +24,9 @@ export async function drillContext(unit: Unit, lessonWords: string[] = [], seed 
     audio: mandarinVoices().length > 0,
     handwritten,
     lessonWords: lessonWords.flatMap((id) => (map.get(id) ? [map.get(id)!] : [])),
+    wu,
+    lessonWu,
+    wuReadings,
+    recorded: recordings ? new Set(Object.keys(recordings)) : undefined,
   }
 }

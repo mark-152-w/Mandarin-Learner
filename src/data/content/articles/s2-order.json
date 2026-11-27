@@ -1,0 +1,48 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "s2-order",
+  "level": "S2",
+  "title": "Word order and 拨",
+  "zh": "语序",
+  "py": "yǔ xù",
+  "summary": "Shanghainese is subject–verb–object like Mandarin. The differences are in small places: where adverbs go, the verb **拨** *give* (which also makes passives), and a sentence-final 伊讲.",
+  "tags": [
+    "wu.order"
+  ],
+  "sections": [
+    {
+      "heading": "Adverbs",
+      "body": "Older speakers can put an adverb after the verb (侬走先); younger speakers, like Mandarin, put it before: {{wu:侬先走|⁶non ¹shi ⁵tseu}}.",
+      "phrases": [
+        "wu-s2-order-01"
+      ]
+    },
+    {
+      "heading": "拨: give, and the passive",
+      "body": "{{wu:拨|⁷peq}} is *give* (Mandarin {{zh:给|gěi}}). Shen (2016) describes a passive with 拨, like Mandarin {{zh:被|bèi}}: the thing affected first, then 拨 + who did it.",
+      "pattern": "thing + 拨 + doer + verb",
+      "phrases": [
+        "wu-s2-order-02",
+        "wu-s2-order-03"
+      ]
+    },
+    {
+      "heading": "伊讲 at the end",
+      "body": "A Shanghainese peculiarity: 伊 or 伊讲 *he says* after a clause shows that what happened wasn’t what the speaker expected.",
+      "phrases": [
+        "wu-s2-order-04"
+      ]
+    },
+    {
+      "heading": "Plurals of people: 拉",
+      "body": "After a word for people, **拉** makes *that group*.",
+      "phrases": [
+        "wu-s2-order-06"
+      ]
+    },
+    {
+      "heading": "Sources",
+      "body": "**Sources.** Zhu Xiaonong, *A Grammar of Shanghai Wu* (2006); Qian Nairong, *上海话语法* (1997); Xu & Tang (1988); Shen (2016) on 拨; as summarised in Wikipedia's *Shanghainese* article. Readings: Wiktionary."
+    }
+  ]
+}

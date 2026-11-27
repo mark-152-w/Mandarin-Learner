@@ -132,6 +132,36 @@
    "family": "wu",
    "label": "Wugniu spelling",
    "description": "The Shanghainese romanisation is off."
+  },
+  {
+   "id": "wu.voicing",
+   "family": "wu",
+   "label": "Voiced or voiceless initial",
+   "description": "Shanghainese keeps voiced b d g v z: 皮 bi is not pi."
+  },
+  {
+   "id": "wu.checked",
+   "family": "wu",
+   "label": "The glottal stop (-q)",
+   "description": "A checked syllable ends in a glottal stop, written -q: 吃 chiq."
+  },
+  {
+   "id": "wu.aspiration",
+   "family": "wu",
+   "label": "Aspiration",
+   "description": "ph th kh tsh ch are breathy; p t k ts c are not."
+  },
+  {
+   "id": "wu.reading",
+   "family": "wu",
+   "label": "Literary or colloquial reading",
+   "description": "Many characters have a literary and an everyday reading: 人 zen in 人民, gnin in 上海人."
+  },
+  {
+   "id": "wu.sandhi",
+   "family": "wu",
+   "label": "Tone sandhi",
+   "description": "In a word said together, the first syllable decides the contour."
   }
  ]
 }

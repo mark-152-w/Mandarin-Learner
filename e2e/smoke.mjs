@@ -169,6 +169,29 @@ check('the measure-word, particle and character trainers run', async (page) => {
   assert(st.trainer_mw && st.trainer_particles && st.trainer_chars, `trainer stats: ${JSON.stringify(st).slice(0, 200)}`)
 })
 
+check('Shanghainese: the track, a lesson with its phrases (no recording yet), practice to a chest; the recorder', async (page) => {
+  await page.goto(BASE + '#/course')
+  await page.waitForSelector('text=Sounds of Shanghainese')
+  await page.goto(BASE + '#/lesson/s1-01-1/read')
+  await page.waitForSelector('section[aria-label="New phrases"]')
+  await page.waitForSelector('text=no recording yet')
+  assert((await page.$$('section[aria-label="New phrases"] ruby')).length >= 2, 'Wugniu over the characters')
+  await page.click('button:has-text("Practise")')
+  await playSession(page, 30)
+  await page.waitForSelector('button[aria-label^="Open the"]', { timeout: 5000 })
+  await page.click('button[aria-label^="Open the"]', { force: true })
+  await page.waitForSelector('text=XP')
+  assert((await rows(page, 'srs')).some((c) => c.kind === 'wu'), 'phrases joined the deck as wu cards')
+  const st = (await rows(page, 'kv')).find((r) => r.key === 'stats')?.value ?? {}
+  assert(st.wuCorrect >= 0, 'Shanghainese answers counted')
+  await page.goto(BASE + '#/lesson/s1-00-5/read')
+  await page.waitForSelector('text=Words share one contour')
+  await page.waitForSelector('table')
+  await page.goto(BASE + '#/settings/record')
+  await page.waitForSelector('text=Record Shanghainese')
+  await page.waitForSelector('button:has-text("Record")')
+})
+
 check('review: new words join the deck and their cards play', async (page) => {
   await page.goto(BASE + '#/review')
   await page.waitForSelector('button[aria-label="End session"]', { timeout: 30000 })

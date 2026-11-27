@@ -1,0 +1,44 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "s2-neg",
+  "level": "S2",
+  "title": "Negation: 勿 and 呒没",
+  "zh": "否定",
+  "py": "fǒu dìng",
+  "summary": "Where Mandarin says 不, Shanghainese says **勿**. Where Mandarin says 没有, Shanghainese says **呒没**.",
+  "tags": [
+    "wu.neg"
+  ],
+  "sections": [
+    {
+      "heading": "勿: not",
+      "body": "{{wu:勿|⁸veq}} goes before verbs and adjectives, exactly where Mandarin puts {{zh:不|bù}}: {{wu:勿是|⁶veq₈-zy₆}}, {{wu:勿去|⁸veq ⁵chi}}, {{wu:勿好|⁸veq ⁵hau}}.",
+      "pattern": "勿 + verb / adjective",
+      "phrases": [
+        "wu-s2-neg-03",
+        "wu-s1-be-07",
+        "wu-s2-neg-04"
+      ]
+    },
+    {
+      "heading": "勿要: don’t",
+      "body": "Telling someone not to do something: {{wu:勿要|⁸veq-iau}} (Mandarin {{zh:不要|bù yào}}, {{zh:别|bié}}). In speech it often runs together into one syllable, written 覅.",
+      "phrases": [
+        "wu-s2-neg-05",
+        "wu-s2-neg-09"
+      ]
+    },
+    {
+      "heading": "呒没: haven’t, there isn’t",
+      "body": "{{wu:呒没|⁶m-meq}} negates having and existing, and finished actions (with 过), like Mandarin {{zh:没有|méi yǒu}}.",
+      "phrases": [
+        "wu-s2-neg-06",
+        "wu-s2-aspect-10"
+      ]
+    },
+    {
+      "heading": "Sources",
+      "body": "**Sources.** Zhu Xiaonong, *A Grammar of Shanghai Wu* (2006); Qian Nairong, *上海话语法* (1997); Xu & Tang (1988); Shen (2016) on 拨; as summarised in Wikipedia's *Shanghainese* article. Readings: Wiktionary."
+    }
+  ]
+}

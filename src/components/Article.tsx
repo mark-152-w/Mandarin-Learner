@@ -1,4 +1,5 @@
 // Renders an article: sections with markdown-lite, a pattern box, a table, examples, and generated panels.
+import { WuPhraseList, WuSandhiPanel, WuTonesPanel } from './Wu'
 import { useEffect, useState } from 'react'
 import type { Article as A } from '../types/content.gen'
 import { useSettings } from '../db/settings'
@@ -86,7 +87,7 @@ function ContrastsPanel() {
   )
 }
 
-const PANELS = { tones: TonesPanel, strokes: StrokesPanel, radicals: RadicalsPanel, contrasts: ContrastsPanel }
+const PANELS = { tones: TonesPanel, strokes: StrokesPanel, radicals: RadicalsPanel, contrasts: ContrastsPanel, 'wu-tones': WuTonesPanel, 'wu-sandhi': WuSandhiPanel }
 
 export function ArticleView({ a }: { a: A }) {
   const s = useSettings()
@@ -154,6 +155,7 @@ export function ArticleView({ a }: { a: A }) {
                 ))}
               </ul>
             )}
+            {sec.phrases && <WuPhraseList ids={sec.phrases} />}
             {Panel && <Panel />}
           </Card>
         )

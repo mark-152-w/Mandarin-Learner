@@ -10,7 +10,7 @@ test('every source has an allowed licence, a URL and a version', () => {
   for (const [k, s] of Object.entries(sources)) {
     assert.ok(ALLOWED.some((re) => re.test(s.licence)) && !REJECTED.test(s.licence), `${k}: ${s.licence}`)
     assert.ok(s.url && s.licenceUrl, k)
-    assert.ok(s.commit || s.npm || s.files || s.stream, `${k} is pinned or dated`)
+    assert.ok(s.commit || s.npm || s.files || s.stream || s.revised, `${k} is pinned or dated`)
   }
 })
 

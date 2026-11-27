@@ -283,6 +283,12 @@ for (const file of files('src/data/content', ['.json'])) walk(file, readJson(fil
   const itemIds = new Set([...files('src/data/content/exercises', ['.json'])].flatMap((f) => readJson(f).items.map((x) => x.id)))
   const errorIds = new Set(readJson('src/data/errors.json').items.map((t) => t.id))
   for (const t of readJson('src/data/tags.json').items) if (t.article && !articleIds.has(t.article)) err('src/data/tags.json', `${t.id}: no article ${t.article}`)
+  const phraseIds = new Set([...files('src/data/content/wu', ['.json'])].flatMap((f) => readJson(f).items.map((x) => x.id)))
+  for (const f of files('src/data/content', ['.json'])) {
+    const d = readJson(f)
+    for (const sec of d.sections ?? []) for (const id of sec.phrases ?? []) if (!phraseIds.has(id)) err(f, `no phrase ${id}`)
+    for (const l of d.lessons ?? []) for (const id of l.phrases ?? []) if (!phraseIds.has(id)) err(f, `${l.id}: no phrase ${id}`)
+  }
   for (const f of files('src/data/content', ['.json'])) {
     const d = readJson(f)
     for (const t of d.tags ?? []) if (!tagIds.has(t)) err(f, `unknown tag ${t}`)

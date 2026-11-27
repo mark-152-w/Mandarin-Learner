@@ -1,0 +1,449 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "s1-03",
+  "level": "S1",
+  "number": 3,
+  "title": "Numbers and money",
+  "zh": "几钿",
+  "wu": true,
+  "theme": "Counting, prices and shopping",
+  "lessons": [
+    {
+      "id": "s1-03-1",
+      "title": "一、两、三…",
+      "phrases": [
+        "wu-s1-numbers-01",
+        "wu-s1-numbers-02",
+        "wu-s1-numbers-03",
+        "wu-s1-numbers-04",
+        "wu-s1-numbers-05",
+        "wu-s1-numbers-06",
+        "wu-s1-numbers-07",
+        "wu-s1-numbers-08"
+      ],
+      "drills": [
+        {
+          "generator": "wu-meaning",
+          "params": {
+            "phrases": [
+              "wu-s1-numbers-01",
+              "wu-s1-numbers-02",
+              "wu-s1-numbers-03",
+              "wu-s1-numbers-04",
+              "wu-s1-numbers-05",
+              "wu-s1-numbers-06",
+              "wu-s1-numbers-07",
+              "wu-s1-numbers-08"
+            ]
+          },
+          "count": 6
+        },
+        {
+          "generator": "wu-from-zh",
+          "params": {
+            "phrases": [
+              "wu-s1-numbers-01",
+              "wu-s1-numbers-02",
+              "wu-s1-numbers-03",
+              "wu-s1-numbers-04",
+              "wu-s1-numbers-05",
+              "wu-s1-numbers-06",
+              "wu-s1-numbers-07",
+              "wu-s1-numbers-08"
+            ]
+          },
+          "count": 4
+        },
+        {
+          "generator": "wu-type",
+          "params": {
+            "phrases": [
+              "wu-s1-numbers-01",
+              "wu-s1-numbers-02",
+              "wu-s1-numbers-03",
+              "wu-s1-numbers-04",
+              "wu-s1-numbers-05",
+              "wu-s1-numbers-06",
+              "wu-s1-numbers-07",
+              "wu-s1-numbers-08"
+            ]
+          },
+          "count": 3
+        },
+        {
+          "generator": "wu-sandhi",
+          "params": {
+            "phrases": [
+              "wu-s1-numbers-01",
+              "wu-s1-numbers-02",
+              "wu-s1-numbers-03",
+              "wu-s1-numbers-04",
+              "wu-s1-numbers-05",
+              "wu-s1-numbers-06",
+              "wu-s1-numbers-07",
+              "wu-s1-numbers-08"
+            ]
+          },
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "s1-03-2",
+      "title": "九、十、廿…",
+      "phrases": [
+        "wu-s1-numbers-09",
+        "wu-s1-numbers-10",
+        "wu-s1-numbers-11",
+        "wu-s1-numbers-12",
+        "wu-s1-numbers-13",
+        "wu-s1-numbers-14",
+        "wu-s1-numbers-15"
+      ],
+      "drills": [
+        {
+          "generator": "wu-meaning",
+          "params": {
+            "phrases": [
+              "wu-s1-numbers-09",
+              "wu-s1-numbers-10",
+              "wu-s1-numbers-11",
+              "wu-s1-numbers-12",
+              "wu-s1-numbers-13",
+              "wu-s1-numbers-14",
+              "wu-s1-numbers-15"
+            ]
+          },
+          "count": 6
+        },
+        {
+          "generator": "wu-from-zh",
+          "params": {
+            "phrases": [
+              "wu-s1-numbers-09",
+              "wu-s1-numbers-10",
+              "wu-s1-numbers-11",
+              "wu-s1-numbers-12",
+              "wu-s1-numbers-13",
+              "wu-s1-numbers-14",
+              "wu-s1-numbers-15"
+            ]
+          },
+          "count": 4
+        },
+        {
+          "generator": "wu-type",
+          "params": {
+            "phrases": [
+              "wu-s1-numbers-09",
+              "wu-s1-numbers-10",
+              "wu-s1-numbers-11",
+              "wu-s1-numbers-12",
+              "wu-s1-numbers-13",
+              "wu-s1-numbers-14",
+              "wu-s1-numbers-15"
+            ]
+          },
+          "count": 3
+        },
+        {
+          "generator": "wu-sandhi",
+          "params": {
+            "phrases": [
+              "wu-s1-numbers-09",
+              "wu-s1-numbers-10",
+              "wu-s1-numbers-11",
+              "wu-s1-numbers-12",
+              "wu-s1-numbers-13",
+              "wu-s1-numbers-14",
+              "wu-s1-numbers-15"
+            ]
+          },
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "s1-03-3",
+      "title": "钞票、几钿、搿个几钿…",
+      "phrases": [
+        "wu-s1-money-01",
+        "wu-s1-money-02",
+        "wu-s1-money-03",
+        "wu-s1-money-04",
+        "wu-s1-money-05",
+        "wu-s1-money-06"
+      ],
+      "drills": [
+        {
+          "generator": "wu-meaning",
+          "params": {
+            "phrases": [
+              "wu-s1-money-01",
+              "wu-s1-money-02",
+              "wu-s1-money-03",
+              "wu-s1-money-04",
+              "wu-s1-money-05",
+              "wu-s1-money-06"
+            ]
+          },
+          "count": 6
+        },
+        {
+          "generator": "wu-from-zh",
+          "params": {
+            "phrases": [
+              "wu-s1-money-01",
+              "wu-s1-money-02",
+              "wu-s1-money-03",
+              "wu-s1-money-04",
+              "wu-s1-money-05",
+              "wu-s1-money-06"
+            ]
+          },
+          "count": 4
+        },
+        {
+          "generator": "wu-type",
+          "params": {
+            "phrases": [
+              "wu-s1-money-01",
+              "wu-s1-money-02",
+              "wu-s1-money-03",
+              "wu-s1-money-04",
+              "wu-s1-money-05",
+              "wu-s1-money-06"
+            ]
+          },
+          "count": 3
+        },
+        {
+          "generator": "wu-sandhi",
+          "params": {
+            "phrases": [
+              "wu-s1-money-01",
+              "wu-s1-money-02",
+              "wu-s1-money-03",
+              "wu-s1-money-04",
+              "wu-s1-money-05",
+              "wu-s1-money-06"
+            ]
+          },
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "s1-03-4",
+      "title": "老贵个、便宜一眼好伐、买…",
+      "phrases": [
+        "wu-s1-money-07",
+        "wu-s1-money-08",
+        "wu-s1-money-09",
+        "wu-s1-money-10",
+        "wu-s1-money-11",
+        "wu-s1-money-12"
+      ],
+      "drills": [
+        {
+          "generator": "wu-meaning",
+          "params": {
+            "phrases": [
+              "wu-s1-money-07",
+              "wu-s1-money-08",
+              "wu-s1-money-09",
+              "wu-s1-money-10",
+              "wu-s1-money-11",
+              "wu-s1-money-12"
+            ]
+          },
+          "count": 6
+        },
+        {
+          "generator": "wu-from-zh",
+          "params": {
+            "phrases": [
+              "wu-s1-money-07",
+              "wu-s1-money-08",
+              "wu-s1-money-09",
+              "wu-s1-money-10",
+              "wu-s1-money-11",
+              "wu-s1-money-12"
+            ]
+          },
+          "count": 4
+        },
+        {
+          "generator": "wu-type",
+          "params": {
+            "phrases": [
+              "wu-s1-money-07",
+              "wu-s1-money-08",
+              "wu-s1-money-09",
+              "wu-s1-money-10",
+              "wu-s1-money-11",
+              "wu-s1-money-12"
+            ]
+          },
+          "count": 3
+        },
+        {
+          "generator": "wu-sandhi",
+          "params": {
+            "phrases": [
+              "wu-s1-money-07",
+              "wu-s1-money-08",
+              "wu-s1-money-09",
+              "wu-s1-money-10",
+              "wu-s1-money-11",
+              "wu-s1-money-12"
+            ]
+          },
+          "count": 2
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "wu-meaning",
+      "params": {
+        "phrases": [
+          "wu-s1-numbers-01",
+          "wu-s1-numbers-02",
+          "wu-s1-numbers-03",
+          "wu-s1-numbers-04",
+          "wu-s1-numbers-05",
+          "wu-s1-numbers-06",
+          "wu-s1-numbers-07",
+          "wu-s1-numbers-08",
+          "wu-s1-numbers-09",
+          "wu-s1-numbers-10",
+          "wu-s1-numbers-11",
+          "wu-s1-numbers-12",
+          "wu-s1-numbers-13",
+          "wu-s1-numbers-14",
+          "wu-s1-numbers-15",
+          "wu-s1-money-01",
+          "wu-s1-money-02",
+          "wu-s1-money-03",
+          "wu-s1-money-04",
+          "wu-s1-money-05",
+          "wu-s1-money-06",
+          "wu-s1-money-07",
+          "wu-s1-money-08",
+          "wu-s1-money-09",
+          "wu-s1-money-10",
+          "wu-s1-money-11",
+          "wu-s1-money-12"
+        ]
+      },
+      "count": 6
+    },
+    {
+      "generator": "wu-from-zh",
+      "params": {
+        "phrases": [
+          "wu-s1-numbers-01",
+          "wu-s1-numbers-02",
+          "wu-s1-numbers-03",
+          "wu-s1-numbers-04",
+          "wu-s1-numbers-05",
+          "wu-s1-numbers-06",
+          "wu-s1-numbers-07",
+          "wu-s1-numbers-08",
+          "wu-s1-numbers-09",
+          "wu-s1-numbers-10",
+          "wu-s1-numbers-11",
+          "wu-s1-numbers-12",
+          "wu-s1-numbers-13",
+          "wu-s1-numbers-14",
+          "wu-s1-numbers-15",
+          "wu-s1-money-01",
+          "wu-s1-money-02",
+          "wu-s1-money-03",
+          "wu-s1-money-04",
+          "wu-s1-money-05",
+          "wu-s1-money-06",
+          "wu-s1-money-07",
+          "wu-s1-money-08",
+          "wu-s1-money-09",
+          "wu-s1-money-10",
+          "wu-s1-money-11",
+          "wu-s1-money-12"
+        ]
+      },
+      "count": 4
+    },
+    {
+      "generator": "wu-type",
+      "params": {
+        "phrases": [
+          "wu-s1-numbers-01",
+          "wu-s1-numbers-02",
+          "wu-s1-numbers-03",
+          "wu-s1-numbers-04",
+          "wu-s1-numbers-05",
+          "wu-s1-numbers-06",
+          "wu-s1-numbers-07",
+          "wu-s1-numbers-08",
+          "wu-s1-numbers-09",
+          "wu-s1-numbers-10",
+          "wu-s1-numbers-11",
+          "wu-s1-numbers-12",
+          "wu-s1-numbers-13",
+          "wu-s1-numbers-14",
+          "wu-s1-numbers-15",
+          "wu-s1-money-01",
+          "wu-s1-money-02",
+          "wu-s1-money-03",
+          "wu-s1-money-04",
+          "wu-s1-money-05",
+          "wu-s1-money-06",
+          "wu-s1-money-07",
+          "wu-s1-money-08",
+          "wu-s1-money-09",
+          "wu-s1-money-10",
+          "wu-s1-money-11",
+          "wu-s1-money-12"
+        ]
+      },
+      "count": 3
+    },
+    {
+      "generator": "wu-sandhi",
+      "params": {
+        "phrases": [
+          "wu-s1-numbers-01",
+          "wu-s1-numbers-02",
+          "wu-s1-numbers-03",
+          "wu-s1-numbers-04",
+          "wu-s1-numbers-05",
+          "wu-s1-numbers-06",
+          "wu-s1-numbers-07",
+          "wu-s1-numbers-08",
+          "wu-s1-numbers-09",
+          "wu-s1-numbers-10",
+          "wu-s1-numbers-11",
+          "wu-s1-numbers-12",
+          "wu-s1-numbers-13",
+          "wu-s1-numbers-14",
+          "wu-s1-numbers-15",
+          "wu-s1-money-01",
+          "wu-s1-money-02",
+          "wu-s1-money-03",
+          "wu-s1-money-04",
+          "wu-s1-money-05",
+          "wu-s1-money-06",
+          "wu-s1-money-07",
+          "wu-s1-money-08",
+          "wu-s1-money-09",
+          "wu-s1-money-10",
+          "wu-s1-money-11",
+          "wu-s1-money-12"
+        ]
+      },
+      "count": 2
+    }
+  ]
+}

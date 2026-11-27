@@ -127,6 +127,8 @@ body {
 .zh { font-family: var(--font-song); }
 .font-kai { font-family: var(--font-kai); font-weight: normal; }
 .py { font-family: var(--font-serif); }
+.wu-rom { font-family: var(--font-serif); letter-spacing: 0.01em; }
+.wu-rom sup { font-size: 0.6em; margin-right: 0.08em; color: var(--color-accent); }
 ruby { ruby-position: over; }
 rt { font-family: var(--font-serif); font-size: 0.5em; letter-spacing: 0; }
 .tone-1 { color: var(--t1); }

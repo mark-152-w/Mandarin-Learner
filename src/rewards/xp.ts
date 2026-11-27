@@ -19,6 +19,7 @@ export const BASE_XP: Record<ItemType, number> = {
   'self-graded': 6,
   cloze: 7,
   pinyin: 8,
+  wugniu: 8,
   tiles: 10,
   write: 10,
   dictation: 10,

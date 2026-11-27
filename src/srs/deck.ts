@@ -7,6 +7,8 @@ import { bumpStatsExternal, progressQuestsExternal } from '../rewards/service'
 import { examplesFor } from '../lib/sentences'
 import type { HanChar } from '../lib/lexicon'
 import type { Rng } from '../lib/rng'
+import { wuFromMandarinItem, wuMeaningItem, wuTypeItem } from '../engine/wu'
+import type { WuPhrase } from '../lib/wu'
 import { audioPickItem, enZhItem, guessItem, listenItem, meaningItem, pairItem, pinyinItem, toneItem, writeItem } from '../engine/generators'
 import type { Verdict } from '../engine/grader'
 import { isDue, isKnown, newCard, ratingFor, retrievability, reviewCard, setRetention, State, writeRating, type SrsCard, type SrsDir } from './fsrs'
@@ -110,6 +112,15 @@ export async function addWord(lex: string, now: number, hasVoice: boolean, taugh
   return true
 }
 
+/** A Shanghainese phrase's card (kind and direction 'wu'; `lex` holds the phrase id). */
+export const wuCardId = (phrase: string) => `wu:${phrase}:wu`
+export async function addWuPhrase(phrase: string, now: number): Promise<boolean> {
+  const id = wuCardId(phrase)
+  if (await db.srs.get(id)) return false
+  await db.srs.put({ ...newCard({ id, kind: 'wu', dir: 'wu', lex: phrase }, now), due: now + DAY, taught: true })
+  return true
+}
+
 const isFirstCard = (c: SrsCard) => c.dir === 'zh-en'
 
 export async function wordsAddedToday(now: number): Promise<string[]> {
@@ -187,7 +198,16 @@ const listOf = (m: Map<string, Word>): Word[] => {
  * Turn a card into an exercise, falling back to a simpler direction when the ideal one isn't possible. A new
  * word's first card is a guess from a sentence, when one exists.
  */
-export function cardToItem(card: SrsCard, words: Map<string, Word>, chars: Map<string, HanChar>, sentences: Sentence[], rng: Rng, hasVoice: boolean): DeckItem | null {
+export function cardToItem(card: SrsCard, words: Map<string, Word>, chars: Map<string, HanChar>, sentences: Sentence[], rng: Rng, hasVoice: boolean, wu?: Map<string, WuPhrase>): DeckItem | null {
+  if (card.kind === 'wu') {
+    // a Shanghainese phrase: meaning, then Mandarin → Shanghainese, then (for words) typing its Wugniu, in turn
+    const p = wu?.get(card.lex)
+    if (!p) return null
+    const pool = [...wu!.values()]
+    const turn = card.reps % 3
+    const it = (turn === 2 && p.kind === 'word' ? wuTypeItem(p) : null) ?? (turn === 1 ? wuFromMandarinItem(p, pool, rng) : null) ?? wuMeaningItem(p, pool, rng)
+    return it ? { ...it, id: `srs:${card.id}`, card: card.id } : null
+  }
   const w = words.get(card.lex)
   if (!w) return null
   const pool = listOf(words)

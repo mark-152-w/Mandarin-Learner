@@ -1,0 +1,440 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "s1-02",
+  "level": "S1",
+  "number": 2,
+  "title": "Being and having",
+  "zh": "是勿是",
+  "wu": true,
+  "theme": "是 / 勿是, 有 / 呒没, 辣海, and very",
+  "lessons": [
+    {
+      "id": "s1-02-1",
+      "title": "是、勿是、有…",
+      "phrases": [
+        "wu-s1-be-01",
+        "wu-s1-be-02",
+        "wu-s1-be-03",
+        "wu-s1-be-04",
+        "wu-s1-be-05",
+        "wu-s1-be-06",
+        "wu-s1-be-07"
+      ],
+      "drills": [
+        {
+          "generator": "wu-meaning",
+          "params": {
+            "phrases": [
+              "wu-s1-be-01",
+              "wu-s1-be-02",
+              "wu-s1-be-03",
+              "wu-s1-be-04",
+              "wu-s1-be-05",
+              "wu-s1-be-06",
+              "wu-s1-be-07"
+            ]
+          },
+          "count": 6
+        },
+        {
+          "generator": "wu-from-zh",
+          "params": {
+            "phrases": [
+              "wu-s1-be-01",
+              "wu-s1-be-02",
+              "wu-s1-be-03",
+              "wu-s1-be-04",
+              "wu-s1-be-05",
+              "wu-s1-be-06",
+              "wu-s1-be-07"
+            ]
+          },
+          "count": 4
+        },
+        {
+          "generator": "wu-type",
+          "params": {
+            "phrases": [
+              "wu-s1-be-01",
+              "wu-s1-be-02",
+              "wu-s1-be-03",
+              "wu-s1-be-04",
+              "wu-s1-be-05",
+              "wu-s1-be-06",
+              "wu-s1-be-07"
+            ]
+          },
+          "count": 3
+        },
+        {
+          "generator": "wu-sandhi",
+          "params": {
+            "phrases": [
+              "wu-s1-be-01",
+              "wu-s1-be-02",
+              "wu-s1-be-03",
+              "wu-s1-be-04",
+              "wu-s1-be-05",
+              "wu-s1-be-06",
+              "wu-s1-be-07"
+            ]
+          },
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "s1-02-2",
+      "title": "侬有辰光伐、我呒没辰光、伊辣海伐…",
+      "phrases": [
+        "wu-s1-be-08",
+        "wu-s1-be-09",
+        "wu-s1-be-10",
+        "wu-s1-be-11",
+        "wu-s1-be-12",
+        "wu-s1-be-13",
+        "wu-s1-be-14"
+      ],
+      "drills": [
+        {
+          "generator": "wu-meaning",
+          "params": {
+            "phrases": [
+              "wu-s1-be-08",
+              "wu-s1-be-09",
+              "wu-s1-be-10",
+              "wu-s1-be-11",
+              "wu-s1-be-12",
+              "wu-s1-be-13",
+              "wu-s1-be-14"
+            ]
+          },
+          "count": 6
+        },
+        {
+          "generator": "wu-from-zh",
+          "params": {
+            "phrases": [
+              "wu-s1-be-08",
+              "wu-s1-be-09",
+              "wu-s1-be-10",
+              "wu-s1-be-11",
+              "wu-s1-be-12",
+              "wu-s1-be-13",
+              "wu-s1-be-14"
+            ]
+          },
+          "count": 4
+        },
+        {
+          "generator": "wu-type",
+          "params": {
+            "phrases": [
+              "wu-s1-be-08",
+              "wu-s1-be-09",
+              "wu-s1-be-10",
+              "wu-s1-be-11",
+              "wu-s1-be-12",
+              "wu-s1-be-13",
+              "wu-s1-be-14"
+            ]
+          },
+          "count": 3
+        },
+        {
+          "generator": "wu-sandhi",
+          "params": {
+            "phrases": [
+              "wu-s1-be-08",
+              "wu-s1-be-09",
+              "wu-s1-be-10",
+              "wu-s1-be-11",
+              "wu-s1-be-12",
+              "wu-s1-be-13",
+              "wu-s1-be-14"
+            ]
+          },
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "s1-02-3",
+      "title": "交关、老、蛮…",
+      "phrases": [
+        "wu-s1-degree-01",
+        "wu-s1-degree-02",
+        "wu-s1-degree-03",
+        "wu-s1-degree-04",
+        "wu-s1-degree-05",
+        "wu-s1-degree-06"
+      ],
+      "drills": [
+        {
+          "generator": "wu-meaning",
+          "params": {
+            "phrases": [
+              "wu-s1-degree-01",
+              "wu-s1-degree-02",
+              "wu-s1-degree-03",
+              "wu-s1-degree-04",
+              "wu-s1-degree-05",
+              "wu-s1-degree-06"
+            ]
+          },
+          "count": 6
+        },
+        {
+          "generator": "wu-from-zh",
+          "params": {
+            "phrases": [
+              "wu-s1-degree-01",
+              "wu-s1-degree-02",
+              "wu-s1-degree-03",
+              "wu-s1-degree-04",
+              "wu-s1-degree-05",
+              "wu-s1-degree-06"
+            ]
+          },
+          "count": 4
+        },
+        {
+          "generator": "wu-type",
+          "params": {
+            "phrases": [
+              "wu-s1-degree-01",
+              "wu-s1-degree-02",
+              "wu-s1-degree-03",
+              "wu-s1-degree-04",
+              "wu-s1-degree-05",
+              "wu-s1-degree-06"
+            ]
+          },
+          "count": 3
+        },
+        {
+          "generator": "wu-sandhi",
+          "params": {
+            "phrases": [
+              "wu-s1-degree-01",
+              "wu-s1-degree-02",
+              "wu-s1-degree-03",
+              "wu-s1-degree-04",
+              "wu-s1-degree-05",
+              "wu-s1-degree-06"
+            ]
+          },
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "s1-02-4",
+      "title": "蛮好、勿大好、冷…",
+      "phrases": [
+        "wu-s1-degree-07",
+        "wu-s1-degree-08",
+        "wu-s1-degree-09",
+        "wu-s1-degree-10",
+        "wu-s1-degree-11",
+        "wu-s1-degree-12"
+      ],
+      "drills": [
+        {
+          "generator": "wu-meaning",
+          "params": {
+            "phrases": [
+              "wu-s1-degree-07",
+              "wu-s1-degree-08",
+              "wu-s1-degree-09",
+              "wu-s1-degree-10",
+              "wu-s1-degree-11",
+              "wu-s1-degree-12"
+            ]
+          },
+          "count": 6
+        },
+        {
+          "generator": "wu-from-zh",
+          "params": {
+            "phrases": [
+              "wu-s1-degree-07",
+              "wu-s1-degree-08",
+              "wu-s1-degree-09",
+              "wu-s1-degree-10",
+              "wu-s1-degree-11",
+              "wu-s1-degree-12"
+            ]
+          },
+          "count": 4
+        },
+        {
+          "generator": "wu-type",
+          "params": {
+            "phrases": [
+              "wu-s1-degree-07",
+              "wu-s1-degree-08",
+              "wu-s1-degree-09",
+              "wu-s1-degree-10",
+              "wu-s1-degree-11",
+              "wu-s1-degree-12"
+            ]
+          },
+          "count": 3
+        },
+        {
+          "generator": "wu-sandhi",
+          "params": {
+            "phrases": [
+              "wu-s1-degree-07",
+              "wu-s1-degree-08",
+              "wu-s1-degree-09",
+              "wu-s1-degree-10",
+              "wu-s1-degree-11",
+              "wu-s1-degree-12"
+            ]
+          },
+          "count": 2
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "wu-meaning",
+      "params": {
+        "phrases": [
+          "wu-s1-be-01",
+          "wu-s1-be-02",
+          "wu-s1-be-03",
+          "wu-s1-be-04",
+          "wu-s1-be-05",
+          "wu-s1-be-06",
+          "wu-s1-be-07",
+          "wu-s1-be-08",
+          "wu-s1-be-09",
+          "wu-s1-be-10",
+          "wu-s1-be-11",
+          "wu-s1-be-12",
+          "wu-s1-be-13",
+          "wu-s1-be-14",
+          "wu-s1-degree-01",
+          "wu-s1-degree-02",
+          "wu-s1-degree-03",
+          "wu-s1-degree-04",
+          "wu-s1-degree-05",
+          "wu-s1-degree-06",
+          "wu-s1-degree-07",
+          "wu-s1-degree-08",
+          "wu-s1-degree-09",
+          "wu-s1-degree-10",
+          "wu-s1-degree-11",
+          "wu-s1-degree-12"
+        ]
+      },
+      "count": 6
+    },
+    {
+      "generator": "wu-from-zh",
+      "params": {
+        "phrases": [
+          "wu-s1-be-01",
+          "wu-s1-be-02",
+          "wu-s1-be-03",
+          "wu-s1-be-04",
+          "wu-s1-be-05",
+          "wu-s1-be-06",
+          "wu-s1-be-07",
+          "wu-s1-be-08",
+          "wu-s1-be-09",
+          "wu-s1-be-10",
+          "wu-s1-be-11",
+          "wu-s1-be-12",
+          "wu-s1-be-13",
+          "wu-s1-be-14",
+          "wu-s1-degree-01",
+          "wu-s1-degree-02",
+          "wu-s1-degree-03",
+          "wu-s1-degree-04",
+          "wu-s1-degree-05",
+          "wu-s1-degree-06",
+          "wu-s1-degree-07",
+          "wu-s1-degree-08",
+          "wu-s1-degree-09",
+          "wu-s1-degree-10",
+          "wu-s1-degree-11",
+          "wu-s1-degree-12"
+        ]
+      },
+      "count": 4
+    },
+    {
+      "generator": "wu-type",
+      "params": {
+        "phrases": [
+          "wu-s1-be-01",
+          "wu-s1-be-02",
+          "wu-s1-be-03",
+          "wu-s1-be-04",
+          "wu-s1-be-05",
+          "wu-s1-be-06",
+          "wu-s1-be-07",
+          "wu-s1-be-08",
+          "wu-s1-be-09",
+          "wu-s1-be-10",
+          "wu-s1-be-11",
+          "wu-s1-be-12",
+          "wu-s1-be-13",
+          "wu-s1-be-14",
+          "wu-s1-degree-01",
+          "wu-s1-degree-02",
+          "wu-s1-degree-03",
+          "wu-s1-degree-04",
+          "wu-s1-degree-05",
+          "wu-s1-degree-06",
+          "wu-s1-degree-07",
+          "wu-s1-degree-08",
+          "wu-s1-degree-09",
+          "wu-s1-degree-10",
+          "wu-s1-degree-11",
+          "wu-s1-degree-12"
+        ]
+      },
+      "count": 3
+    },
+    {
+      "generator": "wu-sandhi",
+      "params": {
+        "phrases": [
+          "wu-s1-be-01",
+          "wu-s1-be-02",
+          "wu-s1-be-03",
+          "wu-s1-be-04",
+          "wu-s1-be-05",
+          "wu-s1-be-06",
+          "wu-s1-be-07",
+          "wu-s1-be-08",
+          "wu-s1-be-09",
+          "wu-s1-be-10",
+          "wu-s1-be-11",
+          "wu-s1-be-12",
+          "wu-s1-be-13",
+          "wu-s1-be-14",
+          "wu-s1-degree-01",
+          "wu-s1-degree-02",
+          "wu-s1-degree-03",
+          "wu-s1-degree-04",
+          "wu-s1-degree-05",
+          "wu-s1-degree-06",
+          "wu-s1-degree-07",
+          "wu-s1-degree-08",
+          "wu-s1-degree-09",
+          "wu-s1-degree-10",
+          "wu-s1-degree-11",
+          "wu-s1-degree-12"
+        ]
+      },
+      "count": 2
+    }
+  ]
+}

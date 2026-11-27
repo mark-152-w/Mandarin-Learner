@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "s2-compare",
+  "level": "S2",
+  "title": "Comparisons",
+  "zh": "比较",
+  "py": "bǐ jiào",
+  "summary": "Comparisons work as in Mandarin: **A 比 B + adjective**, **A 呒没 B + adjective** (not as … as), **一样** (the same).",
+  "tags": [
+    "wu.compare"
+  ],
+  "sections": [
+    {
+      "heading": "比",
+      "body": "Note the Shanghainese adjectives: {{wu:长|⁶zan}} for a tall person (Mandarin {{zh:高|gāo}}), {{wu:大|⁶du}} for older.",
+      "pattern": "A 比 B + adjective",
+      "phrases": [
+        "wu-s2-compare-01",
+        "wu-s2-compare-03",
+        "wu-s2-compare-06"
+      ]
+    },
+    {
+      "heading": "Not as … as; the same",
+      "body": "{{wu:呒没|⁶m-meq}} where Mandarin has {{zh:没有|méi yǒu}}; 一样 as in Mandarin.",
+      "phrases": [
+        "wu-s2-compare-02",
+        "wu-s2-compare-05"
+      ]
+    },
+    {
+      "heading": "Sources",
+      "body": "**Sources.** Zhu Xiaonong, *A Grammar of Shanghai Wu* (2006); Qian Nairong, *上海话语法* (1997); Xu & Tang (1988); Shen (2016) on 拨; as summarised in Wikipedia's *Shanghainese* article. Readings: Wiktionary."
+    }
+  ]
+}

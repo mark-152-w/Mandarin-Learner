@@ -149,6 +149,17 @@ export default function Settings() {
             onChange={(v) => set({ wu: v })}
           />
         )}
+        {FEATURES.has('wu') && (
+          <div className="flex min-h-11 items-center justify-between gap-4 py-2">
+            <span>
+              <span className="block">Record Shanghainese</span>
+              <span className="block text-sm text-ink-soft">For a native speaker: record the phrases and export them with a licence.</span>
+            </span>
+            <Link to="/settings/record">
+              <Button variant="secondary" className="whitespace-nowrap">Open</Button>
+            </Link>
+          </div>
+        )}
       </Section>
 
       <Section title="Display">

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "s2-particles",
+  "level": "S2",
+  "title": "Little words: 个, 了, 伐",
+  "zh": "语气词",
+  "py": "yǔ qì cí",
+  "summary": "The words that carry the grammar and the mood. **个** does the work of Mandarin 的; **了** marks a change; **伐** asks.",
+  "tags": [
+    "wu.particle"
+  ],
+  "sections": [
+    {
+      "heading": "个: of, and *it’s so*",
+      "body": "Between owner and thing, {{wu:个|⁸gheq}} is Mandarin {{zh:的|de}} (*gheq* is a weakened form of the expected *ku*). At the end of a sentence it states a fact, warmly or firmly: 老 + adjective + 个.",
+      "phrases": [
+        "wu-s1-people-11",
+        "wu-s1-degree-06",
+        "wu-s2-particles-06"
+      ]
+    },
+    {
+      "heading": "了: something changed",
+      "body": "As in Mandarin, sentence-final {{wu:了|⁸leq}} says the situation is new.",
+      "phrases": [
+        "wu-s2-particles-03",
+        "wu-s2-particles-04"
+      ]
+    },
+    {
+      "heading": "Sources",
+      "body": "**Sources.** Zhu Xiaonong, *A Grammar of Shanghai Wu* (2006); Qian Nairong, *上海话语法* (1997); Xu & Tang (1988); Shen (2016) on 拨; as summarised in Wikipedia's *Shanghainese* article. Readings: Wiktionary."
+    }
+  ]
+}

@@ -5,6 +5,7 @@ import { loadSettings, useSettings } from '../db/settings'
 import { mandarinVoices, useMandarinVoices } from '../audio/tts'
 import { loadChars, wordsUpTo, HSK_LEVELS } from '../lib/lexicon'
 import { learnerLevel } from '../lib/learner'
+import { loadWuPhrases } from '../lib/wu'
 import { mulberry32 } from '../lib/rng'
 import { examplesFor, sentencesUpTo } from '../lib/sentences'
 import { cardToItem, dueCards, introduceNewWords, recordReview, type DeckItem } from '../srs/deck'
@@ -44,14 +45,17 @@ export default function Review() {
       const pool = await wordsUpTo(level)
       const hasVoice = mandarinVoices().length > 0
       await introduceNewWords(pool, (await loadSettings()).newCardsPerDay, now, hasVoice)
-      const cards = await dueCards(now, MAX_ITEMS)
+      const wuOn = (await loadSettings()).wu
+      // Shanghainese cards only while the track is on
+      const cards = (await dueCards(now, MAX_ITEMS)).filter((c) => c.kind !== 'wu' || wuOn)
+      const wu = cards.some((c) => c.kind === 'wu') ? new Map((await loadWuPhrases()).map((p) => [p.id, p] as const)) : undefined
       // words in the deck can come from any band (a word added from its page): load every band they need
-      const deckLevels = new Set(cards.map((c) => c.lex))
+      const deckLevels = new Set(cards.filter((c) => c.kind !== 'wu').map((c) => c.lex))
       const all = deckLevels.size && [...deckLevels].some((id) => !pool.some((w) => w.id === id)) ? await wordsUpTo(HSK_LEVELS[HSK_LEVELS.length - 1]!) : pool
       const words = new Map(all.map((w) => [w.id, w] as const))
       const [chars, sentences] = await Promise.all([loadChars(), sentencesUpTo(level === 'L7' ? 'L7' : HSK_LEVELS[Math.min(HSK_LEVELS.indexOf(level) + 1, 6)]!)])
       const rng = mulberry32(now)
-      const items = cards.map((c) => cardToItem(c, words, chars, sentences, rng, hasVoice)).filter((x): x is DeckItem => !!x)
+      const items = cards.map((c) => cardToItem(c, words, chars, sentences, rng, hasVoice, wu)).filter((x): x is DeckItem => !!x)
       const recall = new Map(cards.map((c) => [`srs:${c.id}`, retrievability(c, now)]))
       const next = await db.srs.orderBy('due').filter((c) => c.due > now && !c.suspended).first()
       const rescue: Rescue[] = []

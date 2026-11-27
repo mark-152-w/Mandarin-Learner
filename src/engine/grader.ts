@@ -4,6 +4,7 @@
 import type { ExerciseItem, Word } from '../types/content.gen'
 import { isHan, numToMark, toMarked } from '../lib/pinyin'
 import { diagnosePinyin, ordinal, TONE_NAME } from './pinyinGrade'
+import { normaliseTyped, syllableDiagnosis } from '../lib/wugniu'
 
 export type Response =
   | { kind: 'text'; text: string }
@@ -264,6 +265,24 @@ function gradeFindError(item: ExerciseItem, index: number): Verdict {
     : { correct: false, expected, errorType: fallbackError(item), message: `The mistake was elsewhere. Correct: **${expected}**.${item.explanation ? ' ' + item.explanation : ''}` }
 }
 
+/**
+ * Typed Wugniu: compared toneless (tone numbers may be typed or left out; hyphens and case don't count). A wrong
+ * syllable says what differs: voicing, the glottal stop, aspiration.
+ */
+function gradeWugniu(item: ExerciseItem, text: string): Verdict {
+  const accept = (item.accept ?? []).map(normaliseTyped)
+  const expected = item.accept?.[0] ?? ''
+  const given = normaliseTyped(text)
+  if (accept.includes(given)) return { correct: true, expected, given: text }
+  const want = accept[0]!.split(' ')
+  const got = given.split(' ')
+  const diff: DiffToken[] = want.map((w, i) => (got[i] === w ? { text: w, status: 'ok' } : got[i] ? { text: got[i]!, status: 'wrong', expected: w } : { text: w, status: 'missing' }))
+  for (const extra of got.slice(want.length)) diff.push({ text: extra, status: 'extra' })
+  const notes = want.flatMap((w, i) => (got[i] && got[i] !== w ? [syllableDiagnosis(got[i]!, w)] : [])).filter((x): x is string => !!x)
+  const errorType = notes.some((n) => n.includes('glottal')) ? 'wu.checked' : notes.some((n) => n.includes('voice')) ? 'wu.voicing' : notes.some((n) => n.includes('aspirated')) ? 'wu.aspiration' : 'wu.romanisation'
+  return { correct: false, expected, given: text, diff, errorType, message: notes.length ? notes.join(' ') : `It's **${expected}**.` }
+}
+
 export function grade(item: ExerciseItem, response: Response, ctx?: GradeContext): Verdict {
   const v = gradeAny(item, response, ctx)
   if (item.reason && !v.reason) v.reason = item.reason
@@ -275,6 +294,7 @@ function gradeAny(item: ExerciseItem, response: Response, ctx?: GradeContext): V
     case 'text':
       if (item.type === 'dictation') return gradeDictation(item, response.text, ctx)
       if (item.type === 'pinyin') return gradePinyin(item, response.text, ctx)
+      if (item.type === 'wugniu') return gradeWugniu(item, response.text)
       return gradeHanzi(item, response.text)
     case 'choice':
       return gradeChoice(item, response.value)

@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "s0-sandhi",
+  "level": "S1",
+  "title": "Words share one contour",
+  "zh": "连读变调",
+  "py": "lián dú biàn diào",
+  "summary": "This is the heart of Shanghainese pronunciation. In a word said as one unit, **the first syllable’s tone decides the pitch of the whole word**; the other syllables’ own tones disappear.",
+  "tags": [
+    "wu.sandhi"
+  ],
+  "sections": [
+    {
+      "heading": "Left-prominent sandhi",
+      "body": "{{wu:中|¹tson}} alone is tone 1 (53) and {{wu:国|⁷koq}} tone 7 (55). Together, {{wu:中国|¹tson-koq₇}} is said 55 21: tone 1 spreads over the word. {{wu:十三点|⁸zeq-se₁-ti₅}} *daft* has three different tones alone, but the word follows its first syllable, tone 8: 11 22 23.",
+      "show": "wu-sandhi"
+    },
+    {
+      "heading": "Reading the patterns",
+      "body": "Tones 1, 5, 6 and 7 *spread*: a high or rising start carries over the second syllable, then the word falls to 21 at the end. Tone 8 *shifts*: the word stays low and rises at the end (11 23, 11 22 23). Four-syllable tone-8 words can do either."
+    },
+    {
+      "heading": "Verb + object: right-prominent",
+      "body": "In phrases such as verb + object, it’s the **last** syllable that keeps its tone, and the one before is levelled (to 44 after dark tones, 33 or 22 after light ones). Wiktionary has both readings of {{wu:炒面|⁵tshau-mi}} *fried noodles* (a word: left-prominent) and {{wu:炒面|⁵tshau ⁶mi}} *to fry noodles* (verb + object).",
+      "pattern": "noun or compound → first syllable decides · verb + object → last syllable keeps its tone"
+    },
+    {
+      "heading": "In this course",
+      "body": "Hyphenated Wugniu ({{wu:上海人|⁶zaon-he₅-gnin₆}}) is one sandhi domain, and its curve is drawn under it. Particles have no tone of their own and join the word before. Between words of a sentence, Wiktionary gives each word on its own, so the course does too: listen for the phrasal tunes when recordings come.",
+      "phrases": [
+        "wu-s1-people-13",
+        "wu-s1-degree-05"
+      ]
+    },
+    {
+      "heading": "Sources",
+      "body": "**Sources.** Tone values and sandhi patterns: Xu Baohua & Tang Zhenzhu, *上海市区方言志* (1988), pp. 15–25; Zhu Xiaonong, *A Grammar of Shanghai Wu* (Lincom, 2006), pp. 17 and 38–47; as tabulated in Wikipedia's *Shanghainese* article. Readings: Wiktionary (Wugniu), CC BY-SA."
+    }
+  ]
+}

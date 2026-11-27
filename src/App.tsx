@@ -24,6 +24,7 @@ const WordPage = lazy(() => import('./pages/Word'))
 const Dictionary = lazy(() => import('./pages/Dictionary'))
 const Write = lazy(() => import('./pages/Write'))
 const Placement = lazy(() => import('./pages/Placement'))
+const Record = lazy(() => import('./pages/Record'))
 const CoursePage = lazy(() => import('./pages/Course').then((m) => ({ default: m.CoursePage })))
 const UnitPage = lazy(() => import('./pages/Course').then((m) => ({ default: m.UnitPage })))
 const LessonPage = lazy(() => import('./pages/Course').then((m) => ({ default: m.LessonPage })))
@@ -118,7 +119,7 @@ function Header() {
 
 const TITLES: [RegExp, string][] = [
   [/^\/$/, 'Today'], [/^\/course/, 'Course'], [/^\/unit\//, 'Unit'], [/^\/lesson\//, 'Lesson'], [/^\/review/, 'Review'],
-  [/^\/practice/, 'Practice session'], [/^\/placement/, 'Placement test'], [/^\/grammar\/./, 'Grammar point'], [/^\/grammar/, 'Grammar'],
+  [/^\/practice/, 'Practice session'], [/^\/placement/, 'Placement test'], [/^\/settings\/record/, 'Record Shanghainese'], [/^\/grammar\/./, 'Grammar point'], [/^\/grammar/, 'Grammar'],
   [/^\/dictionary/, 'Dictionary'], [/^\/word\//, 'Word'], [/^\/write\//, 'Write'], [/^\/drill/, 'Drill'], [/^\/trainers?/, 'Practice'],
   [/^\/reader/, 'Read'], [/^\/story\//, 'Story'], [/^\/dialogue\//, 'Dialogue'], [/^\/listen/, 'Listening'],
   [/^\/games/, 'Games'], [/^\/arcade/, 'Character arcade'], [/^\/crossword/, 'Component puzzle'], [/^\/speed/, 'Speed match'], [/^\/boss\//, 'Boss battle'],
@@ -214,6 +215,7 @@ function Pages() {
           <Route path="/unit/:id" element={<UnitPage />} />
           <Route path="/lesson/:id/:mode" element={<LessonPage />} />
           <Route path="/placement" element={<Placement />} />
+          <Route path="/settings/record" element={<Record />} />
           <Route path="/trainers" element={<TrainersHub />} />
           <Route path="/trainer/:id" element={<TrainerPage />} />
           <Route path="/trainer/:id/:mode" element={<TrainerRun />} />

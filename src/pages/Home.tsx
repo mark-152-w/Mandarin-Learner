@@ -15,7 +15,7 @@ import { Bar, Button, Card, CountUp, Icon, Seal } from '../components/ui'
 import { backupDue, exportAndDownload, snoozeBackup, useBackupState } from '../lib/backupReminder'
 import type { Profile } from '../rewards/service'
 
-const STEP_ICON = { review: 'cards', course: 'path', tones: 'bolt', weak: 'target' } as const
+const STEP_ICON = { review: 'cards', course: 'path', wu: 'path', tones: 'bolt', weak: 'target' } as const
 
 /** Today's plan: a short checklist that ticks itself off as sessions finish. */
 function DailyPlan() {

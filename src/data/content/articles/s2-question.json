@@ -1,0 +1,37 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "s2-question",
+  "level": "S2",
+  "title": "Questions: 伐 and the question words",
+  "zh": "问句",
+  "py": "wèn jù",
+  "summary": "Add **伐** to a statement and it asks *yes or no?*, as Mandarin 吗 does. Question words stay where the answer goes.",
+  "tags": [
+    "wu.question"
+  ],
+  "sections": [
+    {
+      "heading": "伐",
+      "body": "{{wu:伐|⁰va}} has no tone of its own: it joins the word before. It’s also written 𠲎 (伐 is easier to type). It’s the commonest way to ask a question.",
+      "pattern": "statement + 伐？",
+      "phrases": [
+        "wu-s1-greet-02",
+        "wu-s2-question-02",
+        "wu-s1-be-08"
+      ]
+    },
+    {
+      "heading": "Question words",
+      "body": "- {{wu:啥|⁵sa}} *what* (Mandarin 什么)\n- {{wu:啥人|⁵sa-gnin₆}} *who* (谁)\n- {{wu:何里垯|⁶gha ⁶li ⁷taq}} *where* (哪里)\n- {{wu:啥辰光|⁵sa-zen-kuaon}} *when* (什么时候)\n- {{wu:为啥|⁶we-sa}} *why* (为什么)\n- {{wu:哪能|⁶na-nen₆}} *how* (怎么)\n- {{wu:几钿|⁵ci-di}} *how much (money)* (多少钱)",
+      "phrases": [
+        "wu-s2-question-06",
+        "wu-s2-question-07",
+        "wu-s1-money-03"
+      ]
+    },
+    {
+      "heading": "Sources",
+      "body": "**Sources.** Zhu Xiaonong, *A Grammar of Shanghai Wu* (2006); Qian Nairong, *上海话语法* (1997); Xu & Tang (1988); Shen (2016) on 拨; as summarised in Wikipedia's *Shanghainese* article. Readings: Wiktionary."
+    }
+  ]
+}

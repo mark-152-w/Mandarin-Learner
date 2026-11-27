@@ -8,6 +8,8 @@ import { componentsOf, enZhItem, guessItem, listenItem, matchItem, meaningItem, 
 import { measurable, measureItems } from './measure'
 import { particleClozeItems, wordClozeItem } from './sentenceGen'
 import { familyItems, lookAlikeItems } from './charGen'
+import { wuFromMandarinItem, wuMeaningItem, wuReadingItem, wuSandhiItem, wuToneItem, wuTypeItem, type WuReadingChar } from './wu'
+import type { WuPhrase } from '../lib/wu'
 import { pairItems, sandhiItems, singleSyllableItems } from './tones'
 
 import type { Radical } from '../lib/lexicon'
@@ -26,6 +28,13 @@ export interface DrillContext {
   audio: boolean
   /** Hand-written items by id. */
   handwritten: Map<string, ExerciseItem>
+  /** Shanghainese phrases (loaded for S units and the Shanghainese trainer). */
+  wu?: WuPhrase[]
+  /** The current lesson's phrase ids. */
+  lessonWu?: string[]
+  wuReadings?: WuReadingChar[]
+  /** Phrase ids with a licensed recording. */
+  recorded?: Set<string>
   /** The lesson's or unit's own words. */
   lessonWords: Word[]
 }
@@ -166,8 +175,30 @@ export const GENERATORS: Record<string, Gen> = {
   'de-cloze': (ctx, _p, n) => take(ctx.rng, ctx.sentences.filter((s) => /[的地得]/.test(s.zh)), n * 4).flatMap((s) => particleClozeItems(s, ctx.rng, ctx.words)).slice(0, n),
   'look-alike': (ctx, p, n) => lookAlikeItems(wordsFrom(ctx, p).length ? wordsFrom(ctx, p) : pool(ctx), ctx.chars, ctx.rng, n),
   family: (ctx, p, n) => familyItems(ctx.chars, ctx.rng, n, p.levels as string[] | undefined),
+  // Shanghainese: from the phrases named (`phrases`), else those with the drill's `tags`, else the lesson's
+  'wu-meaning': (ctx, p, n) => nonNull(take(ctx.rng, wuFrom(ctx, p), n).map((x) => wuMeaningItem(x, ctx.wu ?? [], ctx.rng, ctx.recorded?.has(x.id)))),
+  'wu-from-zh': (ctx, p, n) => nonNull(take(ctx.rng, wuFrom(ctx, p), n).map((x) => wuFromMandarinItem(x, ctx.wu ?? [], ctx.rng))),
+  'wu-type': (ctx, p, n) => nonNull(take(ctx.rng, wuFrom(ctx, p).filter((x) => x.kind === 'word'), n).map(wuTypeItem)),
+  // tone and sandhi items need single syllables / multi-syllable words: if the selection has none, any phrase will do
+  'wu-tone': (ctx, p, n) => orAll(ctx, p, (xs) => nonNull(shuffle(ctx.rng, xs).map(wuToneItem)).slice(0, n)),
+  'wu-sandhi': (ctx, p, n) => orAll(ctx, p, (xs) => nonNull(shuffle(ctx.rng, xs).map((x) => wuSandhiItem(x, ctx.rng))).slice(0, n)),
+  'wu-reading': (ctx, _p, n) => nonNull(take(ctx.rng, ctx.wuReadings ?? [], n).map((c) => wuReadingItem(c, ctx.rng))),
   // hand-written items by tag (the particle and grammar trainers)
   tagged: (ctx, p, n) => take(ctx.rng, [...ctx.handwritten.values()].filter((x) => x.tags.some((t) => (p.tags as string[]).includes(t)) && (!p.level || levelRank(x.level) <= levelRank(p.level as string))), n),
+}
+
+/** The phrases a Shanghainese drill uses. */
+function wuFrom(ctx: DrillContext, p: Params): WuPhrase[] {
+  const all = ctx.wu ?? []
+  const ids = p.phrases as string[] | undefined
+  const tags = p.tags as string[] | undefined
+  const sel = ids ? all.filter((x) => ids.includes(x.id)) : tags ? all.filter((x) => x.tags.some((t) => tags.includes(t))) : all.filter((x) => ctx.lessonWu?.includes(x.id))
+  return sel
+}
+
+function orAll(ctx: DrillContext, p: Params, make: (xs: WuPhrase[]) => ExerciseItem[]): ExerciseItem[] {
+  const got = make(wuFrom(ctx, p))
+  return got.length ? got : make(ctx.wu ?? [])
 }
 
 const levelRank = (l: string) => ['L1', 'L2', 'L3', 'L4', 'L5', 'L6', 'L7'].indexOf(l)

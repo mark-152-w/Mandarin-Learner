@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "s0-reading",
+  "level": "S1",
+  "title": "Literary and colloquial readings",
+  "zh": "文白异读",
+  "py": "wén bái yì dú",
+  "summary": "Many characters have two readings in Shanghainese: an everyday (colloquial) one and a literary one borrowed long ago from the prestige Mandarin of the time. Which one you say depends on the word.",
+  "tags": [
+    "wu.reading"
+  ],
+  "sections": [
+    {
+      "heading": "One character, two readings",
+      "body": "- 人: {{wu:人民|⁶zen-min₆}} *the people* (literary *zen*), {{wu:上海人|⁶zaon-he₅-gnin₆}} (colloquial *gnin*)\n- 家: {{wu:家庭|¹cia-din₆}} *family* (literary *cia*), {{wu:大家|⁶da-ka₁}} *everyone* (colloquial *ka*)\n- 学: {{wu:学校|⁸yaq-yau}} *school* (literary *yaq*), {{wu:学生|⁸ghoq-san₁}} *student* (colloquial *ghoq*)\n- 生: {{wu:生物|¹sen-veq}} *living things* (literary *sen*), {{wu:学生|⁸ghoq-san₁}} (colloquial *san*)"
+    },
+    {
+      "heading": "Which is which?",
+      "body": "Older, everyday words take the colloquial reading; words of learning, politics and science, often borrowed from Mandarin, take the literary one. Some words mix the two: {{wu:大学|⁶da-ghoq₈}} *university* has a literary 大 and a colloquial 学. There’s no rule that predicts it: learn the reading with the word. The reading drill practises the commonest characters."
+    },
+    {
+      "heading": "Sources",
+      "body": "Wikipedia, *Shanghainese*: Literary and vernacular pronunciations (after Qian Nairong, *上海語言發展史*, 2003, p. 70). Readings: Wiktionary."
+    }
+  ]
+}

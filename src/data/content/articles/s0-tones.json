@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "s0-tones",
+  "level": "S1",
+  "title": "The five tones",
+  "zh": "声调",
+  "py": "shēng diào",
+  "summary": "Said alone, a Shanghainese syllable has one of **five tones**, numbered **1, 5, 6, 7, 8** in Wugniu (after the old Chinese tone categories). Two are short, on -q syllables.",
+  "tags": [
+    "wu.tones"
+  ],
+  "sections": [
+    {
+      "heading": "The five tones",
+      "body": "Pitch runs from 1 (low) to 5 (high), as in Mandarin’s tone letters.",
+      "show": "wu-tones"
+    },
+    {
+      "heading": "Fewer choices than it seems",
+      "body": "Dark tones (1, 5, 7) go with voiceless initials, light tones (6, 8) with voiced ones; 7 and 8 are the -q syllables. So once you know the syllable, the only real choice left is between **1** (falling) and **5** (rising), and only for voiceless syllables without -q: {{wu:天|¹thi}} vs {{wu:好|⁵hau}}."
+    },
+    {
+      "heading": "Examples",
+      "body": "Each said alone:",
+      "phrases": [
+        "wu-s1-numbers-03",
+        "wu-s1-numbers-04",
+        "wu-s1-be-01",
+        "wu-s1-numbers-01",
+        "wu-s1-numbers-10"
+      ]
+    },
+    {
+      "heading": "Sources",
+      "body": "**Sources.** Tone values and sandhi patterns: Xu Baohua & Tang Zhenzhu, *上海市区方言志* (1988), pp. 15–25; Zhu Xiaonong, *A Grammar of Shanghai Wu* (Lincom, 2006), pp. 17 and 38–47; as tabulated in Wikipedia's *Shanghainese* article. Readings: Wiktionary (Wugniu), CC BY-SA."
+    }
+  ]
+}

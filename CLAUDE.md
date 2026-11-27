@@ -20,6 +20,10 @@ tools/                 Node data pipeline (run from repo root; Python only for t
                        rules (的 地 得 了 着 过 都 会 还), CEDICT-compound preference; used by sentences + fill-pinyin
   fill-pinyin.mjs      fills `py` (and {{zh:X}} → {{zh:X|py}}, cloze prompts with the gap blanked) in content JSON from
                        the dictionary; every polyphone choice → tools/reports/fill-pinyin.md. Run after writing Chinese
+  fill-wu.mjs          Shanghainese: phrases' `rom` from Wiktionary (lib/wuphrase.mjs), review checks (Wiktionary,
+                       both word lists from tools/raw, lists disagreeing, author notes) → `review`/`why`,
+                       {{wu:X}} → {{wu:X|rom}}, src/data/wu-readings.json, tools/reports/wu-review.md. Run after
+                       writing Shanghainese
   units.mjs            HSK 1–3 units from the word lists (themes by sense, else frequency; grammar articles on fixed
                        units); report tools/reports/units.md. Keeps hand-written py/summary on regeneration
   attribution.mjs      public/credits/tatoeba.txt from tools/reports/tatoeba-shipped.json
@@ -60,7 +64,8 @@ src/engine/            grader.ts (all item types; Response kinds text/choice/til
                        word-cloze, mw, de-cloze, look-alike, family, tagged = hand-written items by tag),
                        placement.ts (staircases per skill, item bank), measure.ts (量词 from CEDICT classifiers),
                        sentenceGen.ts (的/地/得 and word gaps from sentences, gapPinyin), charGen.ts (look-alikes,
-                       phonetic families); answer.test-helper.ts (rightAnswer for tests; not a test file)
+                       phonetic families); wu.ts (Shanghainese: meaning, from Mandarin, typing Wugniu, tone, sandhi,
+                       character reading); answer.test-helper.ts (rightAnswer for tests; not a test file)
 src/srs/               fsrs.ts (directions zh-en, en-zh, audio, py, tone, write, wu, pair; ratingFor, writeRating),
                        deck.ts (tiers: zh-en+audio, en-zh, py, tone, write unlock at stability 5; cardToItem; recordReview;
                        addWord(…, taught) for lesson words: no guess as their first card),
@@ -76,14 +81,17 @@ src/components/        exercises.tsx (all views), SessionRunner.tsx (`words` map
                        ui.tsx (Button, Card[lattice], Bar = ink-spread brush stroke, Seal = 印章, Icon, Toggle),
                        Zh.tsx (<Zh py> ruby + tone colours, <Py>), Md.tsx (markdown-lite with {{zh:汉字|hàn zì}}),
                        juice.tsx, SessionSummary.tsx (red envelope / box chest), ForgettingCurve, VoiceHelp, ErrorBoundary,
-                       WordIntro.tsx (a lesson's new-word card)
+                       WordIntro.tsx (a lesson's new-word card), Wu.tsx (WuText ruby, WuRom, WuContour, WuAudio /
+                       "no recording yet", WuPhraseCard/List, WuTonesPanel, WuSandhiPanel)
 src/pages/             Home (plan + coverage), Course (/course, /unit/:id, /lesson/:id/{read,practice,checkpoint}), Review,
                        Word (/word/:id), Dictionary (/dictionary?q=), Write (/write/:id), Trainers (/trainers,
-                       /trainer/:id, /trainer/:id/:mode: tones + lib/trainers.ts), Placement (/placement), Trophies,
+                       /trainer/:id, /trainer/:id/:mode: tones + lib/trainers.ts), Placement (/placement), Record
+                       (/settings/record: native-speaker recordings → zip), Trophies,
                        Stats, Settings, Attributions
 src/data/content/      articles/*.json (article.schema: sections with markdown, pattern, table, examples, `show` panel),
                        units/*.json (unit.schema: lessons with article + words + drills, checkpoint; l1-00 by hand,
-                       l1-01…l3-10 from tools/units.mjs), exercises/grammar.json (hand-written, ids ex-g-*)
+                       l1-01…l3-10 from tools/units.mjs; s1-00…s2-03 Shanghainese, lessons with `phrases`),
+                       exercises/grammar.json (hand-written, ids ex-g-*), wu/*.json (Shanghainese phrases, ids wu-<file>-NN)
 src/features.ts        features that exist; quests, achievements and nav items for anything else stay hidden
 ```
 
@@ -92,7 +100,9 @@ port them from Russian-learner when their dependencies exist. `src/lib/`: also c
 loadHandwritten), course.ts (progress in kv `course`, PASS_MARK 0.8, canTestOut, nextUnit skips test-out units),
 drillContext.ts, plan.ts (daily plan, coverageOf; weak tag → its trainer mode), search.ts (dictionary search),
 learner.ts (level: placement or the furthest unit passed, whichever is higher), trainers.ts (trainer modes as drill
-lists, modeForTag), rubyLevel.ts (module store: 'auto' ruby = always HSK 1–2, new words 3–4, tap 5+).
+lists, modeForTag), rubyLevel.ts (module store: 'auto' ruby = always HSK 1–2, new words 3–4, tap 5+), wugniu.ts
+(parse Wiktionary notation, citation tones and sandhi tables from Xu & Tang 1988, typed-answer normalising), wu.ts
+(loadWuPhrases, loadRecordings from public/wu/phrases/manifest.json), recorder.ts (trim, WAV, zip; pure).
 
 ## Conventions
 
@@ -121,6 +131,17 @@ lists, modeForTag), rubyLevel.ts (module store: 'auto' ruby = always HSK 1–2, 
   distractor that also makes a grammatical sentence (我有学生 for 我是学生) is a bug even when the English rules it out.
 - Placement result in kv `placement` {level, skills, ts}; units below it that aren't started show "test out".
 
+- **Shanghainese phrases** (`content/wu/*.json`, wu-phrase.schema): write `wu`, `en`, `mandarin.zh`, `kind`, `note`;
+  never `rom`, `review` or `why` (fill-wu writes them). Choose among Wiktionary's readings with `pick` (toneless
+  spelling) only when a source shows which; fix a bad split with `seg` ("几|个|人"). A character Wiktionary lacks
+  can't ship: rephrase. Your own doubts go in `why` as `{check: 'author'}`. Then `node tools/fill-wu.mjs &&
+  node tools/fill-pinyin.mjs src/data/content/wu/*.json`. Inline Shanghainese in markdown is `{{wu:侬好}}`.
+- Wiktionary Wugniu notation: superscript before a hyphen-joined domain = the tone it's said with; subscripts =
+  later syllables' own tones; ⁰ = no tone (particles). `src/lib/wugniu.ts` parses it.
+- Shanghainese units: level S1/S2, `wu: true` on their Chinese title (no pinyin), drills `wu-*` with `phrases` or
+  `tags` params. wu cards: kind/dir `wu`, `lex` = phrase id. Session kinds `wu-lesson`, `wu-checkpoint`.
+- Never let a Mandarin voice read Shanghainese. Recordings only from the manifest, each with speaker + licence.
+
 ## How a learning activity plugs in
 
 Same as the Russian app: produce `ExerciseItem`s, render with `<SessionRunner>` (from Phase 3) or call `grade()` and
@@ -145,6 +166,8 @@ When a section ships, add its flag to `src/features.ts` so its quests, achieveme
 - Anything from a `buildOnly` source must not reach `dist/` (the audit fails). The two Wu word lists also stay out of
   git: read them from tools/raw only; their checks are skipped without the raw files.
 - After changing shipped text (UI strings, content, data): `npm run data:fonts`, or the font coverage test fails.
+- Data from the two Wu word lists never reaches git or dist, not even their spellings in review notes: only that a
+  check failed. Wiktionary's Wugniu ships (CC BY-SA, in `assets/content/` chunks and wu-readings.json).
 - Wiktionary Wugniu format: superscript citation tone on a domain's first syllable, subscript on the others, hyphens
   join a sandhi domain (`⁶zaon-he₅`); `parseWiktionaryWugniu` reads it.
 
