@@ -49,11 +49,12 @@ const rows = (page, table) =>
 /** Answer whatever item is showing (right or wrong doesn't matter), then continue. Returns false at the summary. */
 async function answerOne(page) {
   if (await page.$('text=Session complete')) return false
-  // a level-up celebration covers the session until tapped
-  const celebration = await page.$('text=Tap to continue')
-  if (celebration) {
-    await celebration.click()
-    await page.waitForTimeout(200)
+  // a level-up or achievement celebration covers the session until tapped (it animates: click with force)
+  for (let k = 0; k < 3; k++) {
+    const celebration = (await page.$('button.fixed.inset-0[aria-label="Continue"]')) ?? (await page.$('text=Tap to continue'))
+    if (!celebration) break
+    await celebration.click({ force: true }).catch(() => {})
+    await page.waitForTimeout(250)
   }
   const toneGroups = await page.$$('main [role=group][aria-label^="Tone of syllable"]')
   // a matching grid: try each left item against the right ones until it's paired
@@ -90,8 +91,8 @@ async function answerOne(page) {
   }
   const next = await page.waitForSelector('[role=status] button:has-text("Continue")', { timeout: 15000 }).catch(() => null)
   if (!next) return true
-  const after = await page.$('text=Tap to continue')
-  if (after) await after.click()
+  const after = (await page.$('button.fixed.inset-0[aria-label="Continue"]')) ?? (await page.$('text=Tap to continue'))
+  if (after) await after.click({ force: true }).catch(() => {})
   await next.click()
   return true
 }
