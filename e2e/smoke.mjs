@@ -56,7 +56,21 @@ async function answerOne(page) {
     await page.waitForTimeout(200)
   }
   const toneGroups = await page.$$('main [role=group][aria-label^="Tone of syllable"]')
-  if (toneGroups.length) {
+  // a matching grid: try each left item against the right ones until it's paired
+  const matchCols = await page.$$('main .rounded-2xl .grid.grid-cols-2 > div.space-y-2')
+  if (matchCols.length === 2) {
+    for (let guard = 0; guard < 40; guard++) {
+      const left = await matchCols[0].$('button:not([disabled])')
+      if (!left) break
+      await left.click()
+      for (const r of await matchCols[1].$$('button:not([disabled])')) {
+        await r.click()
+        await page.waitForTimeout(120)
+        if (await left.isDisabled().catch(() => true)) break
+        await left.click().catch(() => {})
+      }
+    }
+  } else if (toneGroups.length) {
     for (const g of toneGroups) await (await g.$('button:not([disabled])'))?.click()
   } else if (await page.$('input[aria-label="Your answer"]:not([readonly])')) {
     await page.fill('input[aria-label="Your answer"]', 'ni3')
@@ -132,7 +146,9 @@ check('HSK 1 lesson: guess first, meet the words and the grammar, practise, and 
   assert((await page.$$('section[aria-label="New words"] a[href*="word/"]')).length >= 10, 'word cards')
   await page.click('button:has-text("Practise")')
   await page.waitForSelector('button[aria-label="End session"]', { timeout: 30000 })
-  for (let i = 0; i < 6; i++) await answerOne(page)
+  // the drills are shuffled: keep going until a few answers are recorded (some item types the helper can't answer)
+  const before = (await rows(page, 'attempts')).length
+  for (let i = 0; i < 20 && (await rows(page, 'attempts')).length < before + 4; i++) await answerOne(page)
   await page.click('button[aria-label="End session"]')
   await page.waitForSelector('text=Session complete', { timeout: 10000 })
   const kv = await rows(page, 'kv')
