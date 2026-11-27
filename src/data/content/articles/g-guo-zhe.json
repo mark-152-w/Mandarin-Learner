@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "g-guo-zhe",
+  "level": "L2",
+  "title": "过 and 着: have you ever, and going on",
+  "zh": "过和着",
+  "py": "guò hé zhe",
+  "summary": "Two more markers after the verb. **过** says you have experienced something at some time (*have you ever…?*). **着** says a state is lasting, or one action goes on while another happens.",
+  "tags": [
+    "g.guo",
+    "g.zhe"
+  ],
+  "sections": [
+    {
+      "heading": "过: done it before",
+      "body": "Verb + **过** means the thing has happened at least once, at some time before now. It's how Chinese says *have you ever*. The negative is **没** + verb + 过.",
+      "pattern": "verb + 过 · 没 + verb + 过",
+      "examples": [
+        {
+          "zh": "我去过中国。",
+          "py": "wǒ qù guò Zhōng guó",
+          "en": "I've been to China."
+        },
+        {
+          "zh": "你吃过饺子吗？",
+          "py": "nǐ chī guò jiǎo zi ma",
+          "en": "Have you ever eaten dumplings?"
+        },
+        {
+          "zh": "我没看过这个电影。",
+          "py": "wǒ méi kàn guò zhè gè diàn yǐng",
+          "en": "I haven't seen this film."
+        }
+      ]
+    },
+    {
+      "heading": "过 or 了?",
+      "body": "{{zh:我去了北京|wǒ qù le Běi jīng}} is one trip, finished (and you may still be there). {{zh:我去过北京|wǒ qù guò Běi jīng}} is experience: you've been, and come back."
+    },
+    {
+      "heading": "着: a lasting state",
+      "body": "Verb + **着** describes how things are, and stay: a door standing open, someone wearing something, sitting there.",
+      "pattern": "verb + 着",
+      "examples": [
+        {
+          "zh": "门开着。",
+          "py": "mén kāi zhe",
+          "en": "The door is open."
+        },
+        {
+          "zh": "他穿着一件红衣服。",
+          "py": "tā chuān zhe yī jiàn hóng yī fu",
+          "en": "He's wearing red clothes."
+        },
+        {
+          "zh": "外面下着雨。",
+          "py": "wài miàn xià zhe yǔ",
+          "en": "It's raining outside."
+        }
+      ]
+    },
+    {
+      "heading": "着 for doing two things at once",
+      "body": "The first verb with 着 is the background, the second the main action: smiling, she said.",
+      "pattern": "verb 1 + 着 + verb 2",
+      "examples": [
+        {
+          "zh": "她笑着说。",
+          "py": "tā xiào zhe shuō",
+          "en": "She said with a smile."
+        },
+        {
+          "zh": "我们走着去吧。",
+          "py": "wǒ men zǒu zhe qù ba",
+          "en": "Let's walk there."
+        }
+      ]
+    }
+  ]
+}

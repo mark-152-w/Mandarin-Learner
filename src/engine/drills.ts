@@ -4,7 +4,10 @@ import type { ExerciseItem, Sentence, Word } from '../types/content.gen'
 import { numToMark } from '../lib/pinyin'
 import { pick, shuffle, type Rng } from '../lib/rng'
 import type { HanChar } from '../lib/lexicon'
-import { componentsOf, enZhItem, listenItem, matchItem, meaningItem, pinyinItem, toneItem, writeItem } from './generators'
+import { componentsOf, enZhItem, guessItem, listenItem, matchItem, meaningItem, pinyinItem, toneItem, writeItem } from './generators'
+import { measurable, measureItems } from './measure'
+import { particleClozeItems, wordClozeItem } from './sentenceGen'
+import { familyItems, lookAlikeItems } from './charGen'
 import { pairItems, sandhiItems, singleSyllableItems } from './tones'
 
 import type { Radical } from '../lib/lexicon'
@@ -156,6 +159,23 @@ export const GENERATORS: Record<string, Gen> = {
   listen: (ctx, p, n) => (ctx.audio ? nonNull(take(ctx.rng, wordsFrom(ctx, p), n).map((w) => listenItem(w, pool(ctx), ctx.rng))) : []),
   'en-zh': (ctx, p, n) => nonNull(take(ctx.rng, wordsFrom(ctx, p), n).map((w) => enZhItem(w, pool(ctx), ctx.chars, ctx.rng))),
   match: (ctx, p) => nonNull([matchItem(shuffle(ctx.rng, wordsFrom(ctx, p)))]),
+  // a guess at each new word from a sentence it's in, before it's taught (pretest)
+  guess: (ctx, p, n) => nonNull(take(ctx.rng, wordsFrom(ctx, p), n).map((w) => guessItem(w, pool(ctx), ctx.rng, sentenceWith(ctx, w.id)))),
+  'word-cloze': (ctx, p, n) => nonNull(take(ctx.rng, wordsFrom(ctx, p), n * 2).map((w) => { const s = sentenceWith(ctx, w.id); return s ? wordClozeItem(s, w, pool(ctx), ctx.rng) : null })).slice(0, n),
+  mw: (ctx, p, n) => measureItems((wordsFrom(ctx, p).filter(measurable).length >= n ? wordsFrom(ctx, p) : pool(ctx)).filter(measurable), ctx.rng, n, ctx.words),
+  'de-cloze': (ctx, _p, n) => take(ctx.rng, ctx.sentences.filter((s) => /[的地得]/.test(s.zh)), n * 4).flatMap((s) => particleClozeItems(s, ctx.rng, ctx.words)).slice(0, n),
+  'look-alike': (ctx, p, n) => lookAlikeItems(wordsFrom(ctx, p).length ? wordsFrom(ctx, p) : pool(ctx), ctx.chars, ctx.rng, n),
+  family: (ctx, p, n) => familyItems(ctx.chars, ctx.rng, n, p.levels as string[] | undefined),
+  // hand-written items by tag (the particle and grammar trainers)
+  tagged: (ctx, p, n) => take(ctx.rng, [...ctx.handwritten.values()].filter((x) => x.tags.some((t) => (p.tags as string[]).includes(t)) && (!p.level || levelRank(x.level) <= levelRank(p.level as string))), n),
+}
+
+const levelRank = (l: string) => ['L1', 'L2', 'L3', 'L4', 'L5', 'L6', 'L7'].indexOf(l)
+/** The shortest sentence that has the word in it (by its spans), or undefined. */
+function sentenceWith(ctx: DrillContext, id: string): Sentence | undefined {
+  let best: Sentence | undefined
+  for (const s of ctx.sentences) if (s.w.some((x) => x[2] === id) && (!best || s.zh.length < best.zh.length)) best = s
+  return best
 }
 
 export interface Drill {
@@ -182,7 +202,8 @@ export function itemsForDrills(drills: Drill[], ctx: DrillContext): ExerciseItem
 
 /** Interleave drills so a lesson doesn't run all of one kind in a row (but keeps hand-written items in place). */
 export function interleave(items: ExerciseItem[], rng: Rng): ExerciseItem[] {
-  return shuffle(rng, items)
+  // guesses come first: they only work before the word is taught
+  return [...items.filter((x) => x.pretest), ...shuffle(rng, items.filter((x) => !x.pretest))]
 }
 
 export { componentsOf, pick }

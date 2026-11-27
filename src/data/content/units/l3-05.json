@@ -1,0 +1,389 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l3-05",
+  "level": "L3",
+  "number": 5,
+  "title": "Learning and ideas",
+  "zh": "知识",
+  "py": "zhī shi",
+  "theme": "School, knowledge and thinking",
+  "lessons": [
+    {
+      "id": "l3-05-1",
+      "title": "Potential complements: can it be done?",
+      "words": [
+        "龙",
+        "文化",
+        "科技",
+        "念",
+        "考验",
+        "文字",
+        "提问",
+        "写作",
+        "中华民族",
+        "初中",
+        "功课",
+        "班级",
+        "专题",
+        "试题",
+        "外文",
+        "预习"
+      ],
+      "drills": [
+        {
+          "items": [
+            "ex-g-po-01",
+            "ex-g-po-02",
+            "ex-g-po-03"
+          ]
+        },
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ],
+      "article": "g-potential"
+    },
+    {
+      "id": "l3-05-2",
+      "title": "Core words: 胜、慢慢、压…",
+      "words": [
+        "胜",
+        "慢慢",
+        "压",
+        "确保",
+        "建",
+        "队员",
+        "足够",
+        "布",
+        "采取",
+        "意外",
+        "时刻",
+        "风险"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-05-3",
+      "title": "Core words: 断、观察、接近…",
+      "words": [
+        "断",
+        "观察",
+        "接近",
+        "重大",
+        "表明",
+        "具有",
+        "持续",
+        "和平",
+        "板",
+        "发表",
+        "修",
+        "相关"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-05-4",
+      "title": "Core words: 旧、简直、退…",
+      "words": [
+        "旧",
+        "简直",
+        "退",
+        "强大",
+        "证据",
+        "交流",
+        "幸运",
+        "制作",
+        "教练",
+        "公开",
+        "资金",
+        "员工"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-05-5",
+      "title": "Core words: 全球、升、经营…",
+      "words": [
+        "全球",
+        "升",
+        "经营",
+        "困",
+        "立刻",
+        "实验",
+        "取消",
+        "通常",
+        "对象",
+        "浪费",
+        "合理",
+        "任"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-05-6",
+      "title": "Core words: 香、成熟、文章…",
+      "words": [
+        "香",
+        "成熟",
+        "文章",
+        "信任",
+        "反正",
+        "发出",
+        "赶紧",
+        "进一步",
+        "防",
+        "舞台",
+        "化",
+        "不必"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-05-7",
+      "title": "Core words: 现金、调整、阳光…",
+      "words": [
+        "现金",
+        "调整",
+        "阳光",
+        "领",
+        "宣传",
+        "紧急",
+        "优势",
+        "互相",
+        "印象",
+        "导演",
+        "烟",
+        "生意"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-05-8",
+      "title": "Core words: 赶、存、桥…",
+      "words": [
+        "赶",
+        "存",
+        "桥",
+        "迷",
+        "形象",
+        "上去",
+        "仅仅",
+        "到达"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    },
+    {
+      "items": [
+        "ex-g-po-01",
+        "ex-g-po-02",
+        "ex-g-po-03"
+      ]
+    }
+  ]
+}

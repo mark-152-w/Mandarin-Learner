@@ -1,0 +1,374 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l3-08",
+  "level": "L3",
+  "number": 8,
+  "title": "Journeys",
+  "zh": "旅行",
+  "py": "lǚ xíng",
+  "theme": "Transport and travel",
+  "lessons": [
+    {
+      "id": "l3-08-1",
+      "title": "Journeys: 训练、前往、机器…",
+      "words": [
+        "训练",
+        "前往",
+        "机器",
+        "飞行",
+        "访问",
+        "告别",
+        "行李",
+        "旅馆",
+        "收音机",
+        "旅行社",
+        "划船"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-08-2",
+      "title": "Core words: 广播、从事、改造…",
+      "words": [
+        "广播",
+        "从事",
+        "改造",
+        "直播",
+        "应当",
+        "交往",
+        "各自",
+        "不论",
+        "退休",
+        "概念",
+        "创作",
+        "据说",
+        "自身"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-08-3",
+      "title": "Core words: 去世、批评、增长…",
+      "words": [
+        "去世",
+        "批评",
+        "增长",
+        "否认",
+        "主意",
+        "体会",
+        "高速",
+        "观看",
+        "推进",
+        "安装",
+        "欢乐",
+        "功夫",
+        "团体"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-08-4",
+      "title": "Core words: 得分、纪录、游泳…",
+      "words": [
+        "得分",
+        "纪录",
+        "游泳",
+        "基本上",
+        "农民",
+        "民族",
+        "商品",
+        "属",
+        "运输",
+        "传播",
+        "好奇",
+        "集体",
+        "预计"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-08-5",
+      "title": "Core words: 落后、沙发、强调…",
+      "words": [
+        "落后",
+        "沙发",
+        "强调",
+        "加快",
+        "分配",
+        "乐队",
+        "演唱会",
+        "修改",
+        "保存",
+        "发明",
+        "播放",
+        "邮件",
+        "突出"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-08-6",
+      "title": "Core words: 其次、乐观、会员…",
+      "words": [
+        "其次",
+        "乐观",
+        "会员",
+        "热烈",
+        "相似",
+        "联合国",
+        "往往",
+        "带领",
+        "可靠",
+        "决心",
+        "球迷",
+        "补充",
+        "克服"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-08-7",
+      "title": "Core words: 有利、体现、家具…",
+      "words": [
+        "有利",
+        "体现",
+        "家具",
+        "生长",
+        "特色",
+        "整体",
+        "收费",
+        "迎接",
+        "改进",
+        "建设",
+        "文学",
+        "头脑",
+        "难度"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-08-8",
+      "title": "Core words: 铁路、通信、缺少…",
+      "words": [
+        "铁路",
+        "通信",
+        "缺少",
+        "环保",
+        "家乡",
+        "发送",
+        "播出"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

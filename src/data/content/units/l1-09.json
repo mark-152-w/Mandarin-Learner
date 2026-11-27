@@ -1,0 +1,205 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l1-09",
+  "level": "L1",
+  "number": 9,
+  "title": "Body and feelings",
+  "zh": "身体",
+  "py": "shēn tǐ",
+  "theme": "The body, health and how you feel",
+  "lessons": [
+    {
+      "id": "l1-09-1",
+      "title": "Body and feelings: 爱、喜欢、手…",
+      "words": [
+        "爱",
+        "喜欢",
+        "手",
+        "笑",
+        "医院",
+        "口",
+        "身体",
+        "医生",
+        "病",
+        "高兴",
+        "冷",
+        "累",
+        "毛",
+        "生气",
+        "生病",
+        "爱好"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l1-09-2",
+      "title": "Core words: 忘记、动作、有时…",
+      "words": [
+        "忘记",
+        "动作",
+        "有时",
+        "对不起",
+        "进去",
+        "没什么",
+        "最好",
+        "有时候",
+        "慢",
+        "帮忙",
+        "进来",
+        "好看"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l1-09-3",
+      "title": "Core words: 女生、记住、那边…",
+      "words": [
+        "女生",
+        "记住",
+        "那边",
+        "再见",
+        "这儿",
+        "哪儿",
+        "不对",
+        "是不是",
+        "干什么",
+        "常常",
+        "这边",
+        "男生"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l1-09-4",
+      "title": "Core words: 听见、那儿、没关系…",
+      "words": [
+        "听见",
+        "那儿",
+        "没关系",
+        "坐下",
+        "请问",
+        "哪些",
+        "上网",
+        "好听",
+        "走路",
+        "有用",
+        "不大"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,389 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l3-03",
+  "level": "L3",
+  "number": 3,
+  "title": "Cooking and tastes",
+  "zh": "做饭",
+  "py": "zuò fàn",
+  "theme": "Cooking, flavours and ingredients",
+  "lessons": [
+    {
+      "id": "l3-03-1",
+      "title": "Direction complements: up, down, in, out",
+      "words": [
+        "里面",
+        "面对",
+        "上面",
+        "后面",
+        "外面",
+        "效果",
+        "充满",
+        "下面",
+        "咖啡",
+        "钟",
+        "前面"
+      ],
+      "drills": [
+        {
+          "items": [
+            "ex-g-dr-01",
+            "ex-g-dr-02",
+            "ex-g-dr-03"
+          ]
+        },
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ],
+      "article": "g-direction"
+    },
+    {
+      "id": "l3-03-2",
+      "title": "Core words: 基本、专家、类…",
+      "words": [
+        "基本",
+        "专家",
+        "类",
+        "跳",
+        "久",
+        "反应",
+        "地区",
+        "警察",
+        "相当",
+        "困难",
+        "专业",
+        "难道",
+        "牛"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-03-3",
+      "title": "Core words: 规定、产生、状态…",
+      "words": [
+        "规定",
+        "产生",
+        "状态",
+        "照",
+        "群",
+        "环境",
+        "火",
+        "建立",
+        "更加",
+        "老板",
+        "市场",
+        "必要",
+        "祝"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-03-4",
+      "title": "Core words: 危险、管理、乱…",
+      "words": [
+        "危险",
+        "管理",
+        "乱",
+        "适合",
+        "正式",
+        "救",
+        "从来",
+        "图",
+        "实际上",
+        "达到",
+        "现实",
+        "不断",
+        "内容"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-03-5",
+      "title": "Core words: 媒体、痛、感情…",
+      "words": [
+        "媒体",
+        "痛",
+        "感情",
+        "观众",
+        "变化",
+        "美丽",
+        "追",
+        "经验",
+        "集中",
+        "破",
+        "理由",
+        "刀",
+        "感受"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-03-6",
+      "title": "Core words: 完美、直到、传…",
+      "words": [
+        "完美",
+        "直到",
+        "传",
+        "真实",
+        "记录",
+        "错误",
+        "标准",
+        "职业",
+        "精彩",
+        "朝",
+        "值",
+        "范围"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-03-7",
+      "title": "Cooking and tastes: 糖、汤、甜…",
+      "words": [
+        "糖",
+        "汤",
+        "甜",
+        "全面",
+        "苹果",
+        "啤酒",
+        "表面",
+        "果然",
+        "后果",
+        "成果",
+        "另一方面"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-03-8",
+      "title": "Cooking and tastes: 面积、一方面、果汁…",
+      "words": [
+        "面积",
+        "一方面",
+        "果汁",
+        "世界杯",
+        "绿茶",
+        "白菜",
+        "奶茶",
+        "红茶",
+        "凉水",
+        "红酒"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    },
+    {
+      "items": [
+        "ex-g-dr-01",
+        "ex-g-dr-02",
+        "ex-g-dr-03"
+      ]
+    }
+  ]
+}

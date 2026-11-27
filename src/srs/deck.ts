@@ -102,9 +102,10 @@ export async function inDeck(lex: string): Promise<boolean> {
   return (await db.srs.where('lex').equals(lex).count()) > 0
 }
 
-export async function addWord(lex: string, now: number, hasVoice: boolean): Promise<boolean> {
+/** Put a word's cards in the deck. `taught`: a lesson has introduced it, so its first card isn't a guess. */
+export async function addWord(lex: string, now: number, hasVoice: boolean, taught = false): Promise<boolean> {
   if (await inDeck(lex)) return false
-  const cards = VOCAB_DIRS.filter((d) => hasVoice || !d.needsVoice).map((d) => ({ ...newCard({ id: cardId(lex, d.dir), kind: 'vocab', dir: d.dir, lex }, now), due: now + d.delayDays * DAY }))
+  const cards = VOCAB_DIRS.filter((d) => hasVoice || !d.needsVoice).map((d) => ({ ...newCard({ id: cardId(lex, d.dir), kind: 'vocab', dir: d.dir, lex }, now), due: now + d.delayDays * DAY, ...(taught ? { taught } : {}) }))
   await db.srs.bulkPut(cards)
   return true
 }
@@ -195,7 +196,7 @@ export function cardToItem(card: SrsCard, words: Map<string, Word>, chars: Map<s
     const other = words.get(card.other ?? '')
     item = other ? pairItem(w, other, card.reps, rng) : null
   } else if (card.dir === 'zh-en') {
-    if (card.state === State.New && card.reps === 0) item = guessItem(w, pool, rng, examplesFor(w.id, sentences, 1)[0])
+    if (card.state === State.New && card.reps === 0 && !card.taught) item = guessItem(w, pool, rng, examplesFor(w.id, sentences, 1)[0])
     item ??= meaningItem(w, pool, rng)
   } else if (card.dir === 'audio') item = hasVoice ? (card.reps % 2 ? audioPickItem(w, pool, chars, rng) : listenItem(w, pool, rng)) : null
   else if (card.dir === 'en-zh') item = enZhItem(w, pool, chars, rng)

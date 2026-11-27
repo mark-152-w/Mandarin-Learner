@@ -1,0 +1,339 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l2-05",
+  "level": "L2",
+  "number": 5,
+  "title": "Studying",
+  "zh": "学习",
+  "py": "xué xí",
+  "theme": "Lessons, exams and languages",
+  "lessons": [
+    {
+      "id": "l2-05-1",
+      "title": "过 and 着: have you ever, and going on",
+      "words": [
+        "啊",
+        "问题",
+        "句",
+        "说明",
+        "科学",
+        "科",
+        "词",
+        "纸",
+        "语言",
+        "高中",
+        "英语"
+      ],
+      "drills": [
+        {
+          "items": [
+            "ex-g-gz-01",
+            "ex-g-gz-02",
+            "ex-g-gz-03",
+            "ex-g-gz-04"
+          ]
+        },
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ],
+      "article": "g-guo-zhe"
+    },
+    {
+      "id": "l2-05-2",
+      "title": "Core words: 意见、查、主要…",
+      "words": [
+        "意见",
+        "查",
+        "主要",
+        "讨论",
+        "超过",
+        "比如",
+        "假",
+        "自由",
+        "改",
+        "就要",
+        "加油"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-05-3",
+      "title": "Core words: 省、海、十分…",
+      "words": [
+        "省",
+        "海",
+        "十分",
+        "年轻",
+        "称",
+        "条件",
+        "广告",
+        "提出",
+        "运动",
+        "样子",
+        "实现"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-05-4",
+      "title": "Core words: 通、正确、爱情…",
+      "words": [
+        "通",
+        "正确",
+        "爱情",
+        "收到",
+        "够",
+        "正是",
+        "方向",
+        "排",
+        "关心",
+        "节",
+        "教育"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-05-5",
+      "title": "Core words: 取、全国、笔…",
+      "words": [
+        "取",
+        "全国",
+        "笔",
+        "通知",
+        "鞋",
+        "习惯",
+        "目的",
+        "国际",
+        "推",
+        "听说",
+        "油"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-05-6",
+      "title": "Studying: 答应、练、作业…",
+      "words": [
+        "答应",
+        "练",
+        "作业",
+        "教师",
+        "题",
+        "练习",
+        "实习",
+        "分数",
+        "英文",
+        "年级",
+        "班长"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-05-7",
+      "title": "Studying: 开学、词语、句子…",
+      "words": [
+        "开学",
+        "词语",
+        "句子",
+        "作文",
+        "字典",
+        "中医",
+        "词典",
+        "考生",
+        "生词"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    },
+    {
+      "items": [
+        "ex-g-gz-01",
+        "ex-g-gz-02",
+        "ex-g-gz-03",
+        "ex-g-gz-04"
+      ]
+    }
+  ]
+}

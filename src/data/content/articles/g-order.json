@@ -1,0 +1,70 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "g-order",
+  "level": "L1",
+  "title": "Word order: when, where, then what",
+  "zh": "语序",
+  "py": "yǔ xù",
+  "summary": "Chinese has no endings to show who did what to whom, so word order carries the grammar. The basic order is English-like (subject, verb, object), but **when** and **where** come **before** the verb, and the topic can come first.",
+  "tags": [
+    "g.order"
+  ],
+  "sections": [
+    {
+      "heading": "Time, then place, then the action",
+      "body": "A time word goes at the start or straight after the subject; a place with {{zh:在|zài}} goes before the verb. English puts both at the end: *I eat at home tomorrow* is {{zh:我明天在家吃饭|wǒ míng tiān zài jiā chī fàn}}.",
+      "pattern": "subject + time + place + verb + object",
+      "examples": [
+        {
+          "zh": "我明天去北京。",
+          "py": "wǒ míng tiān qù Běi jīng",
+          "en": "I'm going to Beijing tomorrow."
+        },
+        {
+          "zh": "他在学校吃饭。",
+          "py": "tā zài xué xiào chī fàn",
+          "en": "He eats at school."
+        },
+        {
+          "zh": "我们晚上在家看电视。",
+          "py": "wǒ men wǎn shang zài jiā kàn diàn shì",
+          "en": "We watch TV at home in the evening."
+        }
+      ]
+    },
+    {
+      "heading": "Adverbs before the verb",
+      "body": "**也** (also), **都** (all), **不** (not), **很** (very) and their kind go right before the verb or adjective, never at the end. ~~我是学生也~~ is wrong: {{zh:我也是学生|wǒ yě shì xué sheng}}.",
+      "pattern": "subject + 也 / 都 / 不 + verb",
+      "examples": [
+        {
+          "zh": "我也是学生。",
+          "py": "wǒ yě shì xué sheng",
+          "en": "I'm a student too."
+        },
+        {
+          "zh": "他们都很忙。",
+          "py": "tā men dōu hěn máng",
+          "en": "They're all busy."
+        }
+      ]
+    },
+    {
+      "heading": "Topic first",
+      "body": "Chinese often states the topic first and then says something about it, even when the topic is the object: *This dish, I don't like*.",
+      "pattern": "topic + comment",
+      "examples": [
+        {
+          "zh": "这个菜我不喜欢。",
+          "py": "zhè gè cài wǒ bù xǐ huan",
+          "en": "I don't like this dish."
+        },
+        {
+          "zh": "中国菜我很喜欢吃。",
+          "py": "Zhōng guó cài wǒ hěn xǐ huan chī",
+          "en": "Chinese food, I love it."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "g-potential",
+  "level": "L3",
+  "title": "Potential complements: can it be done?",
+  "zh": "可能补语",
+  "py": "kě néng bǔ yǔ",
+  "summary": "Put **得** or **不** between a verb and its result (or direction) and you say whether the result **can** be reached: {{zh:看得懂|kàn de dǒng}} *can understand (reading it)*, {{zh:看不懂|kàn bu dǒng}} *can't*.",
+  "tags": [
+    "g.potential"
+  ],
+  "sections": [
+    {
+      "heading": "verb + 得 / 不 + result",
+      "body": "This is the usual way to say *can't* when the problem is the outcome: you try, and it doesn't work. {{zh:能|néng}} is for permission or general ability.",
+      "pattern": "verb + 得 / 不 + result or direction",
+      "examples": [
+        {
+          "zh": "你听得懂吗？",
+          "py": "nǐ tīng de dǒng ma",
+          "en": "Can you understand (what you hear)?"
+        },
+        {
+          "zh": "我听不懂。",
+          "py": "wǒ tīng bu dǒng",
+          "en": "I can't understand."
+        },
+        {
+          "zh": "黑板上的字你看得见吗？",
+          "py": "hēi bǎn shàng de zì nǐ kàn de jiàn ma",
+          "en": "Can you see the writing on the board?"
+        },
+        {
+          "zh": "这么多菜我吃不完。",
+          "py": "zhè me duō cài wǒ chī bù wán",
+          "en": "I can't finish this much food."
+        },
+        {
+          "zh": "门太小，桌子进不去。",
+          "py": "mén tài xiǎo zhuō zi jìn bù qù",
+          "en": "The door is too small: the table won't go in."
+        }
+      ]
+    },
+    {
+      "heading": "Asking",
+      "body": "Ask with 吗, or with both forms: {{zh:你听得懂听不懂|nǐ tīng de dǒng tīng bu dǒng}}?"
+    }
+  ]
+}

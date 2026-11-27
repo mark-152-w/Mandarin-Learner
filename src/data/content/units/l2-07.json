@@ -1,0 +1,335 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l2-07",
+  "level": "L2",
+  "number": 7,
+  "title": "Daily life",
+  "zh": "生活",
+  "py": "shēng huó",
+  "theme": "Home, clothes and everyday jobs",
+  "lessons": [
+    {
+      "id": "l2-07-1",
+      "title": "是…的: when, where and how it happened",
+      "words": [
+        "轻",
+        "灯",
+        "计算机",
+        "椅子",
+        "脏",
+        "球鞋"
+      ],
+      "drills": [
+        {
+          "items": [
+            "ex-g-sd-01",
+            "ex-g-sd-02"
+          ]
+        },
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ],
+      "article": "g-shi-de"
+    },
+    {
+      "id": "l2-07-2",
+      "title": "Core words: 角度、多么、什么样…",
+      "words": [
+        "角度",
+        "多么",
+        "什么样",
+        "地球",
+        "那时",
+        "实际",
+        "可怕",
+        "方便",
+        "爬",
+        "差不多",
+        "空气",
+        "喊"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-07-3",
+      "title": "Core words: 讲话、随便、随时…",
+      "words": [
+        "讲话",
+        "随便",
+        "随时",
+        "合适",
+        "相同",
+        "出生",
+        "名单",
+        "红色",
+        "热情",
+        "到处",
+        "放下",
+        "观点"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-07-4",
+      "title": "Core words: 公平、高级、早就…",
+      "words": [
+        "公平",
+        "高级",
+        "早就",
+        "的话",
+        "骑",
+        "报纸",
+        "响",
+        "收入",
+        "举",
+        "多久",
+        "租",
+        "舒服"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-07-5",
+      "title": "Core words: 单位、体育、黑色…",
+      "words": [
+        "单位",
+        "体育",
+        "黑色",
+        "大人",
+        "绿色",
+        "公路",
+        "主人",
+        "信心",
+        "故意",
+        "闻",
+        "看法",
+        "正好"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-07-6",
+      "title": "Core words: 院、安静、道理…",
+      "words": [
+        "院",
+        "安静",
+        "道理",
+        "公里",
+        "好处",
+        "绿",
+        "重复",
+        "小说",
+        "白色",
+        "理想",
+        "感动",
+        "提到"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-07-7",
+      "title": "Core words: 不如、组成、流行…",
+      "words": [
+        "不如",
+        "组成",
+        "流行",
+        "送给",
+        "客人",
+        "人口",
+        "比如说",
+        "碰",
+        "请求"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    },
+    {
+      "items": [
+        "ex-g-sd-01",
+        "ex-g-sd-02"
+      ]
+    }
+  ]
+}

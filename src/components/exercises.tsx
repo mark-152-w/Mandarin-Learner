@@ -74,7 +74,11 @@ export function Prompt({ item }: { item: ExerciseItem }) {
       {p.zh &&
         (gap ? (
           <p className="zh text-3xl leading-relaxed">
-            {p.zh.split('___').flatMap((s, i) => (i ? [<span key={`g${i}`} className="mx-1 inline-block min-w-10 border-b-2 border-red">&nbsp;</span>, s] : [s]))}
+            {p.zh.split('___').flatMap((s, i) => {
+              const py = p.py?.split('___')[i]?.trim()
+              const part = <Zh key={`p${i}`} py={py || undefined}>{s}</Zh>
+              return i ? [<span key={`g${i}`} className="mx-1 inline-block min-w-10 border-b-2 border-red">&nbsp;</span>, part] : [part]
+            })}
           </p>
         ) : (
           <p className={big ? 'font-kai text-6xl leading-tight' : 'text-3xl leading-relaxed'}>

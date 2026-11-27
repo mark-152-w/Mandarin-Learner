@@ -1,0 +1,70 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "g-patterns",
+  "level": "L2",
+  "title": "又…又, 越来越, 一边…一边",
+  "zh": "句型",
+  "py": "jù xíng",
+  "summary": "Three frames worth knowing as wholes: **又…又** (both … and …), **越来越** (more and more), **一边…一边** (doing two things at once).",
+  "tags": [
+    "g.patterns"
+  ],
+  "sections": [
+    {
+      "heading": "又 A 又 B: both",
+      "body": "Two qualities at once, usually both good or both bad. No 很 inside.",
+      "pattern": "又 + adjective + 又 + adjective",
+      "examples": [
+        {
+          "zh": "这个苹果又大又甜。",
+          "py": "zhè gè píng guǒ yòu dà yòu tián",
+          "en": "This apple is big and sweet."
+        },
+        {
+          "zh": "他又高又帅。",
+          "py": "tā yòu gāo yòu shuài",
+          "en": "He's tall and handsome."
+        }
+      ]
+    },
+    {
+      "heading": "越来越: more and more",
+      "body": "Something keeps increasing. Again, no 很: ~~越来越很冷~~ is wrong. **越 A 越 B** is *the more A, the more B*.",
+      "pattern": "越来越 + adjective / verb · 越 A 越 B",
+      "examples": [
+        {
+          "zh": "天气越来越冷了。",
+          "py": "tiān qì yuè lái yuè lěng le",
+          "en": "It's getting colder and colder."
+        },
+        {
+          "zh": "我越来越喜欢中国菜。",
+          "py": "wǒ yuè lái yuè xǐ huan Zhōng guó cài",
+          "en": "I like Chinese food more and more."
+        },
+        {
+          "zh": "越快越好。",
+          "py": "yuè kuài yuè hǎo",
+          "en": "The sooner the better."
+        }
+      ]
+    },
+    {
+      "heading": "一边 A 一边 B: at the same time",
+      "body": "Two actions going on together.",
+      "pattern": "一边 + verb + 一边 + verb",
+      "examples": [
+        {
+          "zh": "他一边吃饭一边看电视。",
+          "py": "tā yī biān chī fàn yī biān kàn diàn shì",
+          "en": "He watches TV while he eats."
+        },
+        {
+          "zh": "我们一边走一边说。",
+          "py": "wǒ men yī biān zǒu yī biān shuō",
+          "en": "We talked as we walked."
+        }
+      ]
+    }
+  ]
+}

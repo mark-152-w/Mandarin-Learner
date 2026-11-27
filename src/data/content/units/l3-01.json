@@ -1,0 +1,391 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l3-01",
+  "level": "L3",
+  "number": 1,
+  "title": "Relationships",
+  "zh": "关系",
+  "py": "guān xi",
+  "theme": "Family, friends and the people you meet",
+  "lessons": [
+    {
+      "id": "l3-01-1",
+      "title": "Result complements: did it work?",
+      "words": [
+        "把",
+        "被",
+        "就是",
+        "时",
+        "需要",
+        "开始",
+        "并",
+        "所",
+        "死",
+        "种",
+        "希望",
+        "发生"
+      ],
+      "drills": [
+        {
+          "items": [
+            "ex-g-rs-01",
+            "ex-g-rs-02",
+            "ex-g-rs-03",
+            "ex-g-rs-04"
+          ]
+        },
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ],
+      "article": "g-result"
+    },
+    {
+      "id": "l3-01-2",
+      "title": "Core words: 为了、只是、世界…",
+      "words": [
+        "为了",
+        "只是",
+        "世界",
+        "情况",
+        "比赛",
+        "继续",
+        "已",
+        "张",
+        "关系",
+        "总",
+        "每",
+        "美"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-01-3",
+      "title": "Core words: 一切、由、任何…",
+      "words": [
+        "一切",
+        "由",
+        "任何",
+        "决定",
+        "只有",
+        "如何",
+        "受",
+        "使",
+        "其实",
+        "连",
+        "当然",
+        "部"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-01-4",
+      "title": "Core words: 消息、表现、解决…",
+      "words": [
+        "消息",
+        "表现",
+        "解决",
+        "成功",
+        "结束",
+        "者",
+        "转",
+        "调查",
+        "方式",
+        "处理",
+        "强",
+        "能力"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-01-5",
+      "title": "Core words: 保护、管、支持…",
+      "words": [
+        "保护",
+        "管",
+        "支持",
+        "注意",
+        "活",
+        "拍",
+        "整个",
+        "极了",
+        "保证",
+        "根本",
+        "比较",
+        "存在"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-01-6",
+      "title": "Core words: 终于、下来、个人…",
+      "words": [
+        "终于",
+        "下来",
+        "个人",
+        "区",
+        "总是",
+        "除了",
+        "指",
+        "精神",
+        "代表",
+        "保持",
+        "突然",
+        "确定"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-01-7",
+      "title": "Core words: 目标、任务、容易…",
+      "words": [
+        "目标",
+        "任务",
+        "容易",
+        "联系",
+        "合作",
+        "因此",
+        "人员"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-01-8",
+      "title": "Relationships: 各位、父亲、父母…",
+      "words": [
+        "各位",
+        "父亲",
+        "父母",
+        "人民",
+        "母亲",
+        "对方",
+        "员",
+        "女子",
+        "男子",
+        "亲人",
+        "家属",
+        "民间",
+        "子女",
+        "老太太",
+        "老百姓",
+        "做客",
+        "华人"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    },
+    {
+      "items": [
+        "ex-g-rs-01",
+        "ex-g-rs-02",
+        "ex-g-rs-03",
+        "ex-g-rs-04"
+      ]
+    }
+  ]
+}

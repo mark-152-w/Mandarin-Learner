@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "g-questions",
+  "level": "L1",
+  "title": "Asking questions",
+  "zh": "问题",
+  "py": "wèn tí",
+  "summary": "Chinese never moves words around to ask a question. Add **吗** to a statement, put a question word where the answer will go, or ask *verb not verb*.",
+  "tags": [
+    "g.questions"
+  ],
+  "sections": [
+    {
+      "heading": "吗: yes or no",
+      "body": "Put **吗** at the end of a statement and it becomes a yes-or-no question. To answer yes, repeat the verb; to answer no, put {{zh:不|bù}} or {{zh:没|méi}} before it.",
+      "pattern": "statement + 吗？",
+      "examples": [
+        {
+          "zh": "你是老师吗？",
+          "py": "nǐ shì lǎo shī ma",
+          "en": "Are you a teacher?"
+        },
+        {
+          "zh": "你喜欢喝茶吗？",
+          "py": "nǐ xǐ huan hē chá ma",
+          "en": "Do you like tea?"
+        },
+        {
+          "zh": "喜欢。",
+          "py": "xǐ huan",
+          "en": "Yes (I do).",
+          "note": "the answer repeats the verb"
+        }
+      ]
+    },
+    {
+      "heading": "Question words stay where the answer goes",
+      "body": "**什么** (what), **谁** (who), **哪儿** (where), **几** (how many, for small numbers), **怎么** (how) and **为什么** (why) sit exactly where the answer will. No 吗 with them.",
+      "pattern": "answer slot → question word",
+      "examples": [
+        {
+          "zh": "这是什么？",
+          "py": "zhè shì shén me",
+          "en": "What's this?"
+        },
+        {
+          "zh": "你去哪儿？",
+          "py": "nǐ qù nǎ r",
+          "en": "Where are you going?"
+        },
+        {
+          "zh": "他是谁？",
+          "py": "tā shì shéi",
+          "en": "Who is he?"
+        },
+        {
+          "zh": "你有几个孩子？",
+          "py": "nǐ yǒu jǐ gè hái zi",
+          "en": "How many children do you have?"
+        }
+      ]
+    },
+    {
+      "heading": "Verb not verb",
+      "body": "Saying the verb (or adjective) twice with **不** between is another yes-or-no question, a little more direct than 吗.",
+      "pattern": "verb + 不 + verb",
+      "examples": [
+        {
+          "zh": "你去不去？",
+          "py": "nǐ qù bù qù",
+          "en": "Are you going or not?"
+        },
+        {
+          "zh": "这个菜好吃不好吃？",
+          "py": "zhè gè cài hǎo chī bù hǎo chī",
+          "en": "Is this dish good?"
+        }
+      ]
+    },
+    {
+      "heading": "呢 and 吧",
+      "body": "**呢** after a noun asks *what about…?* **吧** softens a sentence into a suggestion (*let's*) or asks for agreement (*…, right?*).",
+      "examples": [
+        {
+          "zh": "我很好，你呢？",
+          "py": "wǒ hěn hǎo nǐ ne",
+          "en": "I'm fine, and you?"
+        },
+        {
+          "zh": "我们走吧。",
+          "py": "wǒ men zǒu ba",
+          "en": "Let's go."
+        },
+        {
+          "zh": "你是中国人吧？",
+          "py": "nǐ shì Zhōng guó rén ba",
+          "en": "You're Chinese, aren't you?"
+        }
+      ]
+    }
+  ]
+}

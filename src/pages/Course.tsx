@@ -3,17 +3,20 @@
 import { useEffect, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
-import type { Article, ExerciseItem, Unit, Word } from '../types/content.gen'
-import { db } from '../db/db'
+import type { Article, ExerciseItem, Sentence, Unit, Word } from '../types/content.gen'
+import { db, setKV } from '../db/db'
 import { useMandarinVoices } from '../audio/tts'
 import { lessonById, loadArticle, unitById, UNITS } from '../lib/content'
 import { getProgress, markLesson, markUnit, nextLesson, PASS_MARK, type CourseProgress } from '../lib/course'
 import { drillContext } from '../lib/drillContext'
-import { levelLabel } from '../lib/lexicon'
-import { itemsForDrills, interleave } from '../engine/drills'
+import { HSK_LEVELS, levelLabel, loadChars, wordsUpTo, type HanChar, type HskLevel } from '../lib/lexicon'
+import { examplesFor, sentencesUpTo } from '../lib/sentences'
+import { addWord, isCardWorthy } from '../srs/deck'
+import { GENERATORS, itemsForDrills, interleave } from '../engine/drills'
 import { ArticleView } from '../components/Article'
 import { SessionRunner } from '../components/SessionRunner'
 import { VoiceHelp } from '../components/VoiceHelp'
+import { WordIntro } from '../components/WordIntro'
 import { Zh } from '../components/Zh'
 import { Button, Card, Icon, Seal } from '../components/ui'
 
@@ -110,31 +113,47 @@ export function UnitPage() {
   )
 }
 
-/** /lesson/:id/read → the article; /lesson/:id/practice → its drills; /lesson/<unit id>/checkpoint → the unit test. */
+/** /lesson/:id/read → guess, learn the words and the article; /lesson/:id/{guess,practice}; /lesson/<unit>/checkpoint. */
 export function LessonPage() {
   const { id = '', mode = 'read' } = useParams()
   const nav = useNavigate()
-  const { ready } = useMandarinVoices()
+  const { voices, ready } = useMandarinVoices()
   const found = lessonById(id)
   const unit = mode === 'checkpoint' ? unitById(id) : found?.unit
   const lesson = found?.lesson
   const [article, setArticle] = useState<Article | null | undefined>(undefined)
+  const [intro, setIntro] = useState<{ words: Word[]; chars: Map<string, HanChar>; examples: Map<string, Sentence> } | null>(null)
+  const guessed = useLiveQuery(async () => (await db.kv.get(`guessed:${id}`))?.value === true || !!(await getProgress()).lessons[id], [id])
   const [built, setBuilt] = useState<{ items: ExerciseItem[]; words: Map<string, Word> } | null>(null)
   const [round, setRound] = useState(0)
 
   useEffect(() => {
-    if (mode !== 'read') return
-    if (!lesson?.article) return setArticle(null)
-    void loadArticle(lesson.article).then((a) => setArticle(a ?? null))
-  }, [mode, lesson])
+    if (mode !== 'read' || !lesson || !unit) return
+    let alive = true
+    void (async () => {
+      const a = lesson.article ? ((await loadArticle(lesson.article)) ?? null) : null
+      const lv = (HSK_LEVELS.includes(unit.level as HskLevel) ? unit.level : 'L1') as HskLevel
+      const [words, chars, sentences] = await Promise.all([wordsUpTo(lv), loadChars(), sentencesUpTo(lv)])
+      const byId = new Map(words.map((w) => [w.id, w]))
+      const ws = (lesson.words ?? []).flatMap((x) => (byId.get(x) ? [byId.get(x)!] : []))
+      if (!alive) return
+      setArticle(a)
+      setIntro({ words: ws, chars, examples: new Map(ws.flatMap((w) => examplesFor(w.id, sentences, 1).map((s) => [w.id, s] as const))) })
+    })()
+    return () => {
+      alive = false
+    }
+  }, [mode, lesson, unit])
 
   useEffect(() => {
     if (mode === 'read' || !unit || !ready) return
     let alive = true
     void (async () => {
-      const ctx = await drillContext(unit, lesson?.words ?? [])
-      const drills = mode === 'checkpoint' ? (unit.checkpoint ?? []) : (lesson?.drills ?? [])
-      const items = interleave(itemsForDrills(drills, ctx), ctx.rng)
+      const ctx = await drillContext(unit, mode === 'checkpoint' ? unit.lessons.flatMap((l) => l.words ?? []) : (lesson?.words ?? []))
+      const items =
+        mode === 'guess'
+          ? GENERATORS.guess!(ctx, {}, GUESSES)
+          : interleave(itemsForDrills(mode === 'checkpoint' ? (unit.checkpoint ?? []) : (lesson?.drills ?? []), ctx), ctx.rng)
       if (alive) setBuilt({ items, words: ctx.words })
     })()
     return () => {
@@ -144,10 +163,38 @@ export function LessonPage() {
 
   if (!unit || (mode !== 'checkpoint' && !lesson)) return <p>Unknown lesson.</p>
   if (mode === 'read') {
-    if (article === undefined) return <p className="py-12 text-center text-ink-soft">Loading…</p>
+    if (article === undefined || !intro || guessed === undefined) return <p className="py-12 text-center text-ink-soft">Loading…</p>
+    const words = intro.words
+    // a guess before the words are shown: wrong guesses cost nothing, and they make the meanings stick
+    if (words.length && !guessed)
+      return (
+        <Card lattice className="space-y-3 text-center">
+          <h1 className="font-kai text-3xl">{lesson!.title}</h1>
+          <p>
+            {words.length} new words. Before you see them, guess what a few of them mean from a sentence. Wrong guesses cost nothing, and guessing first
+            helps the meaning stick.
+          </p>
+          <div className="flex flex-wrap justify-center gap-2">
+            <Link to={`/lesson/${id}/guess`}>
+              <Button>Guess first</Button>
+            </Link>
+            <Button variant="ghost" onClick={() => void setKV(`guessed:${id}`, true)}>
+              Skip
+            </Button>
+          </div>
+        </Card>
+      )
     return (
       <div className="space-y-4">
         {article ? <ArticleView a={article} /> : <h1 className="font-kai text-3xl">{lesson!.title}</h1>}
+        {words.length > 0 && (
+          <section className="space-y-2" aria-label="New words">
+            <h2 className="font-kai text-2xl">New words</h2>
+            {words.map((w) => (
+              <WordIntro key={w.id} w={w} chars={intro.chars} example={intro.examples.get(w.id)} voice={voices.length > 0} />
+            ))}
+          </section>
+        )}
         <Link to={`/lesson/${id}/practice`} className="block">
           <Button className="w-full">Practise</Button>
         </Link>
@@ -155,6 +202,10 @@ export function LessonPage() {
     )
   }
   if (!built) return <p className="py-12 text-center text-ink-soft">Preparing the lesson…</p>
+  if (mode === 'guess' && !built.items.length) {
+    void setKV(`guessed:${id}`, true).then(() => nav(`/lesson/${id}/read`, { replace: true }))
+    return null
+  }
   if (!built.items.length)
     return (
       <Card className="space-y-2 text-center">
@@ -163,6 +214,23 @@ export function LessonPage() {
       </Card>
     )
   const checkpoint = mode === 'checkpoint'
+  if (mode === 'guess')
+    return (
+      <SessionRunner
+        key={round}
+        items={built.items}
+        words={built.words}
+        kind="guess"
+        onFinish={async () => {
+          await setKV(`guessed:${id}`, true)
+        }}
+        onDone={async () => {
+          await setKV(`guessed:${id}`, true)
+          nav(`/lesson/${id}/read`)
+        }}
+        doneLabel="Learn the words"
+      />
+    )
   return (
     <SessionRunner
       key={round}
@@ -172,7 +240,15 @@ export function LessonPage() {
       onFinish={async (end) => {
         if (checkpoint) {
           if (end.accuracy >= PASS_MARK) await markUnit(unit, Date.now())
-        } else await markLesson(lesson!.id, Date.now())
+        } else {
+          await markLesson(lesson!.id, Date.now())
+          // the lesson taught these words: into the deck, with no guess for a first card
+          const now = Date.now()
+          for (const w of lesson!.words ?? []) {
+            const word = built.words.get(w)
+            if (word && isCardWorthy(word)) await addWord(w, now, voices.length > 0, true)
+          }
+        }
       }}
       summaryNote={(end) =>
         checkpoint ? (
@@ -195,5 +271,7 @@ export function LessonPage() {
     />
   )
 }
+
+const GUESSES = 4
 
 export { getProgress }

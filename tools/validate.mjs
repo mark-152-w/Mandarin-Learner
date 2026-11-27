@@ -198,9 +198,28 @@ function walk(file, v) {
     }
   } else if (Array.isArray(v)) v.forEach((x) => walk(file, x))
   else if (v && typeof v === 'object') {
+    // a cloze prompt: the sentence with the answer in the gap must read as py with one of the answer's readings there
+    if (v.prompt?.zh?.includes('___') && typeof v.prompt.py === 'string' && v.accept?.[0]) {
+      pairs++
+      const zs = v.prompt.zh.split('___')
+      const ps = v.prompt.py.split('___').map((x) => toNumeric(x.replace(/[，。！？、；：,.!?;:"“”‘’（）()…—]/g, ' ').trim()))
+      const full = zs.join(v.accept[0])
+      // the answer's readings: as one word, or character by character (多了); each also fully neutral (起来 qi5 lai5)
+      const own = [...readingsOf(v.accept[0])]
+      const byChar = [...v.accept[0]].filter(isHan).reduce((acc, c) => acc.flatMap((a) => [...readingsOf(c)].map((r) => (a ? `${a} ${r}` : r))), [''])
+      const answers = [...own, ...byChar].flatMap((r) => [r, r.replace(/\d/g, '5')])
+      if (zs.length !== 2 || ps.length !== 2) err(file, `one gap, in both zh and py: ${v.prompt.zh} | ${v.prompt.py}`)
+      else if (!answers.some((r) => matchReading(full, [ps[0], r, ps[1]].filter(Boolean).join(' ')))) err(file, `pinyin doesn't match the dictionary: ${full} | ${v.prompt.py}`)
+      if (t2s(full) !== full) err(file, `not simplified: ${full}`)
+      const { prompt, ...rest } = v
+      void prompt
+      for (const x of Object.values(rest)) walk(file, x)
+      return
+    }
     if (typeof v.zh === 'string' && typeof v.py === 'string' && !v.wu) {
       pairs++
-      checkPair(file, v.zh, v.py)
+      if (v.zh.includes('___')) err(file, `a gap outside a cloze item: ${v.zh}`)
+      else checkPair(file, v.zh, v.py)
       // "said *ní hǎo*": the spoken form must be one the sandhi rules allow for this reading
       const said = typeof v.note === 'string' ? /said \*([^*]+)\*/.exec(v.note)?.[1] : undefined
       if (said) {
@@ -215,6 +234,36 @@ function walk(file, v) {
   }
 }
 for (const file of files('src/data/content', ['.json'])) walk(file, readJson(file))
+
+// ------------------------------------------------------------------ references between content files
+{
+  const tagIds = new Set(readJson('src/data/tags.json').items.map((t) => t.id))
+  const articleIds = new Set([...files('src/data/content/articles', ['.json'])].map((f) => readJson(f).id))
+  const itemIds = new Set([...files('src/data/content/exercises', ['.json'])].flatMap((f) => readJson(f).items.map((x) => x.id)))
+  const errorIds = new Set(readJson('src/data/errors.json').items.map((t) => t.id))
+  for (const t of readJson('src/data/tags.json').items) if (t.article && !articleIds.has(t.article)) err('src/data/tags.json', `${t.id}: no article ${t.article}`)
+  for (const f of files('src/data/content', ['.json'])) {
+    const d = readJson(f)
+    for (const t of d.tags ?? []) if (!tagIds.has(t)) err(f, `unknown tag ${t}`)
+    for (const x of d.items ?? []) {
+      for (const t of x.tags ?? []) if (!tagIds.has(t)) err(f, `${x.id}: unknown tag ${t}`)
+      for (const dd of x.distractors ?? []) if (dd.error && !errorIds.has(dd.error)) err(f, `${x.id}: unknown error ${dd.error}`)
+      for (const v of x.vocab ?? []) if (!byId.has(v)) err(f, `${x.id}: ${v} isn't an HSK word`)
+    }
+    if (d.lessons) {
+      const lv = LEVELS.indexOf(d.level)
+      for (const l of d.lessons) {
+        if (l.article && !articleIds.has(l.article)) err(f, `${l.id}: no article ${l.article}`)
+        for (const w of l.words ?? []) {
+          const word = byId.get(w)
+          if (!word) err(f, `${l.id}: ${w} isn't an HSK word`)
+          else if (lv >= 0 && LEVELS.indexOf(word.level) > lv) err(f, `${l.id}: ${w} is ${word.level}, above the unit`)
+        }
+      }
+      for (const dr of [...d.lessons.flatMap((l) => l.drills), ...(d.checkpoint ?? [])]) for (const id of dr.items ?? []) if (!itemIds.has(id)) err(f, `no exercise ${id}`)
+    }
+  }
+}
 
 for (const w of warnings.slice(0, 50)) console.log(`warning: ${w}`)
 for (const e of errors.slice(0, 200)) console.log(`error: ${e}`)

@@ -1,0 +1,68 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "g-ba-bei",
+  "level": "L3",
+  "title": "把 and 被: doing something to something",
+  "zh": "把字句和被字句",
+  "py": "bǎ zì jù hé bèi zì jù",
+  "summary": "**把** brings the object forward, before the verb, to say what was done **to** it. **被** turns the sentence round: the thing affected comes first, and 被 introduces who did it (often something unwelcome).",
+  "tags": [
+    "g.ba",
+    "g.bei"
+  ],
+  "sections": [
+    {
+      "heading": "把: subject + 把 + object + verb + result",
+      "body": "The object must be something specific, and the verb can't stand alone: something has to happen to the object, so a result, a direction or a place follows. ~~我把书看~~ is wrong; {{zh:我把书看完了|wǒ bǎ shū kàn wán le}} is right.",
+      "pattern": "subject + 把 + object + verb + complement",
+      "examples": [
+        {
+          "zh": "我把书放在桌子上了。",
+          "py": "wǒ bǎ shū fàng zài zhuō zi shàng le",
+          "en": "I put the book on the table."
+        },
+        {
+          "zh": "请把门关上。",
+          "py": "qǐng bǎ mén guān shàng",
+          "en": "Please close the door."
+        },
+        {
+          "zh": "他把作业写完了。",
+          "py": "tā bǎ zuò yè xiě wán le",
+          "en": "He finished his homework."
+        },
+        {
+          "zh": "你把手机给我。",
+          "py": "nǐ bǎ shǒu jī gěi wǒ",
+          "en": "Give me the phone."
+        }
+      ]
+    },
+    {
+      "heading": "被: what happened to it",
+      "body": "The affected thing is the subject; 被 + the doer comes before the verb (the doer can be left out). The verb again needs something after it: a result, 了.",
+      "pattern": "affected + 被 + (doer) + verb + complement",
+      "examples": [
+        {
+          "zh": "我的自行车被偷了。",
+          "py": "wǒ de zì xíng chē bèi tōu le",
+          "en": "My bike was stolen."
+        },
+        {
+          "zh": "他被老师批评了。",
+          "py": "tā bèi lǎo shī pī píng le",
+          "en": "He was criticised by the teacher."
+        },
+        {
+          "zh": "蛋糕被弟弟吃完了。",
+          "py": "dàn gāo bèi dì di chī wán le",
+          "en": "The cake was all eaten by my little brother."
+        }
+      ]
+    },
+    {
+      "heading": "Negatives",
+      "body": "**没** goes before 把 or 被, not before the verb: {{zh:我没把书带来|wǒ méi bǎ shū dài lái}}, {{zh:他没被发现|tā méi bèi fā xiàn}}."
+    }
+  ]
+}

@@ -1,0 +1,374 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l3-04",
+  "level": "L3",
+  "number": 4,
+  "title": "City and country",
+  "zh": "城市和农村",
+  "py": "chéng shì hé nóng cūn",
+  "theme": "Places, buildings and directions",
+  "lessons": [
+    {
+      "id": "l3-04-1",
+      "title": "City and country: 内、城市、现场…",
+      "words": [
+        "内",
+        "城市",
+        "现场",
+        "城",
+        "以来",
+        "当地",
+        "周围",
+        "初",
+        "背后",
+        "当中",
+        "村"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-04-2",
+      "title": "Core words: 事业、速度、文件…",
+      "words": [
+        "事业",
+        "速度",
+        "文件",
+        "显然",
+        "空",
+        "状况",
+        "架",
+        "经济",
+        "按照",
+        "有效",
+        "反对",
+        "时代",
+        "伟大"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-04-3",
+      "title": "Core words: 哈哈、准、输…",
+      "words": [
+        "哈哈",
+        "准",
+        "输",
+        "皮",
+        "要是",
+        "系",
+        "增加",
+        "直",
+        "成员",
+        "保险",
+        "年代",
+        "领导",
+        "胜利"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-04-4",
+      "title": "Core words: 受伤、程度、代…",
+      "words": [
+        "受伤",
+        "程度",
+        "代",
+        "理论",
+        "不仅",
+        "宣布",
+        "期",
+        "姑娘",
+        "创造",
+        "调",
+        "艺术",
+        "麻烦",
+        "事故"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-04-5",
+      "title": "Core words: 抓住、美好、武器…",
+      "words": [
+        "抓住",
+        "美好",
+        "武器",
+        "各种",
+        "思想",
+        "破坏",
+        "消失",
+        "满足",
+        "配",
+        "等待",
+        "演出",
+        "事实上",
+        "超级"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-04-6",
+      "title": "Core words: 猪、设备、保…",
+      "words": [
+        "猪",
+        "设备",
+        "保",
+        "团",
+        "世纪",
+        "制造",
+        "紧",
+        "对手",
+        "证",
+        "不得不",
+        "大概",
+        "演",
+        "顿"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-04-7",
+      "title": "Core words: 共同、杂志、停止…",
+      "words": [
+        "共同",
+        "杂志",
+        "停止",
+        "具体",
+        "合",
+        "演员",
+        "奇怪",
+        "复杂",
+        "表达"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-04-8",
+      "title": "City and country: 眼前、国内、至今…",
+      "words": [
+        "眼前",
+        "国内",
+        "至今",
+        "西部",
+        "南部",
+        "东部",
+        "北部",
+        "底下",
+        "前后",
+        "中部",
+        "留学"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l2-04",
+  "level": "L2",
+  "number": 4,
+  "title": "In town",
+  "zh": "城市",
+  "py": "chéng shì",
+  "theme": "Getting about a city",
+  "lessons": [
+    {
+      "id": "l2-04-1",
+      "title": "In town: 场、以后、道…",
+      "words": [
+        "场",
+        "以后",
+        "道",
+        "以前",
+        "中心",
+        "近",
+        "身边",
+        "层",
+        "心里",
+        "街",
+        "心中",
+        "以下"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-04-2",
+      "title": "Core words: 座、那样、往…",
+      "words": [
+        "座",
+        "那样",
+        "往",
+        "清楚",
+        "照片",
+        "停",
+        "故事",
+        "气",
+        "倒",
+        "原来",
+        "它们",
+        "红",
+        "欢迎"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-04-3",
+      "title": "Core words: 一般、可爱、边…",
+      "words": [
+        "一般",
+        "可爱",
+        "边",
+        "新闻",
+        "做到",
+        "怎样",
+        "收",
+        "声音",
+        "变成",
+        "受到",
+        "经过",
+        "只能",
+        "漂亮"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-04-4",
+      "title": "Core words: 重新、提、度…",
+      "words": [
+        "重新",
+        "提",
+        "度",
+        "经常",
+        "低",
+        "节目",
+        "弄",
+        "作用",
+        "满",
+        "同样",
+        "越来越",
+        "短",
+        "意思"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-04-5",
+      "title": "In town: 以上、公园、道路…",
+      "words": [
+        "以上",
+        "公园",
+        "道路",
+        "角",
+        "以外",
+        "南方",
+        "参观",
+        "西方",
+        "北方",
+        "东方",
+        "天上",
+        "路边"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-04-6",
+      "title": "In town: 东北、出国、西南…",
+      "words": [
+        "东北",
+        "出国",
+        "西南",
+        "西北",
+        "海边",
+        "外地",
+        "回国",
+        "里头",
+        "东南",
+        "中级",
+        "留学生",
+        "中小学"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

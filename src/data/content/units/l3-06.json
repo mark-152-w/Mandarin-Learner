@@ -1,0 +1,374 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l3-06",
+  "level": "L3",
+  "number": 6,
+  "title": "Jobs and business",
+  "zh": "公司",
+  "py": "gōng sī",
+  "theme": "Companies, work and buying",
+  "lessons": [
+    {
+      "id": "l3-06-1",
+      "title": "Jobs and business: 美元、会议、值得…",
+      "words": [
+        "美元",
+        "会议",
+        "值得",
+        "关注",
+        "价值",
+        "作品",
+        "价格",
+        "付",
+        "费",
+        "评价"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-06-2",
+      "title": "Jobs and business: 商业、费用、支付…",
+      "words": [
+        "商业",
+        "费用",
+        "支付",
+        "身份证",
+        "消费",
+        "价钱",
+        "开业",
+        "就业",
+        "票价",
+        "交费"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-06-3",
+      "title": "Core words: 主任、基础、功能…",
+      "words": [
+        "主任",
+        "基础",
+        "功能",
+        "生产",
+        "适应",
+        "试验",
+        "进展",
+        "成长",
+        "游",
+        "指导",
+        "食品",
+        "大约",
+        "联合"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-06-4",
+      "title": "Core words: 铁、录、组合…",
+      "words": [
+        "铁",
+        "录",
+        "组合",
+        "强烈",
+        "积极",
+        "争取",
+        "恐怕",
+        "搬",
+        "自从",
+        "命运",
+        "类似",
+        "尽量",
+        "及时"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-06-5",
+      "title": "Core words: 专门、资格、工具…",
+      "words": [
+        "专门",
+        "资格",
+        "工具",
+        "快速",
+        "连续",
+        "决赛",
+        "厂",
+        "形成",
+        "配合",
+        "显得",
+        "亲自",
+        "公共",
+        "自动"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-06-6",
+      "title": "Core words: 明确、结合、生存…",
+      "words": [
+        "明确",
+        "结合",
+        "生存",
+        "胖",
+        "土",
+        "进步",
+        "对待",
+        "现象",
+        "实力",
+        "缺",
+        "主动",
+        "服装",
+        "形式"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-06-7",
+      "title": "Core words: 判断、相互、成立…",
+      "words": [
+        "判断",
+        "相互",
+        "成立",
+        "工资",
+        "深刻",
+        "伤心",
+        "庆祝",
+        "足球",
+        "体验",
+        "坚强",
+        "话题",
+        "古",
+        "银"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-06-8",
+      "title": "Core words: 区别、合法、羊…",
+      "words": [
+        "区别",
+        "合法",
+        "羊",
+        "造",
+        "个性",
+        "批准",
+        "前进",
+        "公布",
+        "工厂",
+        "指出",
+        "举办"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

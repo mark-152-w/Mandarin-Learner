@@ -1,0 +1,291 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l2-08",
+  "level": "L2",
+  "number": 8,
+  "title": "Travel",
+  "zh": "旅游",
+  "py": "lǚ yóu",
+  "theme": "Trips, tickets and hotels",
+  "lessons": [
+    {
+      "id": "l2-08-1",
+      "title": "Travel: 机会、离开、留…",
+      "words": [
+        "机会",
+        "离开",
+        "留",
+        "离",
+        "留下",
+        "船",
+        "司机",
+        "网站",
+        "旅行",
+        "旅游",
+        "出租车",
+        "车辆",
+        "停车",
+        "自行车"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-08-2",
+      "title": "Core words: 准确、碰到、蓝色…",
+      "words": [
+        "准确",
+        "碰到",
+        "蓝色",
+        "懂得",
+        "广场",
+        "接下来",
+        "有意思",
+        "出门",
+        "做法",
+        "作家",
+        "全体",
+        "地铁"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-08-3",
+      "title": "Core words: 熟、咱、平安…",
+      "words": [
+        "熟",
+        "咱",
+        "平安",
+        "队长",
+        "友好",
+        "对话",
+        "青年",
+        "大声",
+        "分开",
+        "校长",
+        "市长",
+        "花园"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-08-4",
+      "title": "Travel: 相机、起飞、停车场…",
+      "words": [
+        "相机",
+        "起飞",
+        "停车场",
+        "护照",
+        "骑车",
+        "出院",
+        "走开",
+        "关机",
+        "洗衣机",
+        "地铁站",
+        "站住",
+        "开机",
+        "公共汽车",
+        "公交车"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-08-5",
+      "title": "Core words: 温度、等于、周年…",
+      "words": [
+        "温度",
+        "等于",
+        "周年",
+        "例如",
+        "重视",
+        "洗澡",
+        "这时",
+        "大大",
+        "科学家",
+        "大门",
+        "大小",
+        "不一定"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-08-6",
+      "title": "Core words: 少年、笔记本、青少年…",
+      "words": [
+        "少年",
+        "笔记本",
+        "青少年",
+        "特点",
+        "阴",
+        "笑话",
+        "平常",
+        "不但",
+        "商量",
+        "黄色",
+        "排队"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

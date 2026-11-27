@@ -1,0 +1,66 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "g-measure",
+  "level": "L1",
+  "title": "Measure words",
+  "zh": "量词",
+  "py": "liàng cí",
+  "summary": "Between a number (or 这 *this*, 那 *that*) and a noun, Chinese needs a **measure word**, as English says *a piece of paper*. Each noun has its own; **个** is the commonest and the safest fallback.",
+  "tags": [
+    "mw"
+  ],
+  "sections": [
+    {
+      "heading": "number + measure word + noun",
+      "body": "You can't say ~~一书~~: it's {{zh:一本书|yī běn shū}}, one *volume* of book. The measure word often hints at the shape: **本** bound volumes, **张** flat things, **条** long thin things, **只** many animals, **件** clothes and matters.",
+      "pattern": "number / 这 / 那 / 几 + measure word + noun",
+      "examples": [
+        {
+          "zh": "一个人",
+          "py": "yī gè rén",
+          "en": "one person"
+        },
+        {
+          "zh": "三本书",
+          "py": "sān běn shū",
+          "en": "three books"
+        },
+        {
+          "zh": "两张纸",
+          "py": "liǎng zhāng zhǐ",
+          "en": "two sheets of paper"
+        },
+        {
+          "zh": "这件衣服",
+          "py": "zhè jiàn yī fu",
+          "en": "this piece of clothing"
+        },
+        {
+          "zh": "那条路",
+          "py": "nà tiáo lù",
+          "en": "that road"
+        }
+      ]
+    },
+    {
+      "heading": "两, not 二, before a measure word",
+      "body": "*Two of something* is **两**: {{zh:两个人|liǎng gè rén}}. **二** is for counting and in numbers: {{zh:二十|èr shí}}, {{zh:第二|dì èr}}.",
+      "examples": [
+        {
+          "zh": "我有两个妹妹。",
+          "py": "wǒ yǒu liǎng gè mèi mei",
+          "en": "I have two younger sisters."
+        },
+        {
+          "zh": "你要几杯茶？",
+          "py": "nǐ yào jǐ bēi chá",
+          "en": "How many cups of tea do you want?"
+        }
+      ]
+    },
+    {
+      "heading": "Learning them",
+      "body": "Learn each noun with its measure word, as a unit: {{zh:一本书|yī běn shū}}, not just {{zh:书|shū}}. Every noun's page lists its measure words, and the measure-word trainer drills them. When you don't know, **个** is understood almost everywhere in speech, even where another is correct."
+    }
+  ]
+}

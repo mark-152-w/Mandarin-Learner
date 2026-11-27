@@ -1,0 +1,223 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l1-01",
+  "level": "L1",
+  "number": 1,
+  "title": "People and family",
+  "zh": "家人",
+  "py": "jiā rén",
+  "theme": "Who people are: names, family, friends",
+  "lessons": [
+    {
+      "id": "l1-01-1",
+      "title": "是, 有 and 在: to be, to have, to be at",
+      "words": [
+        "的",
+        "了",
+        "我",
+        "是",
+        "你",
+        "在",
+        "不",
+        "有",
+        "他",
+        "这",
+        "就",
+        "个",
+        "和",
+        "我们",
+        "要"
+      ],
+      "drills": [
+        {
+          "items": [
+            "ex-g-shi-01",
+            "ex-g-shi-02",
+            "ex-g-shi-03",
+            "ex-g-shi-04",
+            "ex-g-shi-05"
+          ]
+        },
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ],
+      "article": "g-shi"
+    },
+    {
+      "id": "l1-01-2",
+      "title": "People and family: 人、孩子、老…",
+      "words": [
+        "人",
+        "孩子",
+        "老",
+        "朋友",
+        "女人",
+        "别人",
+        "男人",
+        "妈",
+        "妈妈",
+        "先生",
+        "子",
+        "儿子"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l1-01-3",
+      "title": "People and family: 名字、女儿、爸爸…",
+      "words": [
+        "名字",
+        "女儿",
+        "爸爸",
+        "哥",
+        "爸",
+        "病人",
+        "姐姐",
+        "家人",
+        "小姐",
+        "哥哥",
+        "妹妹",
+        "老人"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l1-01-4",
+      "title": "People and family: 弟弟、妹、奶奶…",
+      "words": [
+        "弟弟",
+        "妹",
+        "奶奶",
+        "女朋友",
+        "爷爷",
+        "男朋友",
+        "姐",
+        "小朋友",
+        "北京",
+        "弟",
+        "小孩儿",
+        "网友"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    },
+    {
+      "items": [
+        "ex-g-shi-01",
+        "ex-g-shi-02",
+        "ex-g-shi-03",
+        "ex-g-shi-04"
+      ]
+    }
+  ]
+}

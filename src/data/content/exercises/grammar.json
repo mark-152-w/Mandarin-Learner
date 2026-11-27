@@ -1,0 +1,1697 @@
+{
+  "$schema": "../../../../schemas/exercise.schema.json",
+  "items": [
+    {
+      "id": "ex-g-shi-01",
+      "type": "cloze",
+      "level": "L1",
+      "tags": [
+        "g.shi"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "我___学生。",
+        "py": "wǒ ___ xué sheng",
+        "en": "I'm a student.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "是"
+      ],
+      "distractors": [
+        {
+          "zh": "在",
+          "error": "grammar.wrong",
+          "why": "**是** links two nouns: *I* = *student*."
+        },
+        {
+          "zh": "很",
+          "error": "grammar.wrong",
+          "why": "**是** links two nouns: *I* = *student*."
+        }
+      ],
+      "reason": "**是** links two nouns: *I* = *student*."
+    },
+    {
+      "id": "ex-g-shi-02",
+      "type": "cloze",
+      "level": "L1",
+      "tags": [
+        "g.shi"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "我___一个哥哥。",
+        "py": "wǒ ___ yī gè gē ge",
+        "en": "I have an older brother.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "有"
+      ],
+      "distractors": [
+        {
+          "zh": "在",
+          "error": "grammar.wrong",
+          "why": "**有** is *to have*."
+        },
+        {
+          "zh": "很",
+          "error": "grammar.wrong",
+          "why": "**有** is *to have*."
+        }
+      ],
+      "reason": "**有** is *to have*."
+    },
+    {
+      "id": "ex-g-shi-03",
+      "type": "cloze",
+      "level": "L1",
+      "tags": [
+        "g.shi"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "他___家。",
+        "py": "tā ___ jiā",
+        "en": "He's at home.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "在"
+      ],
+      "distractors": [
+        {
+          "zh": "是",
+          "error": "grammar.wrong",
+          "why": "**在** says where someone is."
+        },
+        {
+          "zh": "很",
+          "error": "grammar.wrong",
+          "why": "**在** says where someone is."
+        }
+      ],
+      "reason": "**在** says where someone is."
+    },
+    {
+      "id": "ex-g-shi-04",
+      "type": "cloze",
+      "level": "L1",
+      "tags": [
+        "g.shi"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "我___有钱。",
+        "py": "wǒ ___ yǒu qián",
+        "en": "I don't have any money.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "没"
+      ],
+      "distractors": [
+        {
+          "zh": "不",
+          "error": "grammar.wrong",
+          "why": "**有** is negated with **没**, never 不."
+        },
+        {
+          "zh": "很",
+          "error": "grammar.wrong",
+          "why": "**有** is negated with **没**, never 不."
+        }
+      ],
+      "reason": "**有** is negated with **没**, never 不."
+    },
+    {
+      "id": "ex-g-shi-05",
+      "type": "cloze",
+      "level": "L1",
+      "tags": [
+        "g.shi"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "今天___热。",
+        "py": "jīn tiān ___ rè",
+        "en": "It's hot today.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "很"
+      ],
+      "distractors": [
+        {
+          "zh": "是",
+          "error": "grammar.wrong",
+          "why": "Adjectives take no 是: a neutral sentence uses **很**."
+        },
+        {
+          "zh": "有",
+          "error": "grammar.wrong",
+          "why": "Adjectives take no 是: a neutral sentence uses **很**."
+        }
+      ],
+      "reason": "Adjectives take no 是: a neutral sentence uses **很**."
+    },
+    {
+      "id": "ex-g-q-01",
+      "type": "cloze",
+      "level": "L1",
+      "tags": [
+        "g.questions"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "你是老师___？",
+        "py": "nǐ shì lǎo shī ___",
+        "en": "Are you a teacher?",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "吗"
+      ],
+      "distractors": [
+        {
+          "zh": "呢",
+          "error": "grammar.particle",
+          "why": "A yes-or-no question ends in **吗**."
+        },
+        {
+          "zh": "吧",
+          "error": "grammar.particle",
+          "why": "A yes-or-no question ends in **吗**."
+        }
+      ],
+      "reason": "A yes-or-no question ends in **吗**."
+    },
+    {
+      "id": "ex-g-q-02",
+      "type": "cloze",
+      "level": "L1",
+      "tags": [
+        "g.questions"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "我很好，你___？",
+        "py": "wǒ hěn hǎo nǐ ___",
+        "en": "I'm fine, and you?",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "呢"
+      ],
+      "distractors": [
+        {
+          "zh": "吗",
+          "error": "grammar.particle",
+          "why": "**呢** after a noun asks *what about…?*"
+        },
+        {
+          "zh": "的",
+          "error": "grammar.particle",
+          "why": "**呢** after a noun asks *what about…?*"
+        }
+      ],
+      "reason": "**呢** after a noun asks *what about…?*"
+    },
+    {
+      "id": "ex-g-q-03",
+      "type": "cloze",
+      "level": "L1",
+      "tags": [
+        "g.questions"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "我们走___。",
+        "py": "wǒ men zǒu ___",
+        "en": "Let's go.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "吧"
+      ],
+      "distractors": [
+        {
+          "zh": "吗",
+          "error": "grammar.particle",
+          "why": "**吧** makes a suggestion."
+        },
+        {
+          "zh": "呢",
+          "error": "grammar.particle",
+          "why": "**吧** makes a suggestion."
+        }
+      ],
+      "reason": "**吧** makes a suggestion."
+    },
+    {
+      "id": "ex-g-q-04",
+      "type": "cloze",
+      "level": "L1",
+      "tags": [
+        "g.questions"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "你去___？",
+        "py": "nǐ qù ___",
+        "en": "Where are you going?",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "哪儿"
+      ],
+      "distractors": [
+        {
+          "zh": "什么",
+          "error": "grammar.wrong",
+          "why": "Where = **哪儿**, in the place the answer goes."
+        },
+        {
+          "zh": "谁",
+          "error": "grammar.wrong",
+          "why": "Where = **哪儿**, in the place the answer goes."
+        }
+      ],
+      "reason": "Where = **哪儿**, in the place the answer goes."
+    },
+    {
+      "id": "ex-g-mw-01",
+      "type": "cloze",
+      "level": "L1",
+      "tags": [
+        "mw"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "我有三___书。",
+        "py": "wǒ yǒu sān ___ shū",
+        "en": "I have three books.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "本"
+      ],
+      "distractors": [
+        {
+          "zh": "张",
+          "error": "grammar.measure-word",
+          "why": "Books take **本**."
+        },
+        {
+          "zh": "条",
+          "error": "grammar.measure-word",
+          "why": "Books take **本**."
+        }
+      ],
+      "reason": "Books take **本**."
+    },
+    {
+      "id": "ex-g-mw-02",
+      "type": "cloze",
+      "level": "L1",
+      "tags": [
+        "mw"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "我要一___纸。",
+        "py": "wǒ yào yī ___ zhǐ",
+        "en": "I want a sheet of paper.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "张"
+      ],
+      "distractors": [
+        {
+          "zh": "本",
+          "error": "grammar.measure-word",
+          "why": "Flat things like paper take **张**."
+        },
+        {
+          "zh": "件",
+          "error": "grammar.measure-word",
+          "why": "Flat things like paper take **张**."
+        }
+      ],
+      "reason": "Flat things like paper take **张**."
+    },
+    {
+      "id": "ex-g-mw-03",
+      "type": "cloze",
+      "level": "L1",
+      "tags": [
+        "mw"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "我有___个妹妹。",
+        "py": "wǒ yǒu ___ gè mèi mei",
+        "en": "I have two younger sisters.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "两"
+      ],
+      "distractors": [
+        {
+          "zh": "二",
+          "error": "grammar.measure-word",
+          "why": "Before a measure word, *two* is **两**."
+        },
+        {
+          "zh": "双",
+          "error": "grammar.measure-word",
+          "why": "Before a measure word, *two* is **两**."
+        }
+      ],
+      "reason": "Before a measure word, *two* is **两**."
+    },
+    {
+      "id": "ex-g-mw-04",
+      "type": "cloze",
+      "level": "L1",
+      "tags": [
+        "mw"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "这___衣服很贵。",
+        "py": "zhè ___ yī fu hěn guì",
+        "en": "This piece of clothing is expensive.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "件"
+      ],
+      "distractors": [
+        {
+          "zh": "本",
+          "error": "grammar.measure-word",
+          "why": "Clothes (on the upper body) take **件**."
+        },
+        {
+          "zh": "张",
+          "error": "grammar.measure-word",
+          "why": "Clothes (on the upper body) take **件**."
+        }
+      ],
+      "reason": "Clothes (on the upper body) take **件**."
+    },
+    {
+      "id": "ex-g-le-01",
+      "type": "cloze",
+      "level": "L1",
+      "tags": [
+        "g.le"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "我昨天买___一本书。",
+        "py": "wǒ zuó tiān mǎi ___ yī běn shū",
+        "en": "I bought a book yesterday.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "了"
+      ],
+      "distractors": [
+        {
+          "zh": "着",
+          "error": "grammar.particle",
+          "why": "A completed action with a numbered object: verb + **了**."
+        },
+        {
+          "zh": "得",
+          "error": "grammar.particle",
+          "why": "A completed action with a numbered object: verb + **了**."
+        }
+      ],
+      "reason": "A completed action with a numbered object: verb + **了**."
+    },
+    {
+      "id": "ex-g-le-02",
+      "type": "cloze",
+      "level": "L1",
+      "tags": [
+        "g.le"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "下雨___。",
+        "py": "xià yǔ ___",
+        "en": "It's started raining.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "了"
+      ],
+      "distractors": [
+        {
+          "zh": "的",
+          "error": "grammar.particle",
+          "why": "Sentence-final **了**: the situation has changed."
+        },
+        {
+          "zh": "着",
+          "error": "grammar.particle",
+          "why": "Sentence-final **了**: the situation has changed."
+        }
+      ],
+      "reason": "Sentence-final **了**: the situation has changed."
+    },
+    {
+      "id": "ex-g-le-03",
+      "type": "cloze",
+      "level": "L1",
+      "tags": [
+        "g.le"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "我___买。",
+        "py": "wǒ ___ mǎi",
+        "en": "I didn't buy it.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "没"
+      ],
+      "distractors": [
+        {
+          "zh": "不",
+          "error": "grammar.particle",
+          "why": "*Didn’t* is **没** + verb, with no 了."
+        },
+        {
+          "zh": "了",
+          "error": "grammar.particle",
+          "why": "*Didn’t* is **没** + verb, with no 了."
+        }
+      ],
+      "reason": "*Didn’t* is **没** + verb, with no 了."
+    },
+    {
+      "id": "ex-g-de-01",
+      "type": "cloze",
+      "level": "L2",
+      "tags": [
+        "g.de"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "这是我___书。",
+        "py": "zhè shì wǒ ___ shū",
+        "en": "This is my book.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "的"
+      ],
+      "distractors": [
+        {
+          "zh": "地",
+          "error": "grammar.particle",
+          "why": "A noun follows: **的**."
+        },
+        {
+          "zh": "得",
+          "error": "grammar.particle",
+          "why": "A noun follows: **的**."
+        }
+      ],
+      "reason": "A noun follows: **的**."
+    },
+    {
+      "id": "ex-g-de-02",
+      "type": "cloze",
+      "level": "L2",
+      "tags": [
+        "g.de"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "他慢慢___走。",
+        "py": "tā màn màn ___ zǒu",
+        "en": "He walks slowly.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "地"
+      ],
+      "distractors": [
+        {
+          "zh": "的",
+          "error": "grammar.particle",
+          "why": "A verb follows: **地**."
+        },
+        {
+          "zh": "得",
+          "error": "grammar.particle",
+          "why": "A verb follows: **地**."
+        }
+      ],
+      "reason": "A verb follows: **地**."
+    },
+    {
+      "id": "ex-g-de-03",
+      "type": "cloze",
+      "level": "L2",
+      "tags": [
+        "g.de"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "你说___很好。",
+        "py": "nǐ shuō ___ hěn hǎo",
+        "en": "You speak very well.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "得"
+      ],
+      "distractors": [
+        {
+          "zh": "的",
+          "error": "grammar.particle",
+          "why": "It follows a verb and says how well: **得**."
+        },
+        {
+          "zh": "地",
+          "error": "grammar.particle",
+          "why": "It follows a verb and says how well: **得**."
+        }
+      ],
+      "reason": "It follows a verb and says how well: **得**."
+    },
+    {
+      "id": "ex-g-de-04",
+      "type": "cloze",
+      "level": "L2",
+      "tags": [
+        "g.de"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "她唱歌唱___很好。",
+        "py": "tā chàng gē chàng ___ hěn hǎo",
+        "en": "She sings well.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "得"
+      ],
+      "distractors": [
+        {
+          "zh": "的",
+          "error": "grammar.particle",
+          "why": "Verb + **得** + how well; with an object, repeat the verb."
+        },
+        {
+          "zh": "地",
+          "error": "grammar.particle",
+          "why": "Verb + **得** + how well; with an object, repeat the verb."
+        }
+      ],
+      "reason": "Verb + **得** + how well; with an object, repeat the verb."
+    },
+    {
+      "id": "ex-g-gz-01",
+      "type": "cloze",
+      "level": "L2",
+      "tags": [
+        "g.guo"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "我去___中国。",
+        "py": "wǒ qù ___ Zhōng guó",
+        "en": "I've been to China.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "过"
+      ],
+      "distractors": [
+        {
+          "zh": "着",
+          "error": "grammar.particle",
+          "why": "Experience, at some time before now: verb + **过**."
+        },
+        {
+          "zh": "在",
+          "error": "grammar.particle",
+          "why": "Experience, at some time before now: verb + **过**."
+        }
+      ],
+      "reason": "Experience, at some time before now: verb + **过**."
+    },
+    {
+      "id": "ex-g-gz-02",
+      "type": "cloze",
+      "level": "L2",
+      "tags": [
+        "g.guo"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "我没吃___饺子。",
+        "py": "wǒ méi chī ___ jiǎo zi",
+        "en": "I've never eaten dumplings.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "过"
+      ],
+      "distractors": [
+        {
+          "zh": "了",
+          "error": "grammar.particle",
+          "why": "*Never* (in experience): **没** + verb + **过**."
+        },
+        {
+          "zh": "着",
+          "error": "grammar.particle",
+          "why": "*Never* (in experience): **没** + verb + **过**."
+        }
+      ],
+      "reason": "*Never* (in experience): **没** + verb + **过**."
+    },
+    {
+      "id": "ex-g-gz-03",
+      "type": "cloze",
+      "level": "L2",
+      "tags": [
+        "g.zhe"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "门开___。",
+        "py": "mén kāi ___",
+        "en": "The door is open.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "着"
+      ],
+      "distractors": [
+        {
+          "zh": "得",
+          "error": "grammar.particle",
+          "why": "A lasting state: verb + **着**."
+        },
+        {
+          "zh": "地",
+          "error": "grammar.particle",
+          "why": "A lasting state: verb + **着**."
+        }
+      ],
+      "reason": "A lasting state: verb + **着**."
+    },
+    {
+      "id": "ex-g-gz-04",
+      "type": "cloze",
+      "level": "L2",
+      "tags": [
+        "g.zhe"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "她笑___说。",
+        "py": "tā xiào ___ shuō",
+        "en": "She said with a smile.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "着"
+      ],
+      "distractors": [
+        {
+          "zh": "过",
+          "error": "grammar.particle",
+          "why": "Verb 1 + **着** + verb 2: one action with another."
+        },
+        {
+          "zh": "的",
+          "error": "grammar.particle",
+          "why": "Verb 1 + **着** + verb 2: one action with another."
+        }
+      ],
+      "reason": "Verb 1 + **着** + verb 2: one action with another."
+    },
+    {
+      "id": "ex-g-cmp-01",
+      "type": "cloze",
+      "level": "L2",
+      "tags": [
+        "g.compare"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "他___我高。",
+        "py": "tā ___ wǒ gāo",
+        "en": "He's taller than me.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "比"
+      ],
+      "distractors": [
+        {
+          "zh": "跟",
+          "error": "grammar.wrong",
+          "why": "A **比** B + adjective."
+        },
+        {
+          "zh": "和",
+          "error": "grammar.wrong",
+          "why": "A **比** B + adjective."
+        }
+      ],
+      "reason": "A **比** B + adjective."
+    },
+    {
+      "id": "ex-g-cmp-02",
+      "type": "cloze",
+      "level": "L2",
+      "tags": [
+        "g.compare"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "我___他高。",
+        "py": "wǒ ___ tā gāo",
+        "en": "I'm not as tall as him.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "没有"
+      ],
+      "distractors": [
+        {
+          "zh": "不是",
+          "error": "grammar.wrong",
+          "why": "*Not as … as* is **没有**."
+        },
+        {
+          "zh": "很",
+          "error": "grammar.wrong",
+          "why": "*Not as … as* is **没有**."
+        }
+      ],
+      "reason": "*Not as … as* is **没有**."
+    },
+    {
+      "id": "ex-g-cmp-03",
+      "type": "cloze",
+      "level": "L2",
+      "tags": [
+        "g.compare"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "他跟我___高。",
+        "py": "tā gēn wǒ ___ gāo",
+        "en": "He's as tall as me.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "一样"
+      ],
+      "distractors": [
+        {
+          "zh": "比",
+          "error": "grammar.wrong",
+          "why": "A 跟 B **一样** + adjective."
+        },
+        {
+          "zh": "很",
+          "error": "grammar.wrong",
+          "why": "A 跟 B **一样** + adjective."
+        }
+      ],
+      "reason": "A 跟 B **一样** + adjective."
+    },
+    {
+      "id": "ex-g-cmp-04",
+      "type": "cloze",
+      "level": "L2",
+      "tags": [
+        "g.compare"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "这个比那个贵___。",
+        "py": "zhè gè bǐ nà gè guì ___",
+        "en": "This one is much more expensive than that one.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "多了"
+      ],
+      "distractors": [
+        {
+          "zh": "很",
+          "error": "grammar.wrong",
+          "why": "After 比, *much more* is adjective + **多了**, never 很 or 非常 before it."
+        },
+        {
+          "zh": "非常",
+          "error": "grammar.wrong",
+          "why": "After 比, *much more* is adjective + **多了**, never 很 or 非常 before it."
+        }
+      ],
+      "reason": "After 比, *much more* is adjective + **多了**, never 很 or 非常 before it."
+    },
+    {
+      "id": "ex-g-sd-01",
+      "type": "cloze",
+      "level": "L2",
+      "tags": [
+        "g.shi-de"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "我是坐飞机来___。",
+        "py": "wǒ shì zuò fēi jī lái ___",
+        "en": "I came by plane.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "的"
+      ],
+      "distractors": [
+        {
+          "zh": "了",
+          "error": "grammar.particle",
+          "why": "The detail (how) is framed by **是…的**."
+        },
+        {
+          "zh": "过",
+          "error": "grammar.particle",
+          "why": "The detail (how) is framed by **是…的**."
+        }
+      ],
+      "reason": "The detail (how) is framed by **是…的**."
+    },
+    {
+      "id": "ex-g-sd-02",
+      "type": "cloze",
+      "level": "L2",
+      "tags": [
+        "g.shi-de"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "你___什么时候来的？",
+        "py": "nǐ ___ shén me shí hou lái de",
+        "en": "When did you come?",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "是"
+      ],
+      "distractors": [
+        {
+          "zh": "在",
+          "error": "grammar.wrong",
+          "why": "**是** goes before the detail asked about."
+        },
+        {
+          "zh": "有",
+          "error": "grammar.wrong",
+          "why": "**是** goes before the detail asked about."
+        }
+      ],
+      "reason": "**是** goes before the detail asked about."
+    },
+    {
+      "id": "ex-g-pt-01",
+      "type": "cloze",
+      "level": "L2",
+      "tags": [
+        "g.patterns"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "这个苹果又大___甜。",
+        "py": "zhè gè píng guǒ yòu dà ___ tián",
+        "en": "This apple is big and sweet.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "又"
+      ],
+      "distractors": [
+        {
+          "zh": "也",
+          "error": "grammar.wrong",
+          "why": "**又**…**又**…: both."
+        },
+        {
+          "zh": "很",
+          "error": "grammar.wrong",
+          "why": "**又**…**又**…: both."
+        }
+      ],
+      "reason": "**又**…**又**…: both."
+    },
+    {
+      "id": "ex-g-pt-02",
+      "type": "cloze",
+      "level": "L2",
+      "tags": [
+        "g.patterns"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "天气___冷了。",
+        "py": "tiān qì ___ lěng le",
+        "en": "It's getting colder and colder.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "越来越"
+      ],
+      "distractors": [
+        {
+          "zh": "很",
+          "error": "grammar.wrong",
+          "why": "**越来越** + adjective: more and more (no 很)."
+        },
+        {
+          "zh": "非常",
+          "error": "grammar.wrong",
+          "why": "**越来越** + adjective: more and more (no 很)."
+        }
+      ],
+      "reason": "**越来越** + adjective: more and more (no 很)."
+    },
+    {
+      "id": "ex-g-pt-03",
+      "type": "cloze",
+      "level": "L2",
+      "tags": [
+        "g.patterns"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "他一边吃饭___看电视。",
+        "py": "tā yī biān chī fàn ___ kàn diàn shì",
+        "en": "He watches TV while he eats.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "一边"
+      ],
+      "distractors": [
+        {
+          "zh": "又",
+          "error": "grammar.wrong",
+          "why": "**一边**…**一边**…: at the same time."
+        },
+        {
+          "zh": "越",
+          "error": "grammar.wrong",
+          "why": "**一边**…**一边**…: at the same time."
+        }
+      ],
+      "reason": "**一边**…**一边**…: at the same time."
+    },
+    {
+      "id": "ex-g-rs-01",
+      "type": "cloze",
+      "level": "L3",
+      "tags": [
+        "g.result"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "我看___了这本书。",
+        "py": "wǒ kàn ___ le zhè běn shū",
+        "en": "I've finished reading this book.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "完"
+      ],
+      "distractors": [
+        {
+          "zh": "见",
+          "error": "grammar.complement",
+          "why": "*Finished* is the result **完**."
+        },
+        {
+          "zh": "到",
+          "error": "grammar.complement",
+          "why": "*Finished* is the result **完**."
+        }
+      ],
+      "reason": "*Finished* is the result **完**."
+    },
+    {
+      "id": "ex-g-rs-02",
+      "type": "cloze",
+      "level": "L3",
+      "tags": [
+        "g.result"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "你听___了吗？",
+        "py": "nǐ tīng ___ le ma",
+        "en": "Did you understand?",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "懂"
+      ],
+      "distractors": [
+        {
+          "zh": "完",
+          "error": "grammar.complement",
+          "why": "*Understood* is the result **懂**."
+        },
+        {
+          "zh": "到",
+          "error": "grammar.complement",
+          "why": "*Understood* is the result **懂**."
+        }
+      ],
+      "reason": "*Understood* is the result **懂**."
+    },
+    {
+      "id": "ex-g-rs-03",
+      "type": "cloze",
+      "level": "L3",
+      "tags": [
+        "g.result"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "我找___了我的手机。",
+        "py": "wǒ zhǎo ___ le wǒ de shǒu jī",
+        "en": "I found my phone.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "到"
+      ],
+      "distractors": [
+        {
+          "zh": "完",
+          "error": "grammar.complement",
+          "why": "*Found* is 找 + **到**."
+        },
+        {
+          "zh": "懂",
+          "error": "grammar.complement",
+          "why": "*Found* is 找 + **到**."
+        }
+      ],
+      "reason": "*Found* is 找 + **到**."
+    },
+    {
+      "id": "ex-g-rs-04",
+      "type": "cloze",
+      "level": "L3",
+      "tags": [
+        "g.result"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "我___听懂。",
+        "py": "wǒ ___ tīng dǒng",
+        "en": "I didn't understand.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "没"
+      ],
+      "distractors": [
+        {
+          "zh": "不",
+          "error": "grammar.complement",
+          "why": "A result that didn’t come about: **没** + verb + result."
+        },
+        {
+          "zh": "了",
+          "error": "grammar.complement",
+          "why": "A result that didn’t come about: **没** + verb + result."
+        }
+      ],
+      "reason": "A result that didn’t come about: **没** + verb + result."
+    },
+    {
+      "id": "ex-g-dr-01",
+      "type": "cloze",
+      "level": "L3",
+      "tags": [
+        "g.direction"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "请进___。",
+        "py": "qǐng jìn ___",
+        "en": "Please come in.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "来"
+      ],
+      "distractors": [
+        {
+          "zh": "去",
+          "error": "grammar.complement",
+          "why": "Towards the speaker: **来**."
+        },
+        {
+          "zh": "上",
+          "error": "grammar.complement",
+          "why": "Towards the speaker: **来**."
+        }
+      ],
+      "reason": "Towards the speaker: **来**."
+    },
+    {
+      "id": "ex-g-dr-02",
+      "type": "cloze",
+      "level": "L3",
+      "tags": [
+        "g.direction"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "他跑出___了。",
+        "py": "tā pǎo chū ___ le",
+        "en": "He ran out, away from us.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "去"
+      ],
+      "distractors": [
+        {
+          "zh": "来",
+          "error": "grammar.complement",
+          "why": "Away from the speaker: **去**."
+        },
+        {
+          "zh": "上",
+          "error": "grammar.complement",
+          "why": "Away from the speaker: **去**."
+        }
+      ],
+      "reason": "Away from the speaker: **去**."
+    },
+    {
+      "id": "ex-g-dr-03",
+      "type": "cloze",
+      "level": "L3",
+      "tags": [
+        "g.direction"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "她站___来了。",
+        "py": "tā zhàn ___ lai le",
+        "en": "She stood up.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "起"
+      ],
+      "distractors": [
+        {
+          "zh": "出",
+          "error": "grammar.complement",
+          "why": "Up from sitting: **起来**."
+        },
+        {
+          "zh": "进",
+          "error": "grammar.complement",
+          "why": "Up from sitting: **起来**."
+        }
+      ],
+      "reason": "Up from sitting: **起来**."
+    },
+    {
+      "id": "ex-g-po-01",
+      "type": "cloze",
+      "level": "L3",
+      "tags": [
+        "g.potential"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "我听___懂。",
+        "py": "wǒ tīng ___ dǒng",
+        "en": "I can't understand.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "不"
+      ],
+      "distractors": [
+        {
+          "zh": "没",
+          "error": "grammar.complement",
+          "why": "*Can’t* reach the result: verb + **不** + result."
+        },
+        {
+          "zh": "得",
+          "error": "grammar.complement",
+          "why": "*Can’t* reach the result: verb + **不** + result."
+        }
+      ],
+      "reason": "*Can’t* reach the result: verb + **不** + result."
+    },
+    {
+      "id": "ex-g-po-02",
+      "type": "cloze",
+      "level": "L3",
+      "tags": [
+        "g.potential"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "你听___懂吗？",
+        "py": "nǐ tīng ___ dǒng ma",
+        "en": "Can you understand?",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "得"
+      ],
+      "distractors": [
+        {
+          "zh": "不",
+          "error": "grammar.complement",
+          "why": "*Can* reach the result: verb + **得** + result."
+        },
+        {
+          "zh": "的",
+          "error": "grammar.complement",
+          "why": "*Can* reach the result: verb + **得** + result."
+        }
+      ],
+      "reason": "*Can* reach the result: verb + **得** + result."
+    },
+    {
+      "id": "ex-g-po-03",
+      "type": "cloze",
+      "level": "L3",
+      "tags": [
+        "g.potential"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "这么多菜我吃不___。",
+        "py": "zhè me duō cài wǒ chī bù ___",
+        "en": "I can't finish this much food.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "完"
+      ],
+      "distractors": [
+        {
+          "zh": "到",
+          "error": "grammar.complement",
+          "why": "吃不**完**: can’t finish."
+        },
+        {
+          "zh": "懂",
+          "error": "grammar.complement",
+          "why": "吃不**完**: can’t finish."
+        }
+      ],
+      "reason": "吃不**完**: can’t finish."
+    },
+    {
+      "id": "ex-g-bb-01",
+      "type": "cloze",
+      "level": "L3",
+      "tags": [
+        "g.ba"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "请___门关上。",
+        "py": "qǐng ___ mén guān shàng",
+        "en": "Please close the door.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "把"
+      ],
+      "distractors": [
+        {
+          "zh": "被",
+          "error": "grammar.wrong",
+          "why": "**把** + object + verb + result."
+        },
+        {
+          "zh": "给",
+          "error": "grammar.wrong",
+          "why": "**把** + object + verb + result."
+        }
+      ],
+      "reason": "**把** + object + verb + result."
+    },
+    {
+      "id": "ex-g-bb-02",
+      "type": "cloze",
+      "level": "L3",
+      "tags": [
+        "g.bei"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "我的自行车___偷了。",
+        "py": "wǒ de zì xíng chē ___ tōu le",
+        "en": "My bike was stolen.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "被"
+      ],
+      "distractors": [
+        {
+          "zh": "把",
+          "error": "grammar.wrong",
+          "why": "The affected thing comes first, with **被**."
+        },
+        {
+          "zh": "给",
+          "error": "grammar.wrong",
+          "why": "The affected thing comes first, with **被**."
+        }
+      ],
+      "reason": "The affected thing comes first, with **被**."
+    },
+    {
+      "id": "ex-g-bb-03",
+      "type": "cloze",
+      "level": "L3",
+      "tags": [
+        "g.ba"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "我把书放___桌子上了。",
+        "py": "wǒ bǎ shū fàng ___ zhuō zi shàng le",
+        "en": "I put the book on the table.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "在"
+      ],
+      "distractors": [
+        {
+          "zh": "过",
+          "error": "grammar.wrong",
+          "why": "把 needs something after the verb: here a place, with **在**."
+        },
+        {
+          "zh": "和",
+          "error": "grammar.wrong",
+          "why": "把 needs something after the verb: here a place, with **在**."
+        }
+      ],
+      "reason": "把 needs something after the verb: here a place, with **在**."
+    },
+    {
+      "id": "ex-g-cj-01",
+      "type": "cloze",
+      "level": "L3",
+      "tags": [
+        "g.conj"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "虽然很贵，___很好吃。",
+        "py": "suī rán hěn guì ___ hěn hǎo chī",
+        "en": "Although it's expensive, it's delicious.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "但是"
+      ],
+      "distractors": [
+        {
+          "zh": "所以",
+          "error": "grammar.wrong",
+          "why": "**虽然**…**但是**…: although."
+        },
+        {
+          "zh": "就",
+          "error": "grammar.wrong",
+          "why": "**虽然**…**但是**…: although."
+        }
+      ],
+      "reason": "**虽然**…**但是**…: although."
+    },
+    {
+      "id": "ex-g-cj-02",
+      "type": "cloze",
+      "level": "L3",
+      "tags": [
+        "g.conj"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "因为我病了，___没去上班。",
+        "py": "yīn wèi wǒ bìng le ___ méi qù shàng bān",
+        "en": "Because I was ill, I didn't go to work.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "所以"
+      ],
+      "distractors": [
+        {
+          "zh": "但是",
+          "error": "grammar.wrong",
+          "why": "**因为**…**所以**…: because."
+        },
+        {
+          "zh": "才",
+          "error": "grammar.wrong",
+          "why": "**因为**…**所以**…: because."
+        }
+      ],
+      "reason": "**因为**…**所以**…: because."
+    },
+    {
+      "id": "ex-g-cj-03",
+      "type": "cloze",
+      "level": "L3",
+      "tags": [
+        "g.conj"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "只要你努力，___能学好。",
+        "py": "zhǐ yào nǐ nǔ lì ___ néng xué hǎo",
+        "en": "As long as you work hard, you'll learn it well.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "就"
+      ],
+      "distractors": [
+        {
+          "zh": "才",
+          "error": "grammar.wrong",
+          "why": "**只要**…**就**…: a condition that’s enough."
+        },
+        {
+          "zh": "所以",
+          "error": "grammar.wrong",
+          "why": "**只要**…**就**…: a condition that’s enough."
+        }
+      ],
+      "reason": "**只要**…**就**…: a condition that’s enough."
+    },
+    {
+      "id": "ex-g-cj-04",
+      "type": "cloze",
+      "level": "L3",
+      "tags": [
+        "g.conj"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "只有多练习，___能说好汉语。",
+        "py": "zhǐ yǒu duō liàn xí ___ néng shuō hǎo Hàn yǔ",
+        "en": "Only with a lot of practice can you speak Chinese well.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "才"
+      ],
+      "distractors": [
+        {
+          "zh": "就",
+          "error": "grammar.wrong",
+          "why": "**只有**…**才**…: a condition that’s necessary."
+        },
+        {
+          "zh": "也",
+          "error": "grammar.wrong",
+          "why": "**只有**…**才**…: a condition that’s necessary."
+        }
+      ],
+      "reason": "**只有**…**才**…: a condition that’s necessary."
+    },
+    {
+      "id": "ex-g-order-01",
+      "type": "tiles",
+      "level": "L1",
+      "tags": [
+        "g.order"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "en": "I'm going to Beijing tomorrow.",
+        "instruction": "Put the words in order"
+      },
+      "accept": [
+        "我明天去北京"
+      ],
+      "tiles": [
+        "我",
+        "明天",
+        "去",
+        "北京"
+      ],
+      "explanation": "Time goes before the verb."
+    },
+    {
+      "id": "ex-g-order-02",
+      "type": "tiles",
+      "level": "L1",
+      "tags": [
+        "g.order"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "en": "He eats at school.",
+        "instruction": "Put the words in order"
+      },
+      "accept": [
+        "他在学校吃饭"
+      ],
+      "tiles": [
+        "他",
+        "在",
+        "学校",
+        "吃饭"
+      ],
+      "explanation": "The place, with 在, goes before the verb."
+    },
+    {
+      "id": "ex-g-order-03",
+      "type": "tiles",
+      "level": "L1",
+      "tags": [
+        "g.order"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "en": "I'm a student too.",
+        "instruction": "Put the words in order"
+      },
+      "accept": [
+        "我也是学生"
+      ],
+      "tiles": [
+        "我",
+        "也",
+        "是",
+        "学生"
+      ],
+      "explanation": "也 goes before the verb."
+    },
+    {
+      "id": "ex-g-order-04",
+      "type": "tiles",
+      "level": "L1",
+      "tags": [
+        "g.order"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "en": "We watch TV at home in the evening.",
+        "instruction": "Put the words in order"
+      },
+      "accept": [
+        "我们晚上在家看电视"
+      ],
+      "tiles": [
+        "我们",
+        "晚上",
+        "在",
+        "家",
+        "看",
+        "电视"
+      ],
+      "explanation": "Time, then place, then the action."
+    },
+    {
+      "id": "ex-g-order-05",
+      "type": "tiles",
+      "level": "L2",
+      "tags": [
+        "g.compare"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "en": "Today is colder than yesterday.",
+        "instruction": "Put the words in order"
+      },
+      "accept": [
+        "今天比昨天冷"
+      ],
+      "tiles": [
+        "今天",
+        "比",
+        "昨天",
+        "冷"
+      ],
+      "explanation": "A 比 B + adjective."
+    },
+    {
+      "id": "ex-g-order-06",
+      "type": "tiles",
+      "level": "L3",
+      "tags": [
+        "g.ba"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "en": "He finished his homework.",
+        "instruction": "Put the words in order"
+      },
+      "accept": [
+        "他把作业写完了"
+      ],
+      "tiles": [
+        "他",
+        "把",
+        "作业",
+        "写",
+        "完",
+        "了"
+      ],
+      "explanation": "把 + object + verb + result."
+    }
+  ]
+}

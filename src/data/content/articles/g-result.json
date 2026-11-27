@@ -1,0 +1,54 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "g-result",
+  "level": "L3",
+  "title": "Result complements: did it work?",
+  "zh": "结果补语",
+  "py": "jié guǒ bǔ yǔ",
+  "summary": "A Chinese verb names an action, not whether it succeeded: {{zh:看|kàn}} is *look*, not *see*. A second word after it, the **result complement**, says how it came out: {{zh:看见|kàn jiàn}} *see*, {{zh:看完|kàn wán}} *finish reading*, {{zh:看懂|kàn dǒng}} *understand (by reading)*.",
+  "tags": [
+    "g.result"
+  ],
+  "sections": [
+    {
+      "heading": "verb + result",
+      "body": "The commonest results: **完** (finished), **懂** (understood), **到** (reached, got), **见** (perceived), **好** (done properly), **错** (wrongly), **干净** (clean).",
+      "pattern": "verb + result word (+ 了)",
+      "examples": [
+        {
+          "zh": "我看完了这本书。",
+          "py": "wǒ kàn wán le zhè běn shū",
+          "en": "I've finished reading this book."
+        },
+        {
+          "zh": "你听懂了吗？",
+          "py": "nǐ tīng dǒng le ma",
+          "en": "Did you understand (what you heard)?"
+        },
+        {
+          "zh": "我找到了我的手机。",
+          "py": "wǒ zhǎo dào le wǒ de shǒu jī",
+          "en": "I found my phone."
+        },
+        {
+          "zh": "你写错了一个字。",
+          "py": "nǐ xiě cuò le yī gè zì",
+          "en": "You wrote a character wrong."
+        },
+        {
+          "zh": "衣服洗干净了。",
+          "py": "yī fu xǐ gān jìng le",
+          "en": "The clothes are washed clean."
+        }
+      ]
+    },
+    {
+      "heading": "The negative: 没",
+      "body": "A result either came about or didn't, so the negative is **没**: {{zh:我没听懂|wǒ méi tīng dǒng}}, *I didn't understand*. {{zh:不|bù}} isn't used here (except in conditions)."
+    },
+    {
+      "heading": "Look and see",
+      "body": "{{zh:我看了，但是没看见|wǒ kàn le dàn shì méi kàn jiàn}}: *I looked, but didn't see it*. The action happened; the result didn't. English often has two verbs for this (*look/see*, *listen/hear*, *look for/find*); Chinese has a verb and a complement."
+    }
+  ]
+}

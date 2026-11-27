@@ -1,0 +1,205 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l1-07",
+  "level": "L1",
+  "number": 7,
+  "title": "At home",
+  "zh": "在家",
+  "py": "zài jiā",
+  "theme": "Rooms, things at home, the daily routine",
+  "lessons": [
+    {
+      "id": "l1-07-1",
+      "title": "At home: 家、电话、门…",
+      "words": [
+        "家",
+        "电话",
+        "门",
+        "穿",
+        "睡",
+        "回家",
+        "包",
+        "电视",
+        "手机",
+        "睡觉",
+        "电脑"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l1-07-2",
+      "title": "Core words: 住、放、拿…",
+      "words": [
+        "住",
+        "放",
+        "拿",
+        "高",
+        "正",
+        "先",
+        "得到",
+        "那些",
+        "准备",
+        "进",
+        "您",
+        "女",
+        "送",
+        "有些",
+        "帮"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l1-07-3",
+      "title": "Core words: 正在、坐、早…",
+      "words": [
+        "正在",
+        "坐",
+        "早",
+        "们",
+        "认识",
+        "回来",
+        "谢谢",
+        "多少",
+        "错",
+        "少",
+        "别的",
+        "难",
+        "哪",
+        "男"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l1-07-4",
+      "title": "At home: 床、房子、打电话…",
+      "words": [
+        "床",
+        "房子",
+        "打电话",
+        "洗",
+        "房间",
+        "衣服",
+        "干净",
+        "在家",
+        "起床",
+        "桌子",
+        "电视机"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

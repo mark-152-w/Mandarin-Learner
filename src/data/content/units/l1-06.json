@@ -1,0 +1,222 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l1-06",
+  "level": "L1",
+  "number": 6,
+  "title": "Shopping and money",
+  "zh": "买东西",
+  "py": "mǎi dōng xi",
+  "theme": "Buying things, prices and work",
+  "lessons": [
+    {
+      "id": "l1-06-1",
+      "title": "Word order: when, where, then what",
+      "words": [
+        "工作",
+        "钱",
+        "买",
+        "块",
+        "票",
+        "上班",
+        "贵",
+        "工人",
+        "下班",
+        "商店",
+        "商场",
+        "开会",
+        "钱包",
+        "门票",
+        "机票",
+        "书店",
+        "车票"
+      ],
+      "drills": [
+        {
+          "items": [
+            "ex-g-order-01",
+            "ex-g-order-02",
+            "ex-g-order-03",
+            "ex-g-order-04"
+          ]
+        },
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ],
+      "article": "g-order"
+    },
+    {
+      "id": "l1-06-2",
+      "title": "Core words: 怎么、地、这些…",
+      "words": [
+        "怎么",
+        "地",
+        "这些",
+        "跟",
+        "谁",
+        "新",
+        "找",
+        "快",
+        "打",
+        "还有",
+        "比",
+        "话"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l1-06-3",
+      "title": "Core words: 还是、觉得、看到…",
+      "words": [
+        "还是",
+        "觉得",
+        "看到",
+        "起来",
+        "起",
+        "见",
+        "找到",
+        "听",
+        "非常",
+        "开",
+        "叫",
+        "这里"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l1-06-4",
+      "title": "Core words: 请、本、回…",
+      "words": [
+        "请",
+        "本",
+        "回",
+        "东西",
+        "一样",
+        "重要",
+        "问",
+        "告诉",
+        "出来",
+        "行"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    },
+    {
+      "items": [
+        "ex-g-order-01",
+        "ex-g-order-02",
+        "ex-g-order-03",
+        "ex-g-order-04"
+      ]
+    }
+  ]
+}

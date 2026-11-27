@@ -1,0 +1,205 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l1-03",
+  "level": "L1",
+  "number": 3,
+  "title": "Eating and drinking",
+  "zh": "吃和喝",
+  "py": "chī hé hē",
+  "theme": "Food, drink and meals",
+  "lessons": [
+    {
+      "id": "l1-03-1",
+      "title": "Core words: 说、好、也…",
+      "words": [
+        "说",
+        "好",
+        "也",
+        "会",
+        "都",
+        "对",
+        "到",
+        "来",
+        "很",
+        "还",
+        "去",
+        "她",
+        "着",
+        "想"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l1-03-2",
+      "title": "Core words: 没有、给、能…",
+      "words": [
+        "没有",
+        "给",
+        "能",
+        "那",
+        "他们",
+        "看",
+        "做",
+        "什么",
+        "吧",
+        "过",
+        "没",
+        "大",
+        "下"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l1-03-3",
+      "title": "Eating and drinking: 吃、水、喝…",
+      "words": [
+        "吃",
+        "水",
+        "喝",
+        "杯",
+        "肉",
+        "吃饭",
+        "菜",
+        "饿",
+        "饭",
+        "见面",
+        "茶",
+        "好吃"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l1-03-4",
+      "title": "Eating and drinking: 奶、牛奶、水果…",
+      "words": [
+        "奶",
+        "牛奶",
+        "水果",
+        "鸡蛋",
+        "饭店",
+        "面包",
+        "午饭",
+        "杯子",
+        "早饭",
+        "渴",
+        "米饭",
+        "面条儿"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

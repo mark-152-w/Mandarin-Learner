@@ -1,0 +1,309 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l2-03",
+  "level": "L2",
+  "number": 3,
+  "title": "At the restaurant",
+  "zh": "在饭店",
+  "py": "zài fàn diàn",
+  "theme": "Ordering, tastes and dishes",
+  "lessons": [
+    {
+      "id": "l2-03-1",
+      "title": "Comparing: 比, 没有, 跟…一样",
+      "words": [
+        "如果",
+        "结果",
+        "方面",
+        "面",
+        "米",
+        "酒",
+        "面前",
+        "鱼",
+        "蛋",
+        "酒店",
+        "碗",
+        "早餐",
+        "对面"
+      ],
+      "drills": [
+        {
+          "items": [
+            "ex-g-cmp-01",
+            "ex-g-cmp-02",
+            "ex-g-cmp-03",
+            "ex-g-cmp-04",
+            "ex-g-order-05"
+          ]
+        },
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ],
+      "article": "g-compare"
+    },
+    {
+      "id": "l2-03-2",
+      "title": "Core words: 加、努力、部分…",
+      "words": [
+        "加",
+        "努力",
+        "部分",
+        "办法",
+        "特别",
+        "真正",
+        "掉",
+        "改变",
+        "讲",
+        "生",
+        "片",
+        "同时",
+        "以为"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-03-3",
+      "title": "Core words: 越、方法、组…",
+      "words": [
+        "越",
+        "方法",
+        "组",
+        "直接",
+        "选",
+        "影响",
+        "永远",
+        "也许",
+        "活动",
+        "份",
+        "信息",
+        "换",
+        "靠"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-03-4",
+      "title": "Core words: 使用、来自、段…",
+      "words": [
+        "使用",
+        "来自",
+        "段",
+        "检查",
+        "行动",
+        "懂",
+        "带来",
+        "办",
+        "过来",
+        "算",
+        "辆",
+        "套",
+        "刚刚"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-03-5",
+      "title": "Core words: 正常、黑、服务…",
+      "words": [
+        "正常",
+        "黑",
+        "服务",
+        "想到",
+        "行为",
+        "挺",
+        "克",
+        "好像",
+        "愿意",
+        "装",
+        "感谢"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-03-6",
+      "title": "At the restaurant: 午餐、饱、做饭…",
+      "words": [
+        "午餐",
+        "饱",
+        "做饭",
+        "菜单",
+        "请客",
+        "筷子",
+        "饺子",
+        "干杯",
+        "中餐",
+        "外卖",
+        "方便面",
+        "饭馆"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    },
+    {
+      "items": [
+        "ex-g-cmp-01",
+        "ex-g-cmp-02",
+        "ex-g-cmp-03",
+        "ex-g-cmp-04"
+      ]
+    }
+  ]
+}

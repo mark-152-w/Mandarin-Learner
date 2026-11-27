@@ -1,0 +1,391 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l3-07",
+  "level": "L3",
+  "number": 7,
+  "title": "Home life",
+  "zh": "家庭",
+  "py": "jiā tíng",
+  "theme": "The house and everyday life",
+  "lessons": [
+    {
+      "id": "l3-07-1",
+      "title": "把 and 被: doing something to something",
+      "words": [
+        "光",
+        "室",
+        "房屋",
+        "裤子",
+        "电视台",
+        "电视剧",
+        "屋子",
+        "空调",
+        "光明",
+        "裙子",
+        "卫生间",
+        "搬家",
+        "故乡",
+        "房租",
+        "影视",
+        "连续剧",
+        "衣架"
+      ],
+      "drills": [
+        {
+          "items": [
+            "ex-g-bb-01",
+            "ex-g-bb-02",
+            "ex-g-bb-03",
+            "ex-g-order-06"
+          ]
+        },
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ],
+      "article": "g-ba-bei"
+    },
+    {
+      "id": "l3-07-2",
+      "title": "Core words: 人才、看上去、环…",
+      "words": [
+        "人才",
+        "看上去",
+        "环",
+        "双方",
+        "离婚",
+        "退出",
+        "赶快",
+        "整理",
+        "吵",
+        "丰富",
+        "动力",
+        "齐"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-07-3",
+      "title": "Core words: 领先、作者、上升…",
+      "words": [
+        "领先",
+        "作者",
+        "上升",
+        "声明",
+        "围",
+        "完整",
+        "路线",
+        "谈判",
+        "较",
+        "纪念",
+        "福",
+        "补"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-07-4",
+      "title": "Core words: 赶到、公民、分别…",
+      "words": [
+        "赶到",
+        "公民",
+        "分别",
+        "愿望",
+        "长期",
+        "数量",
+        "保留",
+        "相比",
+        "深入",
+        "石油",
+        "称为",
+        "人群"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-07-5",
+      "title": "Core words: 计算、开发、始终…",
+      "words": [
+        "计算",
+        "开发",
+        "始终",
+        "争",
+        "订",
+        "卫生",
+        "富",
+        "加强",
+        "保安",
+        "实验室",
+        "歌手",
+        "开放"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-07-6",
+      "title": "Core words: 各地、性格、团结…",
+      "words": [
+        "各地",
+        "性格",
+        "团结",
+        "展开",
+        "把握",
+        "成就",
+        "课程",
+        "看起来",
+        "发动",
+        "放到",
+        "静",
+        "需求"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-07-7",
+      "title": "Core words: 只好、谈话、传说…",
+      "words": [
+        "只好",
+        "谈话",
+        "传说",
+        "转变",
+        "能不能",
+        "打破",
+        "上来",
+        "石头",
+        "主持",
+        "先进",
+        "才能",
+        "文明"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-07-8",
+      "title": "Core words: 玩具、防止、年纪…",
+      "words": [
+        "玩具",
+        "防止",
+        "年纪",
+        "采用",
+        "手指",
+        "制度",
+        "工业"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    },
+    {
+      "items": [
+        "ex-g-bb-01",
+        "ex-g-bb-02",
+        "ex-g-bb-03",
+        "ex-g-order-06"
+      ]
+    }
+  ]
+}

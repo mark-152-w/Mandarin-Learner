@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "g-le",
+  "level": "L1",
+  "title": "了: something happened, something changed",
+  "zh": "了",
+  "py": "le",
+  "summary": "**了** isn't a past tense. After a verb it says an action is **complete**; at the end of a sentence it says a situation has **changed** (*now*). The two can appear together. Chinese marks time with words like 昨天, not with the verb.",
+  "tags": [
+    "g.le"
+  ],
+  "sections": [
+    {
+      "heading": "Verb + 了: done",
+      "body": "After a verb, 了 marks the action as completed, usually with an object that has a number or a description: {{zh:我买了一本书|wǒ mǎi le yī běn shū}}.",
+      "pattern": "verb + 了 + (number) + object",
+      "examples": [
+        {
+          "zh": "我买了一本书。",
+          "py": "wǒ mǎi le yī běn shū",
+          "en": "I bought a book."
+        },
+        {
+          "zh": "他喝了三杯茶。",
+          "py": "tā hē le sān bēi chá",
+          "en": "He drank three cups of tea."
+        }
+      ]
+    },
+    {
+      "heading": "了 at the end: it's changed",
+      "body": "At the end of a sentence, 了 says *this is new*: it's started raining, I've got hungry, he's twenty now.",
+      "pattern": "sentence + 了",
+      "examples": [
+        {
+          "zh": "下雨了。",
+          "py": "xià yǔ le",
+          "en": "It's started raining."
+        },
+        {
+          "zh": "我饿了。",
+          "py": "wǒ è le",
+          "en": "I'm hungry now."
+        },
+        {
+          "zh": "他二十岁了。",
+          "py": "tā èr shí suì le",
+          "en": "He's twenty now."
+        },
+        {
+          "zh": "我不去了。",
+          "py": "wǒ bù qù le",
+          "en": "I'm not going any more.",
+          "note": "a change of plan"
+        }
+      ]
+    },
+    {
+      "heading": "The negative drops 了",
+      "body": "*Didn't do it* is **没** (or 没有) + verb, with no 了: ~~我没买了~~ is wrong.",
+      "pattern": "没 + verb",
+      "examples": [
+        {
+          "zh": "我没买。",
+          "py": "wǒ méi mǎi",
+          "en": "I didn't buy it."
+        },
+        {
+          "zh": "他还没来。",
+          "py": "tā hái méi lái",
+          "en": "He hasn't come yet."
+        }
+      ]
+    },
+    {
+      "heading": "Not with habits",
+      "body": "Something you do regularly isn't a completed event, so it takes no 了, even in the past: {{zh:我以前每天喝茶|wǒ yǐ qián měi tiān hē chá}}."
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l1-04",
+  "level": "L1",
+  "number": 4,
+  "title": "Where things are",
+  "zh": "在哪儿",
+  "py": "zài nǎ r",
+  "theme": "Places, directions and positions",
+  "lessons": [
+    {
+      "id": "l1-04-1",
+      "title": "Asking questions",
+      "words": [
+        "上",
+        "中",
+        "里",
+        "后",
+        "前",
+        "一起",
+        "地方",
+        "最后",
+        "国家",
+        "路",
+        "身上",
+        "外",
+        "间"
+      ],
+      "drills": [
+        {
+          "items": [
+            "ex-g-q-01",
+            "ex-g-q-02",
+            "ex-g-q-03",
+            "ex-g-q-04"
+          ]
+        },
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ],
+      "article": "g-questions"
+    },
+    {
+      "id": "l1-04-2",
+      "title": "Where things are: 远、楼、西…",
+      "words": [
+        "远",
+        "楼",
+        "西",
+        "家里",
+        "左",
+        "右",
+        "东",
+        "国",
+        "路上",
+        "南",
+        "旁边",
+        "北",
+        "中间"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l1-04-3",
+      "title": "Where things are: 地点、车上、地上…",
+      "words": [
+        "地点",
+        "车上",
+        "地上",
+        "网上",
+        "门口",
+        "右边",
+        "地图",
+        "国外",
+        "中学",
+        "楼下",
+        "外国",
+        "左边",
+        "马路"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l1-04-4",
+      "title": "Where things are: 楼上、里边、外边…",
+      "words": [
+        "楼上",
+        "里边",
+        "外边",
+        "中学生",
+        "后边",
+        "西边",
+        "上边",
+        "东边",
+        "南边",
+        "北边",
+        "下边",
+        "前边"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    },
+    {
+      "items": [
+        "ex-g-q-01",
+        "ex-g-q-02",
+        "ex-g-q-03",
+        "ex-g-q-04"
+      ]
+    }
+  ]
+}

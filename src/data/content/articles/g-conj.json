@@ -1,0 +1,67 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "g-conj",
+  "level": "L3",
+  "title": "Paired conjunctions: although…, because…, as long as…",
+  "zh": "关联词",
+  "py": "guān lián cí",
+  "summary": "Chinese often marks **both** halves of a complex sentence: *although … but …*, *because … so …*. Where English uses one word, Chinese uses two.",
+  "tags": [
+    "g.conj"
+  ],
+  "sections": [
+    {
+      "heading": "虽然…但是: although",
+      "body": "Both halves are marked; English would drop the *but*.",
+      "pattern": "虽然 A，但是 B",
+      "examples": [
+        {
+          "zh": "虽然很贵，但是很好吃。",
+          "py": "suī rán hěn guì dàn shì hěn hǎo chī",
+          "en": "Although it's expensive, it's delicious."
+        },
+        {
+          "zh": "虽然下雨了，但是他还是来了。",
+          "py": "suī rán xià yǔ le dàn shì tā hái shi lái le",
+          "en": "Although it rained, he still came."
+        }
+      ]
+    },
+    {
+      "heading": "因为…所以: because",
+      "pattern": "因为 A，所以 B",
+      "body": "Again both halves, though either word can be dropped.",
+      "examples": [
+        {
+          "zh": "因为我病了，所以没去上班。",
+          "py": "yīn wèi wǒ bìng le suǒ yǐ méi qù shàng bān",
+          "en": "Because I was ill, I didn't go to work."
+        }
+      ]
+    },
+    {
+      "heading": "只要…就: as long as",
+      "body": "A condition that's enough: if A, then B follows. **就** goes before the verb of the second half.",
+      "pattern": "只要 A，就 B",
+      "examples": [
+        {
+          "zh": "只要你努力，就能学好。",
+          "py": "zhǐ yào nǐ nǔ lì jiù néng xué hǎo",
+          "en": "As long as you work hard, you'll learn it well."
+        }
+      ]
+    },
+    {
+      "heading": "只有…才: only if",
+      "body": "A condition that's necessary: only A makes B possible. **才** goes before the verb of the second half.",
+      "pattern": "只有 A，才 B",
+      "examples": [
+        {
+          "zh": "只有多练习，才能说好汉语。",
+          "py": "zhǐ yǒu duō liàn xí cái néng shuō hǎo Hàn yǔ",
+          "en": "Only by practising a lot can you speak Chinese well."
+        }
+      ]
+    }
+  ]
+}

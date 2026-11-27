@@ -12,7 +12,8 @@ import { createInterface } from 'node:readline'
 import * as OpenCC from 'opencc-js'
 import { pinyin as pinyinPro } from 'pinyin-pro'
 import { isHan, toMarked } from '../src/lib/pinyin.ts'
-import { isJunkMeaning, loadCedict } from './lib/cedict.mjs'
+import { loadCedict } from './lib/cedict.mjs'
+import { makeReader } from './lib/reading.mjs'
 
 const RAW = 'tools/raw/tatoeba'
 const LEVELS = ['L1', 'L2', 'L3', 'L4', 'L5', 'L6', 'L7']
@@ -32,186 +33,8 @@ for (const n of ['汤姆', '玛丽', '约翰', '杰克', '比尔', '凯特', '�
   if (e) NAMES.set(n, { num: e.num, gloss: e.defs[0] })
 }
 
-const PUNCT = /^[，。！？、；：“”‘’（）《》…—·「」『』,.!?;:'"()\s]$/
-const MAXW = Math.max(...words.map((w) => [...w.id].length))
-
-// CC-CEDICT's "also pr. [shui2]" notes: a reading pinyin-pro may use where the dictionary gives another
-const alsoPr = new Map()
-for (const [simp, list] of cedict)
-  for (const e of list)
-    for (const d of e.defs) for (const m of d.matchAll(/also pr\. \[([^\]]+)\]/g)) alsoPr.set(`${simp}|${e.num.toLowerCase()}`, [...(alsoPr.get(`${simp}|${e.num.toLowerCase()}`) ?? []), m[1].toLowerCase().replace(/u:/g, 'ü')])
-
-/** Does pinyin-pro's context reading `got` agree with a dictionary reading of `piece`? Returns that reading. */
-function agree(piece, readings, got) {
-  const g = got.toLowerCase().split(' ')
-  for (const r of readings) {
-    const d = r.toLowerCase().split(' ')
-    if (d.length !== g.length) continue
-    const alts = alsoPr.get(`${piece}|${r.toLowerCase()}`) ?? []
-    if (alts.some((a) => a === got.toLowerCase())) return r
-    const pc = [...piece]
-    const ok = d.every((x, i) => {
-      const y = g[i]
-      if (x === y) return true
-      // pinyin-pro misreads the grammar characters (努力地 as dì, 还是 as huán shì): no veto there
-      if (GRAMMAR_WORDS.has(pc[i]) && charReadings(pc[i]).has(x)) return true
-      // a neutral tone either side defers to the dictionary
-      if (x.slice(0, -1) === y.slice(0, -1) && (x.endsWith('5') || y.endsWith('5'))) return true
-      // erhua: pinyin-pro reads 儿 as er2/er5, the dictionary writes r5
-      return x === 'r5' && /^er[25]$/.test(y)
-    })
-    if (ok) return r
-  }
-  return null
-}
-
-/**
- * Fewest-pieces segmentation into HSK words and names in which every piece's dictionary reading agrees with
- * pinyin-pro's reading in context (so 都会 "metropolis" can't swallow 都 + 会). Returns the pieces with the
- * dictionary reading each one takes, or null.
- */
-function segment(chars, pp) {
-  const n = chars.length
-  const best = Array.from({ length: n + 1 }, () => null)
-  best[0] = []
-  for (let i = 0; i < n; i++) {
-    if (!best[i]) continue
-    if (PUNCT.test(chars[i])) {
-      if (!best[i + 1] || best[i + 1].length > best[i].length) best[i + 1] = best[i]
-      continue
-    }
-    for (let k = Math.min(MAXW, n - i); k >= 1; k--) {
-      const piece = chars.slice(i, i + k).join('')
-      const w = byId.get(piece)
-      if (!w && !NAMES.has(piece)) continue
-      const readings = w ? [w.num, ...(w.readings ?? []).map((r) => r.num)] : [NAMES.get(piece).num]
-      const r = agree(piece, readings, pp.slice(i, i + k).join(' '))
-      if (!r) continue
-      const cand = [...best[i], [i, i + k, piece, r]]
-      if (!best[i + k] || best[i + k].length > cand.length) best[i + k] = cand
-    }
-  }
-  return best[n]
-}
-
-/**
- * Dictionary compounds beat pinyin-pro: where consecutive words together make a CC-CEDICT word with a single
- * reading (教 + 书 = 教书 jiāo shū), each word takes its share of that reading, provided it is one of the word's own
- * readings. Returns how many words changed reading. Mutates `seg`.
- */
-// grammar words keep their everyday reading: a compound like 到了 dào liǎo "at last" or 穿着 chuān zhuó "attire"
-// mustn't turn the 了 of 春天到了 or the 着 of 她穿着 into liǎo or zhuó
-const GRAMMAR_WORDS = new Set(['了', '着', '得', '过', '都', '的', '地', '会', '还'])
-
-/** A grammar character's dictionary readings (numeric, lowercase). */
-const charReadingsCache = new Map()
-function charReadings(c) {
-  if (!charReadingsCache.has(c)) {
-    const w = byId.get(c)
-    charReadingsCache.set(c, new Set([...(w ? [w.num, ...(w.readings ?? []).map((r) => r.num)] : []), ...(cedict.get(c) ?? []).map((e) => e.num)].map((x) => x.toLowerCase())))
-  }
-  return charReadingsCache.get(c)
-}
-
-const AFTER_ZHAO = new Set(['睡', '找', '猜', '见', '买', '够', '点', '打'])
-const HUAN_BEFORE = new Set(['钱', '书', '债', '清', '款', '账'])
-const DI_AFTER = new Set(['一', '这', '那', '块', '片', '种'])
-const pos0 = (id) => byId.get(id)?.pos?.[0] ?? ''
-
-/**
- * The reading of a grammar word standing on its own, by its neighbours (pinyin-pro is unreliable on these).
- * Always one of the word's own dictionary readings.
- */
-export function grammarReading(id, prev, prev2, next) {
-  const has = (n) => charReadings(id).has(n)
-  switch (id) {
-    case '的':
-      return 'de5'
-    case '都':
-      return 'dou1'
-    case '会':
-      return 'hui4'
-    case '过':
-      return 'guo4'
-    case '地':
-      return prev && DI_AFTER.has(prev) && has('di4') ? 'di4' : 'de5'
-    case '还':
-      // 还给 is hái gěi "also gave" or huán gěi "give back": undecidable here, so the sentence goes
-      if (next === '给') return 'drop'
-      return next && HUAN_BEFORE.has(next) && has('huan2') ? 'huan2' : 'hai2'
-    case '了':
-      // a potential complement: 到不了, 说明不了
-      return (prev === '不' || prev === '得') && prev2 && /^[va]/.test(pos0(prev2)) && has('liao3') ? 'liao3' : 'le5'
-    case '着':
-      if ((next === '凉' || next === '急') && has('zhao2')) return 'zhao2'
-      if ((prev && AFTER_ZHAO.has(prev)) || ((prev === '不' || prev === '得') && prev2 && AFTER_ZHAO.has(prev2))) return 'zhao2'
-      return 'zhe5'
-    case '得': {
-      // must: after a pronoun (or an adverb) and before a verb: 我得走了
-      if (next && /^v/.test(pos0(next)) && (!prev || pos0(prev) === 'r' || ['就', '还', '也', '都', '又', '可', '总', '必须'].includes(prev))) return 'dei3'
-      // to get, at the end of a clause after something that isn't a verb: 先到先得
-      if (!next && prev && !/^[va]/.test(pos0(prev)) && has('de2')) return 'de2'
-      return 'de5'
-    }
-  }
-  return null
-}
-
-function preferCompounds(chars, seg) {
-  let changed = 0
-  for (let a = 0; a < seg.length; a++) {
-    for (let b = a + 1; b < Math.min(seg.length, a + 4); b++) {
-      const [s] = seg[a]
-      const e = seg[b][1]
-      if (seg.slice(a, b + 1).some((t, i, xs) => i && xs[i - 1][1] !== t[0])) break // punctuation in between
-      const compound = chars.slice(s, e).join('')
-      const lines = (cedict.get(compound) ?? []).filter((x) => x.num === x.num.toLowerCase() && !x.defs.every(isJunkMeaning))
-      const nums = [...new Set(lines.map((x) => x.num.toLowerCase()))]
-      if (nums.length !== 1) continue
-      const parts = nums[0].split(' ')
-      let k = 0
-      const next = []
-      let ok = true
-      for (const t of seg.slice(a, b + 1)) {
-        const n = t[1] - t[0]
-        const share = parts.slice(k, k + n).join(' ')
-        k += n
-        const w = byId.get(t[2])
-        const own = w ? [w.num, ...(w.readings ?? []).map((r) => r.num)] : []
-        const hit = own.find((r) => r.toLowerCase() === share)
-        if (!hit || (GRAMMAR_WORDS.has(t[2]) && hit !== t[3])) {
-          ok = false
-          break
-        }
-        next.push(hit)
-      }
-      if (!ok || k !== parts.length) continue
-      seg.slice(a, b + 1).forEach((t, i) => {
-        if (t[3] !== next[i]) {
-          t[3] = next[i]
-          changed++
-        }
-      })
-    }
-  }
-  return changed
-}
-
-/** Why a sentence has no segmentation: no HSK cover at all, or only covers whose readings disagree. */
-function coverable(chars) {
-  const n = chars.length
-  const reach = Array.from({ length: n + 1 }, () => false)
-  reach[0] = true
-  for (let i = 0; i < n; i++) {
-    if (!reach[i]) continue
-    if (PUNCT.test(chars[i])) reach[i + 1] = true
-    for (let k = 1; k <= Math.min(MAXW, n - i); k++) {
-      const piece = chars.slice(i, i + k).join('')
-      if (byId.has(piece) || NAMES.has(piece)) reach[i + k] = true
-    }
-  }
-  return reach[n]
-}
+const R = makeReader({ byId, cedict, names: NAMES })
+const { PUNCT, segment, coverable } = R
 
 const stats = { grammar: 0, compound: 0, read: 0, traditional: 0, script: 0, long: 0, unknown: 0, conflict: 0, noEnglish: 0, capped: 0, kept: 0 }
 const conflicts = []
@@ -263,28 +86,13 @@ for (const line of readFileSync(`${RAW}/cmn_sentences_detailed.tsv`, 'utf8').spl
     }
     continue
   }
-  // grammar words standing alone take their reading from their neighbours
-  let undecided = false
-  seg.forEach((t, i) => {
-    if (!GRAMMAR_WORDS.has(t[2])) return
-    // neighbours across punctuation don't count: a clause boundary ends the context
-    const near = (j) => (seg[j] && (j < i ? seg[j][1] === seg[j + 1][0] : seg[j - 1][1] === seg[j][0]) ? seg[j][2] : undefined)
-    const prev = near(i - 1)
-    const r = grammarReading(t[2], prev, prev && near(i - 2), near(i + 1))
-    if (r === 'drop') undecided = true
-    const w = byId.get(t[2])
-    const own = w ? [w.num, ...(w.readings ?? []).map((x) => x.num)] : []
-    const hit = r && own.find((x) => x.toLowerCase() === r)
-    if (hit && hit !== t[3]) {
-      t[3] = hit
-      stats.grammar++
-    }
-  })
+  const { changed: g, undecided } = R.applyGrammar(seg)
+  stats.grammar += g
   if (undecided) {
     stats.conflict++
     continue
   }
-  stats.compound += preferCompounds(chars, seg)
+  stats.compound += R.preferCompounds(chars, seg)
   const syl = seg.flatMap((x) => x[3].split(' '))
   const ens = (links.get(id) ?? []).map((x) => ({ id: x, ...eng.get(x) })).filter((x) => x.text).sort((a, b) => Number(cc0.has(b.id)) - Number(cc0.has(a.id)))
   if (!ens.length) {

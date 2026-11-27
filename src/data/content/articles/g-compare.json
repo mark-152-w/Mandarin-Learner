@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "g-compare",
+  "level": "L2",
+  "title": "Comparing: 比, 没有, 跟…一样",
+  "zh": "比较",
+  "py": "bǐ jiào",
+  "summary": "**A 比 B + adjective** says A is more so than B. **A 没有 B + adjective** says A isn't as… as B. **A 跟 B 一样** says they're the same.",
+  "tags": [
+    "g.compare"
+  ],
+  "sections": [
+    {
+      "heading": "A 比 B + adjective",
+      "body": "The adjective stays plain: no {{zh:很|hěn}} or {{zh:非常|fēi cháng}} after 比. ~~他比我很高~~ is wrong. To say *much* more, add {{zh:多了|duō le}} or {{zh:得多|de duō}} after it; *a little* more, {{zh:一点儿|yī diǎn r}}.",
+      "pattern": "A + 比 + B + adjective (+ 多了 / 一点儿)",
+      "examples": [
+        {
+          "zh": "他比我高。",
+          "py": "tā bǐ wǒ gāo",
+          "en": "He's taller than me."
+        },
+        {
+          "zh": "今天比昨天冷。",
+          "py": "jīn tiān bǐ zuó tiān lěng",
+          "en": "Today is colder than yesterday."
+        },
+        {
+          "zh": "这个比那个贵多了。",
+          "py": "zhè gè bǐ nà gè guì duō le",
+          "en": "This one is much more expensive than that one."
+        },
+        {
+          "zh": "我比他大一点儿。",
+          "py": "wǒ bǐ tā dà yī diǎn r",
+          "en": "I'm a little older than him."
+        }
+      ]
+    },
+    {
+      "heading": "A 没有 B + adjective",
+      "body": "The negative of a 比 comparison is **没有**: *A isn't as … as B*. (不比 exists, but means something else: *no more … than*.)",
+      "pattern": "A + 没有 + B + adjective",
+      "examples": [
+        {
+          "zh": "我没有他高。",
+          "py": "wǒ méi yǒu tā gāo",
+          "en": "I'm not as tall as him."
+        },
+        {
+          "zh": "北京没有上海热。",
+          "py": "Běi jīng méi yǒu Shàng hǎi rè",
+          "en": "Beijing isn't as hot as Shanghai."
+        }
+      ]
+    },
+    {
+      "heading": "A 跟 B 一样: the same",
+      "body": "**一样** means *the same*; add an adjective for *as … as*. {{zh:不一样|bù yī yàng}} is *different*.",
+      "pattern": "A + 跟 + B + 一样 (+ adjective)",
+      "examples": [
+        {
+          "zh": "我的书跟你的一样。",
+          "py": "wǒ de shū gēn nǐ de yī yàng",
+          "en": "My book is the same as yours."
+        },
+        {
+          "zh": "他跟我一样高。",
+          "py": "tā gēn wǒ yī yàng gāo",
+          "en": "He's as tall as me."
+        },
+        {
+          "zh": "这两个字不一样。",
+          "py": "zhè liǎng gè zì bù yī yàng",
+          "en": "These two characters are different."
+        }
+      ]
+    }
+  ]
+}

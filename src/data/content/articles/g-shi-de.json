@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "g-shi-de",
+  "level": "L2",
+  "title": "是…的: when, where and how it happened",
+  "zh": "是的",
+  "py": "shì de",
+  "summary": "When it's known that something happened and you want to talk about **when**, **where**, **how** or **with whom**, Chinese frames that detail with **是…的**.",
+  "tags": [
+    "g.shi-de"
+  ],
+  "sections": [
+    {
+      "heading": "The pattern",
+      "body": "Put **是** before the detail you're focusing on and **的** at the end. The event is in the past and already known; the news is the detail. {{zh:是|shì}} is often dropped in speech, but 的 stays.",
+      "pattern": "subject + 是 + time / place / way + verb + 的",
+      "examples": [
+        {
+          "zh": "我是坐飞机来的。",
+          "py": "wǒ shì zuò fēi jī lái de",
+          "en": "I came by plane."
+        },
+        {
+          "zh": "你是什么时候来的？",
+          "py": "nǐ shì shén me shí hou lái de",
+          "en": "When did you come?"
+        },
+        {
+          "zh": "他是在北京学的汉语。",
+          "py": "tā shì zài Běi jīng xué de Hàn yǔ",
+          "en": "He learned Chinese in Beijing."
+        },
+        {
+          "zh": "我是跟朋友一起来的。",
+          "py": "wǒ shì gēn péng you yī qi lai de",
+          "en": "I came with a friend."
+        }
+      ]
+    },
+    {
+      "heading": "是…的 or 了?",
+      "body": "{{zh:我来了|wǒ lái le}} reports news: *I've come*. {{zh:我是昨天来的|wǒ shì zuó tiān lái de}} assumes everyone knows you came, and tells them *when*. The negative is {{zh:不是|bù shì}}: {{zh:我不是坐飞机来的|wǒ bù shì zuò fēi jī lái de}}."
+    }
+  ]
+}

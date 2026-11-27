@@ -1,0 +1,374 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l3-02",
+  "level": "L3",
+  "number": 2,
+  "title": "Schedules",
+  "zh": "安排",
+  "py": "ān pái",
+  "theme": "Arranging time, dates and plans",
+  "lessons": [
+    {
+      "id": "l3-02-1",
+      "title": "Schedules: 目前、双、整…",
+      "words": [
+        "目前",
+        "双",
+        "整",
+        "左右",
+        "千万",
+        "提前",
+        "现代",
+        "将来",
+        "当初",
+        "整天"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-02-2",
+      "title": "Core words: 按、线、报告…",
+      "words": [
+        "按",
+        "线",
+        "报告",
+        "台",
+        "生命",
+        "明显",
+        "伤",
+        "曾经",
+        "另外",
+        "简单",
+        "血",
+        "到底",
+        "绝对"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-02-3",
+      "title": "Core words: 坚持、派、好好…",
+      "words": [
+        "坚持",
+        "派",
+        "好好",
+        "技术",
+        "设计",
+        "利用",
+        "性",
+        "建议",
+        "抓",
+        "约",
+        "意义",
+        "并且",
+        "金"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-02-4",
+      "title": "Core words: 社会、下去、证明…",
+      "words": [
+        "社会",
+        "下去",
+        "证明",
+        "记者",
+        "确实",
+        "力",
+        "发展",
+        "谈",
+        "至少",
+        "负责",
+        "首先",
+        "交易",
+        "理解"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-02-5",
+      "title": "Core words: 报道、力量、安排…",
+      "words": [
+        "报道",
+        "力量",
+        "安排",
+        "敢",
+        "造成",
+        "某",
+        "支",
+        "随",
+        "人生",
+        "幸福",
+        "自然",
+        "责任",
+        "失去"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-02-6",
+      "title": "Core words: 赢、报、步…",
+      "words": [
+        "赢",
+        "报",
+        "步",
+        "事件",
+        "压力",
+        "由于",
+        "结婚",
+        "同意",
+        "部门",
+        "过程",
+        "深",
+        "各",
+        "选手"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-02-7",
+      "title": "Core words: 仍然、显示、属于…",
+      "words": [
+        "仍然",
+        "显示",
+        "属于",
+        "人类",
+        "亲",
+        "经历",
+        "仍",
+        "紧张",
+        "仅",
+        "事实",
+        "挂",
+        "本来"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-02-8",
+      "title": "Schedules: 从前、日常、古代…",
+      "words": [
+        "从前",
+        "日常",
+        "古代",
+        "近期",
+        "年底",
+        "国庆",
+        "年初",
+        "初一",
+        "后年"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

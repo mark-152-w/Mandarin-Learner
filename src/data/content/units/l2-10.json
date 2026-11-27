@@ -1,0 +1,291 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l2-10",
+  "level": "L2",
+  "number": 10,
+  "title": "Hobbies and nature",
+  "zh": "爱好",
+  "py": "ài hào",
+  "theme": "Sport, music, seasons and animals",
+  "lessons": [
+    {
+      "id": "l2-10-1",
+      "title": "Hobbies and nature: 狗、音乐、画…",
+      "words": [
+        "狗",
+        "音乐",
+        "画",
+        "猫",
+        "动物",
+        "明星",
+        "鸟",
+        "雪",
+        "太阳",
+        "河",
+        "球队",
+        "草",
+        "湖"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-10-2",
+      "title": "Hobbies and nature: 图片、影片、篮球…",
+      "words": [
+        "图片",
+        "影片",
+        "篮球",
+        "凉",
+        "月亮",
+        "星星",
+        "大海",
+        "下雪",
+        "碰见",
+        "晴天",
+        "凉快",
+        "画儿"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-10-3",
+      "title": "Core words: 休假、小声、大自然…",
+      "words": [
+        "休假",
+        "小声",
+        "大自然",
+        "送到",
+        "打印",
+        "斤",
+        "照相",
+        "动物园",
+        "草地",
+        "晴",
+        "常用",
+        "日报",
+        "行人"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-10-4",
+      "title": "Core words: 走进、体育场、组长…",
+      "words": [
+        "走进",
+        "体育场",
+        "组长",
+        "个子",
+        "难看",
+        "有点儿",
+        "快餐",
+        "排球",
+        "拿出",
+        "普通话",
+        "爬山",
+        "那会儿",
+        "黑板"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-10-5",
+      "title": "Core words: 流利、交朋友、一路顺风…",
+      "words": [
+        "流利",
+        "交朋友",
+        "一路顺风",
+        "难听",
+        "坏处",
+        "千克",
+        "问路",
+        "叫作",
+        "药片",
+        "音节",
+        "听讲",
+        "读音",
+        "西餐"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-10-6",
+      "title": "Core words: 一路平安、不一会儿、不太…",
+      "words": [
+        "一路平安",
+        "不一会儿",
+        "不太",
+        "快点儿",
+        "挺好",
+        "有一点儿",
+        "有空儿",
+        "短信",
+        "笑话儿",
+        "见过",
+        "那时候"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

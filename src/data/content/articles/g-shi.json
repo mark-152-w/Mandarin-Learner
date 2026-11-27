@@ -1,0 +1,108 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "g-shi",
+  "level": "L1",
+  "title": "是, 有 and 在: to be, to have, to be at",
+  "zh": "是有在",
+  "py": "shì yǒu zài",
+  "summary": "English *be* does three jobs that Chinese splits between three verbs: **是** links two nouns (*I am a student*), **有** says something exists or is had (*there is*, *I have*), and **在** says where something is (*I am at home*). And adjectives need none of them.",
+  "tags": [
+    "g.shi"
+  ],
+  "sections": [
+    {
+      "heading": "是: A is B",
+      "body": "**是** joins a noun to a noun. Negate it with **不**: {{zh:不是|bù shì}}. Chinese verbs don't change for person or time, so {{zh:是|shì}} is *am*, *is*, *are*, *was* and *were*.",
+      "pattern": "A + 是 + B",
+      "examples": [
+        {
+          "zh": "我是学生。",
+          "py": "wǒ shì xué sheng",
+          "en": "I'm a student."
+        },
+        {
+          "zh": "他是我的老师。",
+          "py": "tā shì wǒ de lǎo shī",
+          "en": "He's my teacher."
+        },
+        {
+          "zh": "这不是我的书。",
+          "py": "zhè bù shì wǒ de shū",
+          "en": "This isn't my book."
+        }
+      ]
+    },
+    {
+      "heading": "Adjectives don't take 是",
+      "body": "An adjective is already a predicate: *I tired*. A plain adjective sounds like a comparison, so a neutral sentence adds {{zh:很|hěn}} (very), which here usually means no more than *is*. ~~我是好~~ is wrong; say {{zh:我很好|wǒ hěn hǎo}}.",
+      "pattern": "subject + 很 + adjective",
+      "examples": [
+        {
+          "zh": "我很好。",
+          "py": "wǒ hěn hǎo",
+          "en": "I'm fine."
+        },
+        {
+          "zh": "今天很热。",
+          "py": "jīn tiān hěn rè",
+          "en": "It's hot today."
+        },
+        {
+          "zh": "这个菜不贵。",
+          "py": "zhè gè cài bù guì",
+          "en": "This dish isn't expensive.",
+          "note": "不 replaces 很 in the negative"
+        }
+      ]
+    },
+    {
+      "heading": "有: have, and there is",
+      "body": "**有** means *to have*, and with a place first, *there is*. It's negated with **没**, never 不: {{zh:没有|méi yǒu}}.",
+      "pattern": "A + 有 + B · place + 有 + thing",
+      "examples": [
+        {
+          "zh": "我有一个哥哥。",
+          "py": "wǒ yǒu yī gè gē ge",
+          "en": "I have an older brother."
+        },
+        {
+          "zh": "我没有钱。",
+          "py": "wǒ méi yǒu qián",
+          "en": "I don't have any money."
+        },
+        {
+          "zh": "桌子上有一本书。",
+          "py": "zhuō zi shàng yǒu yī běn shū",
+          "en": "There's a book on the table."
+        }
+      ]
+    },
+    {
+      "heading": "在: to be at a place",
+      "body": "**在** says where someone or something is. Before another verb it means *at* or *in*: the place comes **before** the action, the opposite of English.",
+      "pattern": "A + 在 + place · subject + 在 + place + verb",
+      "examples": [
+        {
+          "zh": "我在家。",
+          "py": "wǒ zài jiā",
+          "en": "I'm at home."
+        },
+        {
+          "zh": "书在桌子上。",
+          "py": "shū zài zhuō zi shàng",
+          "en": "The book is on the table."
+        },
+        {
+          "zh": "他不在。",
+          "py": "tā bù zài",
+          "en": "He isn't here."
+        },
+        {
+          "zh": "我在学校学习。",
+          "py": "wǒ zài xué xiào xué xí",
+          "en": "I study at school."
+        }
+      ]
+    }
+  ]
+}

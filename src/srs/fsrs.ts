@@ -19,6 +19,8 @@ export interface SrsCard {
   /** Pair cards: the word `lex` keeps getting mixed up with. */
   other?: string
   added: number
+  /** Introduced by a lesson (its first card isn't a guess). */
+  taught?: boolean
   suspended?: boolean
   due: number
   stability: number

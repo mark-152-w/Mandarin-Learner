@@ -1,0 +1,230 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l1-02",
+  "level": "L1",
+  "number": 2,
+  "title": "Numbers and dates",
+  "zh": "数字和时间",
+  "py": "shù zì hé shí jiān",
+  "theme": "Counting, the time, days, months and years",
+  "lessons": [
+    {
+      "id": "l1-02-1",
+      "title": "Measure words",
+      "words": [
+        "一",
+        "点",
+        "现在",
+        "年",
+        "两",
+        "天",
+        "今天",
+        "月",
+        "几",
+        "一些",
+        "三",
+        "岁",
+        "号"
+      ],
+      "drills": [
+        {
+          "generator": "mw",
+          "count": 4
+        },
+        {
+          "items": [
+            "ex-g-mw-01",
+            "ex-g-mw-02",
+            "ex-g-mw-03",
+            "ex-g-mw-04"
+          ]
+        },
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ],
+      "article": "g-measure"
+    },
+    {
+      "id": "l1-02-2",
+      "title": "Numbers and dates: 分、小时、日…",
+      "words": [
+        "分",
+        "小时",
+        "日",
+        "明天",
+        "四",
+        "晚上",
+        "第二",
+        "昨天",
+        "晚",
+        "五",
+        "二",
+        "半",
+        "下午"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l1-02-3",
+      "title": "Numbers and dates: 六、今年、十…",
+      "words": [
+        "六",
+        "今年",
+        "十",
+        "去年",
+        "第",
+        "早上",
+        "八",
+        "七",
+        "生日",
+        "一半",
+        "星期",
+        "九",
+        "上午"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l1-02-4",
+      "title": "Numbers and dates: 一会儿、下次、百…",
+      "words": [
+        "一会儿",
+        "下次",
+        "百",
+        "明年",
+        "中午",
+        "上次",
+        "新年",
+        "零",
+        "白天",
+        "晚饭",
+        "日期",
+        "放假"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    },
+    {
+      "generator": "mw",
+      "count": 2
+    },
+    {
+      "items": [
+        "ex-g-mw-01",
+        "ex-g-mw-02",
+        "ex-g-mw-03",
+        "ex-g-mw-04"
+      ]
+    }
+  ]
+}

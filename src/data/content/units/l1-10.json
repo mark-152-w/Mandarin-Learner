@@ -1,0 +1,201 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l1-10",
+  "level": "L1",
+  "number": 10,
+  "title": "Weather and free time",
+  "zh": "天气",
+  "py": "tiān qì",
+  "theme": "Weather, nature, songs and films",
+  "lessons": [
+    {
+      "id": "l1-10-1",
+      "title": "Weather and free time: 花、干、球…",
+      "words": [
+        "花",
+        "干",
+        "球",
+        "电影",
+        "跑",
+        "歌",
+        "唱",
+        "热",
+        "山",
+        "关"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l1-10-2",
+      "title": "Weather and free time: 风、树、天气…",
+      "words": [
+        "风",
+        "树",
+        "天气",
+        "雨",
+        "唱歌",
+        "开玩笑",
+        "打球",
+        "下雨",
+        "玩儿"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l1-10-3",
+      "title": "Core words: 路口、有名、一点儿…",
+      "words": [
+        "路口",
+        "有名",
+        "一点儿",
+        "放学",
+        "关上",
+        "半天",
+        "星期天",
+        "电影院",
+        "前天",
+        "后天",
+        "洗手间",
+        "没事儿",
+        "一块儿",
+        "书包"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l1-10-4",
+      "title": "Core words: 星期日、课本、包子…",
+      "words": [
+        "星期日",
+        "课本",
+        "包子",
+        "不客气",
+        "女孩儿",
+        "请进",
+        "好玩儿",
+        "教学楼",
+        "课文",
+        "请坐",
+        "半年",
+        "一下儿",
+        "有一些",
+        "男孩儿"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

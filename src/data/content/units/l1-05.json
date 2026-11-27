@@ -1,0 +1,236 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l1-05",
+  "level": "L1",
+  "number": 5,
+  "title": "At school",
+  "zh": "学校",
+  "py": "xué xiào",
+  "theme": "Studying, books and classes",
+  "lessons": [
+    {
+      "id": "l1-05-1",
+      "title": "Core words: 从、真、用…",
+      "words": [
+        "从",
+        "真",
+        "用",
+        "多",
+        "等",
+        "出",
+        "太",
+        "最",
+        "再"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l1-05-2",
+      "title": "At school: 吗、写、学校…",
+      "words": [
+        "吗",
+        "写",
+        "学校",
+        "学",
+        "书",
+        "学生",
+        "学习",
+        "老师",
+        "大学",
+        "字",
+        "试"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l1-05-3",
+      "title": "Core words: 呢、次、小…",
+      "words": [
+        "呢",
+        "次",
+        "小",
+        "知道",
+        "时候",
+        "走",
+        "事",
+        "你们",
+        "时间"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l1-05-4",
+      "title": "At school: 读、课、考试…",
+      "words": [
+        "读",
+        "课",
+        "考试",
+        "同学",
+        "考",
+        "知识",
+        "学院",
+        "页",
+        "上学",
+        "上课",
+        "读书"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l1-05-5",
+      "title": "At school: 小学、图书馆、大学生…",
+      "words": [
+        "小学",
+        "图书馆",
+        "大学生",
+        "中文",
+        "下课",
+        "外语",
+        "小学生",
+        "本子",
+        "汉语",
+        "汉字",
+        "听写"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

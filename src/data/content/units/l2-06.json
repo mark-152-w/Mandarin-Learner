@@ -1,0 +1,291 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l2-06",
+  "level": "L2",
+  "number": 6,
+  "title": "Work",
+  "zh": "工作",
+  "py": "gōng zuò",
+  "theme": "Jobs, offices and money",
+  "lessons": [
+    {
+      "id": "l2-06-1",
+      "title": "Work: 公司、卖、卡…",
+      "words": [
+        "公司",
+        "卖",
+        "卡",
+        "店",
+        "银行",
+        "市",
+        "办公室",
+        "经理",
+        "好事",
+        "顾客",
+        "便宜",
+        "信用卡",
+        "超市",
+        "打工",
+        "药店",
+        "干活儿",
+        "银行卡"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-06-2",
+      "title": "Core words: 喂、心情、接着…",
+      "words": [
+        "喂",
+        "心情",
+        "接着",
+        "流",
+        "实在",
+        "表",
+        "养",
+        "鸡",
+        "遍",
+        "怎么样",
+        "普通",
+        "瓶"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-06-3",
+      "title": "Core words: 打算、重点、咱们…",
+      "words": [
+        "打算",
+        "重点",
+        "咱们",
+        "小心",
+        "不够",
+        "怎么办",
+        "举行",
+        "想法",
+        "不行",
+        "级",
+        "顺利",
+        "水平"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-06-4",
+      "title": "Core words: 网、借、长大…",
+      "words": [
+        "网",
+        "借",
+        "长大",
+        "交给",
+        "封",
+        "占",
+        "取得",
+        "想起",
+        "蓝",
+        "一生",
+        "照顾",
+        "急"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-06-5",
+      "title": "Core words: 疼、态度、小组…",
+      "words": [
+        "疼",
+        "态度",
+        "小组",
+        "数字",
+        "礼物",
+        "交通",
+        "亮",
+        "篇",
+        "出口",
+        "味道",
+        "平",
+        "出发"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-06-6",
+      "title": "Core words: 接到、提高、墙…",
+      "words": [
+        "接到",
+        "提高",
+        "墙",
+        "满意",
+        "食物",
+        "黄",
+        "信号",
+        "吹",
+        "颜色",
+        "成绩"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

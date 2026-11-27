@@ -50,7 +50,7 @@ describe('character, measure-word and particle items', () => {
       const syl = s.py.split(' ')
       s.w.forEach(([a, , id], i) => {
         if (id !== '地') return
-        const before = [...s.zh.slice(0, a)].filter((c) => /\p{Script=Han}/u.test(c)).length
+        const before = Array.from(s.zh.slice(0, a)).filter((c) => /\p{Script=Han}/u.test(c)).length
         if (syl[before] === 'dì') expect(['一', '这', '那', '块', '片', '种']).toContain(s.w[i - 1]?.[2])
       })
     }

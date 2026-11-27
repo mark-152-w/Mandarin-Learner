@@ -1,0 +1,391 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l3-09",
+  "level": "L3",
+  "number": 9,
+  "title": "Health and emotions",
+  "zh": "感情",
+  "py": "gǎn qíng",
+  "theme": "The body, health and feelings",
+  "lessons": [
+    {
+      "id": "l3-09-1",
+      "title": "Paired conjunctions: although…, because…, as long as…",
+      "words": [
+        "心",
+        "痛苦",
+        "害怕",
+        "乐",
+        "内心",
+        "情感",
+        "部长",
+        "感冒",
+        "热爱",
+        "大夫"
+      ],
+      "drills": [
+        {
+          "items": [
+            "ex-g-cj-01",
+            "ex-g-cj-02",
+            "ex-g-cj-03",
+            "ex-g-cj-04"
+          ]
+        },
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ],
+      "article": "g-conj"
+    },
+    {
+      "id": "l3-09-2",
+      "title": "Core words: 读者、实行、吵架…",
+      "words": [
+        "读者",
+        "实行",
+        "吵架",
+        "巧",
+        "不安",
+        "首都",
+        "整整",
+        "发言",
+        "观念",
+        "反复",
+        "场所",
+        "早已",
+        "初步"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-09-3",
+      "title": "Core words: 比例、输入、创新…",
+      "words": [
+        "比例",
+        "输入",
+        "创新",
+        "总结",
+        "没用",
+        "营养",
+        "排名",
+        "互联网",
+        "毛病",
+        "场合",
+        "衬衫",
+        "合格",
+        "认可"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-09-4",
+      "title": "Core words: 坚决、传来、缺点…",
+      "words": [
+        "坚决",
+        "传来",
+        "缺点",
+        "设立",
+        "预防",
+        "必然",
+        "危害",
+        "手续",
+        "外交",
+        "本事",
+        "高速公路",
+        "种子",
+        "录音"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-09-5",
+      "title": "Core words: 接待、推动、适用…",
+      "words": [
+        "接待",
+        "推动",
+        "适用",
+        "客观",
+        "香蕉",
+        "应用",
+        "牌子",
+        "服务员",
+        "电台",
+        "金牌",
+        "工程师",
+        "优点",
+        "完善"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-09-6",
+      "title": "Core words: 志愿者、发达、人工…",
+      "words": [
+        "志愿者",
+        "发达",
+        "人工",
+        "普遍",
+        "爱心",
+        "形状",
+        "短期",
+        "全场",
+        "证件",
+        "共有",
+        "干吗",
+        "开展",
+        "美食"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-09-7",
+      "title": "Core words: 推广、散步、农业…",
+      "words": [
+        "推广",
+        "散步",
+        "农业",
+        "加工",
+        "学费",
+        "歌声",
+        "束",
+        "否定",
+        "主张",
+        "认出",
+        "性别",
+        "亲切",
+        "气候"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l3-09-8",
+      "title": "Core words: 办理、规范、可乐…",
+      "words": [
+        "办理",
+        "规范",
+        "可乐",
+        "自主",
+        "歌迷",
+        "握手",
+        "题目",
+        "解开"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    },
+    {
+      "items": [
+        "ex-g-cj-01",
+        "ex-g-cj-02",
+        "ex-g-cj-03",
+        "ex-g-cj-04"
+      ]
+    }
+  ]
+}

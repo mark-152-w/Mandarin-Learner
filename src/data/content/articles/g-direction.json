@@ -1,0 +1,63 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "g-direction",
+  "level": "L3",
+  "title": "Direction complements: up, down, in, out",
+  "zh": "趋向补语",
+  "py": "qū xiàng bǔ yǔ",
+  "summary": "After a verb of movement, **来** means *towards the speaker* and **去** *away from the speaker*. A direction word before them (**上** up, **下** down, **进** in, **出** out, **回** back, **过** across, **起** up from) makes it precise.",
+  "tags": [
+    "g.direction"
+  ],
+  "sections": [
+    {
+      "heading": "来 and 去",
+      "body": "Where the speaker is decides: someone coming into your room {{zh:进来|jìn lái}}; someone leaving it {{zh:出去|chū qù}}.",
+      "pattern": "verb + 来 / 去",
+      "examples": [
+        {
+          "zh": "请进来。",
+          "py": "qǐng jìn lái",
+          "en": "Please come in."
+        },
+        {
+          "zh": "他回去了。",
+          "py": "tā huí qu le",
+          "en": "He went back."
+        },
+        {
+          "zh": "你过来一下。",
+          "py": "nǐ guò lái yī xià",
+          "en": "Come over here a moment."
+        }
+      ]
+    },
+    {
+      "heading": "verb + direction + 来 / 去",
+      "body": "With a verb of motion or of carrying, both parts follow the verb. A place goes before 来 or 去: {{zh:他走进教室来|tā zǒu jìn jiào shì lái}}.",
+      "pattern": "verb + 上 / 下 / 进 / 出 / 回 / 过 / 起 + 来 / 去",
+      "examples": [
+        {
+          "zh": "他跑出去了。",
+          "py": "tā pǎo chū qù le",
+          "en": "He ran out."
+        },
+        {
+          "zh": "请把书拿出来。",
+          "py": "qǐng bǎ shū ná chū lái",
+          "en": "Please take your books out."
+        },
+        {
+          "zh": "她站起来了。",
+          "py": "tā zhàn qǐ lai le",
+          "en": "She stood up."
+        },
+        {
+          "zh": "我们走上去吧。",
+          "py": "wǒ men zǒu shàng qù ba",
+          "en": "Let's walk up."
+        }
+      ]
+    }
+  ]
+}

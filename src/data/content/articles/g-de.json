@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "g-de",
+  "level": "L2",
+  "title": "的, 地 and 得: three de's",
+  "zh": "的地得",
+  "py": "de de de",
+  "summary": "Three characters, all read *de*, each gluing a different kind of description on: **的** before a noun, **地** before a verb, **得** after a verb. In speech they sound the same; in writing you choose by what follows.",
+  "tags": [
+    "g.de"
+  ],
+  "sections": [
+    {
+      "heading": "的: description + noun",
+      "body": "**的** links whatever describes a noun to the noun: an owner, an adjective, a whole clause. It works like *'s* or a relative clause, but always comes **before** the noun.",
+      "pattern": "description + 的 + noun",
+      "examples": [
+        {
+          "zh": "我的书",
+          "py": "wǒ de shū",
+          "en": "my book"
+        },
+        {
+          "zh": "很漂亮的衣服",
+          "py": "hěn piào liang de yī fu",
+          "en": "very pretty clothes"
+        },
+        {
+          "zh": "我昨天买的书",
+          "py": "wǒ zuó tiān mǎi de shū",
+          "en": "the book I bought yesterday"
+        }
+      ]
+    },
+    {
+      "heading": "地: how, before the verb",
+      "body": "**地** turns a word into an adverb describing how the action is done. It comes right before the verb.",
+      "pattern": "description + 地 + verb",
+      "examples": [
+        {
+          "zh": "他慢慢地走。",
+          "py": "tā màn màn de zǒu",
+          "en": "He walks slowly."
+        },
+        {
+          "zh": "我们要认真地学习。",
+          "py": "wǒ men yào rèn zhēn de xué xí",
+          "en": "We should study conscientiously."
+        }
+      ]
+    },
+    {
+      "heading": "得: how well, after the verb",
+      "body": "**得** comes after a verb (or adjective) and introduces how well or to what degree it's done. If there's an object, repeat the verb: {{zh:他说汉语说得很好|tā shuō Hàn yǔ shuō de hěn hǎo}}.",
+      "pattern": "verb + 得 + how · (verb + object) + verb + 得 + how",
+      "examples": [
+        {
+          "zh": "你说得很好。",
+          "py": "nǐ shuō de hěn hǎo",
+          "en": "You speak very well."
+        },
+        {
+          "zh": "他跑得很快。",
+          "py": "tā pǎo de hěn kuài",
+          "en": "He runs fast."
+        },
+        {
+          "zh": "她唱歌唱得很好。",
+          "py": "tā chàng gē chàng de hěn hǎo",
+          "en": "She sings well."
+        }
+      ]
+    },
+    {
+      "heading": "Choosing",
+      "body": "- A **noun** follows → 的.\n- A **verb** follows → 地.\n- It **follows** a verb or adjective → 得."
+    }
+  ]
+}

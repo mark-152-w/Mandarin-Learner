@@ -1,0 +1,337 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l2-09",
+  "level": "L2",
+  "number": 9,
+  "title": "Health",
+  "zh": "健康",
+  "py": "jiàn kāng",
+  "theme": "Feeling ill, getting better, feelings",
+  "lessons": [
+    {
+      "id": "l2-09-1",
+      "title": "又…又, 越来越, 一边…一边",
+      "words": [
+        "像",
+        "那么",
+        "感觉",
+        "头",
+        "脸",
+        "快乐",
+        "开心",
+        "药",
+        "交",
+        "眼"
+      ],
+      "drills": [
+        {
+          "items": [
+            "ex-g-pt-01",
+            "ex-g-pt-02",
+            "ex-g-pt-03"
+          ]
+        },
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ],
+      "article": "g-patterns"
+    },
+    {
+      "id": "l2-09-2",
+      "title": "Health: 感到、眼睛、哭…",
+      "words": [
+        "感到",
+        "眼睛",
+        "哭",
+        "怕",
+        "健康",
+        "脚",
+        "嘴",
+        "腿",
+        "头发",
+        "背"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-09-3",
+      "title": "Health: 放心、家长、难过…",
+      "words": [
+        "放心",
+        "家长",
+        "难过",
+        "不好意思",
+        "全身",
+        "难受",
+        "住院",
+        "举手",
+        "药水",
+        "西医"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-09-4",
+      "title": "Core words: 校园、等到、爱人…",
+      "words": [
+        "校园",
+        "等到",
+        "爱人",
+        "球场",
+        "教学",
+        "座位",
+        "忽然",
+        "游客",
+        "报名",
+        "拿到",
+        "全家",
+        "从小"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-09-5",
+      "title": "Core words: 一共、公斤、平等…",
+      "words": [
+        "一共",
+        "公斤",
+        "平等",
+        "多云",
+        "不满",
+        "例子",
+        "教室",
+        "快要",
+        "常见",
+        "商人",
+        "走过",
+        "得出"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-09-6",
+      "title": "Core words: 网球、出租、老是…",
+      "words": [
+        "网球",
+        "出租",
+        "老是",
+        "旅客",
+        "大衣",
+        "学期",
+        "难题",
+        "入口",
+        "点头",
+        "手表",
+        "音乐会",
+        "找出"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l2-09-7",
+      "title": "Core words: 院子、瓶子、复习…",
+      "words": [
+        "院子",
+        "瓶子",
+        "复习",
+        "课堂",
+        "气温",
+        "画家",
+        "住房",
+        "体育馆",
+        "笔记"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    },
+    {
+      "items": [
+        "ex-g-pt-01",
+        "ex-g-pt-02",
+        "ex-g-pt-03"
+      ]
+    }
+  ]
+}
