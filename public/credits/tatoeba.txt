@@ -1,6 +1,6 @@
 ﻿Tatoeba sentences in 龙门 (Lóngmén)
 
-21484 Mandarin sentences from Tatoeba (https://tatoeba.org), each with up to three English translations, are
+21489 Mandarin sentences from Tatoeba (https://tatoeba.org), each with up to three English translations, are
 used unchanged under the Creative Commons Attribution 2.0 France licence (https://creativecommons.org/licenses/by/2.0/fr/).
 Some English translations are CC0. Changes: pinyin and word boundaries were added; nothing in the text was altered.
 Each line: sentence number, its author, then each translation's number and author. A sentence's page is
@@ -1887,7 +1887,6 @@ https://tatoeba.org/en/sentences/show/<number>. 1822 contributors in all; thank 
 348885	zhouj1955	20720 RoyalBee, 31565 CK
 348886	zhouj1955	63605 CK
 348887	zhouj1955	437964 aliene
-348888	zhouj1955	602918 xiuqin
 348889	zhouj1955	7794456 sharris123
 348906	zhouj1955	281519 CK
 348907	zhouj1955	68448 CK
@@ -2357,7 +2356,6 @@ https://tatoeba.org/en/sentences/show/<number>. 1822 contributors in all; thank 
 389787	fucongcong	1782 al_ex_an_der, 553931 CK, 560974 darinmex
 389789	fucongcong	1803 CK
 389790	fucongcong	1854 TRANG
-389792	fucongcong	1861 Swift
 389799	fucongcong	1892 TRANG
 389803	fucongcong	416367 phrasemix
 389804	fucongcong	507233 CM
@@ -3600,6 +3598,7 @@ https://tatoeba.org/en/sentences/show/<number>. 1822 contributors in all; thank 
 465820	fucongcong	7785179 sharris123
 465822	fucongcong	7808082 sharris123
 465828	fucongcong	253797 CN
+465833	fucongcong	247890 CK
 465835	fucongcong	306470 CM
 465837	fucongcong	312881 CK
 465839	fucongcong	436789 lukaszpp
@@ -3662,6 +3661,7 @@ https://tatoeba.org/en/sentences/show/<number>. 1822 contributors in all; thank 
 466257	fucongcong	309091 CM
 466267	fucongcong	317850 CM
 466269	fucongcong	623170 xiuqin, 266807 CM
+466270	fucongcong	285530 CK
 466273	fucongcong	5941360 peterius
 466463	GlossaMatik	466464 FeuDRenais
 466655	GlossaMatik	466652 Alkrasnov, 854117 piksea, 1181558 nonymus1
@@ -4762,6 +4762,7 @@ https://tatoeba.org/en/sentences/show/<number>. 1822 contributors in all; thank 
 710745	Yashanti	710746 \N, 1516119 gonnastop
 710768	Yashanti	710769 \N
 710777	Yashanti	710778 sundown, 417003 CK, 2862873 rsankarpillai
+710795	Yashanti	710797 CM
 710823	Yashanti	710825 \N
 710840	Yashanti	710841 \N, 1479259 weihaiping
 710866	kcaze	252755 CK
@@ -5036,7 +5037,6 @@ https://tatoeba.org/en/sentences/show/<number>. 1822 contributors in all; thank 
 756862	eastasiastudent	10266517 bekindtoall
 756871	eastasiastudent	756872 CM
 756873	eastasiastudent	756874 eastasiastudent
-756878	eastasiastudent	756888 eastasiastudent
 756889	eastasiastudent	756890 eastasiastudent
 756895	eastasiastudent	5941414 peterius
 756974	eastasiastudent	756978 eastasiastudent
@@ -5123,7 +5123,6 @@ https://tatoeba.org/en/sentences/show/<number>. 1822 contributors in all; thank 
 763740	sysko	255110 CK
 763919	Martha	7785189 sharris123
 764100	U2FS	813180 U2FS
-764130	fucongcong	4935985 konkorde
 764145	fucongcong	764154 nickyeow
 764167	fucongcong	7225331 TracyPoff
 764423	Martha	11294125 Aphima
@@ -6411,6 +6410,7 @@ https://tatoeba.org/en/sentences/show/<number>. 1822 contributors in all; thank 
 839212	U2FS	60467 orcrist
 839247	U2FS	63823 CK
 839261	U2FS	802933 Source_VOA
+839305	U2FS	419110 CK
 839506	Martha	304279 CK
 839521	U2FS	839230 Zifre
 839607	Martha	324633 CK
@@ -6866,7 +6866,6 @@ https://tatoeba.org/en/sentences/show/<number>. 1822 contributors in all; thank 
 900749	U2FS	7790148 sharris123
 900750	U2FS	7840481 sharris123
 900752	U2FS	1165028 emmettricks
-900762	U2FS	4728784 paper1n0
 900797	U2FS	904810 Trailsend
 900803	U2FS	1045301 Brian255
 900874	U2FS	900880 U2FS
@@ -7780,6 +7779,7 @@ https://tatoeba.org/en/sentences/show/<number>. 1822 contributors in all; thank 
 1330057	vicch	7819416 sharris123, 7819722 CK
 1333143	Shishir	1098224 cntrational
 1334008	vicch	663001 darinmex, 7182951 CK, 7182952 CK
+1334019	vicch	6017543 szilviez
 1335244	Saney	367945 rike, 4086788 pullnosemans
 1335292	Saney	1335294 Saney
 1335295	Saney	953286 CK, 1343078 mcadagio
@@ -8765,6 +8765,7 @@ https://tatoeba.org/en/sentences/show/<number>. 1822 contributors in all; thank 
 1529516	cynthia	279181 CK
 1529520	cynthia	273815 \N
 1529522	cynthia	299720 CK
+1529524	cynthia	1415611 CK
 1529525	cynthia	261293 CM
 1529529	cynthia	411854 Dorenda
 1529531	cynthia	1334994 CK
@@ -10801,6 +10802,7 @@ https://tatoeba.org/en/sentences/show/<number>. 1822 contributors in all; thank 
 2346339	Vortarulo	2348420 CM
 2346770	sadhen	2348419 FeuDRenais2
 2346872	everylanguage	2346862 everylanguage
+2347652	FeuDRenais	2347643 FeuDRenais2
 2347789	GlossaMatik	2347756 FeuDRenais2
 2347835	GlossaMatik	24885 CK
 2347850	GlossaMatik	2347848 FeuDRenais2
@@ -14710,6 +14712,7 @@ https://tatoeba.org/en/sentences/show/<number>. 1822 contributors in all; thank 
 5780595	verdastelo9604	3178341 CK
 5780596	verdastelo9604	3818222 CK
 5780597	verdastelo9604	2245230 CK
+5780599	verdastelo9604	3177883 CK
 5780600	verdastelo9604	4499503 CK, 13547791 LeviHighway
 5780602	verdastelo9604	2538232 CK
 5780603	verdastelo9604	2952433 CK
@@ -15703,6 +15706,7 @@ https://tatoeba.org/en/sentences/show/<number>. 1822 contributors in all; thank 
 7767738	jiangche	3407132 CK, 2879561 CK
 7767739	jiangche	2811840 xylian, 255245 CK
 7767745	jiangche	2800093 CK, 1860649 CK
+7767746	jiangche	2858261 rsankarpillai
 7767749	jiangche	2643465 CK
 7767753	jiangche	506948 blay_paul
 7767994	jiangche	803702 sundown
@@ -17055,6 +17059,7 @@ https://tatoeba.org/en/sentences/show/<number>. 1822 contributors in all; thank 
 8858220	iiujik	3820743 CK
 8858222	iiujik	5395477 CK, 13589854 \N
 8859474	iiujik	3915848 CH
+8859518	iiujik	1883089 Spamster
 8860184	crescat	268562 magnificentgoddess
 8860204	crescat	3919474 CK
 8860207	crescat	4499011 CK
@@ -17994,6 +17999,7 @@ https://tatoeba.org/en/sentences/show/<number>. 1822 contributors in all; thank 
 9535961	iiujik	1395952 Spamster
 9536043	iiujik	57291 CK
 9540496	jin1	72055 CK
+9541104	jin1	2213019 Hybrid
 9543844	iiujik	7428285 MarijnKp, 5360664 CarpeLanam
 9543848	iiujik	2876760 Amastan
 9543963	iiujik	2107338 CK
@@ -21107,7 +21113,6 @@ https://tatoeba.org/en/sentences/show/<number>. 1822 contributors in all; thank 
 13919905	jan_OkulaJu	3909181 CH
 13921093	jan_OkulaJu	323741 jakov
 13922403	jan_OkulaJu	2042923 CK
-13922422	jan_OkulaJu	404082 Grayster
 13922452	jan_OkulaJu	5746833 CM
 13922465	jan_OkulaJu	3909821 CH
 13922467	jan_OkulaJu	3735809 CK

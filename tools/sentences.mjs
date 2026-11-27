@@ -49,9 +49,12 @@ function agree(piece, readings, got) {
     if (d.length !== g.length) continue
     const alts = alsoPr.get(`${piece}|${r.toLowerCase()}`) ?? []
     if (alts.some((a) => a === got.toLowerCase())) return r
+    const pc = [...piece]
     const ok = d.every((x, i) => {
       const y = g[i]
       if (x === y) return true
+      // pinyin-pro misreads the grammar characters (努力地 as dì, 还是 as huán shì): no veto there
+      if (GRAMMAR_WORDS.has(pc[i]) && charReadings(pc[i]).has(x)) return true
       // a neutral tone either side defers to the dictionary
       if (x.slice(0, -1) === y.slice(0, -1) && (x.endsWith('5') || y.endsWith('5'))) return true
       // erhua: pinyin-pro reads 儿 as er2/er5, the dictionary writes r5
@@ -99,6 +102,60 @@ function segment(chars, pp) {
 // grammar words keep their everyday reading: a compound like 到了 dào liǎo "at last" or 穿着 chuān zhuó "attire"
 // mustn't turn the 了 of 春天到了 or the 着 of 她穿着 into liǎo or zhuó
 const GRAMMAR_WORDS = new Set(['了', '着', '得', '过', '都', '的', '地', '会', '还'])
+
+/** A grammar character's dictionary readings (numeric, lowercase). */
+const charReadingsCache = new Map()
+function charReadings(c) {
+  if (!charReadingsCache.has(c)) {
+    const w = byId.get(c)
+    charReadingsCache.set(c, new Set([...(w ? [w.num, ...(w.readings ?? []).map((r) => r.num)] : []), ...(cedict.get(c) ?? []).map((e) => e.num)].map((x) => x.toLowerCase())))
+  }
+  return charReadingsCache.get(c)
+}
+
+const AFTER_ZHAO = new Set(['睡', '找', '猜', '见', '买', '够', '点', '打'])
+const HUAN_BEFORE = new Set(['钱', '书', '债', '清', '款', '账'])
+const DI_AFTER = new Set(['一', '这', '那', '块', '片', '种'])
+const pos0 = (id) => byId.get(id)?.pos?.[0] ?? ''
+
+/**
+ * The reading of a grammar word standing on its own, by its neighbours (pinyin-pro is unreliable on these).
+ * Always one of the word's own dictionary readings.
+ */
+export function grammarReading(id, prev, prev2, next) {
+  const has = (n) => charReadings(id).has(n)
+  switch (id) {
+    case '的':
+      return 'de5'
+    case '都':
+      return 'dou1'
+    case '会':
+      return 'hui4'
+    case '过':
+      return 'guo4'
+    case '地':
+      return prev && DI_AFTER.has(prev) && has('di4') ? 'di4' : 'de5'
+    case '还':
+      // 还给 is hái gěi "also gave" or huán gěi "give back": undecidable here, so the sentence goes
+      if (next === '给') return 'drop'
+      return next && HUAN_BEFORE.has(next) && has('huan2') ? 'huan2' : 'hai2'
+    case '了':
+      // a potential complement: 到不了, 说明不了
+      return (prev === '不' || prev === '得') && prev2 && /^[va]/.test(pos0(prev2)) && has('liao3') ? 'liao3' : 'le5'
+    case '着':
+      if ((next === '凉' || next === '急') && has('zhao2')) return 'zhao2'
+      if ((prev && AFTER_ZHAO.has(prev)) || ((prev === '不' || prev === '得') && prev2 && AFTER_ZHAO.has(prev2))) return 'zhao2'
+      return 'zhe5'
+    case '得': {
+      // must: after a pronoun (or an adverb) and before a verb: 我得走了
+      if (next && /^v/.test(pos0(next)) && (!prev || pos0(prev) === 'r' || ['就', '还', '也', '都', '又', '可', '总', '必须'].includes(prev))) return 'dei3'
+      // to get, at the end of a clause after something that isn't a verb: 先到先得
+      if (!next && prev && !/^[va]/.test(pos0(prev)) && has('de2')) return 'de2'
+      return 'de5'
+    }
+  }
+  return null
+}
 
 function preferCompounds(chars, seg) {
   let changed = 0
@@ -156,7 +213,7 @@ function coverable(chars) {
   return reach[n]
 }
 
-const stats = { compound: 0, read: 0, traditional: 0, script: 0, long: 0, unknown: 0, conflict: 0, noEnglish: 0, capped: 0, kept: 0 }
+const stats = { grammar: 0, compound: 0, read: 0, traditional: 0, script: 0, long: 0, unknown: 0, conflict: 0, noEnglish: 0, capped: 0, kept: 0 }
 const conflicts = []
 
 // English translations, CC0 first
@@ -204,6 +261,27 @@ for (const line of readFileSync(`${RAW}/cmn_sentences_detailed.tsv`, 'utf8').spl
       stats.conflict++
       if (conflicts.length < 300) conflicts.push(`${text} — pinyin-pro: ${pp.filter((x, i) => !PUNCT.test(chars[i])).join(' ')}`)
     }
+    continue
+  }
+  // grammar words standing alone take their reading from their neighbours
+  let undecided = false
+  seg.forEach((t, i) => {
+    if (!GRAMMAR_WORDS.has(t[2])) return
+    // neighbours across punctuation don't count: a clause boundary ends the context
+    const near = (j) => (seg[j] && (j < i ? seg[j][1] === seg[j + 1][0] : seg[j - 1][1] === seg[j][0]) ? seg[j][2] : undefined)
+    const prev = near(i - 1)
+    const r = grammarReading(t[2], prev, prev && near(i - 2), near(i + 1))
+    if (r === 'drop') undecided = true
+    const w = byId.get(t[2])
+    const own = w ? [w.num, ...(w.readings ?? []).map((x) => x.num)] : []
+    const hit = r && own.find((x) => x.toLowerCase() === r)
+    if (hit && hit !== t[3]) {
+      t[3] = hit
+      stats.grammar++
+    }
+  })
+  if (undecided) {
+    stats.conflict++
     continue
   }
   stats.compound += preferCompounds(chars, seg)
@@ -290,6 +368,8 @@ const rep = [
   'Generated by tools/sentences.mjs. Do not edit.',
   '',
   `Read ${stats.read} Mandarin sentences. Dropped: ${stats.traditional} in traditional characters (t2s would change them), ${stats.script} with digits or Latin letters, ${stats.long} longer than ${MAX_LEN} characters, ${stats.unknown} with a word outside HSK, ${stats.conflict} where pinyin-pro's reading of a word isn't one of its dictionary readings, ${stats.noEnglish} with no English translation, ${stats.capped} only repeating words that already had ${MAX_PER_WORD} examples.`,
+  '',
+  `${stats.grammar} readings of grammar words (的 地 得 了 着 过 都 会 还) standing alone were set by their neighbours, not pinyin-pro (努力地 de, 我得走 děi, 睡不着 zháo, 到不了 liǎo).`,
   '',
   `${stats.compound} word readings were set by a CC-CEDICT compound they form (教 + 书 → 教书 jiāo shū) instead of pinyin-pro’s guess; grammar words (了 着 得 过 都 的 地 会 还) are never changed this way.`,
   "",
