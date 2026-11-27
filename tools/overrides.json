@@ -384,6 +384,18 @@
   "云": {
    "gloss": "cloud",
    "note": "the common noun, not the province"
+  },
+  "被": {
+   "note": "the passive marker is the HSK sense, not quilt",
+   "gloss": "used to indicate passive voice"
+  },
+  "老板": {
+   "note": "boss; the first CEDICT line is a brand name",
+   "gloss": "boss"
+  },
+  "所": {
+   "note": "place / institution, the noun sense HSK teaches",
+   "gloss": "place"
   }
  }
 }

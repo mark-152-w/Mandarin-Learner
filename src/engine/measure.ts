@@ -17,7 +17,7 @@ export function measureItem(w: Word, rng: Rng, mwWords?: Map<string, Word>): Exe
   const gloss = (c: string) => (mwWords?.get(c) ? ` (${mwWords.get(c)!.pinyin})` : '')
   return {
     id: `gen:mw:${w.id}`, type: 'measure-word', level: w.level as ExerciseItem['level'], tags: ['mw'], vocab: [w.id], target: { lex: w.id }, source: 'generated',
-    prompt: { zh: `一___${w.hanzi}`, en: `one ${w.gloss.replace(/^(a|an|the) /, '')}`, instruction: 'Which measure word?' },
+    prompt: { zh: `一___${w.hanzi}`, py: `yī ___ ${w.pinyin}`, en: `one ${w.gloss.replace(/^(a|an|the) /, '')}`, instruction: 'Which measure word?' },
     accept: [answer, ...own.filter((c) => c !== answer)],
     distractors: wrong.map((c) => ({ zh: c, error: 'grammar.measure-word', why: `${w.hanzi} takes **${answer}**${gloss(answer)}${own.length > 1 ? ` (also ${own.filter((x) => x !== answer).join(', ')})` : ''}.` })),
     reason: `**一${answer}${w.hanzi}**: ${w.hanzi} takes ${answer}${gloss(answer)}.`,

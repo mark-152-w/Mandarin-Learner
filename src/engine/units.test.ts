@@ -1,28 +1,15 @@
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
-import type { ExerciseItem, Word } from '../types/content.gen'
+import type { Word } from '../types/content.gen'
 import { loadHandwritten, UNITS } from '../lib/content'
 import { HSK_LEVELS, SYLLABLE_EXAMPLES, SYLLABLES, wordsUpTo, type HanChar, type HskLevel, type Radical } from '../lib/lexicon'
 import { sentencesUpTo } from '../lib/sentences'
 import { mulberry32 } from '../lib/rng'
-import { grade, type Response } from './grader'
+import { grade } from './grader'
+import { rightAnswer } from './answer.test-helper'
 import { GENERATORS, itemsForDrills, type DrillContext } from './drills'
 
 const file = JSON.parse(readFileSync('public/data/chars.json', 'utf8')) as { chars: HanChar[]; radicals: Radical[] }
-
-/** The right response for any item. */
-export function rightAnswer(it: ExerciseItem): Response {
-  if (it.type === 'tone') return { kind: 'tones', tones: it.syllables!.map((s) => s.t) }
-  if (it.type === 'write') return { kind: 'write', mistakes: 0, shown: false }
-  if (it.type === 'pinyin') return { kind: 'text', text: it.accept![0]! }
-  if (it.type === 'match') return { kind: 'match', mistakes: 0 }
-  if (it.type === 'tiles') return { kind: 'tiles', tiles: it.tiles!.join('') === it.accept![0] ? it.tiles! : [it.accept![0]!] }
-  if (it.type === 'dictation') return { kind: 'text', text: it.accept![0]! }
-  if (it.type === 'self-graded') return { kind: 'self', ok: true }
-  if (it.type === 'find-error') return { kind: 'index', index: it.errorIndex! }
-  if (it.choices) return { kind: 'choice', value: it.choices[it.answerIndex!]! }
-  return { kind: 'choice', value: it.accept![0]! }
-}
 
 async function ctxFor(level: string, audio: boolean): Promise<DrillContext> {
   const lv = (HSK_LEVELS.includes(level as HskLevel) ? level : 'L2') as HskLevel

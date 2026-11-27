@@ -156,7 +156,7 @@ export default function Settings() {
           label="Pinyin over characters"
           value={s.ruby}
           options={[
-            ['auto', 'Fade out as your level rises'],
+            ['auto', 'Fade out as your level rises (HSK 1–2 always, 3–4 new words, 5+ tap)'],
             ['always', 'Always'],
             ['new', 'Only on words not yet known'],
             ['tap', 'Tap to reveal'],

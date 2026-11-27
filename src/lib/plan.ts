@@ -6,6 +6,8 @@ import { dayKey } from '../rewards/streak'
 import { BACKLOG_PAUSE, BACKLOG_SLOW, countDue, knownLexemes, newWordsAddedToday } from '../srs/deck'
 import { UNITS } from './content'
 import { getProgress, nextLesson, nextUnit, type CourseProgress } from './course'
+import { getPlacement } from './learner'
+import { modeForTag } from './trainers'
 import { recallScore } from './forgetting'
 import { weakTags } from './statsData'
 import tagsJson from '../data/tags.json'
@@ -60,8 +62,13 @@ export function planSteps(x: PlanInput): PlanStep[] {
   if (x.features.has('trainers')) steps.push({ id: 'tones', title: 'Tone drill', detail: 'Two minutes of tone pairs: the four tones in real words.', to: '/trainer/tones/pairs', done: did('trainer-tones') })
   const weak = weakTags(x.tagMastery)
     .map((m) => ({ ...m, recall: x.now === undefined ? m.score : recallScore(m, x.now) }))
-    .filter((m) => m.recall < WEAK_BELOW && m.key.startsWith('tag:tones'))[0]
-  if (weak) steps.push({ id: 'weak', title: `Weak spot: ${tagLabel(weak.key.slice(4))}`, detail: `${Math.round(weak.score * 100)}% recently.`, to: '/trainer/tones/weak', done: did('trainer-tones') })
+    .filter((m) => m.recall < WEAK_BELOW && (m.key.startsWith('tag:tones') || m.key.startsWith('tag:sandhi') || !!modeForTag(m.key.slice(4))))[0]
+  if (weak) {
+    const tag = weak.key.slice(4)
+    const at = modeForTag(tag)
+    const [to, kind] = at ? [`/trainer/${at.trainer.id}/${at.mode.id}`, `trainer-${at.trainer.id}`] : ['/trainer/tones/weak', 'trainer-tones']
+    steps.push({ id: 'weak', title: `Weak spot: ${tagLabel(tag)}`, detail: `${Math.round(weak.score * 100)}% recently.`, to, done: did(kind) })
+  }
   return steps
 }
 
@@ -74,7 +81,7 @@ export async function loadPlan(now: number, features: ReadonlySet<string>): Prom
     db.mastery.where('kind').equals('tag').toArray(),
     newWordsAddedToday(now),
   ])
-  return planSteps({ due, doneKinds: new Set(sessions.map((s) => s.kind)), next: nextUnit(UNITS, progress), progress, tagMastery, features, now, newToday })
+  return planSteps({ due, doneKinds: new Set(sessions.map((s) => s.kind)), next: nextUnit(UNITS, progress, (await getPlacement())?.level), progress, tagMastery, features, now, newToday })
 }
 
 /** Share of word tokens in everyday example sentences that the N most frequent HSK words cover. */

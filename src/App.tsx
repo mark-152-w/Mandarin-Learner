@@ -23,6 +23,7 @@ const Review = lazy(() => import('./pages/Review'))
 const WordPage = lazy(() => import('./pages/Word'))
 const Dictionary = lazy(() => import('./pages/Dictionary'))
 const Write = lazy(() => import('./pages/Write'))
+const Placement = lazy(() => import('./pages/Placement'))
 const CoursePage = lazy(() => import('./pages/Course').then((m) => ({ default: m.CoursePage })))
 const UnitPage = lazy(() => import('./pages/Course').then((m) => ({ default: m.UnitPage })))
 const LessonPage = lazy(() => import('./pages/Course').then((m) => ({ default: m.LessonPage })))
@@ -212,6 +213,7 @@ function Pages() {
           <Route path="/course" element={<CoursePage />} />
           <Route path="/unit/:id" element={<UnitPage />} />
           <Route path="/lesson/:id/:mode" element={<LessonPage />} />
+          <Route path="/placement" element={<Placement />} />
           <Route path="/trainers" element={<TrainersHub />} />
           <Route path="/trainer/:id" element={<TrainerPage />} />
           <Route path="/trainer/:id/:mode" element={<TrainerRun />} />

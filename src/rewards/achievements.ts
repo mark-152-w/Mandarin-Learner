@@ -2,7 +2,12 @@
 // Titles are Chinese (zh + py, checked by tools/validate.mjs) with an English gloss; a Shanghainese title has `wu`
 // instead of `py` (its romanisation comes from the Wu data, not from here).
 
+import { UNITS } from '../lib/content'
+
 export type Stats = Record<string, number>
+
+/** Units per level, for the "complete HSK n" achievements (Unit 0 counts towards HSK 1). */
+const UNIT_COUNT = { L1: 0, L2: 0, L3: 0, ...Object.fromEntries(['L1', 'L2', 'L3'].map((l) => [l, UNITS.filter((u) => u.level === l).length])) } as Record<'L1' | 'L2' | 'L3', number>
 
 export interface AchievementDef {
   id: string
@@ -89,7 +94,7 @@ export const ACHIEVEMENTS: AchievementDef[] = [
   def('chars-500', '妙笔生花', 'miào bǐ shēng huā', 'A brush that blooms', 'Write 500 different characters from memory.', 'charsWritten', 500, { feature: 'write', xp: 300 }),
   def('chars-1000', '入木三分', 'rù mù sān fēn', 'Three fen into the wood', 'Write 1,000 different characters from memory.', 'charsWritten', 1000, { feature: 'write', xp: 600 }),
   def('chars-3000', '学富五车', 'xué fù wǔ chē', 'Five carts of learning', 'Write 3,000 different characters from memory.', 'charsWritten', 3000, { feature: 'write', xp: 1500 }),
-  def('measure-50', '量词', 'liàng cí', 'Measure words', 'Get 50 different measure words right.', 'measureWords', 50, { feature: 'trainers', xp: 150 }),
+  def('measure-25', '量词', 'liàng cí', 'Measure words', 'Get 25 different measure words right.', 'measureWords', 25, { feature: 'trainers', xp: 150 }),
   // vocabulary and reading
   def('words-100', '一百个词', '', 'First hundred words', 'Know 100 words in your deck.', 'knownWords', 100, { feature: 'vocab' }),
   def('words-1000', '一千个词', '', 'A thousand words', 'Know 1,000 words.', 'knownWords', 1000, { feature: 'vocab', xp: 300 }),
@@ -100,12 +105,15 @@ export const ACHIEVEMENTS: AchievementDef[] = [
   def('stories-40', '博览群书', 'bó lǎn qún shū', 'Widely read', 'Read 40 stories.', 'stories', 40, { feature: 'reader', xp: 400 }),
   def('dictation-10', '顺风耳', 'shùn fēng ěr', 'Keen ear', '10 perfect dictations.', 'dictationPerfect', 10, { feature: 'listening' }),
   def('unit-1', '第一课', 'dì yī kè', 'First lesson', 'Complete a course unit.', 'units', 1, { feature: 'course' }),
+  def('hsk-1', '入门', 'rù mén', 'Through the door', 'Complete every HSK 1 unit.', 'unitsL1', UNIT_COUNT.L1, { feature: 'course', xp: 300 }),
+  def('hsk-2', '进步', 'jìn bù', 'Progress', 'Complete every HSK 2 unit.', 'unitsL2', UNIT_COUNT.L2, { feature: 'course', xp: 500 }),
+  def('hsk-3', '登堂入室', 'dēng táng rù shì', 'Into the inner hall', 'Complete every HSK 3 unit.', 'unitsL3', UNIT_COUNT.L3, { feature: 'course', xp: 800 }),
   def('idiom-1', '成语', 'chéng yǔ', 'First idiom', 'Get your first 成语 right.', 'idiomsCorrect', 1, { feature: 'idioms', xp: 30 }),
   def('idioms-50', '出口成章', 'chū kǒu chéng zhāng', 'A way with words', 'Get 50 idiom meanings right.', 'idiomsCorrect', 50, { feature: 'idioms', xp: 150 }),
   // practice
   def('trainer-1', '练习', 'liàn xí', 'Warm-up', 'Finish a trainer session.', 'trainerSessions', 1, { feature: 'trainers' }),
   def('trainer-50', '勤学苦练', 'qín xué kǔ liàn', 'Hard worker', 'Finish 50 trainer sessions.', 'trainerSessions', 50, { feature: 'trainers', xp: 300 }),
-  def('trainers-all', '多面手', 'duō miàn shǒu', 'All-rounder', 'Try all six trainers.', 'trainersTried', 6, { feature: 'trainers', xp: 150 }),
+  def('trainers-all', '多面手', 'duō miàn shǒu', 'All-rounder', 'Try all four trainers.', 'trainersTried', 4, { feature: 'trainers', xp: 150 }),
   def('boss-1', '首胜', 'shǒu shèng', 'First victory', 'Defeat a unit boss.', 'bosses', 1, { feature: 'bosses' }),
   def('boss-10', '英雄', 'yīng xióng', 'Hero', 'Defeat 10 bosses.', 'bosses', 10, { feature: 'bosses', xp: 200 }),
   def('crossword-10', '猜谜', 'cāi mí', 'Puzzle solver', 'Solve 10 component puzzles.', 'crosswords', 10, { feature: 'crossword', xp: 150 }),

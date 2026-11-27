@@ -7,7 +7,8 @@ import type { Article, ExerciseItem, Sentence, Unit, Word } from '../types/conte
 import { db, setKV } from '../db/db'
 import { useMandarinVoices } from '../audio/tts'
 import { lessonById, loadArticle, unitById, UNITS } from '../lib/content'
-import { getProgress, markLesson, markUnit, nextLesson, PASS_MARK, type CourseProgress } from '../lib/course'
+import { canTestOut, getProgress, markLesson, markUnit, nextLesson, nextUnit, PASS_MARK, type CourseProgress } from '../lib/course'
+import { getPlacement } from '../lib/learner'
 import { drillContext } from '../lib/drillContext'
 import { HSK_LEVELS, levelLabel, loadChars, wordsUpTo, type HanChar, type HskLevel } from '../lib/lexicon'
 import { examplesFor, sentencesUpTo } from '../lib/sentences'
@@ -24,17 +25,32 @@ const useProgress = (): CourseProgress => useLiveQuery(async () => ((await db.kv
 
 const unitLabel = (u: Unit) => (u.number === 0 && u.level === 'L1' ? 'Unit 0' : `${levelLabel(u.level)} · unit ${u.number}`)
 
+const usePlaced = () => useLiveQuery(async () => (await getPlacement())?.level, [])
+
 export function CoursePage() {
   const p = useProgress()
+  const placed = usePlaced()
+  const next = nextUnit(UNITS, p, placed)
   return (
     <div className="space-y-4">
       <h1 className="font-kai text-3xl">Course</h1>
+      {placed === undefined || placed ? null : (
+        <Card className="flex items-center gap-3">
+          <p className="min-w-0 flex-1 text-sm">Know some Chinese already? A five-minute placement test finds your level, and you can test out of the units below it.</p>
+          <Link to="/placement">
+            <Button variant="secondary" className="whitespace-nowrap">
+              Placement test
+            </Button>
+          </Link>
+        </Card>
+      )}
       {/* 手卷: the units unroll like a hand scroll, the path drawn in ink between them */}
       <ol className="scroll-path flex flex-col gap-4 md:flex-row md:overflow-x-auto md:pb-4" aria-label="Units">
-        {UNITS.map((u, i) => {
+        {UNITS.map((u) => {
           const done = !!p.units[u.id]
           const lessonsDone = u.lessons.filter((l) => p.lessons[l.id]).length
-          const current = !done && UNITS.slice(0, i).every((x) => p.units[x.id])
+          const current = u === next
+          const testOut = canTestOut(u, p, placed)
           return (
             <li key={u.id} className="md:w-72 md:shrink-0">
               <Link to={`/unit/${u.id}`} className="block">
@@ -45,7 +61,13 @@ export function CoursePage() {
                       <h2 className="font-kai text-2xl">{u.title}</h2>
                       {u.zh && u.py && <Zh py={u.py} className="text-lg text-ink-soft">{u.zh}</Zh>}
                     </div>
-                    {done ? <Seal text="成" size="md" label="Unit passed" /> : <span className="text-sm text-ink-soft">{lessonsDone}/{u.lessons.length}</span>}
+                    {done ? (
+                      <Seal text="成" size="md" label="Unit passed" />
+                    ) : testOut ? (
+                      <span className="rounded-full border border-line px-2 py-0.5 text-xs">test out</span>
+                    ) : (
+                      <span className="text-sm text-ink-soft">{lessonsDone}/{u.lessons.length}</span>
+                    )}
                   </div>
                   {u.theme && <p className="mt-2 text-sm text-ink-soft">{u.theme}</p>}
                 </Card>
@@ -62,10 +84,12 @@ export function UnitPage() {
   const { id = '' } = useParams()
   const u = unitById(id)
   const p = useProgress()
+  const placed = usePlaced()
   const { voices, ready } = useMandarinVoices()
   if (!u) return <p>Unknown unit.</p>
   const next = nextLesson(u, p)
   const passed = !!p.units[u.id]
+  const testOut = canTestOut(u, p, placed)
   return (
     <div className="space-y-4">
       <Card lattice className="space-y-2">
@@ -101,7 +125,7 @@ export function UnitPage() {
           <div className="min-w-0 flex-1">
             <p className="font-bold">Checkpoint</p>
             <p className="text-sm text-ink-soft">
-              {Math.round(PASS_MARK * 100)}% passes the unit.{!next ? '' : ' Know it already? Take it now to test out.'}
+              {Math.round(PASS_MARK * 100)}% passes the unit.{!next ? '' : testOut ? ' This unit is below your level: take it now to test out.' : ' Know it already? Take it now to test out.'}
             </p>
           </div>
           <Link to={`/lesson/${u.id}/checkpoint`}>

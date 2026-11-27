@@ -1,19 +1,24 @@
-// Specialist trainers. Phase 3: the tone trainer (single syllables → the 20 pairs → sandhi in context → your weak
-// tones), with its confusion matrix. Each trainer's session kind is `trainer-<id>`.
+// Specialist trainers: the tone trainer (single syllables → the 20 pairs → sandhi in context → your weak tones, with
+// its confusion matrix), and the data-driven ones in lib/trainers.ts (measure words, particles, characters). Each
+// trainer's session kind is `trainer-<id>`.
 import { useEffect, useRef, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
-import type { ExerciseItem, Word } from '../types/content.gen'
+import type { ExerciseItem, Unit, Word } from '../types/content.gen'
 import { mandarinVoices, useMandarinVoices } from '../audio/tts'
 import { useStats } from '../hooks/live'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db } from '../db/db'
 import { SYLLABLE_EXAMPLES, wordsUpTo } from '../lib/lexicon'
 import { mulberry32 } from '../lib/rng'
+import { drillContext } from '../lib/drillContext'
+import { learnerLevel } from '../lib/learner'
+import { trainerById, TRAINERS, type Trainer } from '../lib/trainers'
+import { interleave, itemsForDrills } from '../engine/drills'
 import { pairItems, pairsWithTones, sandhiItems, singleSyllableItems, weakTones } from '../engine/tones'
 import { SessionRunner } from '../components/SessionRunner'
 import { ToneContour, TONE_LABEL } from '../components/ToneContour'
 import { VoiceHelp } from '../components/VoiceHelp'
-import { Bar, Card } from '../components/ui'
+import { Bar, Card, Seal } from '../components/ui'
 
 const MODES = [
   { id: 'single', title: 'Single syllables', detail: 'Hear one syllable, pick its tone. The four tones apart, from the start.' },
@@ -39,6 +44,39 @@ export function TrainersHub() {
           </div>
         </Card>
       </Link>
+      {TRAINERS.map((t) => (
+        <Link key={t.id} to={`/trainer/${t.id}`} className="block">
+          <Card className="flex items-center gap-4 transition hover:border-red">
+            <Seal text={t.seal} size="md" />
+            <div>
+              <h2 className="font-kai text-2xl">{t.title}</h2>
+              <p className="text-sm text-ink-soft">{t.detail}</p>
+            </div>
+          </Card>
+        </Link>
+      ))}
+    </div>
+  )
+}
+
+/** A trainer's modes. */
+function GenericTrainerPage({ t }: { t: Trainer }) {
+  return (
+    <div className="space-y-4">
+      <h1 className="flex items-center gap-3 font-kai text-3xl">
+        <Seal text={t.seal} size="md" /> {t.title}
+      </h1>
+      <p className="text-ink-soft">{t.detail}</p>
+      <div className="grid gap-3 sm:grid-cols-2">
+        {t.modes.map((m) => (
+          <Link key={m.id} to={`/trainer/${t.id}/${m.id}`} className="block">
+            <Card className="h-full transition hover:border-red">
+              <h2 className="font-kai text-xl">{m.title}</h2>
+              <p className="text-sm text-ink-soft">{m.detail}</p>
+            </Card>
+          </Link>
+        ))}
+      </div>
     </div>
   )
 }
@@ -101,6 +139,8 @@ function ToneMatrix() {
 export function TrainerPage() {
   const { id } = useParams()
   const { voices, ready } = useMandarinVoices()
+  const other = trainerById(id ?? '')
+  if (other) return <GenericTrainerPage t={other} />
   if (id !== 'tones') return <p>Unknown trainer.</p>
   return (
     <div className="space-y-4">
@@ -147,7 +187,23 @@ export function TrainerRun() {
   const [round, setRound] = useState(0)
   const [built, setBuilt] = useState<{ items: ExerciseItem[]; words: Map<string, Word> } | null>(null)
   useEffect(() => {
-    if (!ready || id !== 'tones') return
+    if (!ready) return
+    const t = trainerById(id ?? '')
+    const m = t?.modes.find((x) => x.id === mode)
+    if (t && m) {
+      let alive = true
+      void (async () => {
+        const level = await learnerLevel()
+        const pool = await wordsUpTo(level)
+        const ctx = await drillContext({ level } as Unit, pool.filter((w) => w.level === level).map((w) => w.id))
+        const items = interleave(itemsForDrills(m.drills, ctx), ctx.rng)
+        if (alive) setBuilt({ items, words: ctx.words })
+      })()
+      return () => {
+        alive = false
+      }
+    }
+    if (id !== 'tones') return
     let alive = true
     void (async () => {
       const words = await wordsUpTo('L3')
@@ -175,10 +231,10 @@ export function TrainerRun() {
       key={round}
       items={built.items}
       words={built.words}
-      kind="trainer-tones"
-      onDone={() => nav('/trainer/tones')}
+      kind={`trainer-${id}`}
+      onDone={() => nav(`/trainer/${id}`)}
       onAgain={() => setRound((r) => r + 1)}
-      doneLabel="Tone trainer"
+      doneLabel={trainerById(id ?? '')?.title ?? 'Tone trainer'}
     />
   )
 }

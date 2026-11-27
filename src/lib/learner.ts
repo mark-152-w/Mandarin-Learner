@@ -9,6 +9,16 @@ export interface Placement {
 
 export const getPlacement = () => getKV<Placement | null>('placement', null)
 
+const LEVELS: HskLevel[] = ['L1', 'L2', 'L3', 'L4', 'L5', 'L6', 'L7']
+
+/** The placement level, or the level of the furthest course unit passed if that's higher; HSK 1 to start. */
 export async function learnerLevel(): Promise<HskLevel> {
-  return (await getPlacement())?.level ?? 'L1'
+  const [placed, course] = await Promise.all([getPlacement(), getKV<{ units: Record<string, number> }>('course', { units: {} })])
+  // a unit id starts with its level: l2-05 → L2
+  let reached = 0
+  for (const id of Object.keys(course.units ?? {})) {
+    const lv = LEVELS.indexOf(id.slice(0, 2).toUpperCase() as HskLevel)
+    if (lv > reached) reached = lv
+  }
+  return LEVELS[Math.max(reached, LEVELS.indexOf(placed?.level ?? 'L1'))]!
 }

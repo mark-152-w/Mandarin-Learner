@@ -119,6 +119,56 @@ check('Unit 0: read a lesson, practise it, and it counts', async (page) => {
   assert(course?.value.lessons['l1-00-2'], 'lesson marked done')
 })
 
+check('HSK 1 lesson: guess first, meet the words and the grammar, practise, and the words join the deck', async (page) => {
+  await page.goto(BASE + '#/unit/l1-01')
+  await page.waitForSelector('text=People and family')
+  await page.goto(BASE + '#/lesson/l1-01-1/read')
+  await page.click('button:has-text("Guess first")')
+  await page.waitForSelector('button[aria-label="End session"]', { timeout: 30000 })
+  for (let i = 0; i < 12 && (await page.$('button[aria-label="End session"]')); i++) await answerOne(page)
+  if (await page.$('button:has-text("Learn the words")')) await page.click('button:has-text("Learn the words")')
+  await page.waitForSelector('section[aria-label="New words"]', { timeout: 15000 })
+  await page.waitForSelector('text=是, 有 and 在')
+  assert((await page.$$('section[aria-label="New words"] a[href*="word/"]')).length >= 10, 'word cards')
+  await page.click('button:has-text("Practise")')
+  await page.waitForSelector('button[aria-label="End session"]', { timeout: 30000 })
+  for (let i = 0; i < 6; i++) await answerOne(page)
+  await page.click('button[aria-label="End session"]')
+  await page.waitForSelector('text=Session complete', { timeout: 10000 })
+  const kv = await rows(page, 'kv')
+  assert(kv.find((r) => r.key === 'course')?.value.lessons['l1-01-1'], 'lesson marked done')
+  const taught = (await rows(page, 'srs')).filter((c) => c.taught)
+  assert(taught.some((c) => c.lex === '我'), 'lesson words added to the deck as taught')
+})
+
+check('placement test adapts, places and marks units to test out', async (page) => {
+  await page.goto(BASE + '#/placement')
+  await page.click('button:has-text("Start")')
+  for (let i = 0; i < 40 && !(await page.$('text=Your level')); i++) {
+    const b = await page.waitForSelector('main .rounded-2xl button:not([disabled])', { timeout: 15000 }).catch(() => null)
+    if (b) await b.click()
+    await page.waitForTimeout(800)
+  }
+  await page.waitForSelector('text=Your level', { timeout: 10000 })
+  assert((await rows(page, 'kv')).some((r) => r.key === 'placement' && /^L[1-7]$/.test(r.value.level)), 'placement stored')
+  await page.click('button:has-text("Go to the course")')
+  await page.waitForSelector('text=Sounds and strokes')
+})
+
+check('the measure-word, particle and character trainers run', async (page) => {
+  for (const [t, m] of [['mw', 'nouns'], ['particles', 'de'], ['chars', 'look-alike']]) {
+    await page.goto(BASE + `#/trainer/${t}`)
+    await page.waitForSelector(`a[href*="trainer/${t}/${m}"]`)
+    await page.goto(BASE + `#/trainer/${t}/${m}`)
+    await page.waitForSelector('button[aria-label="End session"]', { timeout: 30000 })
+    for (let i = 0; i < 3; i++) await answerOne(page)
+    await page.click('button[aria-label="End session"]')
+    await page.waitForSelector('text=Session complete', { timeout: 10000 })
+  }
+  const st = (await rows(page, 'kv')).find((r) => r.key === 'stats')?.value ?? {}
+  assert(st.trainer_mw && st.trainer_particles && st.trainer_chars, `trainer stats: ${JSON.stringify(st).slice(0, 200)}`)
+})
+
 check('review: new words join the deck and their cards play', async (page) => {
   await page.goto(BASE + '#/review')
   await page.waitForSelector('button[aria-label="End session"]', { timeout: 30000 })
@@ -170,7 +220,7 @@ check('settings change the display; export, wipe and import round-trip', async (
 })
 
 check('the main pages render', async (page) => {
-  for (const route of ['trophies', 'stats', 'attributions', 'settings', 'course', 'trainers', 'dictionary']) {
+  for (const route of ['trophies', 'stats', 'attributions', 'settings', 'course', 'trainers', 'dictionary', 'unit/l3-05', 'trainer/chars']) {
     await page.goto(BASE + '#/' + route)
     await page.waitForFunction(() => !document.body.innerText.includes('Loading…'), null, { timeout: 15000 })
     assert(!(await page.$("text=This page didn't load")), `${route} showed the error page`)

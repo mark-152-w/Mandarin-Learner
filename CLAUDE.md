@@ -16,6 +16,12 @@ tools/                 Node data pipeline (run from repo root; Python only for t
   fetch.mjs            downloads sources into tools/raw/ (gitignored; manifest.json has sizes, dates, sha256)
   ingest.mjs           HSK + CC-CEDICT → lexicon, index, syllables; Make Me a Hanzi → chars.json; strokes; caches
   sentences.mjs        Tatoeba → sentences (pinyin-aware segmentation), names.json, coverage.json
+  lib/reading.mjs      the shared reader: segmentation agreeing with pinyin-pro, unigram cost, grammar-word context
+                       rules (的 地 得 了 着 过 都 会 还), CEDICT-compound preference; used by sentences + fill-pinyin
+  fill-pinyin.mjs      fills `py` (and {{zh:X}} → {{zh:X|py}}, cloze prompts with the gap blanked) in content JSON from
+                       the dictionary; every polyphone choice → tools/reports/fill-pinyin.md. Run after writing Chinese
+  units.mjs            HSK 1–3 units from the word lists (themes by sense, else frequency; grammar articles on fixed
+                       units); report tools/reports/units.md. Keeps hand-written py/summary on regeneration
   attribution.mjs      public/credits/tatoeba.txt from tools/reports/tatoeba-shipped.json
   wu.mjs, lib/wu.mjs   Wiktionary Wu index; yahwe / Qian Nairong → Wugniu converters and their agreement report
   font-chars.mjs       every CJK character shown (core = UI + HSK 1–4, ext = the rest) → tools/cache/font-chars.json
@@ -50,9 +56,14 @@ src/engine/            grader.ts (all item types; Response kinds text/choice/til
                        tools import it), generators.ts (meaning, listen, en→zh among look-alikes/homophones, pinyin, tone,
                        write, guess, pair, match, dictation), tones.ts (single, 20 pairs, sandhi surface forms, weak tones),
                        drills.ts (registry for unit JSON: contrasts, tone-marks, tone-single, tone-pairs, tone-words,
-                       sandhi, write, radicals, meaning-part, type-pinyin, pinyin, meaning, listen, en-zh, match)
+                       sandhi, write, radicals, meaning-part, type-pinyin, pinyin, meaning, listen, en-zh, match, guess,
+                       word-cloze, mw, de-cloze, look-alike, family, tagged = hand-written items by tag),
+                       placement.ts (staircases per skill, item bank), measure.ts (量词 from CEDICT classifiers),
+                       sentenceGen.ts (的/地/得 and word gaps from sentences, gapPinyin), charGen.ts (look-alikes,
+                       phonetic families); answer.test-helper.ts (rightAnswer for tests; not a test file)
 src/srs/               fsrs.ts (directions zh-en, en-zh, audio, py, tone, write, wu, pair; ratingFor, writeRating),
-                       deck.ts (tiers: zh-en+audio, en-zh, py, tone, write unlock at stability 5; cardToItem; recordReview),
+                       deck.ts (tiers: zh-en+audio, en-zh, py, tone, write unlock at stability 5; cardToItem; recordReview;
+                       addWord(…, taught) for lesson words: no guess as their first card),
                        confusion.ts (a picked deck word = a mix-up; pair card on the 2nd occasion), leech.ts, memory.ts
 src/db/                Dexie database `longmen` v1, settings, backup (export/import/reset; app id 'longmen')
 src/rewards/           pure: xp, levels (科举 ranks), chest (红包/宝箱 tiers), streak, quests, achievements, goals;
@@ -64,19 +75,24 @@ src/components/        exercises.tsx (all views), SessionRunner.tsx (`words` map
                        words with per-word ruby), LeechRescue.tsx,
                        ui.tsx (Button, Card[lattice], Bar = ink-spread brush stroke, Seal = 印章, Icon, Toggle),
                        Zh.tsx (<Zh py> ruby + tone colours, <Py>), Md.tsx (markdown-lite with {{zh:汉字|hàn zì}}),
-                       juice.tsx, SessionSummary.tsx (red envelope / box chest), ForgettingCurve, VoiceHelp, ErrorBoundary
+                       juice.tsx, SessionSummary.tsx (red envelope / box chest), ForgettingCurve, VoiceHelp, ErrorBoundary,
+                       WordIntro.tsx (a lesson's new-word card)
 src/pages/             Home (plan + coverage), Course (/course, /unit/:id, /lesson/:id/{read,practice,checkpoint}), Review,
                        Word (/word/:id), Dictionary (/dictionary?q=), Write (/write/:id), Trainers (/trainers,
-                       /trainer/tones, /trainer/tones/:mode), Trophies, Stats, Settings, Attributions
+                       /trainer/:id, /trainer/:id/:mode: tones + lib/trainers.ts), Placement (/placement), Trophies,
+                       Stats, Settings, Attributions
 src/data/content/      articles/*.json (article.schema: sections with markdown, pattern, table, examples, `show` panel),
-                       units/*.json (unit.schema: lessons with article + drills, checkpoint), exercises/*.json
+                       units/*.json (unit.schema: lessons with article + words + drills, checkpoint; l1-00 by hand,
+                       l1-01…l3-10 from tools/units.mjs), exercises/grammar.json (hand-written, ids ex-g-*)
 src/features.ts        features that exist; quests, achievements and nav items for anything else stay hidden
 ```
 
-Modules waiting for their phase (Town → garden, Cards, Placement, Reader, Listening, games) are not in the repo yet;
+Modules waiting for their phase (Town → garden, Cards, Reader, Listening, games) are not in the repo yet;
 port them from Russian-learner when their dependencies exist. `src/lib/`: also content.ts (UNITS, loadArticle,
-loadHandwritten), course.ts (progress in kv `course`, PASS_MARK 0.8), drillContext.ts, plan.ts (daily plan,
-coverageOf), search.ts (dictionary search), learner.ts (level: placement or L1).
+loadHandwritten), course.ts (progress in kv `course`, PASS_MARK 0.8, canTestOut, nextUnit skips test-out units),
+drillContext.ts, plan.ts (daily plan, coverageOf; weak tag → its trainer mode), search.ts (dictionary search),
+learner.ts (level: placement or the furthest unit passed, whichever is higher), trainers.ts (trainer modes as drill
+lists, modeForTag), rubyLevel.ts (module store: 'auto' ruby = always HSK 1–2, new words 3–4, tap 5+).
 
 ## Conventions
 
@@ -97,6 +113,14 @@ coverageOf), search.ts (dictionary search), learner.ts (level: placement or L1).
 - Session `kind` strings matter (the plan and trainer stats read them): `trainer-<id>` feeds the trainer stats.
 - Tone colours: CSS `--t1…--t5` / classes `tone-1…tone-5`; colour is never the only cue (marks/contours show it).
 
+- **Lessons**: `/lesson/:id/read` first offers a guess session (`/lesson/:id/guess`, kind `guess`, pretest items; kv
+  `guessed:<lesson>` once done or skipped), then the word cards and the article, then `/practice`. Finishing practice
+  marks the lesson and adds its card-worthy words with `taught`. Every HSK 1–3 word is in exactly one lesson of its
+  band (units.test); regenerate units with `node tools/units.mjs && node tools/fill-pinyin.mjs src/data/content/units/*.json`.
+- **Grammar tags** `g.*` (tags.json, each with its article). Hand-written distractors must be wrong in context: a
+  distractor that also makes a grammatical sentence (我有学生 for 我是学生) is a bug even when the English rules it out.
+- Placement result in kv `placement` {level, skills, ts}; units below it that aren't started show "test out".
+
 ## How a learning activity plugs in
 
 Same as the Russian app: produce `ExerciseItem`s, render with `<SessionRunner>` (from Phase 3) or call `grade()` and
@@ -109,6 +133,10 @@ When a section ships, add its flag to `src/features.ts` so its quests, achieveme
   except for the grammar words in `GRAMMAR_WORDS` (sentences.mjs), which keep their everyday reading.
 - Files tools import from `src/` must use explicit `.ts` import extensions (`allowImportingTsExtensions` is on).
 - An article example's "said *…*" note is checked against the sandhi rules.
+- A cloze prompt's `py` has `___` where the gap is; validate reads the sentence with `accept[0]` in the gap (any of
+  the answer's readings, or all neutral, as in 站起来). A `___` anywhere else is an error.
+- validate.mjs checks references: tags, articles, exercise and error ids, lesson words (in the lexicon, not above the
+  unit's level).
 
 - Every reading, gloss and measure word comes from CC-CEDICT (the HSK list supplies bands, POS, frequency and the
   candidate readings). Fix data in `tools/overrides.json`, never in generated JSON.
@@ -143,6 +171,8 @@ shanghai-nights, dunhuang (`[data-skin]` in index.css).
   summary and returns Home.
 - The red envelope animates continuously; Playwright needs `{ force: true }` to click it.
 - Heredocs with long scripts can trip the shell safety check; write such scripts with the editor instead.
+- `npm run e2e | tail` shows nothing until the end; a check that loops on an item type answerOne can't answer waits
+  15 s per item. Long sessions in checks: answer a few items, then End session.
 
 - An effect that sets state (or shows a toast) must not re-run on every render: endless updates starve
   react-router's navigation. Keep app-wide events in module stores (`src/lib/pwa.ts`) and give effects stable deps.

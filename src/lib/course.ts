@@ -29,9 +29,18 @@ export async function markUnit(u: Unit, now: number): Promise<boolean> {
   return true
 }
 
-/** The next unit to work on: the first not yet passed, in course order. */
-export function nextUnit(units: Unit[], p: CourseProgress): Unit | undefined {
-  return units.find((u) => !p.units[u.id])
+const LEVELS = ['L1', 'L2', 'L3', 'L4', 'L5', 'L6', 'L7']
+
+/** A unit below the placed level that the learner hasn't started: its checkpoint can test them out of it. */
+export const canTestOut = (u: Unit, p: CourseProgress, placed?: string) =>
+  !!placed && !p.units[u.id] && LEVELS.indexOf(u.level) >= 0 && LEVELS.indexOf(u.level) < LEVELS.indexOf(placed) && !u.lessons.some((l) => p.lessons[l.id])
+
+/**
+ * The next unit to work on: the first not yet passed, in course order, skipping units below the placed level that
+ * haven't been started (Unit 0 included: someone placed at HSK 3 knows the sounds).
+ */
+export function nextUnit(units: Unit[], p: CourseProgress, placed?: string): Unit | undefined {
+  return units.find((u) => !p.units[u.id] && !canTestOut(u, p, placed)) ?? units.find((u) => !p.units[u.id])
 }
 
 /** The next lesson of a unit not done yet (or the checkpoint, as null, when all are done). */

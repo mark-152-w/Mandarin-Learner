@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import { useSettings, type Settings } from '../db/settings'
 import { isHan, syllablesOf, toneOf } from '../lib/pinyin'
+import { useAutoRuby } from '../lib/rubyLevel'
 
 export type RubyMode = Settings['ruby']
 
@@ -46,9 +47,11 @@ interface ZhProps {
 
 export function Zh({ children, py, ruby, known, className = '' }: ZhProps) {
   const s = useSettings()
-  const mode = ruby ?? s.ruby
+  const auto = useAutoRuby()
+  const chosen = ruby ?? s.ruby
+  const mode = chosen === 'auto' ? auto : chosen
   const [revealed, setRevealed] = useState(false)
-  const show = !!py && (mode === 'always' || mode === 'auto' || (mode === 'new' && !known) || (mode === 'tap' && revealed))
+  const show = !!py && (mode === 'always' || (mode === 'new' && !known) || (mode === 'tap' && revealed))
   const pairs = py ? alignRuby(children, py) : null
   const colorHanzi = s.toneColors && s.toneColorHanzi
   const body =
