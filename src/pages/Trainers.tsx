@@ -19,6 +19,7 @@ import { SessionRunner } from '../components/SessionRunner'
 import { ToneContour, TONE_LABEL } from '../components/ToneContour'
 import { VoiceHelp } from '../components/VoiceHelp'
 import { Bar, Card, Seal } from '../components/ui'
+import { FEATURES } from '../features'
 
 const MODES = [
   { id: 'single', title: 'Single syllables', detail: 'Hear one syllable, pick its tone. The four tones apart, from the start.' },
@@ -44,6 +45,17 @@ export function TrainersHub() {
           </div>
         </Card>
       </Link>
+      {FEATURES.has('listening') && (
+        <Link to="/listening" className="block">
+          <Card className="flex items-center gap-4 transition hover:border-red">
+            <Seal text="听" size="md" />
+            <div>
+              <h2 className="font-kai text-2xl">Listening</h2>
+              <p className="text-sm text-ink-soft">Dictation, shadowing, and dialogues in two voices.</p>
+            </div>
+          </Card>
+        </Link>
+      )}
       {TRAINERS.map((t) => (
         <Link key={t.id} to={`/trainer/${t.id}`} className="block">
           <Card className="flex items-center gap-4 transition hover:border-red">

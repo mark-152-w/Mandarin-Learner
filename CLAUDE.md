@@ -24,6 +24,9 @@ tools/                 Node data pipeline (run from repo root; Python only for t
                        both word lists from tools/raw, lists disagreeing, author notes) → `review`/`why`,
                        {{wu:X}} → {{wu:X|rom}}, src/data/wu-readings.json, tools/reports/wu-review.md. Run after
                        writing Shanghainese
+  stories.mjs          tools/stories/*.txt → content/stories/*.json + src/data/stories-index.json; every token an HSK word,
+                       a CEDICT word (glossed) or a declared name, reading agreeing with pinyin-pro; hints {=gloss},
+                       {@reading} (one of the word's own), {/} (word boundary); report tools/reports/stories.md
   units.mjs            HSK 1–3 units from the word lists (themes by sense, else frequency; grammar articles on fixed
                        units); report tools/reports/units.md. Keeps hand-written py/summary on regeneration
   attribution.mjs      public/credits/tatoeba.txt from tools/reports/tatoeba-shipped.json
@@ -81,12 +84,13 @@ src/components/        exercises.tsx (all views), SessionRunner.tsx (`words` map
                        ui.tsx (Button, Card[lattice], Bar = ink-spread brush stroke, Seal = 印章, Icon, Toggle),
                        Zh.tsx (<Zh py> ruby + tone colours, <Py>), Md.tsx (markdown-lite with {{zh:汉字|hàn zì}}),
                        juice.tsx, SessionSummary.tsx (red envelope / box chest), ForgettingCurve, VoiceHelp, ErrorBoundary,
-                       WordIntro.tsx (a lesson's new-word card), Wu.tsx (WuText ruby, WuRom, WuContour, WuAudio /
+                       WordIntro.tsx (a lesson's new-word card), WordSheet.tsx (reader look-up sheet), Wu.tsx (WuText ruby, WuRom, WuContour, WuAudio /
                        "no recording yet", WuPhraseCard/List, WuTonesPanel, WuSandhiPanel)
 src/pages/             Home (plan + coverage), Course (/course, /unit/:id, /lesson/:id/{read,practice,checkpoint}), Review,
                        Word (/word/:id), Dictionary (/dictionary?q=), Write (/write/:id), Trainers (/trainers,
                        /trainer/:id, /trainer/:id/:mode: tones + lib/trainers.ts), Placement (/placement), Record
-                       (/settings/record: native-speaker recordings → zip), Trophies,
+                       (/settings/record: native-speaker recordings → zip), Reader (/reader, /reader/set/:level/:n,
+                       /story/:id[/quiz], /dialogue/:id[/quiz]), Listening (/listening, /listen/:mode), Trophies,
                        Stats, Settings, Attributions
 src/data/content/      articles/*.json (article.schema: sections with markdown, pattern, table, examples, `show` panel),
                        units/*.json (unit.schema: lessons with article + words + drills, checkpoint; l1-00 by hand,
@@ -95,14 +99,16 @@ src/data/content/      articles/*.json (article.schema: sections with markdown, 
 src/features.ts        features that exist; quests, achievements and nav items for anything else stay hidden
 ```
 
-Modules waiting for their phase (Town → garden, Cards, Reader, Listening, games) are not in the repo yet;
+Modules waiting for their phase (Town → garden, Cards, games, idioms) are not in the repo yet;
 port them from Russian-learner when their dependencies exist. `src/lib/`: also content.ts (UNITS, loadArticle,
 loadHandwritten), course.ts (progress in kv `course`, PASS_MARK 0.8, canTestOut, nextUnit skips test-out units),
 drillContext.ts, plan.ts (daily plan, coverageOf; weak tag → its trainer mode), search.ts (dictionary search),
 learner.ts (level: placement or the furthest unit passed, whichever is higher), trainers.ts (trainer modes as drill
 lists, modeForTag), rubyLevel.ts (module store: 'auto' ruby = always HSK 1–2, new words 3–4, tap 5+), wugniu.ts
 (parse Wiktionary notation, citation tones and sandhi tables from Xu & Tang 1988, typed-answer normalising), wu.ts
-(loadWuPhrases, loadRecordings from public/wu/phrases/manifest.json), recorder.ts (trim, WAV, zip; pure).
+(loadWuPhrases, loadRecordings from public/wu/phrases/manifest.json), recorder.ts (trim, WAV, zip; pure), stories.ts
+(STORY_INDEX, loadStory, reading progress in kv `reader`, recordRead, sentenceSets: a band's sentences shortest first in
+tens, ids set:<level>:<n>).
 
 ## Conventions
 
@@ -141,6 +147,12 @@ lists, modeForTag), rubyLevel.ts (module store: 'auto' ruby = always HSK 1–2, 
 - Shanghainese units: level S1/S2, `wu: true` on their Chinese title (no pinyin), drills `wu-*` with `phrases` or
   `tags` params. wu cards: kind/dir `wu`, `lex` = phrase id. Session kinds `wu-lesson`, `wu-checkpoint`.
 - Never let a Mandarin voice read Shanghainese. Recordings only from the manifest, each with speaker + licence.
+
+- **Stories**: write `tools/stories/<band>-NN.txt` (format in tools/stories.mjs), then `node tools/stories.mjs`;
+  fix whatever tools/reports/stories.md shows (a wrong split → `{/}`, a wrong reading → `{@reading}`, a name →
+  `names:` in the header). Session kinds `story`, `dialogue`, `reader-set`, `listening-<mode>`. Stories and sets bump
+  the `stories` stat (reading quest/achievements), dialogues `dialogues`.
+- Shadowing's speech check needs the `speechCheck` setting (off by default: Chrome sends audio to Google).
 
 ## How a learning activity plugs in
 

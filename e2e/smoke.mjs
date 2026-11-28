@@ -209,6 +209,43 @@ check('Shanghainese: the track, a lesson with its phrases (no recording yet), pr
   await page.waitForSelector('button:has-text("Record")')
 })
 
+check('reader: a story with tappable words and a pinyin toggle, its questions, and a sentence set', async (page) => {
+  await page.goto(BASE + '#/reader')
+  await page.waitForSelector('text=我的家')
+  await page.goto(BASE + '#/story/st-l1-01')
+  await page.waitForSelector('text=My family')
+  await page.click('main button:has-text("医生")')
+  await page.waitForSelector('[role=dialog]:has-text("Word page")')
+  await page.click('[role=dialog] button[aria-label="Close"]')
+  await page.click('button:has-text("Pinyin: auto")')
+  await page.waitForSelector('main ruby rt')
+  await page.click('button:has-text("Pinyin: on")')
+  await page.waitForFunction(() => !document.querySelector('main p.zh ruby'))
+  await page.click('button:has-text("Answer 3 questions")')
+  await playSession(page, 10)
+  assert((await rows(page, 'kv')).find((r) => r.key === 'reader')?.value['st-l1-01']?.read, 'story marked read')
+  await page.goto(BASE + '#/reader/set/L1/1')
+  await page.waitForSelector('text=HSK 1 · set 1')
+  await page.click('button:has-text("Check yourself")')
+  await playSession(page, 10)
+  assert((await rows(page, 'kv')).find((r) => r.key === 'reader')?.value['set:L1:1']?.read, 'set marked read')
+})
+
+check('listening: the page, a dictation session, a dialogue with its transcript hidden', async (page) => {
+  await page.goto(BASE + '#/listening')
+  await page.waitForSelector('text=Dialogues')
+  await page.waitForSelector('text=在饭店')
+  await page.goto(BASE + '#/dialogue/st-l1-02')
+  await page.waitForSelector('button:has-text("Show the transcript")')
+  await page.click('button:has-text("Show the transcript")')
+  await page.waitForSelector('text=服务员：')
+  await page.goto(BASE + '#/listen/dictation')
+  await page.waitForSelector('button[aria-label="End session"]', { timeout: 30000 })
+  for (let i = 0; i < 2; i++) await answerOne(page)
+  await page.click('button[aria-label="End session"]')
+  await page.waitForSelector('text=Session complete', { timeout: 10000 })
+})
+
 check('review: new words join the deck and their cards play', async (page) => {
   await page.goto(BASE + '#/review')
   await page.waitForSelector('button[aria-label="End session"]', { timeout: 30000 })
@@ -260,7 +297,7 @@ check('settings change the display; export, wipe and import round-trip', async (
 })
 
 check('the main pages render', async (page) => {
-  for (const route of ['trophies', 'stats', 'attributions', 'settings', 'course', 'trainers', 'dictionary', 'unit/l3-05', 'trainer/chars']) {
+  for (const route of ['trophies', 'stats', 'attributions', 'settings', 'course', 'trainers', 'dictionary', 'unit/l3-05', 'trainer/chars', 'reader', 'listening', 'story/st-l4-04']) {
     await page.goto(BASE + '#/' + route)
     await page.waitForFunction(() => !document.body.innerText.includes('Loading…'), null, { timeout: 15000 })
     assert(!(await page.$("text=This page didn't load")), `${route} showed the error page`)

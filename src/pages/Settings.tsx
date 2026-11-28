@@ -6,6 +6,7 @@ import { exportAndDownload, useBackupState } from '../lib/backupReminder'
 import { speak, ttsSupported, useMandarinVoices } from '../audio/tts'
 import { downloadIcs, reminderIcs } from '../lib/ics'
 import { VoiceHelp } from '../components/VoiceHelp'
+import { recognitionSupported } from '../audio/speech'
 import { Zh } from '../components/Zh'
 import { Button, Card, Toggle } from '../components/ui'
 import { FEATURES } from '../features'
@@ -242,6 +243,14 @@ export default function Settings() {
             <Button variant="secondary" onClick={() => speak('你好！我们开始吧。', { rate: s.ttsRate, voice: s.ttsVoice })}>
               Test the voice
             </Button>
+            {recognitionSupported() && (
+              <Toggle
+                label="Check my speaking in shadowing"
+                hint="Uses the browser's speech recognition. In Chrome the audio is sent to Google's servers, so it's off unless you turn it on."
+                checked={s.speechCheck}
+                onChange={(v) => set({ speechCheck: v })}
+              />
+            )}
           </>
         )}
       </Section>

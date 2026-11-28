@@ -5,6 +5,7 @@ import type { ExerciseItem } from '../types/content.gen'
 import { useSettings } from '../db/settings'
 import { choiceOptions, normalizeHanzi, type Response, type Verdict } from '../engine/grader'
 import { speak } from '../audio/tts'
+import { listenOnce, recognitionSupported } from '../audio/speech'
 import { sound } from '../audio/sound'
 import { isHan, numToMark, toneOf } from '../lib/pinyin'
 import { seeded, shuffle } from '../lib/rng'
@@ -426,11 +427,39 @@ function FindErrorView({ item, verdict, onSubmit }: ViewProps) {
 }
 
 function SelfGradedView({ item, verdict, onSubmit }: ViewProps) {
+  const settings = useSettings()
   const [shown, setShown] = useState(false)
+  const [heard, setHeard] = useState<string | null>(null)
+  const [listening, setListening] = useState(false)
   const play = useSpeaker(item.prompt.audio, !!item.prompt.audio)
+  // opt-in: the browser's recognition says what it heard (the learner still judges)
+  const canCheck = settings.speechCheck && recognitionSupported() && !!item.prompt.audio
+  const target = item.prompt.audio ? normalizeHanzi(item.prompt.audio) : ''
   return (
     <div className="space-y-3">
       {item.prompt.audio ? <PlayButtons play={play} /> : null}
+      {canCheck && !verdict && (
+        <Button
+          variant="secondary"
+          className="w-full"
+          disabled={listening}
+          onClick={() => {
+            setListening(true)
+            void listenOnce().then((t) => {
+              setHeard(t)
+              setListening(false)
+              setShown(true)
+            })
+          }}
+        >
+          {listening ? 'Listening…' : 'Say it: the browser will check'}
+        </Button>
+      )}
+      {heard !== null && (
+        <p className={`text-center ${normalizeHanzi(heard) === target ? 'text-good' : 'text-ink-soft'}`} role="status">
+          {heard ? `Heard: ${heard}` : 'Nothing was heard.'} {heard && normalizeHanzi(heard) === target ? '(a match)' : ''}
+        </p>
+      )}
       {!shown ? (
         <Button className="w-full" onClick={() => setShown(true)}>
           Show the model answer

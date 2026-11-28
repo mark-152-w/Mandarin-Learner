@@ -19,6 +19,8 @@ export interface Settings {
   wu: boolean
   ttsRate: number
   ttsVoice: string
+  /** Shadowing: check what was said with the browser's speech recognition (Chrome sends the audio to Google). */
+  speechCheck: boolean
   theme: 'system' | 'light' | 'dark'
   sound: boolean
   haptics: boolean
@@ -38,6 +40,7 @@ export const DEFAULT_SETTINGS: Settings = {
   wu: true,
   ttsRate: 0.9,
   ttsVoice: '',
+  speechCheck: false,
   theme: 'system',
   sound: true,
   haptics: true,

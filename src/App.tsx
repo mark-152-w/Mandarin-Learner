@@ -25,6 +25,12 @@ const Dictionary = lazy(() => import('./pages/Dictionary'))
 const Write = lazy(() => import('./pages/Write'))
 const Placement = lazy(() => import('./pages/Placement'))
 const Record = lazy(() => import('./pages/Record'))
+const ReaderPage = lazy(() => import('./pages/Reader').then((m) => ({ default: m.ReaderPage })))
+const StoryView = lazy(() => import('./pages/Reader').then((m) => ({ default: m.StoryView })))
+const StoryQuiz = lazy(() => import('./pages/Reader').then((m) => ({ default: m.StoryQuiz })))
+const SentenceSetView = lazy(() => import('./pages/Reader').then((m) => ({ default: m.SentenceSetView })))
+const ListeningPage = lazy(() => import('./pages/Listening').then((m) => ({ default: m.ListeningPage })))
+const ListenRun = lazy(() => import('./pages/Listening').then((m) => ({ default: m.ListenRun })))
 const CoursePage = lazy(() => import('./pages/Course').then((m) => ({ default: m.CoursePage })))
 const UnitPage = lazy(() => import('./pages/Course').then((m) => ({ default: m.UnitPage })))
 const LessonPage = lazy(() => import('./pages/Course').then((m) => ({ default: m.LessonPage })))
@@ -216,6 +222,14 @@ function Pages() {
           <Route path="/lesson/:id/:mode" element={<LessonPage />} />
           <Route path="/placement" element={<Placement />} />
           <Route path="/settings/record" element={<Record />} />
+          <Route path="/reader" element={<ReaderPage />} />
+          <Route path="/reader/set/:level/:n" element={<SentenceSetView />} />
+          <Route path="/story/:id" element={<StoryView />} />
+          <Route path="/story/:id/quiz" element={<StoryQuiz />} />
+          <Route path="/dialogue/:id" element={<StoryView listening />} />
+          <Route path="/dialogue/:id/quiz" element={<StoryQuiz listening />} />
+          <Route path="/listening" element={<ListeningPage />} />
+          <Route path="/listen/:mode" element={<ListenRun />} />
           <Route path="/trainers" element={<TrainersHub />} />
           <Route path="/trainer/:id" element={<TrainerPage />} />
           <Route path="/trainer/:id/:mode" element={<TrainerRun />} />

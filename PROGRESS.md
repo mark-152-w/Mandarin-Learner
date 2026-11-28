@@ -9,17 +9,45 @@
 | 3: Unit 0, SRS, Word page, dictionary, tone trainer | **Done** |
 | 4: course HSK 1–3, grammar, placement, trainers | **Done** |
 | 5: Shanghainese S0–S2 + validator + review report | **Done** |
-| 6: reader + listening | Next |
-| 7: games, bosses, cards, garden | |
+| 6: reader + listening | **Done** |
+| 7: games, bosses, cards, garden | Next |
 | 8: HSK 4–6, S3, HSK 7–9 domains, 成语 | |
 | 9: polish, offline audit, deploy | |
 
-`npm run check` passes: 17 tool tests, validate (10,969 words, 21,394 sentences, 685 hand-written zh/py pairs, 189
-Shanghainese phrases, 0 errors, 0 warnings), lint, typecheck, 139 Vitest tests. `npm run build`: precache **9.4 MB**
-(1,308 files) against the 25 MB budget; licence audit 0 problems. `npm run e2e`, 11 checks at 390 px, no page or
-console errors, now including a Shanghainese lesson (phrases with their Wugniu and "no recording yet", practice to a
-summary and a chest, phrases into the deck), the sandhi article's table and the recorder page. The site deploys to
-https://mark-152-w.github.io/Mandarin-Learner/ on every push to `main`.
+`npm run check` passes: 17 tool tests, validate (10,969 words, 21,394 sentences, 2,222 hand-written zh/py pairs
+including every story token, 189 Shanghainese phrases, 0 errors, 0 warnings), lint, typecheck, 142 Vitest tests.
+`npm run build`: precache **9.5 MB** (1,327 files) against the 25 MB budget; licence audit 0 problems. `npm run e2e`,
+13 checks at 390 px, no page or console errors, now including the reader (a story: tap a word, the pinyin toggle, its
+questions; a sentence set and its quiz) and listening (the page, a dialogue with its transcript hidden, dictation).
+The site deploys to https://mark-152-w.github.io/Mandarin-Learner/ on every push to `main`.
+
+## Phase 6: what's built
+
+**Original stories and dialogues** for HSK 1–4: 16 texts (4 per band, 7 of them dialogues), 184 sentences, each
+with 3 comprehension questions. I wrote the Chinese and the English; `tools/stories.mjs` does the rest the way the
+sentence pipeline does: every token is an HSK word, another CC-CEDICT word (glossed from CC-CEDICT) or a declared
+name, and each one's dictionary reading must agree with pinyin-pro in context. Three hints settle what context can't:
+`{=gloss}`, `{@jiao1}` (a reading pinyin-pro got wrong, accepted only if it's one of the word's own readings) and `{/}`
+(a forced word boundary). The report `tools/reports/stories.md` lists every polyphone choice, every word above the
+story's band and every word outside HSK. Writing them caught real errors, now fixed: 四个人 split as 四 + 个人
+"individual", 很多重要 as 很 + 多重 + 要, 教 read *jiào* in 我教他 (it's *jiāo*), 我们得 read *de* (it's *děi*), names read
+as words (李文 "plum" + "language"). Two poor dictionary glosses surfaced too and are now overrides (咸 *salty*, 张
+the measure word). validate.mjs re-checks every token's reading, names against their characters, and the index.
+
+**Reader** (`/reader`): the library by band with "up next"; a story view with tap-to-look-up (pinyin, meaning, band,
+sound, the word page, *add to review*), pinyin auto / on / off (auto follows the ruby setting and what the learner
+knows), glosses over words outside HSK or above the story's band, English per sentence, and listening sentence by
+sentence at 0.6–1.2×. **Sentence sets**: every band's Tatoeba sentences, shortest first, in sets of ten (HSK 1 has
+188), each read with audio and a check-yourself quiz of five. Stories and sets count towards the reading quest and
+achievements.
+
+**Listening** (`/listening`, also on the Practice hub): dictation (characters or pinyin) and shadowing (self-checked
+against the text with pinyin) on short sentences of the learner's band; the voice speed for the whole app; the
+tone trainer; and the dialogues, heard with the transcript hidden and with a second voice for the second speaker
+(another installed voice, or the same one at a higher pitch). The browser's speech recognition can check shadowing,
+but only if turned on in Settings, because Chrome sends the audio to Google.
+
+**Public-domain literary passages** are for HSK 5 and up, so they come with Phase 8.
 
 ## Phase 5: what's built
 
@@ -337,6 +365,10 @@ features; in Phase 1 that's Home and Trophies.
   elements). Failures save `e2e-failure-N.png` (gitignored).
 
 ## Review queue
+
+- **The 16 stories and dialogues** (`tools/stories/*.txt`): written for the app; readings machine-checked, but the
+  Chinese deserves a native speaker's read for naturalness (and the HSK 1 stories use a few HSK 2–3 words, listed in
+  `tools/reports/stories.md` and glossed in the reader).
 
 - **Shanghainese: everything in `tools/reports/wu-review.md`** (91 of 189 phrases). Worth a native speaker's hour:
   the multi-reading words table first (我 ngu, 个 geq/gheq, 大 du/da…), then the phrases. Recordings by the same
