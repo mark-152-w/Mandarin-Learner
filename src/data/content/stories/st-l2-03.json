@@ -1,0 +1,742 @@
+{
+ "$schema": "../../../../schemas/story.schema.json",
+ "id": "st-l2-03",
+ "kind": "story",
+ "level": "L2",
+ "title": {
+  "zh": "妈妈的生日",
+  "py": "mā ma de shēng rì",
+  "en": "Mum's birthday"
+ },
+ "names": {
+  "小明": "Xiǎo míng"
+ },
+ "sentences": [
+  {
+   "para": true,
+   "en": "Next Friday is Mum's birthday.",
+   "tokens": [
+    {
+     "t": "下个星期",
+     "py": "xià gè xīng qī",
+     "g": "next week"
+    },
+    {
+     "t": "五",
+     "py": "wǔ",
+     "w": "五"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "妈妈",
+     "py": "mā ma",
+     "w": "妈妈"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "生日",
+     "py": "shēng rì",
+     "w": "生日"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "Dad and I want to get her a present.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "和",
+     "py": "hé",
+     "w": "和"
+    },
+    {
+     "t": "爸爸",
+     "py": "bà ba",
+     "w": "爸爸"
+    },
+    {
+     "t": "想",
+     "py": "xiǎng",
+     "w": "想"
+    },
+    {
+     "t": "给",
+     "py": "gěi",
+     "w": "给"
+    },
+    {
+     "t": "她",
+     "py": "tā",
+     "w": "她"
+    },
+    {
+     "t": "准备",
+     "py": "zhǔn bèi",
+     "w": "准备"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "礼物",
+     "py": "lǐ wù",
+     "w": "礼物"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "But what should we give her?",
+   "tokens": [
+    {
+     "t": "可是",
+     "py": "kě shì",
+     "w": "可是"
+    },
+    {
+     "t": "送",
+     "py": "sòng",
+     "w": "送"
+    },
+    {
+     "t": "什么",
+     "py": "shén me",
+     "w": "什么"
+    },
+    {
+     "t": "好",
+     "py": "hǎo",
+     "w": "好"
+    },
+    {
+     "t": "呢",
+     "py": "ne",
+     "w": "呢"
+    },
+    {
+     "t": "？"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "Dad said, \"Mum likes flowers; let's give her flowers.\"",
+   "tokens": [
+    {
+     "t": "爸爸",
+     "py": "bà ba",
+     "w": "爸爸"
+    },
+    {
+     "t": "说",
+     "py": "shuō",
+     "w": "说"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "妈妈",
+     "py": "mā ma",
+     "w": "妈妈"
+    },
+    {
+     "t": "喜欢",
+     "py": "xǐ huan",
+     "w": "喜欢"
+    },
+    {
+     "t": "花",
+     "py": "huā",
+     "w": "花"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我们",
+     "py": "wǒ men",
+     "w": "我们"
+    },
+    {
+     "t": "送",
+     "py": "sòng",
+     "w": "送"
+    },
+    {
+     "t": "花",
+     "py": "huā",
+     "w": "花"
+    },
+    {
+     "t": "吧",
+     "py": "ba",
+     "w": "吧"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "en": "I said, \"Flowers are pretty, but after a few days they're gone.\"",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "说",
+     "py": "shuō",
+     "w": "说"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "花",
+     "py": "huā",
+     "w": "花"
+    },
+    {
+     "t": "很",
+     "py": "hěn",
+     "w": "很"
+    },
+    {
+     "t": "漂亮",
+     "py": "piào liang",
+     "w": "漂亮"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "但是",
+     "py": "dàn shì",
+     "w": "但是"
+    },
+    {
+     "t": "过",
+     "py": "guò",
+     "w": "过"
+    },
+    {
+     "t": "几",
+     "py": "jǐ",
+     "w": "几"
+    },
+    {
+     "t": "天",
+     "py": "tiān",
+     "w": "天"
+    },
+    {
+     "t": "就",
+     "py": "jiù",
+     "w": "就"
+    },
+    {
+     "t": "没有",
+     "py": "méi yǒu",
+     "w": "没有"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "en": "I thought about it and decided to make Mum a cake myself.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "想",
+     "py": "xiǎng",
+     "w": "想"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "想",
+     "py": "xiǎng",
+     "w": "想"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "决定",
+     "py": "jué dìng",
+     "w": "决定"
+    },
+    {
+     "t": "自己",
+     "py": "zì jǐ",
+     "w": "自己"
+    },
+    {
+     "t": "给",
+     "py": "gěi",
+     "w": "给"
+    },
+    {
+     "t": "妈妈",
+     "py": "mā ma",
+     "w": "妈妈"
+    },
+    {
+     "t": "做",
+     "py": "zuò",
+     "w": "做"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "蛋糕",
+     "py": "dàn gāo",
+     "w": "蛋糕"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "On Friday afternoon I came home early.",
+   "tokens": [
+    {
+     "t": "星期五",
+     "py": "Xīng qī wǔ",
+     "g": "Friday"
+    },
+    {
+     "t": "下午",
+     "py": "xià wǔ",
+     "w": "下午"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "很",
+     "py": "hěn",
+     "w": "很"
+    },
+    {
+     "t": "早就",
+     "py": "zǎo jiù",
+     "w": "早就"
+    },
+    {
+     "t": "回家",
+     "py": "huí jiā",
+     "w": "回家"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "Dad helped me buy eggs, milk and fruit.",
+   "tokens": [
+    {
+     "t": "爸爸",
+     "py": "bà ba",
+     "w": "爸爸"
+    },
+    {
+     "t": "帮",
+     "py": "bāng",
+     "w": "帮"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "买",
+     "py": "mǎi",
+     "w": "买"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "鸡蛋",
+     "py": "jī dàn",
+     "w": "鸡蛋"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "牛奶",
+     "py": "niú nǎi",
+     "w": "牛奶"
+    },
+    {
+     "t": "和",
+     "py": "hé",
+     "w": "和"
+    },
+    {
+     "t": "水果",
+     "py": "shuǐ guǒ",
+     "w": "水果"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "The cake didn't look very nice, but it tasted good.",
+   "tokens": [
+    {
+     "t": "蛋糕",
+     "py": "dàn gāo",
+     "w": "蛋糕"
+    },
+    {
+     "t": "做",
+     "py": "zuò",
+     "w": "做"
+    },
+    {
+     "t": "得",
+     "py": "de",
+     "w": "得"
+    },
+    {
+     "t": "不太好",
+     "py": "bù tài hǎo",
+     "g": "not so good"
+    },
+    {
+     "t": "看",
+     "py": "kàn",
+     "w": "看"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "但是",
+     "py": "dàn shì",
+     "w": "但是"
+    },
+    {
+     "t": "很",
+     "py": "hěn",
+     "w": "很"
+    },
+    {
+     "t": "好吃",
+     "py": "hǎo chī",
+     "w": "好吃"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "In the evening, when Mum came home, we sang \"Happy Birthday\" together.",
+   "tokens": [
+    {
+     "t": "晚上",
+     "py": "wǎn shang",
+     "w": "晚上"
+    },
+    {
+     "t": "妈妈",
+     "py": "mā ma",
+     "w": "妈妈"
+    },
+    {
+     "t": "回家",
+     "py": "huí jiā",
+     "w": "回家"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "时候",
+     "py": "shí hou",
+     "w": "时候"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我们",
+     "py": "wǒ men",
+     "w": "我们"
+    },
+    {
+     "t": "一起",
+     "py": "yī qǐ",
+     "w": "一起"
+    },
+    {
+     "t": "唱",
+     "py": "chàng",
+     "w": "唱"
+    },
+    {
+     "t": "生日",
+     "py": "shēng rì",
+     "w": "生日"
+    },
+    {
+     "t": "歌",
+     "py": "gē",
+     "w": "歌"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "When Mum saw the cake, she was so happy she cried.",
+   "tokens": [
+    {
+     "t": "妈妈",
+     "py": "mā ma",
+     "w": "妈妈"
+    },
+    {
+     "t": "看到",
+     "py": "kàn dào",
+     "w": "看到"
+    },
+    {
+     "t": "蛋糕",
+     "py": "dàn gāo",
+     "w": "蛋糕"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "高兴",
+     "py": "gāo xìng",
+     "w": "高兴"
+    },
+    {
+     "t": "得",
+     "py": "de",
+     "w": "得"
+    },
+    {
+     "t": "哭",
+     "py": "kū",
+     "w": "哭"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "She said it was the best present she had ever received.",
+   "tokens": [
+    {
+     "t": "她",
+     "py": "tā",
+     "w": "她"
+    },
+    {
+     "t": "说",
+     "py": "shuō",
+     "w": "说"
+    },
+    {
+     "t": "这",
+     "py": "zhè",
+     "w": "这"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "她",
+     "py": "tā",
+     "w": "她"
+    },
+    {
+     "t": "收到",
+     "py": "shōu dào",
+     "w": "收到"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "最好",
+     "py": "zuì hǎo",
+     "w": "最好"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "礼物",
+     "py": "lǐ wù",
+     "w": "礼物"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q:st-l2-03:1",
+   "type": "choice",
+   "level": "L2",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "Why didn't the child want to give flowers?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "They're too expensive.",
+    "They're gone after a few days.",
+    "Mum doesn't like flowers."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "id": "q:st-l2-03:2",
+   "type": "choice",
+   "level": "L2",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "What did Dad do?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "He bought eggs, milk and fruit.",
+    "He made the cake.",
+    "He bought a present."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "id": "q:st-l2-03:3",
+   "type": "choice",
+   "level": "L2",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "How did Mum feel about the cake?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "She thought it didn't look nice.",
+    "She didn't want to eat it.",
+    "She was so happy she cried."
+   ],
+   "answerIndex": 2
+  }
+ ]
+}

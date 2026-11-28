@@ -1,0 +1,698 @@
+{
+ "$schema": "../../../../schemas/story.schema.json",
+ "id": "st-l3-04",
+ "kind": "dialogue",
+ "level": "L3",
+ "title": {
+  "zh": "面试",
+  "py": "miàn shì",
+  "en": "The job interview"
+ },
+ "names": {
+  "李文": "Lǐ wén"
+ },
+ "sentences": [
+  {
+   "para": true,
+   "speaker": "经理",
+   "en": "Please sit down. First, tell me a little about yourself.",
+   "tokens": [
+    {
+     "t": "请坐",
+     "py": "qǐng zuò",
+     "w": "请坐"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "请",
+     "py": "qǐng",
+     "w": "请"
+    },
+    {
+     "t": "先",
+     "py": "xiān",
+     "w": "先"
+    },
+    {
+     "t": "介绍",
+     "py": "jiè shào",
+     "w": "介绍"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "下",
+     "py": "xià",
+     "w": "下"
+    },
+    {
+     "t": "你",
+     "py": "nǐ",
+     "w": "你"
+    },
+    {
+     "t": "自己",
+     "py": "zì jǐ",
+     "w": "自己"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "李文",
+   "en": "My name is Li Wen. I'm twenty-four, I graduated from university last year, and I studied computing.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "叫",
+     "py": "jiào",
+     "w": "叫"
+    },
+    {
+     "t": "李文",
+     "py": "Lǐ wén",
+     "name": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "今年",
+     "py": "jīn nián",
+     "w": "今年"
+    },
+    {
+     "t": "二十",
+     "py": "èr shí",
+     "g": "twenty; 20"
+    },
+    {
+     "t": "四",
+     "py": "sì",
+     "w": "四"
+    },
+    {
+     "t": "岁",
+     "py": "suì",
+     "w": "岁"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "去年",
+     "py": "qù nián",
+     "w": "去年"
+    },
+    {
+     "t": "大学",
+     "py": "dà xué",
+     "w": "大学"
+    },
+    {
+     "t": "毕业",
+     "py": "bì yè",
+     "w": "毕业"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "学",
+     "py": "xué",
+     "w": "学"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "电脑",
+     "py": "diàn nǎo",
+     "w": "电脑"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "经理",
+   "en": "Why do you want to work for our company?",
+   "tokens": [
+    {
+     "t": "你",
+     "py": "nǐ",
+     "w": "你"
+    },
+    {
+     "t": "为什么",
+     "py": "wèi shén me",
+     "w": "为什么"
+    },
+    {
+     "t": "想",
+     "py": "xiǎng",
+     "w": "想"
+    },
+    {
+     "t": "来",
+     "py": "lái",
+     "w": "来"
+    },
+    {
+     "t": "我们",
+     "py": "wǒ men",
+     "w": "我们"
+    },
+    {
+     "t": "公司",
+     "py": "gōng sī",
+     "w": "公司"
+    },
+    {
+     "t": "工作",
+     "py": "gōng zuò",
+     "w": "工作"
+    },
+    {
+     "t": "？"
+    }
+   ]
+  },
+  {
+   "speaker": "李文",
+   "en": "I'm very interested in your company's work, and I think I could learn a lot here.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "对",
+     "py": "duì",
+     "w": "对"
+    },
+    {
+     "t": "贵公司",
+     "py": "guì gōng sī",
+     "g": "your company"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "工作",
+     "py": "gōng zuò",
+     "w": "工作"
+    },
+    {
+     "t": "很",
+     "py": "hěn",
+     "w": "很"
+    },
+    {
+     "t": "感兴趣",
+     "py": "gǎn xìng qù",
+     "w": "感兴趣"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "而且",
+     "py": "ér qiě",
+     "w": "而且"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "觉得",
+     "py": "jué de",
+     "w": "觉得"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "可以",
+     "py": "kě yǐ",
+     "w": "可以"
+    },
+    {
+     "t": "学",
+     "py": "xué",
+     "w": "学"
+    },
+    {
+     "t": "到",
+     "py": "dào",
+     "w": "到"
+    },
+    {
+     "t": "很",
+     "py": "hěn",
+     "w": "很"
+    },
+    {
+     "t": "多",
+     "py": "duō",
+     "w": "多"
+    },
+    {
+     "t": "东西",
+     "py": "dōng xi",
+     "w": "东西"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "经理",
+   "en": "What work have you done before?",
+   "tokens": [
+    {
+     "t": "你",
+     "py": "nǐ",
+     "w": "你"
+    },
+    {
+     "t": "以前",
+     "py": "yǐ qián",
+     "w": "以前"
+    },
+    {
+     "t": "做",
+     "py": "zuò",
+     "w": "做"
+    },
+    {
+     "t": "过",
+     "py": "guò",
+     "w": "过"
+    },
+    {
+     "t": "什么",
+     "py": "shén me",
+     "w": "什么"
+    },
+    {
+     "t": "工作",
+     "py": "gōng zuò",
+     "w": "工作"
+    },
+    {
+     "t": "？"
+    }
+   ]
+  },
+  {
+   "speaker": "李文",
+   "en": "I worked at a small company for a year.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "家",
+     "py": "jiā",
+     "w": "家"
+    },
+    {
+     "t": "小",
+     "py": "xiǎo",
+     "w": "小"
+    },
+    {
+     "t": "公司",
+     "py": "gōng sī",
+     "w": "公司"
+    },
+    {
+     "t": "工作",
+     "py": "gōng zuò",
+     "w": "工作"
+    },
+    {
+     "t": "过",
+     "py": "guò",
+     "w": "过"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "年",
+     "py": "nián",
+     "w": "年"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "经理",
+   "en": "Why did you leave?",
+   "tokens": [
+    {
+     "t": "为什么",
+     "py": "wèi shén me",
+     "w": "为什么"
+    },
+    {
+     "t": "离开",
+     "py": "lí kāi",
+     "w": "离开"
+    },
+    {
+     "t": "？"
+    }
+   ]
+  },
+  {
+   "speaker": "李文",
+   "en": "That company was too far away; it took two hours to get to work every day.",
+   "tokens": [
+    {
+     "t": "那",
+     "py": "nà",
+     "w": "那"
+    },
+    {
+     "t": "家",
+     "py": "jiā",
+     "w": "家"
+    },
+    {
+     "t": "公司",
+     "py": "gōng sī",
+     "w": "公司"
+    },
+    {
+     "t": "太",
+     "py": "tài",
+     "w": "太"
+    },
+    {
+     "t": "远",
+     "py": "yuǎn",
+     "w": "远"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "每",
+     "py": "měi",
+     "w": "每"
+    },
+    {
+     "t": "天",
+     "py": "tiān",
+     "w": "天"
+    },
+    {
+     "t": "上班",
+     "py": "shàng bān",
+     "w": "上班"
+    },
+    {
+     "t": "要",
+     "py": "yào",
+     "w": "要"
+    },
+    {
+     "t": "两",
+     "py": "liǎng",
+     "w": "两"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "小时",
+     "py": "xiǎo shí",
+     "w": "小时"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "经理",
+   "en": "Do you have any questions?",
+   "tokens": [
+    {
+     "t": "你",
+     "py": "nǐ",
+     "w": "你"
+    },
+    {
+     "t": "有",
+     "py": "yǒu",
+     "w": "有"
+    },
+    {
+     "t": "什么",
+     "py": "shén me",
+     "w": "什么"
+    },
+    {
+     "t": "问题",
+     "py": "wèn tí",
+     "w": "问题"
+    },
+    {
+     "t": "吗",
+     "py": "ma",
+     "w": "吗"
+    },
+    {
+     "t": "？"
+    }
+   ]
+  },
+  {
+   "speaker": "李文",
+   "en": "May I ask when I'll know the result?",
+   "tokens": [
+    {
+     "t": "请问",
+     "py": "qǐng wèn",
+     "w": "请问"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "什么",
+     "py": "shén me",
+     "w": "什么"
+    },
+    {
+     "t": "时候",
+     "py": "shí hou",
+     "w": "时候"
+    },
+    {
+     "t": "能",
+     "py": "néng",
+     "w": "能"
+    },
+    {
+     "t": "知道",
+     "py": "zhī dào",
+     "w": "知道"
+    },
+    {
+     "t": "结果",
+     "py": "jié guǒ",
+     "w": "结果"
+    },
+    {
+     "t": "？"
+    }
+   ]
+  },
+  {
+   "speaker": "经理",
+   "en": "We'll phone you next week.",
+   "tokens": [
+    {
+     "t": "下个星期",
+     "py": "xià gè xīng qī",
+     "g": "next week"
+    },
+    {
+     "t": "我们",
+     "py": "wǒ men",
+     "w": "我们"
+    },
+    {
+     "t": "会",
+     "py": "huì",
+     "w": "会"
+    },
+    {
+     "t": "给",
+     "py": "gěi",
+     "w": "给"
+    },
+    {
+     "t": "你",
+     "py": "nǐ",
+     "w": "你"
+    },
+    {
+     "t": "打电话",
+     "py": "dǎ diàn huà",
+     "w": "打电话"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "李文",
+   "en": "All right, thank you.",
+   "tokens": [
+    {
+     "t": "好",
+     "py": "hǎo",
+     "w": "好"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "谢谢",
+     "py": "xiè xie",
+     "w": "谢谢"
+    },
+    {
+     "t": "您",
+     "py": "nín",
+     "w": "您"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q:st-l3-04:1",
+   "type": "choice",
+   "level": "L3",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "What did Li Wen study?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "Business.",
+    "English.",
+    "Computing."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "id": "q:st-l3-04:2",
+   "type": "choice",
+   "level": "L3",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "Why did Li Wen leave the last job?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "The company closed.",
+    "The commute was two hours.",
+    "The pay was too low."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "id": "q:st-l3-04:3",
+   "type": "choice",
+   "level": "L3",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "When will the company phone?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "Next week.",
+    "Tomorrow.",
+    "Next month."
+   ],
+   "answerIndex": 0
+  }
+ ]
+}

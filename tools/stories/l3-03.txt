@@ -1,0 +1,32 @@
+id: st-l3-03
+kind: story
+level: L3
+title: 学做饭 | Learning to cook
+names: 大卫, 王=wang2
+---
+大卫来中国已经半年了。 | David has been in China for six months now.
+他每天都在外面吃饭，又贵又不健康。 | He eats out every day, which is both expensive and unhealthy.
+所以他决定学做中国菜。 | So he decided to learn to cook Chinese food.
+
+他先在网上找了一个简单的菜：西红柿炒鸡蛋。 | First he found a simple dish online: tomato and scrambled egg.
+他买了三个西红柿和四个鸡蛋。 | He bought three tomatoes and four eggs.
+第一次做的时候，他把盐放得太多了，菜咸得不能吃。 | The first time he made it, he put in too much salt, and it was too salty to eat.
+第二次，他把鸡蛋炒得太老了。 | The second time, he overcooked the eggs.
+
+第三次，他请邻居王阿姨来教{@jiao1}他。 | The third time, he asked his neighbour, Auntie Wang, to teach him.
+王阿姨告诉他，鸡蛋要先炒，再放西红柿，最后放一点儿糖。 | Auntie Wang told him to cook the eggs first, then add the tomatoes, and finally a little sugar.
+这次他做得好极了。 | This time it came out wonderfully.
+现在，西红柿炒鸡蛋是他最拿手的菜。 | Now tomato and scrambled egg is the dish he makes best.
+---
+? Why did David want to learn to cook?
++ Eating out was expensive and unhealthy.
+- His friend asked him to.
+- He wanted to open a restaurant.
+? What went wrong the first time?
++ Too much salt.
+- No eggs.
+- He burned the tomatoes.
+? What did Auntie Wang tell him to add at the end?
++ A little sugar.
+- More salt.
+- Some water.

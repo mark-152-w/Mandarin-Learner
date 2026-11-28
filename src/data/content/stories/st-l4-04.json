@@ -1,0 +1,849 @@
+{
+ "$schema": "../../../../schemas/story.schema.json",
+ "id": "st-l4-04",
+ "kind": "story",
+ "level": "L4",
+ "title": {
+  "zh": "丢了手机",
+  "py": "diū le shǒu jī",
+  "en": "The lost phone"
+ },
+ "names": {
+  "大卫": "Dà wèi"
+ },
+ "sentences": [
+  {
+   "para": true,
+   "en": "Last weekend, David took a taxi to a friend's house.",
+   "tokens": [
+    {
+     "t": "上",
+     "py": "shàng",
+     "w": "上"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "周末",
+     "py": "zhōu mò",
+     "w": "周末"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "大卫",
+     "py": "Dà wèi",
+     "name": true
+    },
+    {
+     "t": "坐",
+     "py": "zuò",
+     "w": "坐"
+    },
+    {
+     "t": "出租车",
+     "py": "chū zū chē",
+     "w": "出租车"
+    },
+    {
+     "t": "去",
+     "py": "qù",
+     "w": "去"
+    },
+    {
+     "t": "朋友",
+     "py": "péng you",
+     "w": "朋友"
+    },
+    {
+     "t": "家",
+     "py": "jiā",
+     "w": "家"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "Only after he got out did he discover that his phone was missing.",
+   "tokens": [
+    {
+     "t": "下车",
+     "py": "xià chē",
+     "w": "下车"
+    },
+    {
+     "t": "以后",
+     "py": "yǐ hòu",
+     "w": "以后"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "才",
+     "py": "cái",
+     "w": "才"
+    },
+    {
+     "t": "发现",
+     "py": "fā xiàn",
+     "w": "发现"
+    },
+    {
+     "t": "自己",
+     "py": "zì jǐ",
+     "w": "自己"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "手机",
+     "py": "shǒu jī",
+     "w": "手机"
+    },
+    {
+     "t": "不见了",
+     "py": "bù jiàn le",
+     "g": "to have disappeared"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "He was terribly worried, because there were lots of important photos and phone numbers on it.",
+   "tokens": [
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "着急",
+     "py": "zháo jí",
+     "w": "着急"
+    },
+    {
+     "t": "极了",
+     "py": "jí le",
+     "w": "极了"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "因为",
+     "py": "yīn wèi",
+     "w": "因为"
+    },
+    {
+     "t": "手机",
+     "py": "shǒu jī",
+     "w": "手机"
+    },
+    {
+     "t": "里",
+     "py": "lǐ",
+     "w": "里"
+    },
+    {
+     "t": "有",
+     "py": "yǒu",
+     "w": "有"
+    },
+    {
+     "t": "很",
+     "py": "hěn",
+     "w": "很"
+    },
+    {
+     "t": "多",
+     "py": "duō",
+     "w": "多"
+    },
+    {
+     "t": "重",
+     "py": "zhòng",
+     "w": "重"
+    },
+    {
+     "t": "要",
+     "py": "yào",
+     "w": "要"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "照片",
+     "py": "zhào piàn",
+     "w": "照片"
+    },
+    {
+     "t": "和",
+     "py": "hé",
+     "w": "和"
+    },
+    {
+     "t": "电话",
+     "py": "diàn huà",
+     "w": "电话"
+    },
+    {
+     "t": "号码",
+     "py": "hào mǎ",
+     "w": "号码"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "His friend comforted him: \"Don't worry. Do you remember which car it was?\"",
+   "tokens": [
+    {
+     "t": "朋友",
+     "py": "péng you",
+     "w": "朋友"
+    },
+    {
+     "t": "安慰",
+     "py": "ān wèi",
+     "w": "安慰"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "说",
+     "py": "shuō",
+     "w": "说"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "别",
+     "py": "bié",
+     "w": "别"
+    },
+    {
+     "t": "着急",
+     "py": "zháo jí",
+     "w": "着急"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "你",
+     "py": "nǐ",
+     "w": "你"
+    },
+    {
+     "t": "还",
+     "py": "hái",
+     "w": "还"
+    },
+    {
+     "t": "记得",
+     "py": "jì de",
+     "w": "记得"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "哪",
+     "py": "nǎ",
+     "w": "哪"
+    },
+    {
+     "t": "辆",
+     "py": "liàng",
+     "w": "辆"
+    },
+    {
+     "t": "车",
+     "py": "chē",
+     "w": "车"
+    },
+    {
+     "t": "吗",
+     "py": "ma",
+     "w": "吗"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "en": "David thought for a long time, but could only remember that the driver was a middle-aged man with glasses.",
+   "tokens": [
+    {
+     "t": "大卫",
+     "py": "Dà wèi",
+     "name": true
+    },
+    {
+     "t": "想",
+     "py": "xiǎng",
+     "w": "想"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "半天",
+     "py": "bàn tiān",
+     "w": "半天"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "只",
+     "py": "zhī",
+     "w": "只"
+    },
+    {
+     "t": "记得",
+     "py": "jì de",
+     "w": "记得"
+    },
+    {
+     "t": "司机",
+     "py": "sī jī",
+     "w": "司机"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "戴",
+     "py": "dài",
+     "w": "戴"
+    },
+    {
+     "t": "眼镜",
+     "py": "yǎn jìng",
+     "w": "眼镜"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "中年",
+     "py": "zhōng nián",
+     "w": "中年"
+    },
+    {
+     "t": "人",
+     "py": "rén",
+     "w": "人"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "His friend rang David's phone from his own, but nobody answered.",
+   "tokens": [
+    {
+     "t": "朋友",
+     "py": "péng you",
+     "w": "朋友"
+    },
+    {
+     "t": "用",
+     "py": "yòng",
+     "w": "用"
+    },
+    {
+     "t": "自己",
+     "py": "zì jǐ",
+     "w": "自己"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "手机",
+     "py": "shǒu jī",
+     "w": "手机"
+    },
+    {
+     "t": "给",
+     "py": "gěi",
+     "w": "给"
+    },
+    {
+     "t": "大卫",
+     "py": "Dà wèi",
+     "name": true
+    },
+    {
+     "t": "打电话",
+     "py": "dǎ diàn huà",
+     "w": "打电话"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "可是",
+     "py": "kě shì",
+     "w": "可是"
+    },
+    {
+     "t": "没有",
+     "py": "méi yǒu",
+     "w": "没有"
+    },
+    {
+     "t": "人",
+     "py": "rén",
+     "w": "人"
+    },
+    {
+     "t": "接",
+     "py": "jiē",
+     "w": "接"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "An hour later, David's phone finally rang.",
+   "tokens": [
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "小时",
+     "py": "xiǎo shí",
+     "w": "小时"
+    },
+    {
+     "t": "以后",
+     "py": "yǐ hòu",
+     "w": "以后"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "大卫",
+     "py": "Dà wèi",
+     "name": true
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "手机",
+     "py": "shǒu jī",
+     "w": "手机"
+    },
+    {
+     "t": "终于",
+     "py": "zhōng yú",
+     "w": "终于"
+    },
+    {
+     "t": "响",
+     "py": "xiǎng",
+     "w": "响"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "It turned out to be the driver calling.",
+   "tokens": [
+    {
+     "t": "原来",
+     "py": "yuán lái",
+     "w": "原来"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "那",
+     "py": "nà",
+     "w": "那"
+    },
+    {
+     "t": "位",
+     "py": "wèi",
+     "w": "位"
+    },
+    {
+     "t": "司机",
+     "py": "sī jī",
+     "w": "司机"
+    },
+    {
+     "t": "打",
+     "py": "dǎ",
+     "w": "打"
+    },
+    {
+     "t": "来",
+     "py": "lái",
+     "w": "来"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "He said he had found the phone in the car and would bring it straight back.",
+   "tokens": [
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "说",
+     "py": "shuō",
+     "w": "说"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "车上",
+     "py": "chē shàng",
+     "w": "车上"
+    },
+    {
+     "t": "发现",
+     "py": "fā xiàn",
+     "w": "发现"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "手机",
+     "py": "shǒu jī",
+     "w": "手机"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "马上",
+     "py": "mǎ shàng",
+     "w": "马上"
+    },
+    {
+     "t": "就",
+     "py": "jiù",
+     "w": "就"
+    },
+    {
+     "t": "送",
+     "py": "sòng",
+     "w": "送"
+    },
+    {
+     "t": "回来",
+     "py": "huí lai",
+     "w": "回来"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "David wanted to give the driver some money to thank him, but the driver smiled and said, \"No need, it's only right.\"",
+   "tokens": [
+    {
+     "t": "大卫",
+     "py": "Dà wèi",
+     "name": true
+    },
+    {
+     "t": "要",
+     "py": "yào",
+     "w": "要"
+    },
+    {
+     "t": "给",
+     "py": "gěi",
+     "w": "给"
+    },
+    {
+     "t": "司机",
+     "py": "sī jī",
+     "w": "司机"
+    },
+    {
+     "t": "钱",
+     "py": "qián",
+     "w": "钱"
+    },
+    {
+     "t": "表示",
+     "py": "biǎo shì",
+     "g": "(of sb) to express; to state; to show"
+    },
+    {
+     "t": "感谢",
+     "py": "gǎn xiè",
+     "w": "感谢"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "司机",
+     "py": "sī jī",
+     "w": "司机"
+    },
+    {
+     "t": "笑",
+     "py": "xiào",
+     "w": "笑"
+    },
+    {
+     "t": "着",
+     "py": "zhe",
+     "w": "着"
+    },
+    {
+     "t": "说",
+     "py": "shuō",
+     "w": "说"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "不用",
+     "py": "bù yòng",
+     "w": "不用"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "这",
+     "py": "zhè",
+     "w": "这"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "应该",
+     "py": "yīng gāi",
+     "w": "应该"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "en": "David was deeply moved by this.",
+   "tokens": [
+    {
+     "t": "这",
+     "py": "zhè",
+     "w": "这"
+    },
+    {
+     "t": "件",
+     "py": "jiàn",
+     "w": "件"
+    },
+    {
+     "t": "事",
+     "py": "shì",
+     "w": "事"
+    },
+    {
+     "t": "让",
+     "py": "ràng",
+     "w": "让"
+    },
+    {
+     "t": "大卫",
+     "py": "Dà wèi",
+     "name": true
+    },
+    {
+     "t": "非常",
+     "py": "fēi cháng",
+     "w": "非常"
+    },
+    {
+     "t": "感动",
+     "py": "gǎn dòng",
+     "w": "感动"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q:st-l4-04:1",
+   "type": "choice",
+   "level": "L4",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "Why was David so worried?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "He had lost his wallet too.",
+    "His phone had important photos and numbers.",
+    "He was late for dinner."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "id": "q:st-l4-04:2",
+   "type": "choice",
+   "level": "L4",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "What did he remember about the driver?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "A middle-aged man with glasses.",
+    "A young woman.",
+    "An old man with a hat."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "id": "q:st-l4-04:3",
+   "type": "choice",
+   "level": "L4",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "What did the driver say when offered money?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "\"Thank you very much.\"",
+    "\"Fifty yuan, please.\"",
+    "\"No need, it's only right.\""
+   ],
+   "answerIndex": 2
+  }
+ ]
+}

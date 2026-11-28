@@ -1,0 +1,30 @@
+id: st-l1-04
+kind: dialogue
+level: L1
+title: 买水果 | Buying fruit
+---
+妈妈: 我们去商店买水果吧。 | Let's go to the shop and buy some fruit.
+儿子: 好啊！我想吃苹果。 | Great! I want to eat apples.
+
+妈妈: 你好，苹果多少钱一斤？ | Hello, how much are the apples per jin?
+老板: 八块钱一斤。 | Eight yuan a jin.
+妈妈: 太贵了！便宜一点儿，好吗？ | That's too expensive! Could you make it a bit cheaper?
+老板: 好，七块吧。你要几斤？ | All right, seven, then. How many jin do you want?
+妈妈: 我要两斤。 | Two jin, please.
+儿子: 妈妈，我也想买一点儿西瓜。 | Mum, I'd like to buy some watermelon too.
+妈妈: 好吧，买一个小的。 | All right, let's buy a small one.
+老板: 一共二十块。 | Twenty yuan altogether.
+妈妈: 谢谢！ | Thank you!
+---
+? What does the son want first?
++ Apples.
+- Watermelon.
+- Bananas.
+? What price do they agree for the apples?
++ Seven yuan a jin.
+- Eight yuan a jin.
+- Twenty yuan a jin.
+? What else do they buy?
++ A small watermelon.
+- Two big watermelons.
+- Some bread.

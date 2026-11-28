@@ -1,0 +1,510 @@
+{
+ "$schema": "../../../../schemas/story.schema.json",
+ "id": "st-l1-03",
+ "kind": "story",
+ "level": "L1",
+ "title": {
+  "zh": "我的一天",
+  "py": "wǒ de yī tiān",
+  "en": "My day"
+ },
+ "names": {
+  "小明": "Xiǎo míng"
+ },
+ "sentences": [
+  {
+   "para": true,
+   "en": "Every morning I get up at seven.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "每",
+     "py": "měi",
+     "w": "每"
+    },
+    {
+     "t": "天",
+     "py": "tiān",
+     "w": "天"
+    },
+    {
+     "t": "早上",
+     "py": "zǎo shang",
+     "w": "早上"
+    },
+    {
+     "t": "七",
+     "py": "qī",
+     "w": "七"
+    },
+    {
+     "t": "点",
+     "py": "diǎn",
+     "w": "点"
+    },
+    {
+     "t": "起床",
+     "py": "qǐ chuáng",
+     "w": "起床"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "After I get up, I first drink a glass of milk, then eat some bread.",
+   "tokens": [
+    {
+     "t": "起床",
+     "py": "qǐ chuáng",
+     "w": "起床"
+    },
+    {
+     "t": "以后",
+     "py": "yǐ hòu",
+     "w": "以后"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "先",
+     "py": "xiān",
+     "w": "先"
+    },
+    {
+     "t": "喝",
+     "py": "hē",
+     "w": "喝"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "杯",
+     "py": "bēi",
+     "w": "杯"
+    },
+    {
+     "t": "牛奶",
+     "py": "niú nǎi",
+     "w": "牛奶"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "再",
+     "py": "zài",
+     "w": "再"
+    },
+    {
+     "t": "吃",
+     "py": "chī",
+     "w": "吃"
+    },
+    {
+     "t": "面包",
+     "py": "miàn bāo",
+     "w": "面包"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "At half past seven I take the bus to school.",
+   "tokens": [
+    {
+     "t": "七",
+     "py": "qī",
+     "w": "七"
+    },
+    {
+     "t": "点",
+     "py": "diǎn",
+     "w": "点"
+    },
+    {
+     "t": "半",
+     "py": "bàn",
+     "w": "半"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "坐",
+     "py": "zuò",
+     "w": "坐"
+    },
+    {
+     "t": "公共汽车",
+     "py": "gōng gòng qì chē",
+     "w": "公共汽车"
+    },
+    {
+     "t": "去",
+     "py": "qù",
+     "w": "去"
+    },
+    {
+     "t": "学校",
+     "py": "xué xiào",
+     "w": "学校"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "We have four lessons in the morning.",
+   "tokens": [
+    {
+     "t": "上午",
+     "py": "shàng wǔ",
+     "w": "上午"
+    },
+    {
+     "t": "我们",
+     "py": "wǒ men",
+     "w": "我们"
+    },
+    {
+     "t": "有",
+     "py": "yǒu",
+     "w": "有"
+    },
+    {
+     "t": "四",
+     "py": "sì",
+     "w": "四"
+    },
+    {
+     "t": "节",
+     "py": "jié",
+     "w": "节"
+    },
+    {
+     "t": "课",
+     "py": "kè",
+     "w": "课"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "At noon I have lunch at school.",
+   "tokens": [
+    {
+     "t": "中午",
+     "py": "zhōng wǔ",
+     "w": "中午"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "学校",
+     "py": "xué xiào",
+     "w": "学校"
+    },
+    {
+     "t": "吃",
+     "py": "chī",
+     "w": "吃"
+    },
+    {
+     "t": "午饭",
+     "py": "wǔ fàn",
+     "w": "午饭"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "In the afternoon I play ball with my classmates.",
+   "tokens": [
+    {
+     "t": "下午",
+     "py": "xià wǔ",
+     "w": "下午"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "和",
+     "py": "hé",
+     "w": "和"
+    },
+    {
+     "t": "同学",
+     "py": "tóng xué",
+     "w": "同学"
+    },
+    {
+     "t": "一起",
+     "py": "yī qǐ",
+     "w": "一起"
+    },
+    {
+     "t": "打球",
+     "py": "dǎ qiú",
+     "w": "打球"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "At five I go home.",
+   "tokens": [
+    {
+     "t": "五",
+     "py": "wǔ",
+     "w": "五"
+    },
+    {
+     "t": "点",
+     "py": "diǎn",
+     "w": "点"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "回家",
+     "py": "huí jiā",
+     "w": "回家"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "In the evening I do my homework and watch a bit of television.",
+   "tokens": [
+    {
+     "t": "晚上",
+     "py": "wǎn shang",
+     "w": "晚上"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "写",
+     "py": "xiě",
+     "w": "写"
+    },
+    {
+     "t": "作业",
+     "py": "zuò yè",
+     "w": "作业"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "看",
+     "py": "kàn",
+     "w": "看"
+    },
+    {
+     "t": "一会儿",
+     "py": "yī huì r",
+     "w": "一会儿"
+    },
+    {
+     "t": "电视",
+     "py": "diàn shì",
+     "w": "电视"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "At ten I go to bed.",
+   "tokens": [
+    {
+     "t": "十",
+     "py": "shí",
+     "w": "十"
+    },
+    {
+     "t": "点",
+     "py": "diǎn",
+     "w": "点"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "就",
+     "py": "jiù",
+     "w": "就"
+    },
+    {
+     "t": "睡觉",
+     "py": "shuì jiào",
+     "w": "睡觉"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "Tomorrow is another new day!",
+   "tokens": [
+    {
+     "t": "明天",
+     "py": "míng tiān",
+     "w": "明天"
+    },
+    {
+     "t": "又",
+     "py": "yòu",
+     "w": "又"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "新",
+     "py": "xīn",
+     "w": "新"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "天",
+     "py": "tiān",
+     "w": "天"
+    },
+    {
+     "t": "！"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q:st-l1-03:1",
+   "type": "choice",
+   "level": "L1",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "When does he get up?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "At half past seven.",
+    "At ten.",
+    "At seven."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "id": "q:st-l1-03:2",
+   "type": "choice",
+   "level": "L1",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "How does he go to school?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "By taxi.",
+    "By bus.",
+    "On foot."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "id": "q:st-l1-03:3",
+   "type": "choice",
+   "level": "L1",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "What does he do in the afternoon?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "He plays ball with classmates.",
+    "He watches television.",
+    "He has four lessons."
+   ],
+   "answerIndex": 0
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+id: st-l4-01
+kind: story
+level: L4
+title: 搬家 | Moving house
+names: 小明=xiao3 ming2
+---
+我们家要搬家了，因为爸爸换了新工作。 | My family is moving, because Dad has a new job.
+新房子在城市的另一边，离爸爸的公司很近。 | The new home is on the other side of the city, close to Dad's company.
+一开始，我一点儿也不想搬。 | At first I didn't want to move at all.
+我在这儿住了十年，所有的朋友都在附近。 | I've lived here for ten years, and all my friends live nearby.
+
+搬家那天，我们早上六点就起来了。 | On moving day we got up at six in the morning.
+搬家公司的工人把桌子、床和箱子一个一个地搬到车上。 | The removal men carried the tables, beds and boxes onto the van one by one.
+看着空空的房间，我心里很难过。 | Looking at the empty rooms, I felt very sad.
+
+到了新家以后，我发现情况没有我想的那么糟糕。 | After we reached the new home, I found things weren't as bad as I'd thought.
+我的房间比以前大，窗户外面还有一个小公园。 | My room is bigger than before, and there's a little park outside the window.
+第二天，邻居家的孩子来敲门，问我要不要一起去踢足球。 | The next day, the neighbours' child knocked on the door and asked if I wanted to play football.
+虽然我还会想念老朋友，但是我相信我在这里也能交到新朋友。 | Although I'll still miss my old friends, I'm sure I can make new ones here too.
+---
+? Why is the family moving?
++ Dad has a new job.
+- The old flat was too small.
+- They want to live near a park.
+? How did he feel on moving day?
++ Sad.
+- Excited.
+- Angry.
+? What happened the next day?
++ A neighbour's child invited him to play football.
+- His old friends visited.
+- He went back to the old flat.

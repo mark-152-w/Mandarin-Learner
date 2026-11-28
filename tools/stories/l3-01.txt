@@ -1,0 +1,33 @@
+id: st-l3-01
+kind: dialogue
+level: L3
+title: 找房子 | Looking for a flat
+names: 大卫
+---
+大卫: 您好，我在网上看到您的房子要出租。 | Hello, I saw online that your flat is for rent.
+房东: 对。你想什么时候来看看？ | That's right. When would you like to come and see it?
+大卫: 今天下午可以吗？ | Is this afternoon all right?
+房东: 可以，三点吧。 | Yes, let's say three o'clock.
+
+房东: 这就是房子。两个房间，一个厨房，一个洗手间。 | This is the flat: two rooms, a kitchen and a bathroom.
+大卫: 房间比我想的大，也很干净。 | The rooms are bigger than I expected, and very clean.
+大卫: 离地铁站远吗？ | Is it far from the metro station?
+房东: 不远，走路只要五分钟。 | Not far, only five minutes on foot.
+大卫: 房租一个月多少钱？ | How much is the rent a month?
+房东: 三千五。 | Three thousand five hundred.
+大卫: 能不能便宜一点儿？我是学生。 | Could it be a bit cheaper? I'm a student.
+房东: 如果你住一年，就三千二吧。 | If you stay for a year, then three thousand two hundred.
+大卫: 好，那我就租了。 | OK, then I'll take it.
+---
+? What does David think of the rooms?
++ Bigger than he expected, and clean.
+- Too small.
+- Dirty.
+? How far is the metro?
++ Five minutes on foot.
+- Half an hour by bus.
+- Fifteen minutes on foot.
+? Why does the rent go down?
++ He agrees to stay for a year.
+- He's a friend of the landlord.
+- The flat is old.

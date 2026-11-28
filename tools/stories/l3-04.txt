@@ -1,0 +1,31 @@
+id: st-l3-04
+kind: dialogue
+level: L3
+title: 面试 | The job interview
+names: 李文=li3 wen2
+---
+经理: 请坐。请先介绍一下你自己。 | Please sit down. First, tell me a little about yourself.
+李文: 我叫李文，今年二十四岁，去年大学毕业，学的是电脑。 | My name is Li Wen. I'm twenty-four, I graduated from university last year, and I studied computing.
+经理: 你为什么想来我们公司工作？ | Why do you want to work for our company?
+李文: 我对贵公司的工作很感兴趣，而且我觉得我可以学到很多东西。 | I'm very interested in your company's work, and I think I could learn a lot here.
+经理: 你以前做过什么工作？ | What work have you done before?
+李文: 我在一家小公司工作过一年。 | I worked at a small company for a year.
+经理: 为什么离开？ | Why did you leave?
+李文: 那家公司太远了，每天上班要两个小时。 | That company was too far away; it took two hours to get to work every day.
+经理: 你有什么问题吗？ | Do you have any questions?
+李文: 请问，什么时候能知道结果？ | May I ask when I'll know the result?
+经理: 下个星期我们会给你打电话。 | We'll phone you next week.
+李文: 好的，谢谢您。 | All right, thank you.
+---
+? What did Li Wen study?
++ Computing.
+- Business.
+- English.
+? Why did Li Wen leave the last job?
++ The commute was two hours.
+- The pay was too low.
+- The company closed.
+? When will the company phone?
++ Next week.
+- Tomorrow.
+- Next month.

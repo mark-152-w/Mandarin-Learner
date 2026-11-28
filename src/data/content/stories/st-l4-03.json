@@ -1,0 +1,723 @@
+{
+ "$schema": "../../../../schemas/story.schema.json",
+ "id": "st-l4-03",
+ "kind": "story",
+ "level": "L4",
+ "title": {
+  "zh": "一封信",
+  "py": "yī fēng xìn",
+  "en": "A letter"
+ },
+ "names": {
+  "小明": "Xiǎo míng"
+ },
+ "sentences": [
+  {
+   "para": true,
+   "en": "Dear Grandma,",
+   "tokens": [
+    {
+     "t": "亲爱",
+     "py": "qīn ài",
+     "w": "亲爱"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "奶奶",
+     "py": "nǎi nai",
+     "w": "奶奶"
+    },
+    {
+     "t": "："
+    }
+   ]
+  },
+  {
+   "en": "How are you? I haven't written to you for ages. How is your health?",
+   "tokens": [
+    {
+     "t": "您",
+     "py": "nín",
+     "w": "您"
+    },
+    {
+     "t": "好",
+     "py": "hǎo",
+     "w": "好"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "好久",
+     "py": "hǎo jiǔ",
+     "w": "好久"
+    },
+    {
+     "t": "没",
+     "py": "méi",
+     "w": "没"
+    },
+    {
+     "t": "给",
+     "py": "gěi",
+     "w": "给"
+    },
+    {
+     "t": "您",
+     "py": "nín",
+     "w": "您"
+    },
+    {
+     "t": "写信",
+     "py": "xiě xìn",
+     "g": "to write a letter"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "您",
+     "py": "nín",
+     "w": "您"
+    },
+    {
+     "t": "身体",
+     "py": "shēn tǐ",
+     "w": "身体"
+    },
+    {
+     "t": "怎么样",
+     "py": "zěn me yàng",
+     "w": "怎么样"
+    },
+    {
+     "t": "？"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "I've got used to life in Shanghai now.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "上海",
+     "py": "Shàng hǎi",
+     "g": "Shanghai municipality"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "生活",
+     "py": "shēng huó",
+     "w": "生活"
+    },
+    {
+     "t": "已经",
+     "py": "yǐ jīng",
+     "w": "已经"
+    },
+    {
+     "t": "习惯",
+     "py": "xí guàn",
+     "w": "习惯"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "When I first came, I found that people here spoke too fast, and I often couldn't understand.",
+   "tokens": [
+    {
+     "t": "刚",
+     "py": "gāng",
+     "w": "刚"
+    },
+    {
+     "t": "来",
+     "py": "lái",
+     "w": "来"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "时候",
+     "py": "shí hou",
+     "w": "时候"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "觉得",
+     "py": "jué de",
+     "w": "觉得"
+    },
+    {
+     "t": "这里",
+     "py": "zhè lǐ",
+     "w": "这里"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "人",
+     "py": "rén",
+     "w": "人"
+    },
+    {
+     "t": "说话",
+     "py": "shuō huà",
+     "w": "说话"
+    },
+    {
+     "t": "太",
+     "py": "tài",
+     "w": "太"
+    },
+    {
+     "t": "快",
+     "py": "kuài",
+     "w": "快"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "经常",
+     "py": "jīng cháng",
+     "w": "经常"
+    },
+    {
+     "t": "听不懂",
+     "py": "tīng bu dǒng",
+     "g": "unable to make sense of what one is hearing"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "Now my work is going smoothly, and my colleagues are very kind to me.",
+   "tokens": [
+    {
+     "t": "现在",
+     "py": "xiàn zài",
+     "w": "现在"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "工作",
+     "py": "gōng zuò",
+     "w": "工作"
+    },
+    {
+     "t": "很",
+     "py": "hěn",
+     "w": "很"
+    },
+    {
+     "t": "顺利",
+     "py": "shùn lì",
+     "w": "顺利"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "同事",
+     "py": "tóng shì",
+     "w": "同事"
+    },
+    {
+     "t": "们",
+     "py": "men",
+     "w": "们"
+    },
+    {
+     "t": "对",
+     "py": "duì",
+     "w": "对"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "也",
+     "py": "yě",
+     "w": "也"
+    },
+    {
+     "t": "很",
+     "py": "hěn",
+     "w": "很"
+    },
+    {
+     "t": "好",
+     "py": "hǎo",
+     "w": "好"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "Last month I even started learning Shanghainese.",
+   "tokens": [
+    {
+     "t": "上个月",
+     "py": "shàng gè yuè",
+     "w": "上个月"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "还",
+     "py": "hái",
+     "w": "还"
+    },
+    {
+     "t": "开始",
+     "py": "kāi shǐ",
+     "w": "开始"
+    },
+    {
+     "t": "学习",
+     "py": "xué xí",
+     "w": "学习"
+    },
+    {
+     "t": "上海话",
+     "py": "Shàng hǎi huà",
+     "g": "Shanghainese"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "It's hard, but it's very interesting.",
+   "tokens": [
+    {
+     "t": "虽然",
+     "py": "suī rán",
+     "w": "虽然"
+    },
+    {
+     "t": "很",
+     "py": "hěn",
+     "w": "很"
+    },
+    {
+     "t": "难",
+     "py": "nán",
+     "w": "难"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "但是",
+     "py": "dàn shì",
+     "w": "但是"
+    },
+    {
+     "t": "很",
+     "py": "hěn",
+     "w": "很"
+    },
+    {
+     "t": "有意思",
+     "py": "yǒu yì si",
+     "w": "有意思"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "Grandma, I really miss the dumplings you make.",
+   "tokens": [
+    {
+     "t": "奶奶",
+     "py": "nǎi nai",
+     "w": "奶奶"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "很",
+     "py": "hěn",
+     "w": "很"
+    },
+    {
+     "t": "想念",
+     "py": "xiǎng niàn",
+     "w": "想念"
+    },
+    {
+     "t": "您",
+     "py": "nín",
+     "w": "您"
+    },
+    {
+     "t": "做",
+     "py": "zuò",
+     "w": "做"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "饺子",
+     "py": "jiǎo zi",
+     "w": "饺子"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "The dumplings here aren't bad, but they don't taste like home.",
+   "tokens": [
+    {
+     "t": "这里",
+     "py": "zhè lǐ",
+     "w": "这里"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "饺子",
+     "py": "jiǎo zi",
+     "w": "饺子"
+    },
+    {
+     "t": "也",
+     "py": "yě",
+     "w": "也"
+    },
+    {
+     "t": "不错",
+     "py": "bù cuò",
+     "w": "不错"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "可是",
+     "py": "kě shì",
+     "w": "可是"
+    },
+    {
+     "t": "没有",
+     "py": "méi yǒu",
+     "w": "没有"
+    },
+    {
+     "t": "家里",
+     "py": "jiā lǐ",
+     "w": "家里"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "味道",
+     "py": "wèi dao",
+     "w": "味道"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "I'll definitely come home to see you at the Spring Festival.",
+   "tokens": [
+    {
+     "t": "春节",
+     "py": "Chūn jié",
+     "w": "春节"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "时候",
+     "py": "shí hou",
+     "w": "时候"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "一定",
+     "py": "yī dìng",
+     "w": "一定"
+    },
+    {
+     "t": "回家",
+     "py": "huí jiā",
+     "w": "回家"
+    },
+    {
+     "t": "看",
+     "py": "kàn",
+     "w": "看"
+    },
+    {
+     "t": "您",
+     "py": "nín",
+     "w": "您"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "Please take care of yourself; it's getting cold, so remember to wrap up warm.",
+   "tokens": [
+    {
+     "t": "请",
+     "py": "qǐng",
+     "w": "请"
+    },
+    {
+     "t": "您",
+     "py": "nín",
+     "w": "您"
+    },
+    {
+     "t": "多",
+     "py": "duō",
+     "w": "多"
+    },
+    {
+     "t": "注意",
+     "py": "zhù yì",
+     "w": "注意"
+    },
+    {
+     "t": "身体",
+     "py": "shēn tǐ",
+     "w": "身体"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "天冷",
+     "py": "tiān lěng",
+     "g": "it's cold (weather)"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "记得",
+     "py": "jì de",
+     "w": "记得"
+    },
+    {
+     "t": "多",
+     "py": "duō",
+     "w": "多"
+    },
+    {
+     "t": "穿",
+     "py": "chuān",
+     "w": "穿"
+    },
+    {
+     "t": "衣服",
+     "py": "yī fu",
+     "w": "衣服"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "Wishing you health and happiness!",
+   "tokens": [
+    {
+     "t": "祝",
+     "py": "zhù",
+     "w": "祝"
+    },
+    {
+     "t": "您",
+     "py": "nín",
+     "w": "您"
+    },
+    {
+     "t": "健康",
+     "py": "jiàn kāng",
+     "w": "健康"
+    },
+    {
+     "t": "快乐",
+     "py": "kuài lè",
+     "w": "快乐"
+    },
+    {
+     "t": "！"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q:st-l4-03:1",
+   "type": "choice",
+   "level": "L4",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "Where is the writer living?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "Beijing.",
+    "Xi'an.",
+    "Shanghai."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "id": "q:st-l4-03:2",
+   "type": "choice",
+   "level": "L4",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "What was hard at first?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "The work was boring.",
+    "People spoke too fast to understand.",
+    "The food was too spicy."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "id": "q:st-l4-03:3",
+   "type": "choice",
+   "level": "L4",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "When will the writer go home?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "At the Spring Festival.",
+    "Next week.",
+    "In the summer."
+   ],
+   "answerIndex": 0
+  }
+ ]
+}

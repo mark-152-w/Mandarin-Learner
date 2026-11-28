@@ -1,0 +1,31 @@
+id: st-l1-03
+kind: story
+level: L1
+title: 我的一天 | My day
+names: 小明=xiao3 ming2
+---
+我每天早上七点起床。 | Every morning I get up at seven.
+起床以后，我先喝一杯牛奶，再吃面包。 | After I get up, I first drink a glass of milk, then eat some bread.
+七点半，我坐公共汽车去学校。 | At half past seven I take the bus to school.
+
+上午我们有四节课。 | We have four lessons in the morning.
+中午我在学校吃午饭。 | At noon I have lunch at school.
+下午我和同学一起打球。 | In the afternoon I play ball with my classmates.
+
+五点我回家。 | At five I go home.
+晚上我写作业，看一会儿电视。 | In the evening I do my homework and watch a bit of television.
+十点我就睡觉了。 | At ten I go to bed.
+明天又是新的一天！ | Tomorrow is another new day!
+---
+? When does he get up?
++ At seven.
+- At half past seven.
+- At ten.
+? How does he go to school?
++ By bus.
+- On foot.
+- By taxi.
+? What does he do in the afternoon?
++ He plays ball with classmates.
+- He watches television.
+- He has four lessons.

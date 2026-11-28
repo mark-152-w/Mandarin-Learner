@@ -1,0 +1,33 @@
+id: st-l2-02
+kind: dialogue
+level: L2
+title: 买火车票 | Buying a train ticket
+names: 大卫
+---
+大卫: 你好，我想买一张去北京的火车票。 | Hello, I'd like to buy a train ticket to Beijing.
+工作人员: 您哪天走？ | Which day are you travelling?
+大卫: 明天上午。有票吗？ | Tomorrow morning. Are there tickets?
+工作人员: 明天上午九点有一趟，还有票。 | There's one at nine tomorrow morning, and there are still tickets.
+大卫: 坐火车要多长时间？ | How long does the train take?
+工作人员: 大概五个小时。 | About five hours.
+大卫: 票多少钱？ | How much is a ticket?
+工作人员: 五百五十块。 | Five hundred and fifty yuan.
+
+大卫: 好，我要一张。可以用手机付钱吗？ | OK, I'll take one. Can I pay with my phone?
+工作人员: 可以。请给我看一下您的护照{=passport}。 | Yes. Please let me see your passport.
+大卫: 给您。 | Here you are.
+工作人员: 这是您的票。车站在三号门，别迟到了。 | Here's your ticket. The train leaves from gate three; don't be late.
+大卫: 谢谢您！ | Thank you!
+---
+? When is David travelling?
++ Tomorrow morning.
+- This evening.
+- Next week.
+? How long is the journey?
++ About five hours.
+- About nine hours.
+- About three hours.
+? What does he have to show?
++ His passport.
+- His phone.
+- His student card.

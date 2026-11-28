@@ -1,0 +1,34 @@
+id: st-l2-03
+kind: story
+level: L2
+title: 妈妈的生日 | Mum's birthday
+names: 小明=xiao3 ming2
+---
+下个星期五是妈妈的生日。 | Next Friday is Mum's birthday.
+我和爸爸想给她准备一个礼物。 | Dad and I want to get her a present.
+可是送什么好呢？ | But what should we give her?
+
+爸爸说：“妈妈喜欢花，我们送花吧。” | Dad said, "Mum likes flowers; let's give her flowers."
+我说：“花很漂亮，但是过几天就没有了。” | I said, "Flowers are pretty, but after a few days they're gone."
+我想了想，决定自己给妈妈做一个蛋糕。 | I thought about it and decided to make Mum a cake myself.
+
+星期五下午，我很早就回家了。 | On Friday afternoon I came home early.
+爸爸帮我买了鸡蛋、牛奶和水果。 | Dad helped me buy eggs, milk and fruit.
+蛋糕做得不太好看，但是很好吃。 | The cake didn't look very nice, but it tasted good.
+
+晚上妈妈回家的时候，我们一起唱生日歌。 | In the evening, when Mum came home, we sang "Happy Birthday" together.
+妈妈看到蛋糕，高兴得哭了。 | When Mum saw the cake, she was so happy she cried.
+她说这是她收到的最好的礼物。 | She said it was the best present she had ever received.
+---
+? Why didn't the child want to give flowers?
++ They're gone after a few days.
+- Mum doesn't like flowers.
+- They're too expensive.
+? What did Dad do?
++ He bought eggs, milk and fruit.
+- He made the cake.
+- He bought a present.
+? How did Mum feel about the cake?
++ She was so happy she cried.
+- She thought it didn't look nice.
+- She didn't want to eat it.

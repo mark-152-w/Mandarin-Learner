@@ -1,0 +1,33 @@
+id: st-l2-01
+kind: story
+level: L2
+title: 新朋友 | A new friend
+names: 小明=xiao3 ming2, 大卫
+---
+这个学期，我们班来了一个新同学。 | This term a new student joined our class.
+他叫大卫，是从英国来的。 | His name is David; he comes from Britain.
+大卫个子很高，眼睛很大，非常爱笑。 | David is tall, with big eyes, and he laughs a lot.
+
+第一天，老师让大卫坐在我旁边。 | On the first day, the teacher had David sit next to me.
+他的汉语说得不太好，但是他很努力。 | His Chinese isn't very good yet, but he works hard.
+上课的时候，有不懂的地方，他就问我。 | In class, whenever there's something he doesn't understand, he asks me.
+
+下课以后，我们一起去食堂吃饭。 | After class we went to the canteen together to eat.
+大卫第一次用筷子，觉得很难。 | It was David's first time using chopsticks, and he found it hard.
+我教{@jiao1}他怎么用，他很快就学会了。 | I showed him how, and he learned quickly.
+
+现在我们是好朋友了。 | Now we're good friends.
+我帮他学习汉语，他帮我学习英语。 | I help him study Chinese, and he helps me study English.
+---
+? Where does David come from?
++ Britain.
+- America.
+- Beijing.
+? What did David find hard on the first day?
++ Using chopsticks.
+- Finding the classroom.
+- Understanding the teacher.
+? How do they help each other?
++ They teach each other Chinese and English.
+- They cook for each other.
+- They do each other's homework.

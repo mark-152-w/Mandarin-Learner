@@ -1,0 +1,502 @@
+{
+ "$schema": "../../../../schemas/story.schema.json",
+ "id": "st-l1-04",
+ "kind": "dialogue",
+ "level": "L1",
+ "title": {
+  "zh": "买水果",
+  "py": "mǎi shuǐ guǒ",
+  "en": "Buying fruit"
+ },
+ "sentences": [
+  {
+   "para": true,
+   "speaker": "妈妈",
+   "en": "Let's go to the shop and buy some fruit.",
+   "tokens": [
+    {
+     "t": "我们",
+     "py": "wǒ men",
+     "w": "我们"
+    },
+    {
+     "t": "去",
+     "py": "qù",
+     "w": "去"
+    },
+    {
+     "t": "商店",
+     "py": "shāng diàn",
+     "w": "商店"
+    },
+    {
+     "t": "买",
+     "py": "mǎi",
+     "w": "买"
+    },
+    {
+     "t": "水果",
+     "py": "shuǐ guǒ",
+     "w": "水果"
+    },
+    {
+     "t": "吧",
+     "py": "ba",
+     "w": "吧"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "儿子",
+   "en": "Great! I want to eat apples.",
+   "tokens": [
+    {
+     "t": "好",
+     "py": "hǎo",
+     "w": "好"
+    },
+    {
+     "t": "啊",
+     "py": "a",
+     "w": "啊"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "想",
+     "py": "xiǎng",
+     "w": "想"
+    },
+    {
+     "t": "吃",
+     "py": "chī",
+     "w": "吃"
+    },
+    {
+     "t": "苹果",
+     "py": "píng guǒ",
+     "w": "苹果"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "speaker": "妈妈",
+   "en": "Hello, how much are the apples per jin?",
+   "tokens": [
+    {
+     "t": "你",
+     "py": "nǐ",
+     "w": "你"
+    },
+    {
+     "t": "好",
+     "py": "hǎo",
+     "w": "好"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "苹果",
+     "py": "píng guǒ",
+     "w": "苹果"
+    },
+    {
+     "t": "多少",
+     "py": "duō shao",
+     "w": "多少"
+    },
+    {
+     "t": "钱",
+     "py": "qián",
+     "w": "钱"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "斤",
+     "py": "jīn",
+     "w": "斤"
+    },
+    {
+     "t": "？"
+    }
+   ]
+  },
+  {
+   "speaker": "老板",
+   "en": "Eight yuan a jin.",
+   "tokens": [
+    {
+     "t": "八",
+     "py": "bā",
+     "w": "八"
+    },
+    {
+     "t": "块",
+     "py": "kuài",
+     "w": "块"
+    },
+    {
+     "t": "钱",
+     "py": "qián",
+     "w": "钱"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "斤",
+     "py": "jīn",
+     "w": "斤"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "妈妈",
+   "en": "That's too expensive! Could you make it a bit cheaper?",
+   "tokens": [
+    {
+     "t": "太",
+     "py": "tài",
+     "w": "太"
+    },
+    {
+     "t": "贵",
+     "py": "guì",
+     "w": "贵"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "便宜",
+     "py": "pián yi",
+     "w": "便宜"
+    },
+    {
+     "t": "一点儿",
+     "py": "yī diǎn r",
+     "w": "一点儿"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "好",
+     "py": "hǎo",
+     "w": "好"
+    },
+    {
+     "t": "吗",
+     "py": "ma",
+     "w": "吗"
+    },
+    {
+     "t": "？"
+    }
+   ]
+  },
+  {
+   "speaker": "老板",
+   "en": "All right, seven, then. How many jin do you want?",
+   "tokens": [
+    {
+     "t": "好",
+     "py": "hǎo",
+     "w": "好"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "七",
+     "py": "qī",
+     "w": "七"
+    },
+    {
+     "t": "块",
+     "py": "kuài",
+     "w": "块"
+    },
+    {
+     "t": "吧",
+     "py": "ba",
+     "w": "吧"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "你",
+     "py": "nǐ",
+     "w": "你"
+    },
+    {
+     "t": "要",
+     "py": "yào",
+     "w": "要"
+    },
+    {
+     "t": "几",
+     "py": "jǐ",
+     "w": "几"
+    },
+    {
+     "t": "斤",
+     "py": "jīn",
+     "w": "斤"
+    },
+    {
+     "t": "？"
+    }
+   ]
+  },
+  {
+   "speaker": "妈妈",
+   "en": "Two jin, please.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "要",
+     "py": "yào",
+     "w": "要"
+    },
+    {
+     "t": "两",
+     "py": "liǎng",
+     "w": "两"
+    },
+    {
+     "t": "斤",
+     "py": "jīn",
+     "w": "斤"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "儿子",
+   "en": "Mum, I'd like to buy some watermelon too.",
+   "tokens": [
+    {
+     "t": "妈妈",
+     "py": "mā ma",
+     "w": "妈妈"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "也",
+     "py": "yě",
+     "w": "也"
+    },
+    {
+     "t": "想",
+     "py": "xiǎng",
+     "w": "想"
+    },
+    {
+     "t": "买",
+     "py": "mǎi",
+     "w": "买"
+    },
+    {
+     "t": "一点儿",
+     "py": "yī diǎn r",
+     "w": "一点儿"
+    },
+    {
+     "t": "西瓜",
+     "py": "xī guā",
+     "w": "西瓜"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "妈妈",
+   "en": "All right, let's buy a small one.",
+   "tokens": [
+    {
+     "t": "好",
+     "py": "hǎo",
+     "w": "好"
+    },
+    {
+     "t": "吧",
+     "py": "ba",
+     "w": "吧"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "买",
+     "py": "mǎi",
+     "w": "买"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "小",
+     "py": "xiǎo",
+     "w": "小"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "老板",
+   "en": "Twenty yuan altogether.",
+   "tokens": [
+    {
+     "t": "一共",
+     "py": "yī gòng",
+     "w": "一共"
+    },
+    {
+     "t": "二十",
+     "py": "èr shí",
+     "g": "twenty; 20"
+    },
+    {
+     "t": "块",
+     "py": "kuài",
+     "w": "块"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "妈妈",
+   "en": "Thank you!",
+   "tokens": [
+    {
+     "t": "谢谢",
+     "py": "xiè xie",
+     "w": "谢谢"
+    },
+    {
+     "t": "！"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q:st-l1-04:1",
+   "type": "choice",
+   "level": "L1",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "What does the son want first?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "Bananas.",
+    "Apples.",
+    "Watermelon."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "id": "q:st-l1-04:2",
+   "type": "choice",
+   "level": "L1",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "What price do they agree for the apples?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "Seven yuan a jin.",
+    "Eight yuan a jin.",
+    "Twenty yuan a jin."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "id": "q:st-l1-04:3",
+   "type": "choice",
+   "level": "L1",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "What else do they buy?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "Two big watermelons.",
+    "Some bread.",
+    "A small watermelon."
+   ],
+   "answerIndex": 2
+  }
+ ]
+}

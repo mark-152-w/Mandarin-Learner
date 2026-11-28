@@ -1,0 +1,777 @@
+{
+ "$schema": "../../../../schemas/story.schema.json",
+ "id": "st-l3-03",
+ "kind": "story",
+ "level": "L3",
+ "title": {
+  "zh": "学做饭",
+  "py": "xué zuò fàn",
+  "en": "Learning to cook"
+ },
+ "names": {
+  "大卫": "Dà wèi",
+  "王": "Wáng"
+ },
+ "sentences": [
+  {
+   "para": true,
+   "en": "David has been in China for six months now.",
+   "tokens": [
+    {
+     "t": "大卫",
+     "py": "Dà wèi",
+     "name": true
+    },
+    {
+     "t": "来",
+     "py": "lái",
+     "w": "来"
+    },
+    {
+     "t": "中国",
+     "py": "Zhōng guó",
+     "w": "中国"
+    },
+    {
+     "t": "已经",
+     "py": "yǐ jīng",
+     "w": "已经"
+    },
+    {
+     "t": "半年",
+     "py": "bàn nián",
+     "w": "半年"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "He eats out every day, which is both expensive and unhealthy.",
+   "tokens": [
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "每",
+     "py": "měi",
+     "w": "每"
+    },
+    {
+     "t": "天",
+     "py": "tiān",
+     "w": "天"
+    },
+    {
+     "t": "都",
+     "py": "dōu",
+     "w": "都"
+    },
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "外面",
+     "py": "wài miàn",
+     "w": "外面"
+    },
+    {
+     "t": "吃饭",
+     "py": "chī fàn",
+     "w": "吃饭"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "又",
+     "py": "yòu",
+     "w": "又"
+    },
+    {
+     "t": "贵",
+     "py": "guì",
+     "w": "贵"
+    },
+    {
+     "t": "又",
+     "py": "yòu",
+     "w": "又"
+    },
+    {
+     "t": "不",
+     "py": "bù",
+     "w": "不"
+    },
+    {
+     "t": "健康",
+     "py": "jiàn kāng",
+     "w": "健康"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "So he decided to learn to cook Chinese food.",
+   "tokens": [
+    {
+     "t": "所以",
+     "py": "suǒ yǐ",
+     "w": "所以"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "决定",
+     "py": "jué dìng",
+     "w": "决定"
+    },
+    {
+     "t": "学",
+     "py": "xué",
+     "w": "学"
+    },
+    {
+     "t": "做",
+     "py": "zuò",
+     "w": "做"
+    },
+    {
+     "t": "中国菜",
+     "py": "Zhōng guó cài",
+     "g": "Chinese cuisine"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "First he found a simple dish online: tomato and scrambled egg.",
+   "tokens": [
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "先",
+     "py": "xiān",
+     "w": "先"
+    },
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "网上",
+     "py": "wǎng shàng",
+     "w": "网上"
+    },
+    {
+     "t": "找",
+     "py": "zhǎo",
+     "w": "找"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "简单",
+     "py": "jiǎn dān",
+     "w": "简单"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "菜",
+     "py": "cài",
+     "w": "菜"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "西红柿",
+     "py": "xī hóng shì",
+     "w": "西红柿"
+    },
+    {
+     "t": "炒鸡蛋",
+     "py": "chǎo jī dàn",
+     "g": "scrambled eggs"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "He bought three tomatoes and four eggs.",
+   "tokens": [
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "买",
+     "py": "mǎi",
+     "w": "买"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "三",
+     "py": "sān",
+     "w": "三"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "西红柿",
+     "py": "xī hóng shì",
+     "w": "西红柿"
+    },
+    {
+     "t": "和",
+     "py": "hé",
+     "w": "和"
+    },
+    {
+     "t": "四",
+     "py": "sì",
+     "w": "四"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "鸡蛋",
+     "py": "jī dàn",
+     "w": "鸡蛋"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "The first time he made it, he put in too much salt, and it was too salty to eat.",
+   "tokens": [
+    {
+     "t": "第一次",
+     "py": "dì yī cì",
+     "g": "the first time; for the first time"
+    },
+    {
+     "t": "做",
+     "py": "zuò",
+     "w": "做"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "时候",
+     "py": "shí hou",
+     "w": "时候"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "把",
+     "py": "bǎ",
+     "w": "把"
+    },
+    {
+     "t": "盐",
+     "py": "yán",
+     "w": "盐"
+    },
+    {
+     "t": "放",
+     "py": "fàng",
+     "w": "放"
+    },
+    {
+     "t": "得",
+     "py": "de",
+     "w": "得"
+    },
+    {
+     "t": "太",
+     "py": "tài",
+     "w": "太"
+    },
+    {
+     "t": "多",
+     "py": "duō",
+     "w": "多"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "菜",
+     "py": "cài",
+     "w": "菜"
+    },
+    {
+     "t": "咸",
+     "py": "xián",
+     "w": "咸"
+    },
+    {
+     "t": "得",
+     "py": "de",
+     "w": "得"
+    },
+    {
+     "t": "不",
+     "py": "bù",
+     "w": "不"
+    },
+    {
+     "t": "能",
+     "py": "néng",
+     "w": "能"
+    },
+    {
+     "t": "吃",
+     "py": "chī",
+     "w": "吃"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "The second time, he overcooked the eggs.",
+   "tokens": [
+    {
+     "t": "第二次",
+     "py": "dì èr cì",
+     "g": "the second time; the second occurrence"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "把",
+     "py": "bǎ",
+     "w": "把"
+    },
+    {
+     "t": "鸡蛋",
+     "py": "jī dàn",
+     "w": "鸡蛋"
+    },
+    {
+     "t": "炒",
+     "py": "chǎo",
+     "w": "炒"
+    },
+    {
+     "t": "得",
+     "py": "de",
+     "w": "得"
+    },
+    {
+     "t": "太",
+     "py": "tài",
+     "w": "太"
+    },
+    {
+     "t": "老",
+     "py": "lǎo",
+     "w": "老"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "The third time, he asked his neighbour, Auntie Wang, to teach him.",
+   "tokens": [
+    {
+     "t": "第",
+     "py": "dì",
+     "w": "第"
+    },
+    {
+     "t": "三",
+     "py": "sān",
+     "w": "三"
+    },
+    {
+     "t": "次",
+     "py": "cì",
+     "w": "次"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "请",
+     "py": "qǐng",
+     "w": "请"
+    },
+    {
+     "t": "邻居",
+     "py": "lín jū",
+     "w": "邻居"
+    },
+    {
+     "t": "王",
+     "py": "Wáng",
+     "name": true
+    },
+    {
+     "t": "阿姨",
+     "py": "ā yí",
+     "w": "阿姨"
+    },
+    {
+     "t": "来",
+     "py": "lái",
+     "w": "来"
+    },
+    {
+     "t": "教",
+     "py": "jiāo",
+     "w": "教"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "Auntie Wang told him to cook the eggs first, then add the tomatoes, and finally a little sugar.",
+   "tokens": [
+    {
+     "t": "王",
+     "py": "Wáng",
+     "name": true
+    },
+    {
+     "t": "阿姨",
+     "py": "ā yí",
+     "w": "阿姨"
+    },
+    {
+     "t": "告诉",
+     "py": "gào su",
+     "w": "告诉"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "鸡蛋",
+     "py": "jī dàn",
+     "w": "鸡蛋"
+    },
+    {
+     "t": "要",
+     "py": "yào",
+     "w": "要"
+    },
+    {
+     "t": "先",
+     "py": "xiān",
+     "w": "先"
+    },
+    {
+     "t": "炒",
+     "py": "chǎo",
+     "w": "炒"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "再",
+     "py": "zài",
+     "w": "再"
+    },
+    {
+     "t": "放",
+     "py": "fàng",
+     "w": "放"
+    },
+    {
+     "t": "西红柿",
+     "py": "xī hóng shì",
+     "w": "西红柿"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "最后",
+     "py": "zuì hòu",
+     "w": "最后"
+    },
+    {
+     "t": "放",
+     "py": "fàng",
+     "w": "放"
+    },
+    {
+     "t": "一点儿",
+     "py": "yī diǎn r",
+     "w": "一点儿"
+    },
+    {
+     "t": "糖",
+     "py": "táng",
+     "w": "糖"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "This time it came out wonderfully.",
+   "tokens": [
+    {
+     "t": "这",
+     "py": "zhè",
+     "w": "这"
+    },
+    {
+     "t": "次",
+     "py": "cì",
+     "w": "次"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "做",
+     "py": "zuò",
+     "w": "做"
+    },
+    {
+     "t": "得",
+     "py": "de",
+     "w": "得"
+    },
+    {
+     "t": "好",
+     "py": "hǎo",
+     "w": "好"
+    },
+    {
+     "t": "极了",
+     "py": "jí le",
+     "w": "极了"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "Now tomato and scrambled egg is the dish he makes best.",
+   "tokens": [
+    {
+     "t": "现在",
+     "py": "xiàn zài",
+     "w": "现在"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "西红柿",
+     "py": "xī hóng shì",
+     "w": "西红柿"
+    },
+    {
+     "t": "炒鸡蛋",
+     "py": "chǎo jī dàn",
+     "g": "scrambled eggs"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "最",
+     "py": "zuì",
+     "w": "最"
+    },
+    {
+     "t": "拿手",
+     "py": "ná shǒu",
+     "w": "拿手"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "菜",
+     "py": "cài",
+     "w": "菜"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q:st-l3-03:1",
+   "type": "choice",
+   "level": "L3",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "Why did David want to learn to cook?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "Eating out was expensive and unhealthy.",
+    "His friend asked him to.",
+    "He wanted to open a restaurant."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "id": "q:st-l3-03:2",
+   "type": "choice",
+   "level": "L3",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "What went wrong the first time?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "No eggs.",
+    "He burned the tomatoes.",
+    "Too much salt."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "id": "q:st-l3-03:3",
+   "type": "choice",
+   "level": "L3",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "What did Auntie Wang tell him to add at the end?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "Some water.",
+    "A little sugar.",
+    "More salt."
+   ],
+   "answerIndex": 1
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+id: st-l4-02
+kind: dialogue
+level: L4
+title: 旅行计划 | Planning a trip
+names: 大卫, 小明=xiao3 ming2
+---
+大卫: 五一放假，你有什么打算？ | What are your plans for the May Day holiday?
+小明: 我还没想好。你呢？ | I haven't decided yet. And you?
+大卫: 我想去西安看看，听说那儿的历史很有意思。 | I'd like to go and see Xi'an; I've heard its history is really interesting.
+小明: 好主意！我一直想去看兵马俑{=the Terracotta Army}。 | Good idea! I've always wanted to see the Terracotta Army.
+大卫: 那我们一起去吧。坐高铁还是坐飞机？ | Then let's go together. By high-speed train or by plane?
+小明: 坐高铁吧，比坐飞机便宜，而且也不太慢。 | Let's take the high-speed train: it's cheaper than flying and not too slow.
+大卫: 好。我们得{@dei3}早点儿买票，放假的时候票很难买。 | OK. We'll have to buy tickets early; they're hard to get during the holiday.
+小明: 我今天晚上就在网上买。住的地方呢？ | I'll buy them online this evening. What about somewhere to stay?
+大卫: 我有个朋友在西安，我问问他能不能帮我们找个便宜的宾馆。 | I have a friend in Xi'an; I'll ask whether he can help us find a cheap hotel.
+小明: 太好了！那就这么定了。 | Great! Then that's settled.
+---
+? Where do they decide to go?
++ Xi'an.
+- Beijing.
+- Shanghai.
+? Why do they choose the high-speed train?
++ It's cheaper than flying and not too slow.
+- They're afraid of flying.
+- The plane tickets are sold out.
+? Who will help them find a hotel?
++ David's friend in Xi'an.
+- Xiaoming's parents.
+- A travel agent.

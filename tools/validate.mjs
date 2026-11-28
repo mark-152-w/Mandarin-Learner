@@ -276,6 +276,50 @@ for (const file of files('src/data/content', ['.json'])) walk(file, readJson(fil
     }
 }
 
+// ------------------------------------------------------------------ stories
+{
+  const index = existsSync('src/data/stories-index.json') ? readJson('src/data/stories-index.json').stories : []
+  const listed = new Set(index.map((x) => x.id))
+  const charReadings = (c) => new Set((cedict[c] ?? []).map(lower))
+  for (const f of files('src/data/content/stories', ['.json'])) {
+    const st = readJson(f)
+    if (!listed.has(st.id)) err(f, `${st.id} isn't in src/data/stories-index.json (run node tools/stories.mjs)`)
+    listed.delete(st.id)
+    for (const [n, py] of Object.entries(st.names ?? {})) {
+      const syl = toNumeric(py).split(' ').map(lower)
+      if (syl.length !== [...n].length || ![...n].every((c, i) => charReadings(c).has(syl[i]) || readingsOf(n).has(syl.join(' ')))) err(f, `name ${n} ${py}: not the characters' readings`)
+    }
+    if (!Object.keys(st.names ?? {}).some((n) => st.title.zh.includes(n))) {
+      pairs++
+      checkPair(f, st.title.zh, st.title.py)
+    }
+    st.sentences.forEach((s, i) => {
+      for (const t of s.tokens) {
+        const han = [...t.t].filter(isHan).length
+        if (!han) continue
+        pairs++
+        if (!t.py) {
+          err(f, `sentence ${i + 1}: ${t.t} has no pinyin`)
+          continue
+        }
+        const num = lower(toNumeric(t.py))
+        if (num.split(' ').length !== han) err(f, `sentence ${i + 1}: ${t.t} ${t.py}: one syllable per character`)
+        if (t.name) {
+          if (st.names?.[t.t] !== t.py) err(f, `sentence ${i + 1}: name ${t.t} ${t.py} isn't declared so`)
+        } else if (t.w) {
+          if (!byId.has(t.w)) err(f, `sentence ${i + 1}: ${t.w} isn't an HSK word`)
+          else if (!readingsOf(t.w).has(num)) err(f, `sentence ${i + 1}: ${t.w} read ${t.py}, not a dictionary reading`)
+        } else {
+          if (!readingsOf(t.t).has(num)) err(f, `sentence ${i + 1}: ${t.t} read ${t.py}, not a CC-CEDICT reading`)
+          if (!t.g) err(f, `sentence ${i + 1}: ${t.t} is outside HSK and has no gloss`)
+        }
+        if (t2s(t.t) !== t.t) err(f, `sentence ${i + 1}: ${t.t} isn't simplified`)
+      }
+    })
+  }
+  for (const id of listed) err('src/data/stories-index.json', `${id} has no story file`)
+}
+
 // ------------------------------------------------------------------ references between content files
 {
   const tagIds = new Set(readJson('src/data/tags.json').items.map((t) => t.id))

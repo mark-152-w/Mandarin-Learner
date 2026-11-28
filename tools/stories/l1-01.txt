@@ -1,0 +1,33 @@
+id: st-l1-01
+kind: story
+level: L1
+title: 我的家 | My family
+names: 小明=xiao3 ming2
+---
+我叫小明，我是学生。 | My name is Xiaoming. I'm a student.
+我家有四个{/}人：爸爸、妈妈、姐姐和我。 | There are four people in my family: Dad, Mum, my older sister and me.
+
+我爸爸是医生，他在医院工作。 | My dad is a doctor. He works at a hospital.
+他很忙，每天很晚回家。 | He's very busy and gets home late every day.
+我妈妈是老师，她在一个大学工作。 | My mum is a teacher. She works at a university.
+她喜欢看书，也喜欢喝茶。 | She likes reading, and she likes drinking tea too.
+
+我姐姐今年二十岁。 | My older sister is twenty this year.
+她在北京上大学，不在家。 | She's at university in Beijing, so she isn't at home.
+我很想她。 | I miss her a lot.
+星期六她会给我们打电话。 | On Saturday she'll phone us.
+
+我们家不大，但是我很喜欢我的家。 | Our home isn't big, but I really like it.
+---
+? How many people are in Xiaoming's family?
++ Four.
+- Three.
+- Five.
+? What does his mother do?
++ She's a teacher at a university.
+- She's a doctor.
+- She's a student.
+? Why isn't his sister at home?
++ She's at university in Beijing.
+- She's at work in a hospital.
+- She's on holiday.

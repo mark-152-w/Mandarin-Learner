@@ -1,0 +1,32 @@
+id: st-l4-04
+kind: story
+level: L4
+title: 丢了手机 | The lost phone
+names: 大卫
+---
+上个周末，大卫坐出租车去朋友家。 | Last weekend, David took a taxi to a friend's house.
+下车以后，他才发现自己的手机不见了。 | Only after he got out did he discover that his phone was missing.
+他着急极了，因为手机里有很多{/}重要的照片和电话号码。 | He was terribly worried, because there were lots of important photos and phone numbers on it.
+
+朋友安慰他说：“别着急，你还记得是哪辆车吗？” | His friend comforted him: "Don't worry. Do you remember which car it was?"
+大卫想了半天，只记得司机是个戴眼镜的中年人。 | David thought for a long time, but could only remember that the driver was a middle-aged man with glasses.
+朋友用自己的手机给大卫打电话，可是没有人接。 | His friend rang David's phone from his own, but nobody answered.
+
+一个小时以后，大卫的手机终于响了。 | An hour later, David's phone finally rang.
+原来是那位司机打来的。 | It turned out to be the driver calling.
+他说他在车上发现了手机，马上就送回来。 | He said he had found the phone in the car and would bring it straight back.
+大卫要给司机钱表示感谢，司机笑着说：“不用，这是应该的。” | David wanted to give the driver some money to thank him, but the driver smiled and said, "No need, it's only right."
+这件事让大卫非常感动。 | David was deeply moved by this.
+---
+? Why was David so worried?
++ His phone had important photos and numbers.
+- He was late for dinner.
+- He had lost his wallet too.
+? What did he remember about the driver?
++ A middle-aged man with glasses.
+- A young woman.
+- An old man with a hat.
+? What did the driver say when offered money?
++ "No need, it's only right."
+- "Thank you very much."
+- "Fifty yuan, please."

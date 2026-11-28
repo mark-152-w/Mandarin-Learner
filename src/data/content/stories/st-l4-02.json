@@ -1,0 +1,728 @@
+{
+ "$schema": "../../../../schemas/story.schema.json",
+ "id": "st-l4-02",
+ "kind": "dialogue",
+ "level": "L4",
+ "title": {
+  "zh": "旅行计划",
+  "py": "lǚ xíng jì huà",
+  "en": "Planning a trip"
+ },
+ "names": {
+  "大卫": "Dà wèi",
+  "小明": "Xiǎo míng"
+ },
+ "sentences": [
+  {
+   "para": true,
+   "speaker": "大卫",
+   "en": "What are your plans for the May Day holiday?",
+   "tokens": [
+    {
+     "t": "五",
+     "py": "wǔ",
+     "w": "五"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "放假",
+     "py": "fàng jià",
+     "w": "放假"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "你",
+     "py": "nǐ",
+     "w": "你"
+    },
+    {
+     "t": "有",
+     "py": "yǒu",
+     "w": "有"
+    },
+    {
+     "t": "什么",
+     "py": "shén me",
+     "w": "什么"
+    },
+    {
+     "t": "打算",
+     "py": "dǎ suàn",
+     "w": "打算"
+    },
+    {
+     "t": "？"
+    }
+   ]
+  },
+  {
+   "speaker": "小明",
+   "en": "I haven't decided yet. And you?",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "还",
+     "py": "hái",
+     "w": "还"
+    },
+    {
+     "t": "没",
+     "py": "méi",
+     "w": "没"
+    },
+    {
+     "t": "想",
+     "py": "xiǎng",
+     "w": "想"
+    },
+    {
+     "t": "好",
+     "py": "hǎo",
+     "w": "好"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "你",
+     "py": "nǐ",
+     "w": "你"
+    },
+    {
+     "t": "呢",
+     "py": "ne",
+     "w": "呢"
+    },
+    {
+     "t": "？"
+    }
+   ]
+  },
+  {
+   "speaker": "大卫",
+   "en": "I'd like to go and see Xi'an; I've heard its history is really interesting.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "想",
+     "py": "xiǎng",
+     "w": "想"
+    },
+    {
+     "t": "去",
+     "py": "qù",
+     "w": "去"
+    },
+    {
+     "t": "西",
+     "py": "xī",
+     "w": "西"
+    },
+    {
+     "t": "安",
+     "py": "ān",
+     "w": "安"
+    },
+    {
+     "t": "看",
+     "py": "kàn",
+     "w": "看"
+    },
+    {
+     "t": "看",
+     "py": "kàn",
+     "w": "看"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "听说",
+     "py": "tīng shuō",
+     "w": "听说"
+    },
+    {
+     "t": "那儿",
+     "py": "nà r",
+     "w": "那儿"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "历史",
+     "py": "lì shǐ",
+     "w": "历史"
+    },
+    {
+     "t": "很",
+     "py": "hěn",
+     "w": "很"
+    },
+    {
+     "t": "有意思",
+     "py": "yǒu yì si",
+     "w": "有意思"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "小明",
+   "en": "Good idea! I've always wanted to see the Terracotta Army.",
+   "tokens": [
+    {
+     "t": "好",
+     "py": "hǎo",
+     "w": "好"
+    },
+    {
+     "t": "主意",
+     "py": "zhǔ yi",
+     "w": "主意"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "一直",
+     "py": "yī zhí",
+     "w": "一直"
+    },
+    {
+     "t": "想",
+     "py": "xiǎng",
+     "w": "想"
+    },
+    {
+     "t": "去",
+     "py": "qù",
+     "w": "去"
+    },
+    {
+     "t": "看",
+     "py": "kàn",
+     "w": "看"
+    },
+    {
+     "t": "兵马俑",
+     "py": "bīng mǎ yǒng",
+     "g": "the Terracotta Army"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "大卫",
+   "en": "Then let's go together. By high-speed train or by plane?",
+   "tokens": [
+    {
+     "t": "那",
+     "py": "nà",
+     "w": "那"
+    },
+    {
+     "t": "我们",
+     "py": "wǒ men",
+     "w": "我们"
+    },
+    {
+     "t": "一起",
+     "py": "yī qǐ",
+     "w": "一起"
+    },
+    {
+     "t": "去",
+     "py": "qù",
+     "w": "去"
+    },
+    {
+     "t": "吧",
+     "py": "ba",
+     "w": "吧"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "坐",
+     "py": "zuò",
+     "w": "坐"
+    },
+    {
+     "t": "高铁",
+     "py": "gāo tiě",
+     "w": "高铁"
+    },
+    {
+     "t": "还是",
+     "py": "hái shi",
+     "w": "还是"
+    },
+    {
+     "t": "坐",
+     "py": "zuò",
+     "w": "坐"
+    },
+    {
+     "t": "飞机",
+     "py": "fēi jī",
+     "w": "飞机"
+    },
+    {
+     "t": "？"
+    }
+   ]
+  },
+  {
+   "speaker": "小明",
+   "en": "Let's take the high-speed train: it's cheaper than flying and not too slow.",
+   "tokens": [
+    {
+     "t": "坐",
+     "py": "zuò",
+     "w": "坐"
+    },
+    {
+     "t": "高铁",
+     "py": "gāo tiě",
+     "w": "高铁"
+    },
+    {
+     "t": "吧",
+     "py": "ba",
+     "w": "吧"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "比",
+     "py": "bǐ",
+     "w": "比"
+    },
+    {
+     "t": "坐",
+     "py": "zuò",
+     "w": "坐"
+    },
+    {
+     "t": "飞机",
+     "py": "fēi jī",
+     "w": "飞机"
+    },
+    {
+     "t": "便宜",
+     "py": "pián yi",
+     "w": "便宜"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "而且",
+     "py": "ér qiě",
+     "w": "而且"
+    },
+    {
+     "t": "也",
+     "py": "yě",
+     "w": "也"
+    },
+    {
+     "t": "不",
+     "py": "bù",
+     "w": "不"
+    },
+    {
+     "t": "太",
+     "py": "tài",
+     "w": "太"
+    },
+    {
+     "t": "慢",
+     "py": "màn",
+     "w": "慢"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "大卫",
+   "en": "OK. We'll have to buy tickets early; they're hard to get during the holiday.",
+   "tokens": [
+    {
+     "t": "好",
+     "py": "hǎo",
+     "w": "好"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "我们",
+     "py": "wǒ men",
+     "w": "我们"
+    },
+    {
+     "t": "得",
+     "py": "děi",
+     "w": "得"
+    },
+    {
+     "t": "早点儿",
+     "py": "zǎo diǎn r",
+     "g": "a bit earlier"
+    },
+    {
+     "t": "买票",
+     "py": "mǎi piào",
+     "g": "to buy tickets"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "放假",
+     "py": "fàng jià",
+     "w": "放假"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "时候",
+     "py": "shí hou",
+     "w": "时候"
+    },
+    {
+     "t": "票",
+     "py": "piào",
+     "w": "票"
+    },
+    {
+     "t": "很",
+     "py": "hěn",
+     "w": "很"
+    },
+    {
+     "t": "难",
+     "py": "nán",
+     "w": "难"
+    },
+    {
+     "t": "买",
+     "py": "mǎi",
+     "w": "买"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "小明",
+   "en": "I'll buy them online this evening. What about somewhere to stay?",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "今天",
+     "py": "jīn tiān",
+     "w": "今天"
+    },
+    {
+     "t": "晚上",
+     "py": "wǎn shang",
+     "w": "晚上"
+    },
+    {
+     "t": "就",
+     "py": "jiù",
+     "w": "就"
+    },
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "网上",
+     "py": "wǎng shàng",
+     "w": "网上"
+    },
+    {
+     "t": "买",
+     "py": "mǎi",
+     "w": "买"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "住",
+     "py": "zhù",
+     "w": "住"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "地方",
+     "py": "dì fang",
+     "w": "地方"
+    },
+    {
+     "t": "呢",
+     "py": "ne",
+     "w": "呢"
+    },
+    {
+     "t": "？"
+    }
+   ]
+  },
+  {
+   "speaker": "大卫",
+   "en": "I have a friend in Xi'an; I'll ask whether he can help us find a cheap hotel.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "有",
+     "py": "yǒu",
+     "w": "有"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "朋友",
+     "py": "péng you",
+     "w": "朋友"
+    },
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "西",
+     "py": "xī",
+     "w": "西"
+    },
+    {
+     "t": "安",
+     "py": "ān",
+     "w": "安"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "问",
+     "py": "wèn",
+     "w": "问"
+    },
+    {
+     "t": "问",
+     "py": "wèn",
+     "w": "问"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "能不能",
+     "py": "néng bù néng",
+     "w": "能不能"
+    },
+    {
+     "t": "帮",
+     "py": "bāng",
+     "w": "帮"
+    },
+    {
+     "t": "我们",
+     "py": "wǒ men",
+     "w": "我们"
+    },
+    {
+     "t": "找",
+     "py": "zhǎo",
+     "w": "找"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "便宜",
+     "py": "pián yi",
+     "w": "便宜"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "宾馆",
+     "py": "bīn guǎn",
+     "w": "宾馆"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "小明",
+   "en": "Great! Then that's settled.",
+   "tokens": [
+    {
+     "t": "太好了",
+     "py": "tài hǎo le",
+     "g": "very good"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "那",
+     "py": "nà",
+     "w": "那"
+    },
+    {
+     "t": "就",
+     "py": "jiù",
+     "w": "就"
+    },
+    {
+     "t": "这么",
+     "py": "zhè me",
+     "w": "这么"
+    },
+    {
+     "t": "定",
+     "py": "dìng",
+     "w": "定"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q:st-l4-02:1",
+   "type": "choice",
+   "level": "L4",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "Where do they decide to go?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "Xi'an.",
+    "Beijing.",
+    "Shanghai."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "id": "q:st-l4-02:2",
+   "type": "choice",
+   "level": "L4",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "Why do they choose the high-speed train?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "They're afraid of flying.",
+    "The plane tickets are sold out.",
+    "It's cheaper than flying and not too slow."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "id": "q:st-l4-02:3",
+   "type": "choice",
+   "level": "L4",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "Who will help them find a hotel?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "A travel agent.",
+    "David's friend in Xi'an.",
+    "Xiaoming's parents."
+   ],
+   "answerIndex": 1
+  }
+ ]
+}

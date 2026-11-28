@@ -1,0 +1,33 @@
+id: st-l1-02
+kind: dialogue
+level: L1
+title: 在饭店 | At the restaurant
+names: 小明=xiao3 ming2
+---
+服务员: 你好！你们几个{/}人？ | Hello! How many of you are there?
+小明: 两个{/}人。 | Two.
+服务员: 请坐。你们想吃什么？ | Please sit down. What would you like to eat?
+小明: 有米饭吗？ | Do you have rice?
+服务员: 有。我们的鸡蛋也很好吃。 | Yes. Our eggs are very good too.
+小明: 好，要两个米饭，一个鸡蛋。 | OK: two bowls of rice and one egg dish.
+服务员: 你们喝什么？茶还是水？ | What would you like to drink? Tea or water?
+小明: 我们喝茶。 | We'll have tea.
+服务员: 好的，请等一下。 | All right, please wait a moment.
+
+小明: 服务员，多少钱？ | Excuse me, how much is it?
+服务员: 一共三十五块。 | Thirty-five yuan altogether.
+小明: 给你。谢谢！ | Here you are. Thank you!
+服务员: 不客气，再见！ | You're welcome. Goodbye!
+---
+? How many people are eating?
++ Two.
+- One.
+- Four.
+? What do they drink?
++ Tea.
+- Water.
+- Milk.
+? How much do they pay?
++ Thirty-five yuan.
+- Fifteen yuan.
+- Fifty-three yuan.

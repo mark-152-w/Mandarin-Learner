@@ -146,6 +146,7 @@ export interface ContentFiles {
   char?: CharFile
   exercise?: ExerciseFile
   sentences?: SentenceFile
+  story?: Story
   taxonomy?: Taxonomy
   unit?: Unit
   word?: WordFile
@@ -339,6 +340,78 @@ export interface Sentence {
    * Word spans: [start, end, word id] as string offsets into zh; names (names.json) use the name as id.
    */
   w: [number, number, string][]
+}
+/**
+ * An original story or dialogue (src/data/content/stories/*.json), built by tools/stories.mjs from tools/stories/*.txt. Every token is segmented at build time with its dictionary pinyin; validate.mjs re-checks each reading.
+ */
+export interface Story {
+  $schema?: string
+  id: string
+  kind: 'story' | 'dialogue'
+  /**
+   * L1–L6 = HSK 3.0 bands 1–6, L7 = bands 7–9, S1–S3 = Shanghainese.
+   */
+  level: 'L1' | 'L2' | 'L3' | 'L4' | 'L5' | 'L6' | 'L7' | 'S1' | 'S2' | 'S3'
+  title: {
+    zh: string
+    py: string
+    en: string
+  }
+  /**
+   * Names in the text and their readings (from CC-CEDICT or the characters' readings).
+   */
+  names?: {
+    [k: string]: string
+  }
+  /**
+   * @minItems 1
+   */
+  sentences: [
+    {
+      speaker?: string
+      /**
+       * Starts a new paragraph.
+       */
+      para?: boolean
+      en: string
+      /**
+       * @minItems 1
+       */
+      tokens: [Token, ...Token[]]
+    },
+    ...{
+      speaker?: string
+      /**
+       * Starts a new paragraph.
+       */
+      para?: boolean
+      en: string
+      /**
+       * @minItems 1
+       */
+      tokens: [Token, ...Token[]]
+    }[]
+  ]
+  questions: ExerciseItem[]
+}
+export interface Token {
+  /**
+   * The text: a word, a name, or punctuation.
+   */
+  t: string
+  /**
+   * Dictionary pinyin (tone marks, one syllable per character).
+   */
+  py?: string
+  /**
+   * Word id: the simplified form, plus ':2', ':3' for further HSK entries with the same characters.
+   */
+  w?: string
+  /**
+   * Gloss: a contextual one ({=…} in the source), or CC-CEDICT's for a word outside HSK.
+   */
+  g?: string
+  name?: boolean
 }
 export interface Taxonomy {
   $schema?: string

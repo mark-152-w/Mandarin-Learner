@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "story.schema.json",
+  "title": "Story",
+  "description": "An original story or dialogue (src/data/content/stories/*.json), built by tools/stories.mjs from tools/stories/*.txt. Every token is segmented at build time with its dictionary pinyin; validate.mjs re-checks each reading.",
+  "type": "object",
+  "required": ["id", "kind", "level", "title", "sentences", "questions"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {"type": "string"},
+    "id": {"$ref": "common.schema.json#/$defs/id"},
+    "kind": {"enum": ["story", "dialogue"]},
+    "level": {"$ref": "common.schema.json#/$defs/level"},
+    "title": {
+      "type": "object",
+      "required": ["zh", "py", "en"],
+      "additionalProperties": false,
+      "properties": {"zh": {"type": "string"}, "py": {"type": "string"}, "en": {"type": "string"}}
+    },
+    "names": {"type": "object", "additionalProperties": {"type": "string"}, "description": "Names in the text and their readings (from CC-CEDICT or the characters' readings)."},
+    "sentences": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["tokens", "en"],
+        "additionalProperties": false,
+        "properties": {
+          "speaker": {"type": "string"},
+          "para": {"type": "boolean", "description": "Starts a new paragraph."},
+          "en": {"type": "string"},
+          "tokens": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/token"}}
+        }
+      }
+    },
+    "questions": {"type": "array", "items": {"$ref": "exercise.schema.json#/$defs/item"}}
+  },
+  "$defs": {
+    "token": {
+      "type": "object",
+      "required": ["t"],
+      "additionalProperties": false,
+      "properties": {
+        "t": {"type": "string", "description": "The text: a word, a name, or punctuation."},
+        "py": {"type": "string", "description": "Dictionary pinyin (tone marks, one syllable per character)."},
+        "w": {"$ref": "common.schema.json#/$defs/wordId", "description": "The HSK word, when it is one."},
+        "g": {"type": "string", "description": "Gloss: a contextual one ({=…} in the source), or CC-CEDICT's for a word outside HSK."},
+        "name": {"type": "boolean"}
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+id: st-l4-03
+kind: story
+level: L4
+title: 一封信 | A letter
+names: 小明=xiao3 ming2
+---
+亲爱的奶奶： | Dear Grandma,
+您好！好久没给您写信了，您身体怎么样？ | How are you? I haven't written to you for ages. How is your health?
+
+我在上海的生活已经习惯了。 | I've got used to life in Shanghai now.
+刚来的时候，我觉得这里的人说话太快，我经常听不懂。 | When I first came, I found that people here spoke too fast, and I often couldn't understand.
+现在我的工作很顺利，同事们对我也很好。 | Now my work is going smoothly, and my colleagues are very kind to me.
+上个月，我还开始学习上海话。 | Last month I even started learning Shanghainese.
+虽然很难，但是很有意思。 | It's hard, but it's very interesting.
+
+奶奶，我很想念您做的饺子。 | Grandma, I really miss the dumplings you make.
+这里的饺子也不错，可是没有家里的味道。 | The dumplings here aren't bad, but they don't taste like home.
+春节的时候我一定回家看您。 | I'll definitely come home to see you at the Spring Festival.
+请您多注意身体，天冷了，记得多穿衣服。 | Please take care of yourself; it's getting cold, so remember to wrap up warm.
+
+祝您健康快乐！ | Wishing you health and happiness!
+---
+? Where is the writer living?
++ Shanghai.
+- Beijing.
+- Xi'an.
+? What was hard at first?
++ People spoke too fast to understand.
+- The food was too spicy.
+- The work was boring.
+? When will the writer go home?
++ At the Spring Festival.
+- Next week.
+- In the summer.

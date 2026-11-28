@@ -1,0 +1,602 @@
+{
+ "$schema": "../../../../schemas/story.schema.json",
+ "id": "st-l1-01",
+ "kind": "story",
+ "level": "L1",
+ "title": {
+  "zh": "我的家",
+  "py": "wǒ de jiā",
+  "en": "My family"
+ },
+ "names": {
+  "小明": "Xiǎo míng"
+ },
+ "sentences": [
+  {
+   "para": true,
+   "en": "My name is Xiaoming. I'm a student.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "叫",
+     "py": "jiào",
+     "w": "叫"
+    },
+    {
+     "t": "小明",
+     "py": "Xiǎo míng",
+     "name": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "学生",
+     "py": "xué sheng",
+     "w": "学生"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "There are four people in my family: Dad, Mum, my older sister and me.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "家",
+     "py": "jiā",
+     "w": "家"
+    },
+    {
+     "t": "有",
+     "py": "yǒu",
+     "w": "有"
+    },
+    {
+     "t": "四",
+     "py": "sì",
+     "w": "四"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "人",
+     "py": "rén",
+     "w": "人"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "爸爸",
+     "py": "bà ba",
+     "w": "爸爸"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "妈妈",
+     "py": "mā ma",
+     "w": "妈妈"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "姐姐",
+     "py": "jiě jie",
+     "w": "姐姐"
+    },
+    {
+     "t": "和",
+     "py": "hé",
+     "w": "和"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "My dad is a doctor. He works at a hospital.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "爸爸",
+     "py": "bà ba",
+     "w": "爸爸"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "医生",
+     "py": "yī shēng",
+     "w": "医生"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "医院",
+     "py": "yī yuàn",
+     "w": "医院"
+    },
+    {
+     "t": "工作",
+     "py": "gōng zuò",
+     "w": "工作"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "He's very busy and gets home late every day.",
+   "tokens": [
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "很",
+     "py": "hěn",
+     "w": "很"
+    },
+    {
+     "t": "忙",
+     "py": "máng",
+     "w": "忙"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "每",
+     "py": "měi",
+     "w": "每"
+    },
+    {
+     "t": "天",
+     "py": "tiān",
+     "w": "天"
+    },
+    {
+     "t": "很",
+     "py": "hěn",
+     "w": "很"
+    },
+    {
+     "t": "晚",
+     "py": "wǎn",
+     "w": "晚"
+    },
+    {
+     "t": "回家",
+     "py": "huí jiā",
+     "w": "回家"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "My mum is a teacher. She works at a university.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "妈妈",
+     "py": "mā ma",
+     "w": "妈妈"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "老师",
+     "py": "lǎo shī",
+     "w": "老师"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "她",
+     "py": "tā",
+     "w": "她"
+    },
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "大学",
+     "py": "dà xué",
+     "w": "大学"
+    },
+    {
+     "t": "工作",
+     "py": "gōng zuò",
+     "w": "工作"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "She likes reading, and she likes drinking tea too.",
+   "tokens": [
+    {
+     "t": "她",
+     "py": "tā",
+     "w": "她"
+    },
+    {
+     "t": "喜欢",
+     "py": "xǐ huan",
+     "w": "喜欢"
+    },
+    {
+     "t": "看书",
+     "py": "kàn shū",
+     "g": "to read (books); to study"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "也",
+     "py": "yě",
+     "w": "也"
+    },
+    {
+     "t": "喜欢",
+     "py": "xǐ huan",
+     "w": "喜欢"
+    },
+    {
+     "t": "喝茶",
+     "py": "hē chá",
+     "g": "to drink tea"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "My older sister is twenty this year.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "姐姐",
+     "py": "jiě jie",
+     "w": "姐姐"
+    },
+    {
+     "t": "今年",
+     "py": "jīn nián",
+     "w": "今年"
+    },
+    {
+     "t": "二十",
+     "py": "èr shí",
+     "g": "twenty; 20"
+    },
+    {
+     "t": "岁",
+     "py": "suì",
+     "w": "岁"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "She's at university in Beijing, so she isn't at home.",
+   "tokens": [
+    {
+     "t": "她",
+     "py": "tā",
+     "w": "她"
+    },
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "北京",
+     "py": "Běi jīng",
+     "w": "北京"
+    },
+    {
+     "t": "上",
+     "py": "shàng",
+     "w": "上"
+    },
+    {
+     "t": "大学",
+     "py": "dà xué",
+     "w": "大学"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "不",
+     "py": "bù",
+     "w": "不"
+    },
+    {
+     "t": "在家",
+     "py": "zài jiā",
+     "w": "在家"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "I miss her a lot.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "很",
+     "py": "hěn",
+     "w": "很"
+    },
+    {
+     "t": "想",
+     "py": "xiǎng",
+     "w": "想"
+    },
+    {
+     "t": "她",
+     "py": "tā",
+     "w": "她"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "On Saturday she'll phone us.",
+   "tokens": [
+    {
+     "t": "星期六",
+     "py": "Xīng qī liù",
+     "g": "Saturday"
+    },
+    {
+     "t": "她",
+     "py": "tā",
+     "w": "她"
+    },
+    {
+     "t": "会",
+     "py": "huì",
+     "w": "会"
+    },
+    {
+     "t": "给",
+     "py": "gěi",
+     "w": "给"
+    },
+    {
+     "t": "我们",
+     "py": "wǒ men",
+     "w": "我们"
+    },
+    {
+     "t": "打电话",
+     "py": "dǎ diàn huà",
+     "w": "打电话"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "Our home isn't big, but I really like it.",
+   "tokens": [
+    {
+     "t": "我们",
+     "py": "wǒ men",
+     "w": "我们"
+    },
+    {
+     "t": "家",
+     "py": "jiā",
+     "w": "家"
+    },
+    {
+     "t": "不大",
+     "py": "bù dà",
+     "w": "不大"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "但是",
+     "py": "dàn shì",
+     "w": "但是"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "很",
+     "py": "hěn",
+     "w": "很"
+    },
+    {
+     "t": "喜欢",
+     "py": "xǐ huan",
+     "w": "喜欢"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "家",
+     "py": "jiā",
+     "w": "家"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q:st-l1-01:1",
+   "type": "choice",
+   "level": "L1",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "How many people are in Xiaoming's family?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "Five.",
+    "Four.",
+    "Three."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "id": "q:st-l1-01:2",
+   "type": "choice",
+   "level": "L1",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "What does his mother do?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "She's a teacher at a university.",
+    "She's a doctor.",
+    "She's a student."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "id": "q:st-l1-01:3",
+   "type": "choice",
+   "level": "L1",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "Why isn't his sister at home?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "She's at work in a hospital.",
+    "She's on holiday.",
+    "She's at university in Beijing."
+   ],
+   "answerIndex": 2
+  }
+ ]
+}

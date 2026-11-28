@@ -1,0 +1,504 @@
+{
+ "$schema": "../../../../schemas/story.schema.json",
+ "id": "st-l1-02",
+ "kind": "dialogue",
+ "level": "L1",
+ "title": {
+  "zh": "在饭店",
+  "py": "zài fàn diàn",
+  "en": "At the restaurant"
+ },
+ "names": {
+  "小明": "Xiǎo míng"
+ },
+ "sentences": [
+  {
+   "para": true,
+   "speaker": "服务员",
+   "en": "Hello! How many of you are there?",
+   "tokens": [
+    {
+     "t": "你",
+     "py": "nǐ",
+     "w": "你"
+    },
+    {
+     "t": "好",
+     "py": "hǎo",
+     "w": "好"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "你们",
+     "py": "nǐ men",
+     "w": "你们"
+    },
+    {
+     "t": "几",
+     "py": "jǐ",
+     "w": "几"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "人",
+     "py": "rén",
+     "w": "人"
+    },
+    {
+     "t": "？"
+    }
+   ]
+  },
+  {
+   "speaker": "小明",
+   "en": "Two.",
+   "tokens": [
+    {
+     "t": "两",
+     "py": "liǎng",
+     "w": "两"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "人",
+     "py": "rén",
+     "w": "人"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "服务员",
+   "en": "Please sit down. What would you like to eat?",
+   "tokens": [
+    {
+     "t": "请坐",
+     "py": "qǐng zuò",
+     "w": "请坐"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "你们",
+     "py": "nǐ men",
+     "w": "你们"
+    },
+    {
+     "t": "想",
+     "py": "xiǎng",
+     "w": "想"
+    },
+    {
+     "t": "吃",
+     "py": "chī",
+     "w": "吃"
+    },
+    {
+     "t": "什么",
+     "py": "shén me",
+     "w": "什么"
+    },
+    {
+     "t": "？"
+    }
+   ]
+  },
+  {
+   "speaker": "小明",
+   "en": "Do you have rice?",
+   "tokens": [
+    {
+     "t": "有",
+     "py": "yǒu",
+     "w": "有"
+    },
+    {
+     "t": "米饭",
+     "py": "mǐ fàn",
+     "w": "米饭"
+    },
+    {
+     "t": "吗",
+     "py": "ma",
+     "w": "吗"
+    },
+    {
+     "t": "？"
+    }
+   ]
+  },
+  {
+   "speaker": "服务员",
+   "en": "Yes. Our eggs are very good too.",
+   "tokens": [
+    {
+     "t": "有",
+     "py": "yǒu",
+     "w": "有"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "我们",
+     "py": "wǒ men",
+     "w": "我们"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "鸡蛋",
+     "py": "jī dàn",
+     "w": "鸡蛋"
+    },
+    {
+     "t": "也",
+     "py": "yě",
+     "w": "也"
+    },
+    {
+     "t": "很",
+     "py": "hěn",
+     "w": "很"
+    },
+    {
+     "t": "好吃",
+     "py": "hǎo chī",
+     "w": "好吃"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "小明",
+   "en": "OK: two bowls of rice and one egg dish.",
+   "tokens": [
+    {
+     "t": "好",
+     "py": "hǎo",
+     "w": "好"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "要",
+     "py": "yào",
+     "w": "要"
+    },
+    {
+     "t": "两",
+     "py": "liǎng",
+     "w": "两"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "米饭",
+     "py": "mǐ fàn",
+     "w": "米饭"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "鸡蛋",
+     "py": "jī dàn",
+     "w": "鸡蛋"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "服务员",
+   "en": "What would you like to drink? Tea or water?",
+   "tokens": [
+    {
+     "t": "你们",
+     "py": "nǐ men",
+     "w": "你们"
+    },
+    {
+     "t": "喝",
+     "py": "hē",
+     "w": "喝"
+    },
+    {
+     "t": "什么",
+     "py": "shén me",
+     "w": "什么"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "茶",
+     "py": "chá",
+     "w": "茶"
+    },
+    {
+     "t": "还是",
+     "py": "hái shi",
+     "w": "还是"
+    },
+    {
+     "t": "水",
+     "py": "shuǐ",
+     "w": "水"
+    },
+    {
+     "t": "？"
+    }
+   ]
+  },
+  {
+   "speaker": "小明",
+   "en": "We'll have tea.",
+   "tokens": [
+    {
+     "t": "我们",
+     "py": "wǒ men",
+     "w": "我们"
+    },
+    {
+     "t": "喝茶",
+     "py": "hē chá",
+     "g": "to drink tea"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "服务员",
+   "en": "All right, please wait a moment.",
+   "tokens": [
+    {
+     "t": "好",
+     "py": "hǎo",
+     "w": "好"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "请",
+     "py": "qǐng",
+     "w": "请"
+    },
+    {
+     "t": "等一下",
+     "py": "děng yī xià",
+     "g": "to wait a moment"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "speaker": "小明",
+   "en": "Excuse me, how much is it?",
+   "tokens": [
+    {
+     "t": "服务员",
+     "py": "fú wù yuán",
+     "w": "服务员"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "多少",
+     "py": "duō shao",
+     "w": "多少"
+    },
+    {
+     "t": "钱",
+     "py": "qián",
+     "w": "钱"
+    },
+    {
+     "t": "？"
+    }
+   ]
+  },
+  {
+   "speaker": "服务员",
+   "en": "Thirty-five yuan altogether.",
+   "tokens": [
+    {
+     "t": "一共",
+     "py": "yī gòng",
+     "w": "一共"
+    },
+    {
+     "t": "三",
+     "py": "sān",
+     "w": "三"
+    },
+    {
+     "t": "十五",
+     "py": "shí wǔ",
+     "g": "fifteen"
+    },
+    {
+     "t": "块",
+     "py": "kuài",
+     "w": "块"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "小明",
+   "en": "Here you are. Thank you!",
+   "tokens": [
+    {
+     "t": "给",
+     "py": "gěi",
+     "w": "给"
+    },
+    {
+     "t": "你",
+     "py": "nǐ",
+     "w": "你"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "谢谢",
+     "py": "xiè xie",
+     "w": "谢谢"
+    },
+    {
+     "t": "！"
+    }
+   ]
+  },
+  {
+   "speaker": "服务员",
+   "en": "You're welcome. Goodbye!",
+   "tokens": [
+    {
+     "t": "不客气",
+     "py": "bù kè qi",
+     "w": "不客气"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "再见",
+     "py": "zài jiàn",
+     "w": "再见"
+    },
+    {
+     "t": "！"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q:st-l1-02:1",
+   "type": "choice",
+   "level": "L1",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "How many people are eating?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "Two.",
+    "One.",
+    "Four."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "id": "q:st-l1-02:2",
+   "type": "choice",
+   "level": "L1",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "What do they drink?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "Water.",
+    "Milk.",
+    "Tea."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "id": "q:st-l1-02:3",
+   "type": "choice",
+   "level": "L1",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "How much do they pay?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "Fifty-three yuan.",
+    "Thirty-five yuan.",
+    "Fifteen yuan."
+   ],
+   "answerIndex": 1
+  }
+ ]
+}

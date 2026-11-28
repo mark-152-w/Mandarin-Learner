@@ -1,0 +1,33 @@
+id: st-l3-02
+kind: story
+level: L3
+title: 下雨了 | Caught in the rain
+names: 小明=xiao3 ming2
+---
+今天早上天气很好，太阳很大。 | This morning the weather was lovely and the sun was strong.
+我出门的时候，妈妈让我带上雨伞。 | When I went out, Mum told me to take an umbrella.
+我说：“天这么好，不会下雨的。” | I said, "It's so nice out, it won't rain."
+所以我没有带伞就走了。 | So I left without an umbrella.
+
+下午三点多，天突然黑了。 | Just after three in the afternoon, the sky suddenly went dark.
+风越来越大，不一会儿就下起了大雨。 | The wind grew stronger and stronger, and soon it was pouring.
+放学的时候，雨还在下。 | When school finished, it was still raining.
+同学们都有伞，只有我站在门口，不知道怎么办。 | All my classmates had umbrellas; only I stood in the doorway, not knowing what to do.
+
+这时候，我看见妈妈站在学校门口。 | Just then, I saw Mum standing at the school gate.
+她手里拿着一把伞，笑着对我说：“不会下雨的？” | She was holding an umbrella, and said to me with a smile, "It won't rain?"
+我不好意思地笑了。 | I smiled, embarrassed.
+从那天以后，我出门都会看天气预报。 | From that day on, I always check the weather forecast before I go out.
+---
+? What did Mum tell him to take?
++ An umbrella.
+- A coat.
+- His lunch.
+? Who came to the school gate?
++ His mother.
+- His father.
+- A classmate.
+? What does he do now before going out?
++ Checks the weather forecast.
+- Takes two umbrellas.
+- Asks his classmates.

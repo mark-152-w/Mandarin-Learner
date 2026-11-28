@@ -1,0 +1,672 @@
+{
+ "$schema": "../../../../schemas/story.schema.json",
+ "id": "st-l3-01",
+ "kind": "dialogue",
+ "level": "L3",
+ "title": {
+  "zh": "找房子",
+  "py": "zhǎo fáng zi",
+  "en": "Looking for a flat"
+ },
+ "names": {
+  "大卫": "Dà wèi"
+ },
+ "sentences": [
+  {
+   "para": true,
+   "speaker": "大卫",
+   "en": "Hello, I saw online that your flat is for rent.",
+   "tokens": [
+    {
+     "t": "您",
+     "py": "nín",
+     "w": "您"
+    },
+    {
+     "t": "好",
+     "py": "hǎo",
+     "w": "好"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "网上",
+     "py": "wǎng shàng",
+     "w": "网上"
+    },
+    {
+     "t": "看到",
+     "py": "kàn dào",
+     "w": "看到"
+    },
+    {
+     "t": "您",
+     "py": "nín",
+     "w": "您"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "房子",
+     "py": "fáng zi",
+     "w": "房子"
+    },
+    {
+     "t": "要",
+     "py": "yào",
+     "w": "要"
+    },
+    {
+     "t": "出租",
+     "py": "chū zū",
+     "w": "出租"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "房东",
+   "en": "That's right. When would you like to come and see it?",
+   "tokens": [
+    {
+     "t": "对",
+     "py": "duì",
+     "w": "对"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "你",
+     "py": "nǐ",
+     "w": "你"
+    },
+    {
+     "t": "想",
+     "py": "xiǎng",
+     "w": "想"
+    },
+    {
+     "t": "什么",
+     "py": "shén me",
+     "w": "什么"
+    },
+    {
+     "t": "时候",
+     "py": "shí hou",
+     "w": "时候"
+    },
+    {
+     "t": "来",
+     "py": "lái",
+     "w": "来"
+    },
+    {
+     "t": "看",
+     "py": "kàn",
+     "w": "看"
+    },
+    {
+     "t": "看",
+     "py": "kàn",
+     "w": "看"
+    },
+    {
+     "t": "？"
+    }
+   ]
+  },
+  {
+   "speaker": "大卫",
+   "en": "Is this afternoon all right?",
+   "tokens": [
+    {
+     "t": "今天",
+     "py": "jīn tiān",
+     "w": "今天"
+    },
+    {
+     "t": "下午",
+     "py": "xià wǔ",
+     "w": "下午"
+    },
+    {
+     "t": "可以",
+     "py": "kě yǐ",
+     "w": "可以"
+    },
+    {
+     "t": "吗",
+     "py": "ma",
+     "w": "吗"
+    },
+    {
+     "t": "？"
+    }
+   ]
+  },
+  {
+   "speaker": "房东",
+   "en": "Yes, let's say three o'clock.",
+   "tokens": [
+    {
+     "t": "可以",
+     "py": "kě yǐ",
+     "w": "可以"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "三",
+     "py": "sān",
+     "w": "三"
+    },
+    {
+     "t": "点",
+     "py": "diǎn",
+     "w": "点"
+    },
+    {
+     "t": "吧",
+     "py": "ba",
+     "w": "吧"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "speaker": "房东",
+   "en": "This is the flat: two rooms, a kitchen and a bathroom.",
+   "tokens": [
+    {
+     "t": "这",
+     "py": "zhè",
+     "w": "这"
+    },
+    {
+     "t": "就是",
+     "py": "jiù shì",
+     "w": "就是"
+    },
+    {
+     "t": "房子",
+     "py": "fáng zi",
+     "w": "房子"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "两",
+     "py": "liǎng",
+     "w": "两"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "房间",
+     "py": "fáng jiān",
+     "w": "房间"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "厨房",
+     "py": "chú fáng",
+     "w": "厨房"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "洗手间",
+     "py": "xǐ shǒu jiān",
+     "w": "洗手间"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "大卫",
+   "en": "The rooms are bigger than I expected, and very clean.",
+   "tokens": [
+    {
+     "t": "房间",
+     "py": "fáng jiān",
+     "w": "房间"
+    },
+    {
+     "t": "比",
+     "py": "bǐ",
+     "w": "比"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "想",
+     "py": "xiǎng",
+     "w": "想"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "大",
+     "py": "dà",
+     "w": "大"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "也",
+     "py": "yě",
+     "w": "也"
+    },
+    {
+     "t": "很",
+     "py": "hěn",
+     "w": "很"
+    },
+    {
+     "t": "干净",
+     "py": "gān jìng",
+     "w": "干净"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "大卫",
+   "en": "Is it far from the metro station?",
+   "tokens": [
+    {
+     "t": "离",
+     "py": "lí",
+     "w": "离"
+    },
+    {
+     "t": "地铁站",
+     "py": "dì tiě zhàn",
+     "w": "地铁站"
+    },
+    {
+     "t": "远",
+     "py": "yuǎn",
+     "w": "远"
+    },
+    {
+     "t": "吗",
+     "py": "ma",
+     "w": "吗"
+    },
+    {
+     "t": "？"
+    }
+   ]
+  },
+  {
+   "speaker": "房东",
+   "en": "Not far, only five minutes on foot.",
+   "tokens": [
+    {
+     "t": "不",
+     "py": "bù",
+     "w": "不"
+    },
+    {
+     "t": "远",
+     "py": "yuǎn",
+     "w": "远"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "走路",
+     "py": "zǒu lù",
+     "w": "走路"
+    },
+    {
+     "t": "只要",
+     "py": "zhǐ yào",
+     "w": "只要"
+    },
+    {
+     "t": "五",
+     "py": "wǔ",
+     "w": "五"
+    },
+    {
+     "t": "分钟",
+     "py": "fēn zhōng",
+     "w": "分钟"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "大卫",
+   "en": "How much is the rent a month?",
+   "tokens": [
+    {
+     "t": "房租",
+     "py": "fáng zū",
+     "w": "房租"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "月",
+     "py": "yuè",
+     "w": "月"
+    },
+    {
+     "t": "多少",
+     "py": "duō shao",
+     "w": "多少"
+    },
+    {
+     "t": "钱",
+     "py": "qián",
+     "w": "钱"
+    },
+    {
+     "t": "？"
+    }
+   ]
+  },
+  {
+   "speaker": "房东",
+   "en": "Three thousand five hundred.",
+   "tokens": [
+    {
+     "t": "三",
+     "py": "sān",
+     "w": "三"
+    },
+    {
+     "t": "千",
+     "py": "qiān",
+     "w": "千"
+    },
+    {
+     "t": "五",
+     "py": "wǔ",
+     "w": "五"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "大卫",
+   "en": "Could it be a bit cheaper? I'm a student.",
+   "tokens": [
+    {
+     "t": "能不能",
+     "py": "néng bù néng",
+     "w": "能不能"
+    },
+    {
+     "t": "便宜",
+     "py": "pián yi",
+     "w": "便宜"
+    },
+    {
+     "t": "一点儿",
+     "py": "yī diǎn r",
+     "w": "一点儿"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "学生",
+     "py": "xué sheng",
+     "w": "学生"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "房东",
+   "en": "If you stay for a year, then three thousand two hundred.",
+   "tokens": [
+    {
+     "t": "如果",
+     "py": "rú guǒ",
+     "w": "如果"
+    },
+    {
+     "t": "你",
+     "py": "nǐ",
+     "w": "你"
+    },
+    {
+     "t": "住",
+     "py": "zhù",
+     "w": "住"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "年",
+     "py": "nián",
+     "w": "年"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "就",
+     "py": "jiù",
+     "w": "就"
+    },
+    {
+     "t": "三",
+     "py": "sān",
+     "w": "三"
+    },
+    {
+     "t": "千",
+     "py": "qiān",
+     "w": "千"
+    },
+    {
+     "t": "二",
+     "py": "èr",
+     "w": "二"
+    },
+    {
+     "t": "吧",
+     "py": "ba",
+     "w": "吧"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "大卫",
+   "en": "OK, then I'll take it.",
+   "tokens": [
+    {
+     "t": "好",
+     "py": "hǎo",
+     "w": "好"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "那",
+     "py": "nà",
+     "w": "那"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "就",
+     "py": "jiù",
+     "w": "就"
+    },
+    {
+     "t": "租",
+     "py": "zū",
+     "w": "租"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q:st-l3-01:1",
+   "type": "choice",
+   "level": "L3",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "What does David think of the rooms?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "Too small.",
+    "Dirty.",
+    "Bigger than he expected, and clean."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "id": "q:st-l3-01:2",
+   "type": "choice",
+   "level": "L3",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "How far is the metro?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "Fifteen minutes on foot.",
+    "Five minutes on foot.",
+    "Half an hour by bus."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "id": "q:st-l3-01:3",
+   "type": "choice",
+   "level": "L3",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "Why does the rent go down?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "He agrees to stay for a year.",
+    "He's a friend of the landlord.",
+    "The flat is old."
+   ],
+   "answerIndex": 0
+  }
+ ]
+}

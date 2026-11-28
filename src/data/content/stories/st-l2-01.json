@@ -1,0 +1,709 @@
+{
+ "$schema": "../../../../schemas/story.schema.json",
+ "id": "st-l2-01",
+ "kind": "story",
+ "level": "L2",
+ "title": {
+  "zh": "新朋友",
+  "py": "xīn péng you",
+  "en": "A new friend"
+ },
+ "names": {
+  "小明": "Xiǎo míng",
+  "大卫": "Dà wèi"
+ },
+ "sentences": [
+  {
+   "para": true,
+   "en": "This term a new student joined our class.",
+   "tokens": [
+    {
+     "t": "这",
+     "py": "zhè",
+     "w": "这"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "学期",
+     "py": "xué qī",
+     "w": "学期"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我们",
+     "py": "wǒ men",
+     "w": "我们"
+    },
+    {
+     "t": "班",
+     "py": "bān",
+     "w": "班"
+    },
+    {
+     "t": "来",
+     "py": "lái",
+     "w": "来"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "新",
+     "py": "xīn",
+     "w": "新"
+    },
+    {
+     "t": "同学",
+     "py": "tóng xué",
+     "w": "同学"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "His name is David; he comes from Britain.",
+   "tokens": [
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "叫",
+     "py": "jiào",
+     "w": "叫"
+    },
+    {
+     "t": "大卫",
+     "py": "Dà wèi",
+     "name": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "从",
+     "py": "cóng",
+     "w": "从"
+    },
+    {
+     "t": "英国",
+     "py": "Yīng guó",
+     "g": "United Kingdom (UK); Britain"
+    },
+    {
+     "t": "来",
+     "py": "lái",
+     "w": "来"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "David is tall, with big eyes, and he laughs a lot.",
+   "tokens": [
+    {
+     "t": "大卫",
+     "py": "Dà wèi",
+     "name": true
+    },
+    {
+     "t": "个子",
+     "py": "gè zi",
+     "w": "个子"
+    },
+    {
+     "t": "很",
+     "py": "hěn",
+     "w": "很"
+    },
+    {
+     "t": "高",
+     "py": "gāo",
+     "w": "高"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "眼睛",
+     "py": "yǎn jing",
+     "w": "眼睛"
+    },
+    {
+     "t": "很",
+     "py": "hěn",
+     "w": "很"
+    },
+    {
+     "t": "大",
+     "py": "dà",
+     "w": "大"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "非常",
+     "py": "fēi cháng",
+     "w": "非常"
+    },
+    {
+     "t": "爱",
+     "py": "ài",
+     "w": "爱"
+    },
+    {
+     "t": "笑",
+     "py": "xiào",
+     "w": "笑"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "On the first day, the teacher had David sit next to me.",
+   "tokens": [
+    {
+     "t": "第一",
+     "py": "dì yī",
+     "g": "first"
+    },
+    {
+     "t": "天",
+     "py": "tiān",
+     "w": "天"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "老师",
+     "py": "lǎo shī",
+     "w": "老师"
+    },
+    {
+     "t": "让",
+     "py": "ràng",
+     "w": "让"
+    },
+    {
+     "t": "大卫",
+     "py": "Dà wèi",
+     "name": true
+    },
+    {
+     "t": "坐",
+     "py": "zuò",
+     "w": "坐"
+    },
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "旁边",
+     "py": "páng biān",
+     "w": "旁边"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "His Chinese isn't very good yet, but he works hard.",
+   "tokens": [
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "汉语",
+     "py": "Hàn yǔ",
+     "w": "汉语"
+    },
+    {
+     "t": "说",
+     "py": "shuō",
+     "w": "说"
+    },
+    {
+     "t": "得",
+     "py": "de",
+     "w": "得"
+    },
+    {
+     "t": "不太好",
+     "py": "bù tài hǎo",
+     "g": "not so good"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "但是",
+     "py": "dàn shì",
+     "w": "但是"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "很",
+     "py": "hěn",
+     "w": "很"
+    },
+    {
+     "t": "努力",
+     "py": "nǔ lì",
+     "w": "努力"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "In class, whenever there's something he doesn't understand, he asks me.",
+   "tokens": [
+    {
+     "t": "上课",
+     "py": "shàng kè",
+     "w": "上课"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "时候",
+     "py": "shí hou",
+     "w": "时候"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "有",
+     "py": "yǒu",
+     "w": "有"
+    },
+    {
+     "t": "不",
+     "py": "bù",
+     "w": "不"
+    },
+    {
+     "t": "懂",
+     "py": "dǒng",
+     "w": "懂"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "地方",
+     "py": "dì fang",
+     "w": "地方"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "就",
+     "py": "jiù",
+     "w": "就"
+    },
+    {
+     "t": "问",
+     "py": "wèn",
+     "w": "问"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "After class we went to the canteen together to eat.",
+   "tokens": [
+    {
+     "t": "下课",
+     "py": "xià kè",
+     "w": "下课"
+    },
+    {
+     "t": "以后",
+     "py": "yǐ hòu",
+     "w": "以后"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我们",
+     "py": "wǒ men",
+     "w": "我们"
+    },
+    {
+     "t": "一起",
+     "py": "yī qǐ",
+     "w": "一起"
+    },
+    {
+     "t": "去",
+     "py": "qù",
+     "w": "去"
+    },
+    {
+     "t": "食堂",
+     "py": "shí táng",
+     "w": "食堂"
+    },
+    {
+     "t": "吃饭",
+     "py": "chī fàn",
+     "w": "吃饭"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "It was David's first time using chopsticks, and he found it hard.",
+   "tokens": [
+    {
+     "t": "大卫",
+     "py": "Dà wèi",
+     "name": true
+    },
+    {
+     "t": "第一次",
+     "py": "dì yī cì",
+     "g": "the first time; for the first time"
+    },
+    {
+     "t": "用",
+     "py": "yòng",
+     "w": "用"
+    },
+    {
+     "t": "筷子",
+     "py": "kuài zi",
+     "w": "筷子"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "觉得",
+     "py": "jué de",
+     "w": "觉得"
+    },
+    {
+     "t": "很",
+     "py": "hěn",
+     "w": "很"
+    },
+    {
+     "t": "难",
+     "py": "nán",
+     "w": "难"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "I showed him how, and he learned quickly.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "教",
+     "py": "jiāo",
+     "w": "教"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "怎么",
+     "py": "zěn me",
+     "w": "怎么"
+    },
+    {
+     "t": "用",
+     "py": "yòng",
+     "w": "用"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "很",
+     "py": "hěn",
+     "w": "很"
+    },
+    {
+     "t": "快",
+     "py": "kuài",
+     "w": "快"
+    },
+    {
+     "t": "就",
+     "py": "jiù",
+     "w": "就"
+    },
+    {
+     "t": "学会",
+     "py": "xué huì",
+     "w": "学会"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "Now we're good friends.",
+   "tokens": [
+    {
+     "t": "现在",
+     "py": "xiàn zài",
+     "w": "现在"
+    },
+    {
+     "t": "我们",
+     "py": "wǒ men",
+     "w": "我们"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "好",
+     "py": "hǎo",
+     "w": "好"
+    },
+    {
+     "t": "朋友",
+     "py": "péng you",
+     "w": "朋友"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "I help him study Chinese, and he helps me study English.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "帮",
+     "py": "bāng",
+     "w": "帮"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "学习",
+     "py": "xué xí",
+     "w": "学习"
+    },
+    {
+     "t": "汉语",
+     "py": "Hàn yǔ",
+     "w": "汉语"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "帮",
+     "py": "bāng",
+     "w": "帮"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "学习",
+     "py": "xué xí",
+     "w": "学习"
+    },
+    {
+     "t": "英语",
+     "py": "Yīng yǔ",
+     "w": "英语"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q:st-l2-01:1",
+   "type": "choice",
+   "level": "L2",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "Where does David come from?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "Britain.",
+    "America.",
+    "Beijing."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "id": "q:st-l2-01:2",
+   "type": "choice",
+   "level": "L2",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "What did David find hard on the first day?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "Finding the classroom.",
+    "Understanding the teacher.",
+    "Using chopsticks."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "id": "q:st-l2-01:3",
+   "type": "choice",
+   "level": "L2",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "How do they help each other?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "They do each other's homework.",
+    "They teach each other Chinese and English.",
+    "They cook for each other."
+   ],
+   "answerIndex": 1
+  }
+ ]
+}

@@ -1,0 +1,780 @@
+{
+ "$schema": "../../../../schemas/story.schema.json",
+ "id": "st-l3-02",
+ "kind": "story",
+ "level": "L3",
+ "title": {
+  "zh": "下雨了",
+  "py": "xià yǔ le",
+  "en": "Caught in the rain"
+ },
+ "names": {
+  "小明": "Xiǎo míng"
+ },
+ "sentences": [
+  {
+   "para": true,
+   "en": "This morning the weather was lovely and the sun was strong.",
+   "tokens": [
+    {
+     "t": "今天",
+     "py": "jīn tiān",
+     "w": "今天"
+    },
+    {
+     "t": "早上",
+     "py": "zǎo shang",
+     "w": "早上"
+    },
+    {
+     "t": "天气",
+     "py": "tiān qì",
+     "w": "天气"
+    },
+    {
+     "t": "很",
+     "py": "hěn",
+     "w": "很"
+    },
+    {
+     "t": "好",
+     "py": "hǎo",
+     "w": "好"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "太阳",
+     "py": "tài yang",
+     "w": "太阳"
+    },
+    {
+     "t": "很",
+     "py": "hěn",
+     "w": "很"
+    },
+    {
+     "t": "大",
+     "py": "dà",
+     "w": "大"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "When I went out, Mum told me to take an umbrella.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "出门",
+     "py": "chū mén",
+     "w": "出门"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "时候",
+     "py": "shí hou",
+     "w": "时候"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "妈妈",
+     "py": "mā ma",
+     "w": "妈妈"
+    },
+    {
+     "t": "让",
+     "py": "ràng",
+     "w": "让"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "带",
+     "py": "dài",
+     "w": "带"
+    },
+    {
+     "t": "上",
+     "py": "shàng",
+     "w": "上"
+    },
+    {
+     "t": "雨伞",
+     "py": "yǔ sǎn",
+     "g": "umbrella"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "I said, \"It's so nice out, it won't rain.\"",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "说",
+     "py": "shuō",
+     "w": "说"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "天",
+     "py": "tiān",
+     "w": "天"
+    },
+    {
+     "t": "这么",
+     "py": "zhè me",
+     "w": "这么"
+    },
+    {
+     "t": "好",
+     "py": "hǎo",
+     "w": "好"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "不",
+     "py": "bù",
+     "w": "不"
+    },
+    {
+     "t": "会",
+     "py": "huì",
+     "w": "会"
+    },
+    {
+     "t": "下雨",
+     "py": "xià yǔ",
+     "w": "下雨"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "en": "So I left without an umbrella.",
+   "tokens": [
+    {
+     "t": "所以",
+     "py": "suǒ yǐ",
+     "w": "所以"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "没有",
+     "py": "méi yǒu",
+     "w": "没有"
+    },
+    {
+     "t": "带",
+     "py": "dài",
+     "w": "带"
+    },
+    {
+     "t": "伞",
+     "py": "sǎn",
+     "w": "伞"
+    },
+    {
+     "t": "就",
+     "py": "jiù",
+     "w": "就"
+    },
+    {
+     "t": "走",
+     "py": "zǒu",
+     "w": "走"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "Just after three in the afternoon, the sky suddenly went dark.",
+   "tokens": [
+    {
+     "t": "下午",
+     "py": "xià wǔ",
+     "w": "下午"
+    },
+    {
+     "t": "三",
+     "py": "sān",
+     "w": "三"
+    },
+    {
+     "t": "点",
+     "py": "diǎn",
+     "w": "点"
+    },
+    {
+     "t": "多",
+     "py": "duō",
+     "w": "多"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "天",
+     "py": "tiān",
+     "w": "天"
+    },
+    {
+     "t": "突然",
+     "py": "tū rán",
+     "w": "突然"
+    },
+    {
+     "t": "黑",
+     "py": "hēi",
+     "w": "黑"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "The wind grew stronger and stronger, and soon it was pouring.",
+   "tokens": [
+    {
+     "t": "风",
+     "py": "fēng",
+     "w": "风"
+    },
+    {
+     "t": "越来越",
+     "py": "yuè lái yuè",
+     "w": "越来越"
+    },
+    {
+     "t": "大",
+     "py": "dà",
+     "w": "大"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "不一会儿",
+     "py": "bù yī huì r",
+     "w": "不一会儿"
+    },
+    {
+     "t": "就",
+     "py": "jiù",
+     "w": "就"
+    },
+    {
+     "t": "下",
+     "py": "xià",
+     "w": "下"
+    },
+    {
+     "t": "起",
+     "py": "qǐ",
+     "w": "起"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "大雨",
+     "py": "dà yǔ",
+     "g": "heavy rain"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "When school finished, it was still raining.",
+   "tokens": [
+    {
+     "t": "放学",
+     "py": "fàng xué",
+     "w": "放学"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "时候",
+     "py": "shí hou",
+     "w": "时候"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "雨",
+     "py": "yǔ",
+     "w": "雨"
+    },
+    {
+     "t": "还",
+     "py": "hái",
+     "w": "还"
+    },
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "下",
+     "py": "xià",
+     "w": "下"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "All my classmates had umbrellas; only I stood in the doorway, not knowing what to do.",
+   "tokens": [
+    {
+     "t": "同学",
+     "py": "tóng xué",
+     "w": "同学"
+    },
+    {
+     "t": "们",
+     "py": "men",
+     "w": "们"
+    },
+    {
+     "t": "都",
+     "py": "dōu",
+     "w": "都"
+    },
+    {
+     "t": "有",
+     "py": "yǒu",
+     "w": "有"
+    },
+    {
+     "t": "伞",
+     "py": "sǎn",
+     "w": "伞"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "只有",
+     "py": "zhǐ yǒu",
+     "w": "只有"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "站",
+     "py": "zhàn",
+     "w": "站"
+    },
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "门口",
+     "py": "mén kǒu",
+     "w": "门口"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "不",
+     "py": "bù",
+     "w": "不"
+    },
+    {
+     "t": "知道",
+     "py": "zhī dào",
+     "w": "知道"
+    },
+    {
+     "t": "怎么办",
+     "py": "zěn me bàn",
+     "w": "怎么办"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "Just then, I saw Mum standing at the school gate.",
+   "tokens": [
+    {
+     "t": "这时候",
+     "py": "zhè shí hou",
+     "w": "这时候"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "看见",
+     "py": "kàn jiàn",
+     "w": "看见"
+    },
+    {
+     "t": "妈妈",
+     "py": "mā ma",
+     "w": "妈妈"
+    },
+    {
+     "t": "站",
+     "py": "zhàn",
+     "w": "站"
+    },
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "学校",
+     "py": "xué xiào",
+     "w": "学校"
+    },
+    {
+     "t": "门口",
+     "py": "mén kǒu",
+     "w": "门口"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "She was holding an umbrella, and said to me with a smile, \"It won't rain?\"",
+   "tokens": [
+    {
+     "t": "她",
+     "py": "tā",
+     "w": "她"
+    },
+    {
+     "t": "手里",
+     "py": "shǒu lǐ",
+     "w": "手里"
+    },
+    {
+     "t": "拿",
+     "py": "ná",
+     "w": "拿"
+    },
+    {
+     "t": "着",
+     "py": "zhe",
+     "w": "着"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "把",
+     "py": "bǎ",
+     "w": "把"
+    },
+    {
+     "t": "伞",
+     "py": "sǎn",
+     "w": "伞"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "笑",
+     "py": "xiào",
+     "w": "笑"
+    },
+    {
+     "t": "着",
+     "py": "zhe",
+     "w": "着"
+    },
+    {
+     "t": "对",
+     "py": "duì",
+     "w": "对"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "说",
+     "py": "shuō",
+     "w": "说"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "不",
+     "py": "bù",
+     "w": "不"
+    },
+    {
+     "t": "会",
+     "py": "huì",
+     "w": "会"
+    },
+    {
+     "t": "下雨",
+     "py": "xià yǔ",
+     "w": "下雨"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "en": "I smiled, embarrassed.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "不好意思",
+     "py": "bù hǎo yì si",
+     "w": "不好意思"
+    },
+    {
+     "t": "地",
+     "py": "de",
+     "w": "地"
+    },
+    {
+     "t": "笑",
+     "py": "xiào",
+     "w": "笑"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "From that day on, I always check the weather forecast before I go out.",
+   "tokens": [
+    {
+     "t": "从",
+     "py": "cóng",
+     "w": "从"
+    },
+    {
+     "t": "那",
+     "py": "nà",
+     "w": "那"
+    },
+    {
+     "t": "天",
+     "py": "tiān",
+     "w": "天"
+    },
+    {
+     "t": "以后",
+     "py": "yǐ hòu",
+     "w": "以后"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "出门",
+     "py": "chū mén",
+     "w": "出门"
+    },
+    {
+     "t": "都",
+     "py": "dōu",
+     "w": "都"
+    },
+    {
+     "t": "会",
+     "py": "huì",
+     "w": "会"
+    },
+    {
+     "t": "看",
+     "py": "kàn",
+     "w": "看"
+    },
+    {
+     "t": "天气预报",
+     "py": "tiān qì yù bào",
+     "g": "weather forecast"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q:st-l3-02:1",
+   "type": "choice",
+   "level": "L3",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "What did Mum tell him to take?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "His lunch.",
+    "An umbrella.",
+    "A coat."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "id": "q:st-l3-02:2",
+   "type": "choice",
+   "level": "L3",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "Who came to the school gate?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "His mother.",
+    "His father.",
+    "A classmate."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "id": "q:st-l3-02:3",
+   "type": "choice",
+   "level": "L3",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "What does he do now before going out?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "Takes two umbrellas.",
+    "Asks his classmates.",
+    "Checks the weather forecast."
+   ],
+   "answerIndex": 2
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+id: st-l2-04
+kind: dialogue
+level: L2
+title: 看病 | At the doctor's
+---
+医生: 你哪儿不舒服？ | What's the matter?
+病人: 我头疼，还有一点儿发烧。 | I have a headache, and a bit of a fever.
+医生: 什么时候开始的？ | When did it start?
+病人: 昨天晚上。今天早上更疼了。 | Last night. This morning it got worse.
+医生: 你咳嗽吗？ | Do you have a cough?
+病人: 有一点儿。 | A little.
+医生: 我看看……你感冒了，不要紧。 | Let me have a look… You've caught a cold. It's nothing serious.
+病人: 要吃药吗？ | Do I need to take medicine?
+医生: 这个药一天吃三次，每次两片。 | Take this medicine three times a day, two tablets each time.
+医生: 多喝水，多休息，这几天别去上班了。 | Drink plenty of water, get lots of rest, and don't go to work for the next few days.
+病人: 好的，谢谢医生。 | All right, thank you, doctor.
+---
+? What is wrong with the patient?
++ A cold.
+- A broken arm.
+- A stomach ache.
+? How often should the medicine be taken?
++ Three times a day.
+- Twice a day.
+- Once a day.
+? What else does the doctor advise?
++ Drink water, rest and stay off work.
+- Go to work but drink tea.
+- Come back tomorrow.

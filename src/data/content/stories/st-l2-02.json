@@ -1,0 +1,634 @@
+{
+ "$schema": "../../../../schemas/story.schema.json",
+ "id": "st-l2-02",
+ "kind": "dialogue",
+ "level": "L2",
+ "title": {
+  "zh": "买火车票",
+  "py": "mǎi huǒ chē piào",
+  "en": "Buying a train ticket"
+ },
+ "names": {
+  "大卫": "Dà wèi"
+ },
+ "sentences": [
+  {
+   "para": true,
+   "speaker": "大卫",
+   "en": "Hello, I'd like to buy a train ticket to Beijing.",
+   "tokens": [
+    {
+     "t": "你",
+     "py": "nǐ",
+     "w": "你"
+    },
+    {
+     "t": "好",
+     "py": "hǎo",
+     "w": "好"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "想",
+     "py": "xiǎng",
+     "w": "想"
+    },
+    {
+     "t": "买",
+     "py": "mǎi",
+     "w": "买"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "张",
+     "py": "zhāng",
+     "w": "张"
+    },
+    {
+     "t": "去",
+     "py": "qù",
+     "w": "去"
+    },
+    {
+     "t": "北京",
+     "py": "Běi jīng",
+     "w": "北京"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "火车票",
+     "py": "huǒ chē piào",
+     "g": "train ticket"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "工作人员",
+   "en": "Which day are you travelling?",
+   "tokens": [
+    {
+     "t": "您",
+     "py": "nín",
+     "w": "您"
+    },
+    {
+     "t": "哪",
+     "py": "nǎ",
+     "w": "哪"
+    },
+    {
+     "t": "天",
+     "py": "tiān",
+     "w": "天"
+    },
+    {
+     "t": "走",
+     "py": "zǒu",
+     "w": "走"
+    },
+    {
+     "t": "？"
+    }
+   ]
+  },
+  {
+   "speaker": "大卫",
+   "en": "Tomorrow morning. Are there tickets?",
+   "tokens": [
+    {
+     "t": "明天",
+     "py": "míng tiān",
+     "w": "明天"
+    },
+    {
+     "t": "上午",
+     "py": "shàng wǔ",
+     "w": "上午"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "有",
+     "py": "yǒu",
+     "w": "有"
+    },
+    {
+     "t": "票",
+     "py": "piào",
+     "w": "票"
+    },
+    {
+     "t": "吗",
+     "py": "ma",
+     "w": "吗"
+    },
+    {
+     "t": "？"
+    }
+   ]
+  },
+  {
+   "speaker": "工作人员",
+   "en": "There's one at nine tomorrow morning, and there are still tickets.",
+   "tokens": [
+    {
+     "t": "明天",
+     "py": "míng tiān",
+     "w": "明天"
+    },
+    {
+     "t": "上午",
+     "py": "shàng wǔ",
+     "w": "上午"
+    },
+    {
+     "t": "九",
+     "py": "jiǔ",
+     "w": "九"
+    },
+    {
+     "t": "点",
+     "py": "diǎn",
+     "w": "点"
+    },
+    {
+     "t": "有",
+     "py": "yǒu",
+     "w": "有"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "趟",
+     "py": "tàng",
+     "w": "趟"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "还有",
+     "py": "hái yǒu",
+     "w": "还有"
+    },
+    {
+     "t": "票",
+     "py": "piào",
+     "w": "票"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "大卫",
+   "en": "How long does the train take?",
+   "tokens": [
+    {
+     "t": "坐",
+     "py": "zuò",
+     "w": "坐"
+    },
+    {
+     "t": "火车",
+     "py": "huǒ chē",
+     "w": "火车"
+    },
+    {
+     "t": "要",
+     "py": "yào",
+     "w": "要"
+    },
+    {
+     "t": "多",
+     "py": "duō",
+     "w": "多"
+    },
+    {
+     "t": "长",
+     "py": "cháng",
+     "w": "长"
+    },
+    {
+     "t": "时间",
+     "py": "shí jiān",
+     "w": "时间"
+    },
+    {
+     "t": "？"
+    }
+   ]
+  },
+  {
+   "speaker": "工作人员",
+   "en": "About five hours.",
+   "tokens": [
+    {
+     "t": "大概",
+     "py": "dà gài",
+     "w": "大概"
+    },
+    {
+     "t": "五",
+     "py": "wǔ",
+     "w": "五"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "小时",
+     "py": "xiǎo shí",
+     "w": "小时"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "大卫",
+   "en": "How much is a ticket?",
+   "tokens": [
+    {
+     "t": "票",
+     "py": "piào",
+     "w": "票"
+    },
+    {
+     "t": "多少",
+     "py": "duō shao",
+     "w": "多少"
+    },
+    {
+     "t": "钱",
+     "py": "qián",
+     "w": "钱"
+    },
+    {
+     "t": "？"
+    }
+   ]
+  },
+  {
+   "speaker": "工作人员",
+   "en": "Five hundred and fifty yuan.",
+   "tokens": [
+    {
+     "t": "五",
+     "py": "wǔ",
+     "w": "五"
+    },
+    {
+     "t": "百",
+     "py": "bǎi",
+     "w": "百"
+    },
+    {
+     "t": "五十",
+     "py": "wǔ shí",
+     "g": "fifty"
+    },
+    {
+     "t": "块",
+     "py": "kuài",
+     "w": "块"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "speaker": "大卫",
+   "en": "OK, I'll take one. Can I pay with my phone?",
+   "tokens": [
+    {
+     "t": "好",
+     "py": "hǎo",
+     "w": "好"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "要",
+     "py": "yào",
+     "w": "要"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "张",
+     "py": "zhāng",
+     "w": "张"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "可以",
+     "py": "kě yǐ",
+     "w": "可以"
+    },
+    {
+     "t": "用",
+     "py": "yòng",
+     "w": "用"
+    },
+    {
+     "t": "手机",
+     "py": "shǒu jī",
+     "w": "手机"
+    },
+    {
+     "t": "付钱",
+     "py": "fù qián",
+     "g": "to pay"
+    },
+    {
+     "t": "吗",
+     "py": "ma",
+     "w": "吗"
+    },
+    {
+     "t": "？"
+    }
+   ]
+  },
+  {
+   "speaker": "工作人员",
+   "en": "Yes. Please let me see your passport.",
+   "tokens": [
+    {
+     "t": "可以",
+     "py": "kě yǐ",
+     "w": "可以"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "请",
+     "py": "qǐng",
+     "w": "请"
+    },
+    {
+     "t": "给",
+     "py": "gěi",
+     "w": "给"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "看",
+     "py": "kàn",
+     "w": "看"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "下",
+     "py": "xià",
+     "w": "下"
+    },
+    {
+     "t": "您",
+     "py": "nín",
+     "w": "您"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "护照",
+     "py": "hù zhào",
+     "w": "护照",
+     "g": "passport"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "大卫",
+   "en": "Here you are.",
+   "tokens": [
+    {
+     "t": "给",
+     "py": "gěi",
+     "w": "给"
+    },
+    {
+     "t": "您",
+     "py": "nín",
+     "w": "您"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "工作人员",
+   "en": "Here's your ticket. The train leaves from gate three; don't be late.",
+   "tokens": [
+    {
+     "t": "这",
+     "py": "zhè",
+     "w": "这"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "您",
+     "py": "nín",
+     "w": "您"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "票",
+     "py": "piào",
+     "w": "票"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "车站",
+     "py": "chē zhàn",
+     "w": "车站"
+    },
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "三",
+     "py": "sān",
+     "w": "三"
+    },
+    {
+     "t": "号",
+     "py": "hào",
+     "w": "号"
+    },
+    {
+     "t": "门",
+     "py": "mén",
+     "w": "门"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "别",
+     "py": "bié",
+     "w": "别"
+    },
+    {
+     "t": "迟到",
+     "py": "chí dào",
+     "w": "迟到"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "大卫",
+   "en": "Thank you!",
+   "tokens": [
+    {
+     "t": "谢谢",
+     "py": "xiè xie",
+     "w": "谢谢"
+    },
+    {
+     "t": "您",
+     "py": "nín",
+     "w": "您"
+    },
+    {
+     "t": "！"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q:st-l2-02:1",
+   "type": "choice",
+   "level": "L2",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "When is David travelling?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "This evening.",
+    "Next week.",
+    "Tomorrow morning."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "id": "q:st-l2-02:2",
+   "type": "choice",
+   "level": "L2",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "How long is the journey?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "About three hours.",
+    "About five hours.",
+    "About nine hours."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "id": "q:st-l2-02:3",
+   "type": "choice",
+   "level": "L2",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "What does he have to show?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "His passport.",
+    "His phone.",
+    "His student card."
+   ],
+   "answerIndex": 0
+  }
+ ]
+}

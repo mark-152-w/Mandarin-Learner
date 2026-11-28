@@ -1,0 +1,499 @@
+{
+ "$schema": "../../../../schemas/story.schema.json",
+ "id": "st-l2-04",
+ "kind": "dialogue",
+ "level": "L2",
+ "title": {
+  "zh": "看病",
+  "py": "kàn bìng",
+  "en": "At the doctor's"
+ },
+ "sentences": [
+  {
+   "para": true,
+   "speaker": "医生",
+   "en": "What's the matter?",
+   "tokens": [
+    {
+     "t": "你",
+     "py": "nǐ",
+     "w": "你"
+    },
+    {
+     "t": "哪儿",
+     "py": "nǎ r",
+     "w": "哪儿"
+    },
+    {
+     "t": "不舒服",
+     "py": "bù shū fu",
+     "g": "unwell"
+    },
+    {
+     "t": "？"
+    }
+   ]
+  },
+  {
+   "speaker": "病人",
+   "en": "I have a headache, and a bit of a fever.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "头疼",
+     "py": "tóu téng",
+     "w": "头疼"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "还有",
+     "py": "hái yǒu",
+     "w": "还有"
+    },
+    {
+     "t": "一点儿",
+     "py": "yī diǎn r",
+     "w": "一点儿"
+    },
+    {
+     "t": "发烧",
+     "py": "fā shāo",
+     "w": "发烧"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "医生",
+   "en": "When did it start?",
+   "tokens": [
+    {
+     "t": "什么",
+     "py": "shén me",
+     "w": "什么"
+    },
+    {
+     "t": "时候",
+     "py": "shí hou",
+     "w": "时候"
+    },
+    {
+     "t": "开始",
+     "py": "kāi shǐ",
+     "w": "开始"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "？"
+    }
+   ]
+  },
+  {
+   "speaker": "病人",
+   "en": "Last night. This morning it got worse.",
+   "tokens": [
+    {
+     "t": "昨天",
+     "py": "zuó tiān",
+     "w": "昨天"
+    },
+    {
+     "t": "晚上",
+     "py": "wǎn shang",
+     "w": "晚上"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "今天",
+     "py": "jīn tiān",
+     "w": "今天"
+    },
+    {
+     "t": "早上",
+     "py": "zǎo shang",
+     "w": "早上"
+    },
+    {
+     "t": "更",
+     "py": "gèng",
+     "w": "更"
+    },
+    {
+     "t": "疼",
+     "py": "téng",
+     "w": "疼"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "医生",
+   "en": "Do you have a cough?",
+   "tokens": [
+    {
+     "t": "你",
+     "py": "nǐ",
+     "w": "你"
+    },
+    {
+     "t": "咳嗽",
+     "py": "ké sou",
+     "w": "咳嗽"
+    },
+    {
+     "t": "吗",
+     "py": "ma",
+     "w": "吗"
+    },
+    {
+     "t": "？"
+    }
+   ]
+  },
+  {
+   "speaker": "病人",
+   "en": "A little.",
+   "tokens": [
+    {
+     "t": "有",
+     "py": "yǒu",
+     "w": "有"
+    },
+    {
+     "t": "一点儿",
+     "py": "yī diǎn r",
+     "w": "一点儿"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "医生",
+   "en": "Let me have a look… You've caught a cold. It's nothing serious.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "看",
+     "py": "kàn",
+     "w": "看"
+    },
+    {
+     "t": "看",
+     "py": "kàn",
+     "w": "看"
+    },
+    {
+     "t": "…"
+    },
+    {
+     "t": "…"
+    },
+    {
+     "t": "你",
+     "py": "nǐ",
+     "w": "你"
+    },
+    {
+     "t": "感冒",
+     "py": "gǎn mào",
+     "w": "感冒"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "不要紧",
+     "py": "bù yào jǐn",
+     "w": "不要紧"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "病人",
+   "en": "Do I need to take medicine?",
+   "tokens": [
+    {
+     "t": "要",
+     "py": "yào",
+     "w": "要"
+    },
+    {
+     "t": "吃药",
+     "py": "chī yào",
+     "g": "to take medicine"
+    },
+    {
+     "t": "吗",
+     "py": "ma",
+     "w": "吗"
+    },
+    {
+     "t": "？"
+    }
+   ]
+  },
+  {
+   "speaker": "医生",
+   "en": "Take this medicine three times a day, two tablets each time.",
+   "tokens": [
+    {
+     "t": "这",
+     "py": "zhè",
+     "w": "这"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "药",
+     "py": "yào",
+     "w": "药"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "天",
+     "py": "tiān",
+     "w": "天"
+    },
+    {
+     "t": "吃",
+     "py": "chī",
+     "w": "吃"
+    },
+    {
+     "t": "三",
+     "py": "sān",
+     "w": "三"
+    },
+    {
+     "t": "次",
+     "py": "cì",
+     "w": "次"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "每",
+     "py": "měi",
+     "w": "每"
+    },
+    {
+     "t": "次",
+     "py": "cì",
+     "w": "次"
+    },
+    {
+     "t": "两",
+     "py": "liǎng",
+     "w": "两"
+    },
+    {
+     "t": "片",
+     "py": "piàn",
+     "w": "片"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "医生",
+   "en": "Drink plenty of water, get lots of rest, and don't go to work for the next few days.",
+   "tokens": [
+    {
+     "t": "多",
+     "py": "duō",
+     "w": "多"
+    },
+    {
+     "t": "喝",
+     "py": "hē",
+     "w": "喝"
+    },
+    {
+     "t": "水",
+     "py": "shuǐ",
+     "w": "水"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "多",
+     "py": "duō",
+     "w": "多"
+    },
+    {
+     "t": "休息",
+     "py": "xiū xi",
+     "w": "休息"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "这几天",
+     "py": "zhè jǐ tiān",
+     "g": "the past few days"
+    },
+    {
+     "t": "别",
+     "py": "bié",
+     "w": "别"
+    },
+    {
+     "t": "去",
+     "py": "qù",
+     "w": "去"
+    },
+    {
+     "t": "上班",
+     "py": "shàng bān",
+     "w": "上班"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "speaker": "病人",
+   "en": "All right, thank you, doctor.",
+   "tokens": [
+    {
+     "t": "好",
+     "py": "hǎo",
+     "w": "好"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "谢谢",
+     "py": "xiè xie",
+     "w": "谢谢"
+    },
+    {
+     "t": "医生",
+     "py": "yī shēng",
+     "w": "医生"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q:st-l2-04:1",
+   "type": "choice",
+   "level": "L2",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "What is wrong with the patient?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "A cold.",
+    "A broken arm.",
+    "A stomach ache."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "id": "q:st-l2-04:2",
+   "type": "choice",
+   "level": "L2",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "How often should the medicine be taken?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "Twice a day.",
+    "Once a day.",
+    "Three times a day."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "id": "q:st-l2-04:3",
+   "type": "choice",
+   "level": "L2",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "What else does the doctor advise?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "Come back tomorrow.",
+    "Drink water, rest and stay off work.",
+    "Go to work but drink tea."
+   ],
+   "answerIndex": 1
+  }
+ ]
+}
