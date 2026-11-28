@@ -211,7 +211,7 @@ check('Shanghainese: the track, a lesson with its phrases (no recording yet), pr
 
 check('reader: a story with tappable words and a pinyin toggle, its questions, and a sentence set', async (page) => {
   await page.goto(BASE + '#/reader')
-  await page.waitForSelector('text=我的家')
+  await page.waitForSelector('a[href*="story/st-l1-01"]')
   await page.goto(BASE + '#/story/st-l1-01')
   await page.waitForSelector('text=My family')
   await page.click('main button[aria-label="医生"]')
@@ -234,7 +234,7 @@ check('reader: a story with tappable words and a pinyin toggle, its questions, a
 check('listening: the page, a dictation session, a dialogue with its transcript hidden', async (page) => {
   await page.goto(BASE + '#/listening')
   await page.waitForSelector('text=Dialogues')
-  await page.waitForSelector('text=在饭店')
+  await page.waitForSelector('a[href*="dialogue/st-l1-02"]')
   await page.goto(BASE + '#/dialogue/st-l1-02')
   await page.waitForSelector('button:has-text("Show the transcript")')
   await page.click('button:has-text("Show the transcript")')
