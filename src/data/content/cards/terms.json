@@ -1,0 +1,397 @@
+{
+  "$schema": "../../../../schemas/card-set.schema.json",
+  "id": "terms",
+  "title": {
+    "zh": "二十四节气",
+    "py": "èr shí sì jié qi",
+    "en": "The twenty-four solar terms"
+  },
+  "bonusXp": 500,
+  "kind": "terms",
+  "cards": [
+    {
+      "id": "c-term-lichun",
+      "name": {
+        "zh": "立春",
+        "py": "lì chūn",
+        "en": "Start of Spring"
+      },
+      "rarity": "rare",
+      "art": {
+        "icon": "立春",
+        "hue": 120,
+        "n": 0,
+        "deg": 315
+      },
+      "blurb": "Around 4 February. The traditional start of spring and of the farming year. The sun stands at 315° on the ecliptic."
+    },
+    {
+      "id": "c-term-yushui",
+      "name": {
+        "zh": "雨水",
+        "py": "yǔ shuǐ",
+        "en": "Rain Water"
+      },
+      "rarity": "common",
+      "art": {
+        "icon": "雨水",
+        "hue": 135,
+        "n": 1,
+        "deg": 330
+      },
+      "blurb": "Around 19 February. Snow gives way to rain. The sun stands at 330° on the ecliptic."
+    },
+    {
+      "id": "c-term-jingzhe",
+      "name": {
+        "zh": "惊蛰",
+        "py": "jīng zhé",
+        "en": "Awakening of Insects"
+      },
+      "rarity": "common",
+      "art": {
+        "icon": "惊蛰",
+        "hue": 150,
+        "n": 2,
+        "deg": 345
+      },
+      "blurb": "Around 6 March. Spring thunder wakes the creatures sleeping underground. The sun stands at 345° on the ecliptic."
+    },
+    {
+      "id": "c-term-chunfen",
+      "name": {
+        "zh": "春分",
+        "py": "chūn fēn",
+        "en": "Spring Equinox"
+      },
+      "rarity": "rare",
+      "art": {
+        "icon": "春分",
+        "hue": 165,
+        "n": 3,
+        "deg": 0
+      },
+      "blurb": "Around 21 March. Day and night are equal. The sun stands at 0° on the ecliptic."
+    },
+    {
+      "id": "c-term-qingming",
+      "name": {
+        "zh": "清明",
+        "py": "qīng míng",
+        "en": "Clear and Bright"
+      },
+      "rarity": "epic",
+      "art": {
+        "icon": "清明",
+        "hue": 180,
+        "n": 4,
+        "deg": 15
+      },
+      "blurb": "Around 5 April. A day for sweeping the family graves and for spring outings. The sun stands at 15° on the ecliptic."
+    },
+    {
+      "id": "c-term-guyu",
+      "name": {
+        "zh": "谷雨",
+        "py": "gǔ yǔ",
+        "en": "Grain Rain"
+      },
+      "rarity": "common",
+      "art": {
+        "icon": "谷雨",
+        "hue": 195,
+        "n": 5,
+        "deg": 30
+      },
+      "blurb": "Around 20 April. Rain that helps the grain grow. The sun stands at 30° on the ecliptic."
+    },
+    {
+      "id": "c-term-lixia",
+      "name": {
+        "zh": "立夏",
+        "py": "lì xià",
+        "en": "Start of Summer"
+      },
+      "rarity": "common",
+      "art": {
+        "icon": "立夏",
+        "hue": 210,
+        "n": 6,
+        "deg": 45
+      },
+      "blurb": "Around 6 May. The sun stands at 45° on the ecliptic."
+    },
+    {
+      "id": "c-term-xiaoman",
+      "name": {
+        "zh": "小满",
+        "py": "xiǎo mǎn",
+        "en": "Grain Buds"
+      },
+      "rarity": "common",
+      "art": {
+        "icon": "小满",
+        "hue": 225,
+        "n": 7,
+        "deg": 60
+      },
+      "blurb": "Around 21 May. The grain is filling out but not yet ripe. The sun stands at 60° on the ecliptic."
+    },
+    {
+      "id": "c-term-mangzhong",
+      "name": {
+        "zh": "芒种",
+        "py": "máng zhǒng",
+        "en": "Grain in Ear"
+      },
+      "rarity": "common",
+      "art": {
+        "icon": "芒种",
+        "hue": 240,
+        "n": 8,
+        "deg": 75
+      },
+      "blurb": "Around 6 June. Time to sow and to harvest the bearded grains. The sun stands at 75° on the ecliptic."
+    },
+    {
+      "id": "c-term-xiazhi",
+      "name": {
+        "zh": "夏至",
+        "py": "xià zhì",
+        "en": "Summer Solstice"
+      },
+      "rarity": "rare",
+      "art": {
+        "icon": "夏至",
+        "hue": 255,
+        "n": 9,
+        "deg": 90
+      },
+      "blurb": "Around 21 June. The longest day of the year. The sun stands at 90° on the ecliptic."
+    },
+    {
+      "id": "c-term-xiaoshu",
+      "name": {
+        "zh": "小暑",
+        "py": "xiǎo shǔ",
+        "en": "Minor Heat"
+      },
+      "rarity": "common",
+      "art": {
+        "icon": "小暑",
+        "hue": 270,
+        "n": 10,
+        "deg": 105
+      },
+      "blurb": "Around 7 July. The sun stands at 105° on the ecliptic."
+    },
+    {
+      "id": "c-term-dashu",
+      "name": {
+        "zh": "大暑",
+        "py": "dà shǔ",
+        "en": "Major Heat"
+      },
+      "rarity": "common",
+      "art": {
+        "icon": "大暑",
+        "hue": 285,
+        "n": 11,
+        "deg": 120
+      },
+      "blurb": "Around 23 July. The hottest time of the year. The sun stands at 120° on the ecliptic."
+    },
+    {
+      "id": "c-term-liqiu",
+      "name": {
+        "zh": "立秋",
+        "py": "lì qiū",
+        "en": "Start of Autumn"
+      },
+      "rarity": "common",
+      "art": {
+        "icon": "立秋",
+        "hue": 300,
+        "n": 12,
+        "deg": 135
+      },
+      "blurb": "Around 8 August. The sun stands at 135° on the ecliptic."
+    },
+    {
+      "id": "c-term-chushu",
+      "name": {
+        "zh": "处暑",
+        "py": "chǔ shǔ",
+        "en": "End of Heat"
+      },
+      "rarity": "common",
+      "art": {
+        "icon": "处暑",
+        "hue": 315,
+        "n": 13,
+        "deg": 150
+      },
+      "blurb": "Around 23 August. The summer heat comes to an end. The sun stands at 150° on the ecliptic."
+    },
+    {
+      "id": "c-term-bailu",
+      "name": {
+        "zh": "白露",
+        "py": "bái lù",
+        "en": "White Dew"
+      },
+      "rarity": "common",
+      "art": {
+        "icon": "白露",
+        "hue": 330,
+        "n": 14,
+        "deg": 165
+      },
+      "blurb": "Around 8 September. Dew forms on the grass on cooler nights. The sun stands at 165° on the ecliptic."
+    },
+    {
+      "id": "c-term-qiufen",
+      "name": {
+        "zh": "秋分",
+        "py": "qiū fēn",
+        "en": "Autumn Equinox"
+      },
+      "rarity": "rare",
+      "art": {
+        "icon": "秋分",
+        "hue": 345,
+        "n": 15,
+        "deg": 180
+      },
+      "blurb": "Around 23 September. Day and night are equal again. The sun stands at 180° on the ecliptic."
+    },
+    {
+      "id": "c-term-hanlu",
+      "name": {
+        "zh": "寒露",
+        "py": "hán lù",
+        "en": "Cold Dew"
+      },
+      "rarity": "common",
+      "art": {
+        "icon": "寒露",
+        "hue": 0,
+        "n": 16,
+        "deg": 195
+      },
+      "blurb": "Around 8 October. The sun stands at 195° on the ecliptic."
+    },
+    {
+      "id": "c-term-shuangjiang",
+      "name": {
+        "zh": "霜降",
+        "py": "shuāng jiàng",
+        "en": "Frost’s Descent"
+      },
+      "rarity": "common",
+      "art": {
+        "icon": "霜降",
+        "hue": 15,
+        "n": 17,
+        "deg": 210
+      },
+      "blurb": "Around 23 October. The first frosts. The sun stands at 210° on the ecliptic."
+    },
+    {
+      "id": "c-term-lidong",
+      "name": {
+        "zh": "立冬",
+        "py": "lì dōng",
+        "en": "Start of Winter"
+      },
+      "rarity": "common",
+      "art": {
+        "icon": "立冬",
+        "hue": 30,
+        "n": 18,
+        "deg": 225
+      },
+      "blurb": "Around 7 November. The sun stands at 225° on the ecliptic."
+    },
+    {
+      "id": "c-term-xiaoxue",
+      "name": {
+        "zh": "小雪",
+        "py": "xiǎo xuě",
+        "en": "Minor Snow"
+      },
+      "rarity": "common",
+      "art": {
+        "icon": "小雪",
+        "hue": 45,
+        "n": 19,
+        "deg": 240
+      },
+      "blurb": "Around 22 November. The sun stands at 240° on the ecliptic."
+    },
+    {
+      "id": "c-term-daxue",
+      "name": {
+        "zh": "大雪",
+        "py": "dà xuě",
+        "en": "Major Snow"
+      },
+      "rarity": "common",
+      "art": {
+        "icon": "大雪",
+        "hue": 60,
+        "n": 20,
+        "deg": 255
+      },
+      "blurb": "Around 7 December. The sun stands at 255° on the ecliptic."
+    },
+    {
+      "id": "c-term-dongzhi",
+      "name": {
+        "zh": "冬至",
+        "py": "dōng zhì",
+        "en": "Winter Solstice"
+      },
+      "rarity": "epic",
+      "art": {
+        "icon": "冬至",
+        "hue": 75,
+        "n": 21,
+        "deg": 270
+      },
+      "blurb": "Around 22 December. The longest night; in the north, families eat dumplings, in the south, sweet rice balls. The sun stands at 270° on the ecliptic."
+    },
+    {
+      "id": "c-term-xiaohan",
+      "name": {
+        "zh": "小寒",
+        "py": "xiǎo hán",
+        "en": "Minor Cold"
+      },
+      "rarity": "common",
+      "art": {
+        "icon": "小寒",
+        "hue": 90,
+        "n": 22,
+        "deg": 285
+      },
+      "blurb": "Around 6 January. The sun stands at 285° on the ecliptic."
+    },
+    {
+      "id": "c-term-dahan",
+      "name": {
+        "zh": "大寒",
+        "py": "dà hán",
+        "en": "Major Cold"
+      },
+      "rarity": "common",
+      "art": {
+        "icon": "大寒",
+        "hue": 105,
+        "n": 23,
+        "deg": 300
+      },
+      "blurb": "Around 20 January. The coldest time of the year, and the last of the twenty-four. The sun stands at 300° on the ecliptic."
+    }
+  ]
+}

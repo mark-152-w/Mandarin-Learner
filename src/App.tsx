@@ -31,6 +31,14 @@ const StoryQuiz = lazy(() => import('./pages/Reader').then((m) => ({ default: m.
 const SentenceSetView = lazy(() => import('./pages/Reader').then((m) => ({ default: m.SentenceSetView })))
 const ListeningPage = lazy(() => import('./pages/Listening').then((m) => ({ default: m.ListeningPage })))
 const ListenRun = lazy(() => import('./pages/Listening').then((m) => ({ default: m.ListenRun })))
+const GamesHub = lazy(() => import('./pages/Games').then((m) => ({ default: m.GamesHub })))
+const PuzzleRun = lazy(() => import('./pages/Games').then((m) => ({ default: m.PuzzleRun })))
+const Arcade = lazy(() => import('./pages/Arcade'))
+const Speed = lazy(() => import('./pages/Speed'))
+const BossPage = lazy(() => import('./pages/Boss'))
+const CardsPage = lazy(() => import('./pages/Cards').then((m) => ({ default: m.CardsPage })))
+const CardPage = lazy(() => import('./pages/Cards').then((m) => ({ default: m.CardPage })))
+const Garden = lazy(() => import('./pages/Garden'))
 const CoursePage = lazy(() => import('./pages/Course').then((m) => ({ default: m.CoursePage })))
 const UnitPage = lazy(() => import('./pages/Course').then((m) => ({ default: m.UnitPage })))
 const LessonPage = lazy(() => import('./pages/Course').then((m) => ({ default: m.LessonPage })))
@@ -53,7 +61,7 @@ const BOTTOM = NAV.length > 6 ? NAV.filter((n) => n.to !== '/trophies') : NAV
 const IN_SESSION = ['/practice', '/review', '/drill', '/lesson', '/placement', '/listen/', '/write/']
 /** Full-screen sessions hide the navigation and the update banner. */
 export const inSessionPath = (p: string) =>
-  (IN_SESSION.some((x) => p.startsWith(x)) && !/^\/lesson\/[^/]+\/read$/.test(p)) || /^\/trainer\/[^/]+\/[^/]+|\/quiz$|^\/arcade|^\/crossword\/.|^\/speed|^\/boss\/|^\/adventure\/\d|^\/idioms\/practice|^\/wu\/lesson/.test(p)
+  (IN_SESSION.some((x) => p.startsWith(x)) && !/^\/lesson\/[^/]+\/read$/.test(p)) || /^\/trainer\/[^/]+\/[^/]+|\/quiz$|^\/arcade|^\/crossword\/.|^\/puzzle\/|^\/speed|^\/boss\/|^\/adventure\/\d|^\/idioms\/practice|^\/wu\/lesson/.test(p)
 
 /** Applies theme, skin, motion and audio preferences to the document. */
 function Preferences() {
@@ -128,7 +136,7 @@ const TITLES: [RegExp, string][] = [
   [/^\/practice/, 'Practice session'], [/^\/placement/, 'Placement test'], [/^\/settings\/record/, 'Record Shanghainese'], [/^\/grammar\/./, 'Grammar point'], [/^\/grammar/, 'Grammar'],
   [/^\/dictionary/, 'Dictionary'], [/^\/word\//, 'Word'], [/^\/write\//, 'Write'], [/^\/drill/, 'Drill'], [/^\/trainers?/, 'Practice'],
   [/^\/reader/, 'Read'], [/^\/story\//, 'Story'], [/^\/dialogue\//, 'Dialogue'], [/^\/listen/, 'Listening'],
-  [/^\/games/, 'Games'], [/^\/arcade/, 'Character arcade'], [/^\/crossword/, 'Component puzzle'], [/^\/speed/, 'Speed match'], [/^\/boss\//, 'Boss battle'],
+  [/^\/games/, 'Games'], [/^\/arcade/, 'Character arcade'], [/^\/crossword/, 'Component puzzle'], [/^\/puzzle/, 'Component puzzle'], [/^\/speed/, 'Speed match'], [/^\/boss\//, 'Boss battle'],
   [/^\/cards?/, 'Cards'], [/^\/garden/, 'Your garden'], [/^\/adventure/, 'Adventure'], [/^\/idioms/, 'Idioms'], [/^\/wu/, 'Shanghainese'],
   [/^\/stats/, 'Your stats'], [/^\/trophies/, 'Trophies'], [/^\/settings/, 'Settings'], [/^\/attributions/, 'Attributions'],
 ]
@@ -230,6 +238,14 @@ function Pages() {
           <Route path="/dialogue/:id/quiz" element={<StoryQuiz listening />} />
           <Route path="/listening" element={<ListeningPage />} />
           <Route path="/listen/:mode" element={<ListenRun />} />
+          <Route path="/games" element={<GamesHub />} />
+          <Route path="/puzzle/:mode" element={<PuzzleRun />} />
+          <Route path="/arcade" element={<Arcade />} />
+          <Route path="/speed" element={<Speed />} />
+          <Route path="/boss/:id" element={<BossPage />} />
+          <Route path="/cards" element={<CardsPage />} />
+          <Route path="/card/:id" element={<CardPage />} />
+          <Route path="/garden" element={<Garden />} />
           <Route path="/trainers" element={<TrainersHub />} />
           <Route path="/trainer/:id" element={<TrainerPage />} />
           <Route path="/trainer/:id/:mode" element={<TrainerRun />} />

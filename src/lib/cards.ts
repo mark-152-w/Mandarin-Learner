@@ -8,13 +8,14 @@ export interface CardMeta {
   id: string
   name: { zh: string; py: string; en: string }
   rarity: Tier
-  art: { icon: string; hue: number }
+  art: { icon: string; hue: number; n?: number; deg?: number; shape?: string }
   level: string
 }
 export interface SetMeta {
   id: string
   title: { zh: string; py: string; en: string }
   bonusXp: number
+  kind: string
   file: string
   cards: CardMeta[]
 }
@@ -26,3 +27,15 @@ export const CARD_COUNT = BY_ID.size
 
 export const useOwnedCards = (): Set<string> =>
   useLiveQuery(async () => new Set(((await db.kv.get('profile'))?.value as { cards?: string[] } | undefined)?.cards ?? []), [], new Set<string>())
+
+export interface CardText {
+  id: string
+  blurb: string
+  review?: boolean
+}
+const setFiles = import.meta.glob<{ default: { cards: CardText[] } }>('../data/content/cards/*.json')
+/** A set's card texts (the blurbs), loaded when a card is opened. */
+export async function loadCardTexts(file: string): Promise<Map<string, CardText>> {
+  const f = setFiles[`../data/content/cards/${file}.json`]
+  return new Map(f ? (await f()).default.cards.map((c) => [c.id, c] as const) : [])
+}

@@ -10,7 +10,7 @@ import { ExerciseView } from './exercises'
 import { FEATURES } from '../features'
 import { itemLexeme, noteConfusion } from '../srs/confusion'
 import { getHook } from '../srs/leech'
-import { Celebration, ComboMeter, EdgePulse, useJuice, XpFloat } from './juice'
+import { CarpToDragon, Celebration, ComboMeter, EdgePulse, XpFloat, useJuice } from './juice'
 import { Md } from './Md'
 import { Zh } from './Zh'
 import { SYLLABLES } from '../lib/lexicon'
@@ -209,6 +209,7 @@ export function SessionRunner({ items, words, kind, onDone, onAgain, recallFor, 
       {levelUp && (
         <Celebration ms={0} onDone={() => setLevelUp(null)}>
           <p className="text-sm uppercase tracking-widest text-ink-soft">Level up</p>
+          {levelUp.rank.zh === '状元' && levelUp.level === levelUp.rank.minLevel && <CarpToDragon />}
           <p className="my-2 font-kai text-6xl text-red">{levelUp.level}</p>
           <p className="text-xl">
             <Zh py={levelUp.rank.py} className="font-kai text-3xl">{levelUp.rank.zh}</Zh> <span className="text-ink-soft">· {levelUp.rank.en}</span>

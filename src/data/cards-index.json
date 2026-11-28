@@ -1,1 +1,975 @@
-[]
+[
+ {
+  "id": "zodiac",
+  "title": {
+   "zh": "十二生肖",
+   "py": "shí èr shēng xiào",
+   "en": "The twelve animals"
+  },
+  "bonusXp": 300,
+  "kind": "zodiac",
+  "file": "zodiac",
+  "cards": [
+   {
+    "id": "c-zodiac-rat",
+    "name": {
+     "zh": "鼠",
+     "py": "shǔ",
+     "en": "Rat"
+    },
+    "rarity": "common",
+    "art": {
+     "icon": "鼠",
+     "hue": 0,
+     "n": 0
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-zodiac-ox",
+    "name": {
+     "zh": "牛",
+     "py": "niú",
+     "en": "Ox"
+    },
+    "rarity": "common",
+    "art": {
+     "icon": "牛",
+     "hue": 30,
+     "n": 1
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-zodiac-tiger",
+    "name": {
+     "zh": "虎",
+     "py": "hǔ",
+     "en": "Tiger"
+    },
+    "rarity": "epic",
+    "art": {
+     "icon": "虎",
+     "hue": 60,
+     "n": 2
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-zodiac-rabbit",
+    "name": {
+     "zh": "兔",
+     "py": "tù",
+     "en": "Rabbit"
+    },
+    "rarity": "common",
+    "art": {
+     "icon": "兔",
+     "hue": 90,
+     "n": 3
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-zodiac-dragon",
+    "name": {
+     "zh": "龙",
+     "py": "lóng",
+     "en": "Dragon"
+    },
+    "rarity": "legendary",
+    "art": {
+     "icon": "龙",
+     "hue": 120,
+     "n": 4
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-zodiac-snake",
+    "name": {
+     "zh": "蛇",
+     "py": "shé",
+     "en": "Snake"
+    },
+    "rarity": "common",
+    "art": {
+     "icon": "蛇",
+     "hue": 150,
+     "n": 5
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-zodiac-horse",
+    "name": {
+     "zh": "马",
+     "py": "mǎ",
+     "en": "Horse"
+    },
+    "rarity": "rare",
+    "art": {
+     "icon": "马",
+     "hue": 180,
+     "n": 6
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-zodiac-goat",
+    "name": {
+     "zh": "羊",
+     "py": "yáng",
+     "en": "Goat"
+    },
+    "rarity": "common",
+    "art": {
+     "icon": "羊",
+     "hue": 210,
+     "n": 7
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-zodiac-monkey",
+    "name": {
+     "zh": "猴",
+     "py": "hóu",
+     "en": "Monkey"
+    },
+    "rarity": "rare",
+    "art": {
+     "icon": "猴",
+     "hue": 240,
+     "n": 8
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-zodiac-rooster",
+    "name": {
+     "zh": "鸡",
+     "py": "jī",
+     "en": "Rooster"
+    },
+    "rarity": "common",
+    "art": {
+     "icon": "鸡",
+     "hue": 270,
+     "n": 9
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-zodiac-dog",
+    "name": {
+     "zh": "狗",
+     "py": "gǒu",
+     "en": "Dog"
+    },
+    "rarity": "common",
+    "art": {
+     "icon": "狗",
+     "hue": 300,
+     "n": 10
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-zodiac-pig",
+    "name": {
+     "zh": "猪",
+     "py": "zhū",
+     "en": "Pig"
+    },
+    "rarity": "rare",
+    "art": {
+     "icon": "猪",
+     "hue": 330,
+     "n": 11
+    },
+    "level": "L1"
+   }
+  ]
+ },
+ {
+  "id": "terms",
+  "title": {
+   "zh": "二十四节气",
+   "py": "èr shí sì jié qi",
+   "en": "The twenty-four solar terms"
+  },
+  "bonusXp": 500,
+  "kind": "terms",
+  "file": "terms",
+  "cards": [
+   {
+    "id": "c-term-lichun",
+    "name": {
+     "zh": "立春",
+     "py": "lì chūn",
+     "en": "Start of Spring"
+    },
+    "rarity": "rare",
+    "art": {
+     "icon": "立春",
+     "hue": 120,
+     "n": 0,
+     "deg": 315
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-term-yushui",
+    "name": {
+     "zh": "雨水",
+     "py": "yǔ shuǐ",
+     "en": "Rain Water"
+    },
+    "rarity": "common",
+    "art": {
+     "icon": "雨水",
+     "hue": 135,
+     "n": 1,
+     "deg": 330
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-term-jingzhe",
+    "name": {
+     "zh": "惊蛰",
+     "py": "jīng zhé",
+     "en": "Awakening of Insects"
+    },
+    "rarity": "common",
+    "art": {
+     "icon": "惊蛰",
+     "hue": 150,
+     "n": 2,
+     "deg": 345
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-term-chunfen",
+    "name": {
+     "zh": "春分",
+     "py": "chūn fēn",
+     "en": "Spring Equinox"
+    },
+    "rarity": "rare",
+    "art": {
+     "icon": "春分",
+     "hue": 165,
+     "n": 3,
+     "deg": 0
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-term-qingming",
+    "name": {
+     "zh": "清明",
+     "py": "qīng míng",
+     "en": "Clear and Bright"
+    },
+    "rarity": "epic",
+    "art": {
+     "icon": "清明",
+     "hue": 180,
+     "n": 4,
+     "deg": 15
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-term-guyu",
+    "name": {
+     "zh": "谷雨",
+     "py": "gǔ yǔ",
+     "en": "Grain Rain"
+    },
+    "rarity": "common",
+    "art": {
+     "icon": "谷雨",
+     "hue": 195,
+     "n": 5,
+     "deg": 30
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-term-lixia",
+    "name": {
+     "zh": "立夏",
+     "py": "lì xià",
+     "en": "Start of Summer"
+    },
+    "rarity": "common",
+    "art": {
+     "icon": "立夏",
+     "hue": 210,
+     "n": 6,
+     "deg": 45
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-term-xiaoman",
+    "name": {
+     "zh": "小满",
+     "py": "xiǎo mǎn",
+     "en": "Grain Buds"
+    },
+    "rarity": "common",
+    "art": {
+     "icon": "小满",
+     "hue": 225,
+     "n": 7,
+     "deg": 60
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-term-mangzhong",
+    "name": {
+     "zh": "芒种",
+     "py": "máng zhǒng",
+     "en": "Grain in Ear"
+    },
+    "rarity": "common",
+    "art": {
+     "icon": "芒种",
+     "hue": 240,
+     "n": 8,
+     "deg": 75
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-term-xiazhi",
+    "name": {
+     "zh": "夏至",
+     "py": "xià zhì",
+     "en": "Summer Solstice"
+    },
+    "rarity": "rare",
+    "art": {
+     "icon": "夏至",
+     "hue": 255,
+     "n": 9,
+     "deg": 90
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-term-xiaoshu",
+    "name": {
+     "zh": "小暑",
+     "py": "xiǎo shǔ",
+     "en": "Minor Heat"
+    },
+    "rarity": "common",
+    "art": {
+     "icon": "小暑",
+     "hue": 270,
+     "n": 10,
+     "deg": 105
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-term-dashu",
+    "name": {
+     "zh": "大暑",
+     "py": "dà shǔ",
+     "en": "Major Heat"
+    },
+    "rarity": "common",
+    "art": {
+     "icon": "大暑",
+     "hue": 285,
+     "n": 11,
+     "deg": 120
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-term-liqiu",
+    "name": {
+     "zh": "立秋",
+     "py": "lì qiū",
+     "en": "Start of Autumn"
+    },
+    "rarity": "common",
+    "art": {
+     "icon": "立秋",
+     "hue": 300,
+     "n": 12,
+     "deg": 135
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-term-chushu",
+    "name": {
+     "zh": "处暑",
+     "py": "chǔ shǔ",
+     "en": "End of Heat"
+    },
+    "rarity": "common",
+    "art": {
+     "icon": "处暑",
+     "hue": 315,
+     "n": 13,
+     "deg": 150
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-term-bailu",
+    "name": {
+     "zh": "白露",
+     "py": "bái lù",
+     "en": "White Dew"
+    },
+    "rarity": "common",
+    "art": {
+     "icon": "白露",
+     "hue": 330,
+     "n": 14,
+     "deg": 165
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-term-qiufen",
+    "name": {
+     "zh": "秋分",
+     "py": "qiū fēn",
+     "en": "Autumn Equinox"
+    },
+    "rarity": "rare",
+    "art": {
+     "icon": "秋分",
+     "hue": 345,
+     "n": 15,
+     "deg": 180
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-term-hanlu",
+    "name": {
+     "zh": "寒露",
+     "py": "hán lù",
+     "en": "Cold Dew"
+    },
+    "rarity": "common",
+    "art": {
+     "icon": "寒露",
+     "hue": 0,
+     "n": 16,
+     "deg": 195
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-term-shuangjiang",
+    "name": {
+     "zh": "霜降",
+     "py": "shuāng jiàng",
+     "en": "Frost’s Descent"
+    },
+    "rarity": "common",
+    "art": {
+     "icon": "霜降",
+     "hue": 15,
+     "n": 17,
+     "deg": 210
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-term-lidong",
+    "name": {
+     "zh": "立冬",
+     "py": "lì dōng",
+     "en": "Start of Winter"
+    },
+    "rarity": "common",
+    "art": {
+     "icon": "立冬",
+     "hue": 30,
+     "n": 18,
+     "deg": 225
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-term-xiaoxue",
+    "name": {
+     "zh": "小雪",
+     "py": "xiǎo xuě",
+     "en": "Minor Snow"
+    },
+    "rarity": "common",
+    "art": {
+     "icon": "小雪",
+     "hue": 45,
+     "n": 19,
+     "deg": 240
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-term-daxue",
+    "name": {
+     "zh": "大雪",
+     "py": "dà xuě",
+     "en": "Major Snow"
+    },
+    "rarity": "common",
+    "art": {
+     "icon": "大雪",
+     "hue": 60,
+     "n": 20,
+     "deg": 255
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-term-dongzhi",
+    "name": {
+     "zh": "冬至",
+     "py": "dōng zhì",
+     "en": "Winter Solstice"
+    },
+    "rarity": "epic",
+    "art": {
+     "icon": "冬至",
+     "hue": 75,
+     "n": 21,
+     "deg": 270
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-term-xiaohan",
+    "name": {
+     "zh": "小寒",
+     "py": "xiǎo hán",
+     "en": "Minor Cold"
+    },
+    "rarity": "common",
+    "art": {
+     "icon": "小寒",
+     "hue": 90,
+     "n": 22,
+     "deg": 285
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-term-dahan",
+    "name": {
+     "zh": "大寒",
+     "py": "dà hán",
+     "en": "Major Cold"
+    },
+    "rarity": "common",
+    "art": {
+     "icon": "大寒",
+     "hue": 105,
+     "n": 23,
+     "deg": 300
+    },
+    "level": "L1"
+   }
+  ]
+ },
+ {
+  "id": "novels",
+  "title": {
+   "zh": "四大名著",
+   "py": "sì dà míng zhù",
+   "en": "The four great novels"
+  },
+  "bonusXp": 300,
+  "kind": "novels",
+  "file": "novels",
+  "cards": [
+   {
+    "id": "c-novel-xiyouji",
+    "name": {
+     "zh": "西游记",
+     "py": "Xī yóu jì",
+     "en": "Journey to the West"
+    },
+    "rarity": "rare",
+    "art": {
+     "icon": "游",
+     "hue": 10
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-novel-sunwukong",
+    "name": {
+     "zh": "孙悟空",
+     "py": "Sūn Wù kōng",
+     "en": "Sun Wukong, the Monkey King"
+    },
+    "rarity": "legendary",
+    "art": {
+     "icon": "悟",
+     "hue": 50
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-novel-hongloumeng",
+    "name": {
+     "zh": "红楼梦",
+     "py": "Hóng lóu mèng",
+     "en": "Dream of the Red Chamber"
+    },
+    "rarity": "rare",
+    "art": {
+     "icon": "梦",
+     "hue": 90
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-novel-lindaiyu",
+    "name": {
+     "zh": "林黛玉",
+     "py": "Lín Dài yù",
+     "en": "Lin Daiyu"
+    },
+    "rarity": "epic",
+    "art": {
+     "icon": "黛",
+     "hue": 130
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-novel-sanguo",
+    "name": {
+     "zh": "三国演义",
+     "py": "Sān guó yǎn yì",
+     "en": "Romance of the Three Kingdoms"
+    },
+    "rarity": "rare",
+    "art": {
+     "icon": "国",
+     "hue": 170
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-novel-zhugeliang",
+    "name": {
+     "zh": "诸葛亮",
+     "py": "Zhū gě Liàng",
+     "en": "Zhuge Liang"
+    },
+    "rarity": "epic",
+    "art": {
+     "icon": "亮",
+     "hue": 210
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-novel-shuihu",
+    "name": {
+     "zh": "水浒传",
+     "py": "Shuǐ hǔ zhuàn",
+     "en": "Water Margin"
+    },
+    "rarity": "rare",
+    "art": {
+     "icon": "水",
+     "hue": 250
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-novel-wusong",
+    "name": {
+     "zh": "武松",
+     "py": "Wǔ Sōng",
+     "en": "Wu Song"
+    },
+    "rarity": "epic",
+    "art": {
+     "icon": "武",
+     "hue": 290
+    },
+    "level": "L1"
+   }
+  ]
+ },
+ {
+  "id": "shanghai",
+  "title": {
+   "zh": "上海老建筑",
+   "py": "Shàng hǎi lǎo jiàn zhù",
+   "en": "Old Shanghai"
+  },
+  "bonusXp": 300,
+  "kind": "shanghai",
+  "file": "shanghai",
+  "cards": [
+   {
+    "id": "c-sh-waitan",
+    "name": {
+     "zh": "外滩",
+     "py": "Wài tān",
+     "en": "The Bund"
+    },
+    "rarity": "epic",
+    "art": {
+     "icon": "外",
+     "hue": 30,
+     "shape": "bund"
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-sh-heping",
+    "name": {
+     "zh": "和平饭店",
+     "py": "Hé píng fàn diàn",
+     "en": "The Peace Hotel"
+    },
+    "rarity": "rare",
+    "art": {
+     "icon": "和",
+     "hue": 65,
+     "shape": "pyramid"
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-sh-haiguan",
+    "name": {
+     "zh": "海关大楼",
+     "py": "Hǎi guān dà lóu",
+     "en": "The Customs House"
+    },
+    "rarity": "rare",
+    "art": {
+     "icon": "海",
+     "hue": 100,
+     "shape": "clock"
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-sh-waibaidu",
+    "name": {
+     "zh": "外白渡桥",
+     "py": "Wài bái dù qiáo",
+     "en": "The Garden Bridge"
+    },
+    "rarity": "rare",
+    "art": {
+     "icon": "外",
+     "hue": 135,
+     "shape": "bridge"
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-sh-yuyuan",
+    "name": {
+     "zh": "豫园",
+     "py": "Yù yuán",
+     "en": "Yu Garden"
+    },
+    "rarity": "epic",
+    "art": {
+     "icon": "豫",
+     "hue": 170,
+     "shape": "pavilion"
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-sh-chenghuangmiao",
+    "name": {
+     "zh": "城隍庙",
+     "py": "Chéng Huáng miào",
+     "en": "The City God Temple"
+    },
+    "rarity": "common",
+    "art": {
+     "icon": "城",
+     "hue": 205,
+     "shape": "temple"
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-sh-shikumen",
+    "name": {
+     "zh": "石库门",
+     "py": "shí kù mén",
+     "en": "Shikumen houses"
+    },
+    "rarity": "common",
+    "art": {
+     "icon": "石",
+     "hue": 240,
+     "shape": "gate"
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-sh-jingansi",
+    "name": {
+     "zh": "静安寺",
+     "py": "Jìng ān sì",
+     "en": "Jing’an Temple"
+    },
+    "rarity": "common",
+    "art": {
+     "icon": "静",
+     "hue": 275,
+     "shape": "pagoda"
+    },
+    "level": "L1"
+   }
+  ]
+ },
+ {
+  "id": "idioms",
+  "title": {
+   "zh": "成语故事",
+   "py": "chéng yǔ gù shi",
+   "en": "Idioms and their stories"
+  },
+  "bonusXp": 300,
+  "kind": "idioms",
+  "file": "idioms",
+  "cards": [
+   {
+    "id": "c-idiom-huashe",
+    "name": {
+     "zh": "画蛇添足",
+     "py": "huà shé tiān zú",
+     "en": "Drawing legs on a snake"
+    },
+    "rarity": "rare",
+    "art": {
+     "icon": "画蛇添足",
+     "hue": 0
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-idiom-shouzhu",
+    "name": {
+     "zh": "守株待兔",
+     "py": "shǒu zhū dài tù",
+     "en": "Waiting by the stump for a hare"
+    },
+    "rarity": "rare",
+    "art": {
+     "icon": "守株待兔",
+     "hue": 45
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-idiom-duiniu",
+    "name": {
+     "zh": "对牛弹琴",
+     "py": "duì niú tán qín",
+     "en": "Playing the lute to a cow"
+    },
+    "rarity": "common",
+    "art": {
+     "icon": "对牛弹琴",
+     "hue": 90
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-idiom-wangyang",
+    "name": {
+     "zh": "亡羊补牢",
+     "py": "wáng yáng bǔ láo",
+     "en": "Mending the pen after losing a sheep"
+    },
+    "rarity": "common",
+    "art": {
+     "icon": "亡羊补牢",
+     "hue": 135
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-idiom-jingdi",
+    "name": {
+     "zh": "井底之蛙",
+     "py": "jǐng dǐ zhī wā",
+     "en": "The frog at the bottom of the well"
+    },
+    "rarity": "common",
+    "art": {
+     "icon": "井底之蛙",
+     "hue": 180
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-idiom-hujia",
+    "name": {
+     "zh": "狐假虎威",
+     "py": "hú jiǎ hǔ wēi",
+     "en": "The fox borrowing the tiger’s power"
+    },
+    "rarity": "epic",
+    "art": {
+     "icon": "狐假虎威",
+     "hue": 225
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-idiom-saiweng",
+    "name": {
+     "zh": "塞翁失马",
+     "py": "sài wēng shī mǎ",
+     "en": "The old man of the frontier loses his horse"
+    },
+    "rarity": "legendary",
+    "art": {
+     "icon": "塞翁失马",
+     "hue": 270
+    },
+    "level": "L1"
+   },
+   {
+    "id": "c-idiom-yaner",
+    "name": {
+     "zh": "掩耳盗铃",
+     "py": "yǎn ěr dào líng",
+     "en": "Covering one’s ears to steal a bell"
+    },
+    "rarity": "rare",
+    "art": {
+     "icon": "掩耳盗铃",
+     "hue": 315
+    },
+    "level": "L1"
+   }
+  ]
+ }
+]

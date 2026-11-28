@@ -237,6 +237,10 @@ rt { font-family: var(--font-serif); font-size: 0.5em; letter-spacing: 0; }
   70% { offset-distance: 100%; }
   100% { offset-distance: 100%; transform: scale(1.1); }
 }
+.carp { offset-path: path('M20 150 Q100 -10 180 60'); offset-rotate: auto; animation: carp-leap 1.6s ease-in-out both, carp-fade 1.6s ease-in both; }
+@keyframes carp-fade { 0%, 75% { opacity: 1; } 100% { opacity: 0; } }
+.dragon { transform-box: fill-box; transform-origin: center; animation: dragon-rise 1.4s ease-out 1.3s both; }
+@keyframes dragon-rise { from { opacity: 0; transform: translateY(24px) scale(0.8); } to { opacity: 1; transform: translateY(0) scale(1); } }
 
 button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
   outline: 2px solid var(--red);

@@ -1,0 +1,133 @@
+{
+  "$schema": "../../../../schemas/card-set.schema.json",
+  "id": "novels",
+  "title": {
+    "zh": "四大名著",
+    "py": "sì dà míng zhù",
+    "en": "The four great novels"
+  },
+  "bonusXp": 300,
+  "kind": "novels",
+  "cards": [
+    {
+      "id": "c-novel-xiyouji",
+      "name": {
+        "zh": "西游记",
+        "py": "Xī yóu jì",
+        "en": "Journey to the West"
+      },
+      "rarity": "rare",
+      "art": {
+        "icon": "游",
+        "hue": 10
+      },
+      "blurb": "Wu Cheng’en’s sixteenth-century novel: the monk Tang Sanzang travels to India for the Buddhist scriptures, guarded by the Monkey King, Pigsy and Sandy.",
+      "review": true
+    },
+    {
+      "id": "c-novel-sunwukong",
+      "name": {
+        "zh": "孙悟空",
+        "py": "Sūn Wù kōng",
+        "en": "Sun Wukong, the Monkey King"
+      },
+      "rarity": "legendary",
+      "art": {
+        "icon": "悟",
+        "hue": 50
+      },
+      "blurb": "Born from a stone, master of seventy-two transformations, he once wreaked havoc in Heaven before becoming the monk’s protector.",
+      "review": true
+    },
+    {
+      "id": "c-novel-hongloumeng",
+      "name": {
+        "zh": "红楼梦",
+        "py": "Hóng lóu mèng",
+        "en": "Dream of the Red Chamber"
+      },
+      "rarity": "rare",
+      "art": {
+        "icon": "梦",
+        "hue": 90
+      },
+      "blurb": "Cao Xueqin’s eighteenth-century novel of a great family’s decline, and of Jia Baoyu and his cousins.",
+      "review": true
+    },
+    {
+      "id": "c-novel-lindaiyu",
+      "name": {
+        "zh": "林黛玉",
+        "py": "Lín Dài yù",
+        "en": "Lin Daiyu"
+      },
+      "rarity": "epic",
+      "art": {
+        "icon": "黛",
+        "hue": 130
+      },
+      "blurb": "The novel’s sharp-witted, sickly heroine, a poet who weeps over fallen petals.",
+      "review": true
+    },
+    {
+      "id": "c-novel-sanguo",
+      "name": {
+        "zh": "三国演义",
+        "py": "Sān guó yǎn yì",
+        "en": "Romance of the Three Kingdoms"
+      },
+      "rarity": "rare",
+      "art": {
+        "icon": "国",
+        "hue": 170
+      },
+      "blurb": "Luo Guanzhong’s novel of the wars that split China into three kingdoms at the end of the Han dynasty.",
+      "review": true
+    },
+    {
+      "id": "c-novel-zhugeliang",
+      "name": {
+        "zh": "诸葛亮",
+        "py": "Zhū gě Liàng",
+        "en": "Zhuge Liang"
+      },
+      "rarity": "epic",
+      "art": {
+        "icon": "亮",
+        "hue": 210
+      },
+      "blurb": "The strategist of the kingdom of Shu, whose name is a byword for cleverness.",
+      "review": true
+    },
+    {
+      "id": "c-novel-shuihu",
+      "name": {
+        "zh": "水浒传",
+        "py": "Shuǐ hǔ zhuàn",
+        "en": "Water Margin"
+      },
+      "rarity": "rare",
+      "art": {
+        "icon": "水",
+        "hue": 250
+      },
+      "blurb": "The story of 108 outlaws who gather in the marshes of Mount Liang, traditionally credited to Shi Nai’an.",
+      "review": true
+    },
+    {
+      "id": "c-novel-wusong",
+      "name": {
+        "zh": "武松",
+        "py": "Wǔ Sōng",
+        "en": "Wu Song"
+      },
+      "rarity": "epic",
+      "art": {
+        "icon": "武",
+        "hue": 290
+      },
+      "blurb": "One of the 108, famous for killing a tiger with his bare hands.",
+      "review": true
+    }
+  ]
+}

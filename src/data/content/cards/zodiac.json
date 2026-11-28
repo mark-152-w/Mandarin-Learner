@@ -1,0 +1,193 @@
+{
+  "$schema": "../../../../schemas/card-set.schema.json",
+  "id": "zodiac",
+  "title": {
+    "zh": "十二生肖",
+    "py": "shí èr shēng xiào",
+    "en": "The twelve animals"
+  },
+  "bonusXp": 300,
+  "kind": "zodiac",
+  "cards": [
+    {
+      "id": "c-zodiac-rat",
+      "name": {
+        "zh": "鼠",
+        "py": "shǔ",
+        "en": "Rat"
+      },
+      "rarity": "common",
+      "art": {
+        "icon": "鼠",
+        "hue": 0,
+        "n": 0
+      },
+      "blurb": "First of the twelve. In the story of the Great Race it rode on the Ox and jumped ahead at the finish line."
+    },
+    {
+      "id": "c-zodiac-ox",
+      "name": {
+        "zh": "牛",
+        "py": "niú",
+        "en": "Ox"
+      },
+      "rarity": "common",
+      "art": {
+        "icon": "牛",
+        "hue": 30,
+        "n": 1
+      },
+      "blurb": "Second: strong and steady, it carried the Rat across the river in the Great Race."
+    },
+    {
+      "id": "c-zodiac-tiger",
+      "name": {
+        "zh": "虎",
+        "py": "hǔ",
+        "en": "Tiger"
+      },
+      "rarity": "epic",
+      "art": {
+        "icon": "虎",
+        "hue": 60,
+        "n": 2
+      },
+      "blurb": "Third. The stripes on a tiger’s forehead are said to form the character 王, *king*."
+    },
+    {
+      "id": "c-zodiac-rabbit",
+      "name": {
+        "zh": "兔",
+        "py": "tù",
+        "en": "Rabbit"
+      },
+      "rarity": "common",
+      "art": {
+        "icon": "兔",
+        "hue": 90,
+        "n": 3
+      },
+      "blurb": "Fourth. In Chinese legend a jade rabbit lives on the moon, pounding the elixir of life."
+    },
+    {
+      "id": "c-zodiac-dragon",
+      "name": {
+        "zh": "龙",
+        "py": "lóng",
+        "en": "Dragon"
+      },
+      "rarity": "legendary",
+      "art": {
+        "icon": "龙",
+        "hue": 120,
+        "n": 4
+      },
+      "blurb": "Fifth, and the only animal of the twelve that isn’t real. The carp that leaps the Dragon Gate becomes one."
+    },
+    {
+      "id": "c-zodiac-snake",
+      "name": {
+        "zh": "蛇",
+        "py": "shé",
+        "en": "Snake"
+      },
+      "rarity": "common",
+      "art": {
+        "icon": "蛇",
+        "hue": 150,
+        "n": 5
+      },
+      "blurb": "Sixth. Drawing legs on a snake (画蛇添足) is the classic picture of overdoing it."
+    },
+    {
+      "id": "c-zodiac-horse",
+      "name": {
+        "zh": "马",
+        "py": "mǎ",
+        "en": "Horse"
+      },
+      "rarity": "rare",
+      "art": {
+        "icon": "马",
+        "hue": 180,
+        "n": 6
+      },
+      "blurb": "Seventh. 马上, literally *on horseback*, means *at once*."
+    },
+    {
+      "id": "c-zodiac-goat",
+      "name": {
+        "zh": "羊",
+        "py": "yáng",
+        "en": "Goat"
+      },
+      "rarity": "common",
+      "art": {
+        "icon": "羊",
+        "hue": 210,
+        "n": 7
+      },
+      "blurb": "Eighth. 羊 covers both sheep and goats; the character sits inside 美, *beautiful*, and 鲜, *fresh*."
+    },
+    {
+      "id": "c-zodiac-monkey",
+      "name": {
+        "zh": "猴",
+        "py": "hóu",
+        "en": "Monkey"
+      },
+      "rarity": "rare",
+      "art": {
+        "icon": "猴",
+        "hue": 240,
+        "n": 8
+      },
+      "blurb": "Ninth: clever and mischievous, like the Monkey King of *Journey to the West*."
+    },
+    {
+      "id": "c-zodiac-rooster",
+      "name": {
+        "zh": "鸡",
+        "py": "jī",
+        "en": "Rooster"
+      },
+      "rarity": "common",
+      "art": {
+        "icon": "鸡",
+        "hue": 270,
+        "n": 9
+      },
+      "blurb": "Tenth. The rooster calls the dawn."
+    },
+    {
+      "id": "c-zodiac-dog",
+      "name": {
+        "zh": "狗",
+        "py": "gǒu",
+        "en": "Dog"
+      },
+      "rarity": "common",
+      "art": {
+        "icon": "狗",
+        "hue": 300,
+        "n": 10
+      },
+      "blurb": "Eleventh: loyal and honest."
+    },
+    {
+      "id": "c-zodiac-pig",
+      "name": {
+        "zh": "猪",
+        "py": "zhū",
+        "en": "Pig"
+      },
+      "rarity": "rare",
+      "art": {
+        "icon": "猪",
+        "hue": 330,
+        "n": 11
+      },
+      "blurb": "Twelfth, the last to arrive in the Great Race, but a symbol of plenty."
+    }
+  ]
+}

@@ -10,16 +10,48 @@
 | 4: course HSK 1–3, grammar, placement, trainers | **Done** |
 | 5: Shanghainese S0–S2 + validator + review report | **Done** |
 | 6: reader + listening | **Done** |
-| 7: games, bosses, cards, garden | Next |
-| 8: HSK 4–6, S3, HSK 7–9 domains, 成语 | |
+| 7: games, bosses, cards, garden | **Done** |
+| 8: HSK 4–6, S3, HSK 7–9 domains, 成语 | Next |
 | 9: polish, offline audit, deploy | |
 
-`npm run check` passes: 17 tool tests, validate (10,969 words, 21,394 sentences, 2,222 hand-written zh/py pairs
-including every story token, 189 Shanghainese phrases, 0 errors, 0 warnings), lint, typecheck, 142 Vitest tests.
-`npm run build`: precache **9.5 MB** (1,327 files) against the 25 MB budget; licence audit 0 problems. `npm run e2e`,
-13 checks at 390 px, no page or console errors, now including the reader (a story: tap a word, the pinyin toggle, its
-questions; a sentence set and its quiz) and listening (the page, a dialogue with its transcript hidden, dictation).
-The site deploys to https://mark-152-w.github.io/Mandarin-Learner/ on every push to `main`.
+`npm run check` passes: 17 tool tests, validate (10,969 words, 21,394 sentences, 2,303 hand-written zh/py pairs,
+189 Shanghainese phrases, 0 errors, 0 warnings), lint, typecheck, 150 Vitest tests. `npm run build`: precache
+**9.6 MB** (1,342 files) against the 25 MB budget; licence audit 0 problems. `npm run e2e`, 15 checks at 390 px, no
+page or console errors, now including speed match, the arcade and the daily component puzzle to their summaries, a
+unit's guardian, the card album and the garden. The site deploys to https://mark-152-w.github.io/Mandarin-Learner/ on
+every push to `main`.
+
+## Phase 7: what's built
+
+**Games** (`/games`, from the Practice page), every answer graded and reported through the reward service:
+- **Speed match**: characters ↔ meaning or characters ↔ pinyin, a minute, wrong pairs cost three seconds, runs score more.
+- **Character arcade**: a meaning and four words in characters (homophones and look-alikes, the deck's own
+  distractors) against a draining clock; waves of eight, each a second faster; three lives.
+- **Component puzzle**: a character's pinyin and meaning, six parts, pick the two it's built from (Make Me a Hanzi's
+  decomposition; decoys from characters sharing a part). The explanation says which part gives the meaning and which
+  the sound. A **daily** puzzle (the same eight for everyone that day) and a free one.
+
+**Unit guardians** (`/boss/:unit`): each of the 40 units has a gate (关) and its guardian, opened once the unit's
+lessons are done. HP grows with the band; a right answer hits, three in a row hit twice as hard, a mistake costs one of
+three hearts. The questions are the unit's checkpoint drills plus **revenge** items on the words you got wrong
+anywhere in the last two weeks. A first victory earns a card. The portraits are the app's own: symmetric opera-style
+masks drawn from each guardian's id (colours after the stage convention: red, black, white, blue, gold…).
+
+**Cards** (`/cards`, from Home): five sets, 60 cards, all original SVG: 十二生肖 (each animal on the zodiac ring at its
+place in the cycle), 二十四节气 (the sun drawn at each term's real ecliptic longitude, 立春 at 315°, every 15°),
+四大名著 (seals), 上海老建筑 (silhouettes of the Bund, the Peace Hotel, the Customs House, the Garden Bridge, Yu Garden…),
+and 成语故事 (eight idioms with their stories). Names carry dictionary pinyin (checked); the blurbs are mine.
+`tools/cards.mjs` builds the index the reward service deals from (a chest never holds a card rarer than itself).
+
+**The 园林 garden** (`/garden`, from Home): ten features, five levels each, each fed by one part of the learning:
+the pavilion (units), rockery (characters written), pond (words known), koi (tones heard right), bamboo (trainer
+sessions), plum blossom (reading), moon gate (Shanghainese), zigzag bridge (reviews), lanterns (streak) and the stone
+boat (guardians). One scene drawn from the levels; the garden's name rises from 空地 to 名园.
+
+**状元**: reaching the top rank plays the carp leaping the Dragon Gate and coming down a dragon (static with reduced
+motion).
+
+**Left for later**: the 1930s Shanghai text adventure, which the brief says to drop if the budget is short.
 
 ## Phase 6: what's built
 
@@ -365,6 +397,10 @@ features; in Phase 1 that's Home and Trophies.
   elements). Failures save `e2e-failure-N.png` (gitignored).
 
 ## Review queue
+
+- **Card blurbs** (`src/data/content/cards/*.json`): the novels', Old Shanghai's and the idioms' texts are from my own
+  knowledge and carry `review: true` (shown as "not yet checked by a second reader"); the dates of the solar terms
+  are the usual approximate ones.
 
 - **The 16 stories and dialogues** (`tools/stories/*.txt`): written for the app; readings machine-checked, but the
   Chinese deserves a native speaker's read for naturalness (and the HSK 1 stories use a few HSK 2–3 words, listed in

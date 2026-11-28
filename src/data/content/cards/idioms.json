@@ -1,0 +1,133 @@
+{
+  "$schema": "../../../../schemas/card-set.schema.json",
+  "id": "idioms",
+  "title": {
+    "zh": "成语故事",
+    "py": "chéng yǔ gù shi",
+    "en": "Idioms and their stories"
+  },
+  "bonusXp": 300,
+  "kind": "idioms",
+  "cards": [
+    {
+      "id": "c-idiom-huashe",
+      "name": {
+        "zh": "画蛇添足",
+        "py": "huà shé tiān zú",
+        "en": "Drawing legs on a snake"
+      },
+      "rarity": "rare",
+      "art": {
+        "icon": "画蛇添足",
+        "hue": 0
+      },
+      "blurb": "Several men raced to draw a snake for a jug of wine. The first to finish, with time to spare, added feet, and lost: a snake has none. *To ruin something by overdoing it.*",
+      "review": true
+    },
+    {
+      "id": "c-idiom-shouzhu",
+      "name": {
+        "zh": "守株待兔",
+        "py": "shǒu zhū dài tù",
+        "en": "Waiting by the stump for a hare"
+      },
+      "rarity": "rare",
+      "art": {
+        "icon": "守株待兔",
+        "hue": 45
+      },
+      "blurb": "A farmer saw a hare break its neck on a tree stump, and from then on waited by the stump instead of working his field. *To wait for luck instead of working.*",
+      "review": true
+    },
+    {
+      "id": "c-idiom-duiniu",
+      "name": {
+        "zh": "对牛弹琴",
+        "py": "duì niú tán qín",
+        "en": "Playing the lute to a cow"
+      },
+      "rarity": "common",
+      "art": {
+        "icon": "对牛弹琴",
+        "hue": 90
+      },
+      "blurb": "A musician played his finest piece to a cow, which went on grazing. *Wasting words on the wrong audience.*",
+      "review": true
+    },
+    {
+      "id": "c-idiom-wangyang",
+      "name": {
+        "zh": "亡羊补牢",
+        "py": "wáng yáng bǔ láo",
+        "en": "Mending the pen after losing a sheep"
+      },
+      "rarity": "common",
+      "art": {
+        "icon": "亡羊补牢",
+        "hue": 135
+      },
+      "blurb": "A shepherd lost a sheep through a hole in the pen and mended it before he lost any more. *Better late than never.*",
+      "review": true
+    },
+    {
+      "id": "c-idiom-jingdi",
+      "name": {
+        "zh": "井底之蛙",
+        "py": "jǐng dǐ zhī wā",
+        "en": "The frog at the bottom of the well"
+      },
+      "rarity": "common",
+      "art": {
+        "icon": "井底之蛙",
+        "hue": 180
+      },
+      "blurb": "A frog in a well thought the sky was the size of the well’s mouth. *Someone with a narrow view of the world.*",
+      "review": true
+    },
+    {
+      "id": "c-idiom-hujia",
+      "name": {
+        "zh": "狐假虎威",
+        "py": "hú jiǎ hǔ wēi",
+        "en": "The fox borrowing the tiger’s power"
+      },
+      "rarity": "epic",
+      "art": {
+        "icon": "狐假虎威",
+        "hue": 225
+      },
+      "blurb": "A fox told a tiger that the animals feared it, and walked ahead of the tiger to prove it: they fled, from the tiger behind. *Bullying on someone else’s authority.*",
+      "review": true
+    },
+    {
+      "id": "c-idiom-saiweng",
+      "name": {
+        "zh": "塞翁失马",
+        "py": "sài wēng shī mǎ",
+        "en": "The old man of the frontier loses his horse"
+      },
+      "rarity": "legendary",
+      "art": {
+        "icon": "塞翁失马",
+        "hue": 270
+      },
+      "blurb": "His horse ran away, then came back with another; his son broke his leg riding it, and so was spared the war. *A misfortune may be a blessing in disguise.*",
+      "review": true
+    },
+    {
+      "id": "c-idiom-yaner",
+      "name": {
+        "zh": "掩耳盗铃",
+        "py": "yǎn ěr dào líng",
+        "en": "Covering one’s ears to steal a bell"
+      },
+      "rarity": "rare",
+      "art": {
+        "icon": "掩耳盗铃",
+        "hue": 315
+      },
+      "blurb": "A thief covered his own ears while stealing a bell, as if no one else could hear it. *Fooling only oneself.*",
+      "review": true
+    }
+  ]
+}

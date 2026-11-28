@@ -27,6 +27,8 @@ tools/                 Node data pipeline (run from repo root; Python only for t
   stories.mjs          tools/stories/*.txt → content/stories/*.json + src/data/stories-index.json; every token an HSK word,
                        a CEDICT word (glossed) or a declared name, reading agreeing with pinyin-pro; hints {=gloss},
                        {@reading} (one of the word's own), {/} (word boundary); report tools/reports/stories.md
+  cards.mjs            src/data/content/cards/*.json → src/data/cards-index.json (names, rarities, art; no blurbs). Run after
+                       fill-pinyin on the card files
   units.mjs            HSK 1–3 units from the word lists (themes by sense, else frequency; grammar articles on fixed
                        units); report tools/reports/units.md. Keeps hand-written py/summary on regeneration
   attribution.mjs      public/credits/tatoeba.txt from tools/reports/tatoeba-shipped.json
@@ -68,7 +70,9 @@ src/engine/            grader.ts (all item types; Response kinds text/choice/til
                        placement.ts (staircases per skill, item bank), measure.ts (量词 from CEDICT classifiers),
                        sentenceGen.ts (的/地/得 and word gaps from sentences, gapPinyin), charGen.ts (look-alikes,
                        phonetic families); wu.ts (Shanghainese: meaning, from Mandarin, typing Wugniu, tone, sandhi,
-                       character reading); answer.test-helper.ts (rightAnswer for tests; not a test file)
+                       character reading); speed.ts, arcade.ts, puzzle.ts (component puzzle, daySeed), boss.ts (HP,
+                       hearts, revenge items, bossOf: art + HP per unit), garden.ts (ten features × five levels);
+                       answer.test-helper.ts (rightAnswer for tests; not a test file)
 src/srs/               fsrs.ts (directions zh-en, en-zh, audio, py, tone, write, wu, pair; ratingFor, writeRating),
                        deck.ts (tiers: zh-en+audio, en-zh, py, tone, write unlock at stability 5; cardToItem; recordReview;
                        addWord(…, taught) for lesson words: no guess as their first card),
@@ -84,13 +88,15 @@ src/components/        exercises.tsx (all views), SessionRunner.tsx (`words` map
                        ui.tsx (Button, Card[lattice], Bar = ink-spread brush stroke, Seal = 印章, Icon, Toggle),
                        Zh.tsx (<Zh py> ruby + tone colours, <Py>), Md.tsx (markdown-lite with {{zh:汉字|hàn zì}}),
                        juice.tsx, SessionSummary.tsx (red envelope / box chest), ForgettingCurve, VoiceHelp, ErrorBoundary,
-                       WordIntro.tsx (a lesson's new-word card), WordSheet.tsx (reader look-up sheet), Wu.tsx (WuText ruby, WuRom, WuContour, WuAudio /
+                       WordIntro.tsx (a lesson's new-word card), WordSheet.tsx (reader look-up sheet), BossArt.tsx
+                       (parametric opera masks), CardFace.tsx (card art per set kind, NewCard), juice.tsx CarpToDragon, Wu.tsx (WuText ruby, WuRom, WuContour, WuAudio /
                        "no recording yet", WuPhraseCard/List, WuTonesPanel, WuSandhiPanel)
 src/pages/             Home (plan + coverage), Course (/course, /unit/:id, /lesson/:id/{read,practice,checkpoint}), Review,
                        Word (/word/:id), Dictionary (/dictionary?q=), Write (/write/:id), Trainers (/trainers,
                        /trainer/:id, /trainer/:id/:mode: tones + lib/trainers.ts), Placement (/placement), Record
                        (/settings/record: native-speaker recordings → zip), Reader (/reader, /reader/set/:level/:n,
-                       /story/:id[/quiz], /dialogue/:id[/quiz]), Listening (/listening, /listen/:mode), Trophies,
+                       /story/:id[/quiz], /dialogue/:id[/quiz]), Listening (/listening, /listen/:mode), Games (/games,
+                       /puzzle/:mode), Arcade, Speed, Boss (/boss/:unit), Cards (/cards, /card/:id), Garden, Trophies,
                        Stats, Settings, Attributions
 src/data/content/      articles/*.json (article.schema: sections with markdown, pattern, table, examples, `show` panel),
                        units/*.json (unit.schema: lessons with article + words + drills, checkpoint; l1-00 by hand,
@@ -99,7 +105,7 @@ src/data/content/      articles/*.json (article.schema: sections with markdown, 
 src/features.ts        features that exist; quests, achievements and nav items for anything else stay hidden
 ```
 
-Modules waiting for their phase (Town → garden, Cards, games, idioms) are not in the repo yet;
+Modules waiting for their phase (idioms, the adventure) are not in the repo yet;
 port them from Russian-learner when their dependencies exist. `src/lib/`: also content.ts (UNITS, loadArticle,
 loadHandwritten), course.ts (progress in kv `course`, PASS_MARK 0.8, canTestOut, nextUnit skips test-out units),
 drillContext.ts, plan.ts (daily plan, coverageOf; weak tag → its trainer mode), search.ts (dictionary search),
@@ -153,6 +159,13 @@ tens, ids set:<level>:<n>).
   `names:` in the header). Session kinds `story`, `dialogue`, `reader-set`, `listening-<mode>`. Stories and sets bump
   the `stories` stat (reading quest/achievements), dialogues `dialogues`.
 - Shadowing's speech check needs the `speechCheck` setting (off by default: Chrome sends audio to Google).
+
+- **Games** report every attempt through a `RewardSession` (kinds `speed`, `arcade`, `crossword` = the component
+  puzzle, `boss`) and bump `games` plus their own stats (speedBest, arcadeBest, crosswords, bosses). Bosses open when a
+  unit's lessons are done; records in kv `bosses`; a first win calls `awardCard`. Daily puzzle: kv `puzzle:daily`.
+- **Cards**: write `src/data/content/cards/<set>.json` (card-set.schema), `node tools/fill-pinyin.mjs` on it, then
+  `node tools/cards.mjs`. Art is drawn by CardFace from `art` (icon, hue, n, deg, shape); never import images.
+- **Garden** features read stats keys; the page bumps `gardenLevels` (max) for the gardener achievement.
 
 ## How a learning activity plugs in
 

@@ -45,6 +45,17 @@ export function TrainersHub() {
           </div>
         </Card>
       </Link>
+      {(FEATURES.has('arcade') || FEATURES.has('speed')) && (
+        <Link to="/games" className="block">
+          <Card className="flex items-center gap-4 transition hover:border-red">
+            <Seal text="戏" size="md" />
+            <div>
+              <h2 className="font-kai text-2xl">Games</h2>
+              <p className="text-sm text-ink-soft">The character arcade, speed match, the component puzzle and the unit guardians.</p>
+            </div>
+          </Card>
+        </Link>
+      )}
       {FEATURES.has('listening') && (
         <Link to="/listening" className="block">
           <Card className="flex items-center gap-4 transition hover:border-red">

@@ -252,6 +252,56 @@ check('listening: the page, a dictation session, a dialogue with its transcript 
   }
 })
 
+check('games: speed match, the arcade and the daily component puzzle run to a summary; the guardian of a gate', async (page) => {
+  await page.goto(BASE + '#/games')
+  await page.waitForSelector('a[href*="speed"]')
+  // speed match: a couple of attempts, then end the round
+  await page.goto(BASE + '#/speed')
+  await page.click('button:has-text("Start")')
+  await page.waitForSelector('button[aria-label="End round"]')
+  for (let i = 0; i < 2; i++) {
+    const left = await page.$$('main .grid.grid-cols-2 > div:first-child button:not([disabled])')
+    const right = await page.$$('main .grid.grid-cols-2 > div:last-child button:not([disabled])')
+    await left[0].click()
+    await right[i].click()
+    await page.waitForTimeout(500)
+  }
+  await page.click('button[aria-label="End round"]')
+  await page.waitForSelector('text=Session complete', { timeout: 15000 })
+  // the arcade: tap an answer, then end
+  await page.goto(BASE + '#/arcade')
+  await page.click('button:has-text("Start")')
+  await page.waitForSelector('button[aria-label="End game"]')
+  await page.waitForTimeout(1200)
+  await (await page.waitForSelector('main .grid.grid-cols-2 button:not([disabled])', { timeout: 10000 })).click()
+  await page.waitForTimeout(1300)
+  await page.click('button[aria-label="End game"]')
+  await page.waitForSelector('text=Session complete', { timeout: 15000 })
+  // the daily component puzzle
+  await page.goto(BASE + '#/puzzle/daily')
+  await page.waitForSelector('button[aria-label="End session"]', { timeout: 30000 })
+  for (let i = 0; i < 2; i++) await answerOne(page)
+  await page.click('button[aria-label="End session"]')
+  await page.waitForSelector('text=Session complete', { timeout: 10000 })
+  assert((await rows(page, 'kv')).some((r) => r.key === 'puzzle:daily'), 'daily puzzle recorded')
+  // a guardian: the unit page shows it, its page opens
+  await page.goto(BASE + '#/unit/l1-02')
+  await page.waitForSelector('text=The guardian of the gate')
+  await page.goto(BASE + '#/boss/l1-02')
+  await page.waitForSelector('main svg[aria-label="The boss"]', { timeout: 30000 })
+})
+
+check('cards and the garden', async (page) => {
+  await page.goto(BASE + '#/cards')
+  await page.waitForSelector('text=二十四节气')
+  assert((await page.$$('main svg')).length >= 60, 'every card drawn')
+  await page.goto(BASE + '#/card/c-zodiac-dragon')
+  await page.waitForSelector('text=All cards')
+  await page.goto(BASE + '#/garden')
+  await page.waitForSelector('svg[aria-label="Your garden"]')
+  await page.waitForSelector('text=Moon gate')
+})
+
 check('review: new words join the deck and their cards play', async (page) => {
   await page.goto(BASE + '#/review')
   await page.waitForSelector('button[aria-label="End session"]', { timeout: 30000 })
@@ -303,7 +353,7 @@ check('settings change the display; export, wipe and import round-trip', async (
 })
 
 check('the main pages render', async (page) => {
-  for (const route of ['trophies', 'stats', 'attributions', 'settings', 'course', 'trainers', 'dictionary', 'unit/l3-05', 'trainer/chars', 'reader', 'listening', 'story/st-l4-04']) {
+  for (const route of ['trophies', 'stats', 'attributions', 'settings', 'course', 'trainers', 'dictionary', 'unit/l3-05', 'trainer/chars', 'reader', 'listening', 'story/st-l4-04', 'games', 'cards', 'garden']) {
     await page.goto(BASE + '#/' + route)
     await page.waitForFunction(() => !document.body.innerText.includes('Loading…'), null, { timeout: 15000 })
     assert(!(await page.$("text=This page didn't load")), `${route} showed the error page`)

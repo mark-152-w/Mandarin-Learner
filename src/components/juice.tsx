@@ -137,3 +137,38 @@ export function Celebration({ children, onDone, ms = 1800 }: { children: ReactNo
     </button>
   )
 }
+
+/**
+ * 鲤鱼跳龙门: at the 状元 rank the carp leaps the Dragon Gate and comes down a dragon. With reduced motion the
+ * animations are off (index.css), so the finished picture shows: the gate and the dragon.
+ */
+export function CarpToDragon() {
+  const reduced = typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches
+  return (
+    <svg viewBox="0 0 200 170" className="mx-auto h-44 w-52" role="img" aria-label="The carp leaps the Dragon Gate and becomes a dragon">
+      {/* waves */}
+      <path d="M0 150 Q15 140 30 150 T60 150 T90 150 T120 150 T150 150 T180 150 T210 150 V170 H0 Z" fill="#2a5d8f" opacity="0.6" />
+      {/* the gate (a 牌坊 with upturned eaves) */}
+      <g fill="#b3262a" stroke="#1a1412" strokeWidth="2">
+        <rect x="62" y="70" width="10" height="80" />
+        <rect x="128" y="70" width="10" height="80" />
+        <path d="M50 70 Q100 54 150 70 L144 78 L56 78 Z" />
+        <path d="M58 52 Q100 38 142 52 L136 60 L64 60 Z" />
+      </g>
+      <text x="100" y="72" textAnchor="middle" fontSize="11" className="font-kai" fill="#f2d27a">龙门</text>
+      {/* the carp, along its arc */}
+      {!reduced && (
+        <g className="carp">
+          <path d="M-14 0 Q-4 -9 10 0 Q-4 9 -14 0 Z M-14 0 L-22 -7 L-20 0 L-22 7 Z" fill="#e8742a" stroke="#1a1412" strokeWidth="1.2" />
+        </g>
+      )}
+      {/* the dragon */}
+      <g className="dragon">
+        <path d="M150 40 C170 20 190 40 176 54 C164 66 150 52 160 44 C168 38 176 46 170 50" fill="none" stroke="#c99a2e" strokeWidth="6" strokeLinecap="round" />
+        <circle cx="152" cy="38" r="7" fill="#c99a2e" stroke="#1a1412" strokeWidth="1.5" />
+        <circle cx="150" cy="36" r="1.6" fill="#1a1412" />
+        <path d="M146 32 L138 22 M152 31 L150 20" stroke="#1a1412" strokeWidth="1.5" strokeLinecap="round" />
+      </g>
+    </svg>
+  )
+}

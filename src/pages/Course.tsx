@@ -21,6 +21,10 @@ import { SessionRunner } from '../components/SessionRunner'
 import { VoiceHelp } from '../components/VoiceHelp'
 import { WordIntro } from '../components/WordIntro'
 import { WuPhraseList } from '../components/Wu'
+import { BossArt } from '../components/BossArt'
+import { bossOf } from '../engine/boss'
+import { useBossRecords } from '../lib/bosses'
+import { bossOpen } from './Boss'
 import { Zh } from '../components/Zh'
 import { Button, Card, Icon, Seal } from '../components/ui'
 
@@ -114,6 +118,7 @@ export function UnitPage() {
   const u = unitById(id)
   const p = useProgress()
   const placed = usePlaced()
+  const bosses = useBossRecords()
   const { voices, ready } = useMandarinVoices()
   if (!u) return <p>Unknown unit.</p>
   const next = nextLesson(u, p)
@@ -148,6 +153,20 @@ export function UnitPage() {
           )
         })}
       </ol>
+      {FEATURES.has('bosses') && (
+        <Card className="flex items-center gap-3">
+          <BossArt art={bossOf(u, UNITS.indexOf(u)).art} className="h-14 w-14 shrink-0" defeated={!!bosses[u.id]?.wins} />
+          <div className="min-w-0 flex-1">
+            <p className="font-bold">The guardian of the gate</p>
+            <p className="text-sm text-ink-soft">
+              {bosses[u.id]?.wins ? `Defeated ${bosses[u.id]!.wins}×.` : bossOpen(u, p) ? 'Open: a battle on this unit and your recent mistakes.' : 'Opens when the lessons are done.'}
+            </p>
+          </div>
+          <Link to={`/boss/${u.id}`}>
+            <Button variant="secondary">{bossOpen(u, p) ? 'Challenge' : 'See it'}</Button>
+          </Link>
+        </Card>
+      )}
       {u.checkpoint?.length ? (
         <Card className="flex items-center gap-3">
           <Seal text="考" size="md" faded={!passed} />

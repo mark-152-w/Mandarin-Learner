@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "card-set.schema.json",
+  "title": "CardSet",
+  "description": "A collectible card set (src/data/content/cards/*.json). Names carry zh + py (filled by tools/fill-pinyin.mjs, checked by validate); art is drawn from `art` by CardFace (the app's own SVG). tools/cards.mjs builds src/data/cards-index.json from these.",
+  "type": "object",
+  "required": ["id", "title", "bonusXp", "kind", "cards"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {"type": "string"},
+    "id": {"$ref": "common.schema.json#/$defs/id"},
+    "title": {"$ref": "#/$defs/name"},
+    "bonusXp": {"type": "integer", "minimum": 0},
+    "kind": {"enum": ["zodiac", "terms", "novels", "shanghai", "idioms"], "description": "How CardFace draws the set."},
+    "cards": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "rarity", "art", "blurb"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"$ref": "common.schema.json#/$defs/id"},
+          "name": {"$ref": "#/$defs/name"},
+          "rarity": {"enum": ["common", "rare", "epic", "legendary"]},
+          "art": {
+            "type": "object",
+            "required": ["icon", "hue"],
+            "additionalProperties": false,
+            "properties": {
+              "icon": {"type": "string", "description": "The character(s) at the centre."},
+              "hue": {"type": "number"},
+              "n": {"type": "integer", "description": "Position in its cycle (zodiac, solar terms)."},
+              "deg": {"type": "number", "description": "Solar terms: the sun's ecliptic longitude."},
+              "shape": {"type": "string", "description": "Old Shanghai: which silhouette."}
+            }
+          },
+          "blurb": {"$ref": "common.schema.json#/$defs/markdown"},
+          "review": {"type": "boolean"}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "name": {
+      "type": "object",
+      "required": ["zh", "en"],
+      "additionalProperties": false,
+      "properties": {"zh": {"type": "string"}, "py": {"type": "string"}, "en": {"type": "string"}}
+    }
+  }
+}

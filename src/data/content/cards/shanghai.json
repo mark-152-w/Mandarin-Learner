@@ -1,0 +1,141 @@
+{
+  "$schema": "../../../../schemas/card-set.schema.json",
+  "id": "shanghai",
+  "title": {
+    "zh": "上海老建筑",
+    "py": "Shàng hǎi lǎo jiàn zhù",
+    "en": "Old Shanghai"
+  },
+  "bonusXp": 300,
+  "kind": "shanghai",
+  "cards": [
+    {
+      "id": "c-sh-waitan",
+      "name": {
+        "zh": "外滩",
+        "py": "Wài tān",
+        "en": "The Bund"
+      },
+      "rarity": "epic",
+      "art": {
+        "icon": "外",
+        "hue": 30,
+        "shape": "bund"
+      },
+      "blurb": "The riverfront of banks and trading houses along the Huangpu, built mostly in the early twentieth century.",
+      "review": true
+    },
+    {
+      "id": "c-sh-heping",
+      "name": {
+        "zh": "和平饭店",
+        "py": "Hé píng fàn diàn",
+        "en": "The Peace Hotel"
+      },
+      "rarity": "rare",
+      "art": {
+        "icon": "和",
+        "hue": 65,
+        "shape": "pyramid"
+      },
+      "blurb": "Built as the Cathay Hotel in Sassoon House on the Bund, with its green pyramid roof.",
+      "review": true
+    },
+    {
+      "id": "c-sh-haiguan",
+      "name": {
+        "zh": "海关大楼",
+        "py": "Hǎi guān dà lóu",
+        "en": "The Customs House"
+      },
+      "rarity": "rare",
+      "art": {
+        "icon": "海",
+        "hue": 100,
+        "shape": "clock"
+      },
+      "blurb": "The Bund’s clock tower, whose bells have rung over the river for nearly a century.",
+      "review": true
+    },
+    {
+      "id": "c-sh-waibaidu",
+      "name": {
+        "zh": "外白渡桥",
+        "py": "Wài bái dù qiáo",
+        "en": "The Garden Bridge"
+      },
+      "rarity": "rare",
+      "art": {
+        "icon": "外",
+        "hue": 135,
+        "shape": "bridge"
+      },
+      "blurb": "The steel truss bridge where Suzhou Creek meets the Huangpu, built in 1907.",
+      "review": true
+    },
+    {
+      "id": "c-sh-yuyuan",
+      "name": {
+        "zh": "豫园",
+        "py": "Yù yuán",
+        "en": "Yu Garden"
+      },
+      "rarity": "epic",
+      "art": {
+        "icon": "豫",
+        "hue": 170,
+        "shape": "pavilion"
+      },
+      "blurb": "A Ming-dynasty garden of rockeries, ponds and pavilions in the old city.",
+      "review": true
+    },
+    {
+      "id": "c-sh-chenghuangmiao",
+      "name": {
+        "zh": "城隍庙",
+        "py": "Chéng Huáng miào",
+        "en": "The City God Temple"
+      },
+      "rarity": "common",
+      "art": {
+        "icon": "城",
+        "hue": 205,
+        "shape": "temple"
+      },
+      "blurb": "The temple of the city’s guardian god, at the heart of the old town’s bazaar.",
+      "review": true
+    },
+    {
+      "id": "c-sh-shikumen",
+      "name": {
+        "zh": "石库门",
+        "py": "shí kù mén",
+        "en": "Shikumen houses"
+      },
+      "rarity": "common",
+      "art": {
+        "icon": "石",
+        "hue": 240,
+        "shape": "gate"
+      },
+      "blurb": "Lane houses behind stone-framed gates, a blend of Chinese courtyards and Western terraces.",
+      "review": true
+    },
+    {
+      "id": "c-sh-jingansi",
+      "name": {
+        "zh": "静安寺",
+        "py": "Jìng ān sì",
+        "en": "Jing’an Temple"
+      },
+      "rarity": "common",
+      "art": {
+        "icon": "静",
+        "hue": 275,
+        "shape": "pagoda"
+      },
+      "blurb": "A Buddhist temple among the shopping streets of Nanjing Road West.",
+      "review": true
+    }
+  ]
+}
