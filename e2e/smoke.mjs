@@ -46,6 +46,26 @@ const rows = (page, table) =>
     table,
   )
 
+/** Tap away a level-up or achievement celebration (it animates: click with force). */
+async function dismissOverlays(page) {
+  for (let k = 0; k < 3; k++) {
+    const o = (await page.$('button.fixed.inset-0[aria-label="Continue"]')) ?? (await page.$('text=Tap to continue'))
+    if (!o) return
+    await o.click({ force: true }).catch(() => {})
+    await page.waitForTimeout(250)
+  }
+}
+
+/** Click, and if a celebration appears in the way, tap it away and click again. */
+async function clickSafe(page, el) {
+  try {
+    await el.click({ timeout: 4000 })
+  } catch {
+    await dismissOverlays(page)
+    await el.click({ timeout: 8000 })
+  }
+}
+
 /** Answer whatever item is showing (right or wrong doesn't matter), then continue. Returns false at the summary. */
 async function answerOne(page) {
   if (await page.$('text=Session complete')) return false
@@ -80,20 +100,20 @@ async function answerOne(page) {
     await page.click('button:has-text("Show me")')
   } else {
     const choice = await page.$('main .rounded-2xl .grid button:not([disabled])')
-    if (choice) await choice.click()
+    if (choice) await clickSafe(page, choice)
     else {
       const any = await page.$('main .rounded-2xl button:not([disabled])')
       if (!any) return false
-      await any.click()
+      await clickSafe(page, any)
       const check = await page.$('main button:has-text("Check"):not([disabled])')
-      if (check) await check.click()
+      if (check) await clickSafe(page, check)
     }
   }
   const next = await page.waitForSelector('[role=status] button:has-text("Continue")', { timeout: 15000 }).catch(() => null)
   if (!next) return true
   const after = (await page.$('button.fixed.inset-0[aria-label="Continue"]')) ?? (await page.$('text=Tap to continue'))
   if (after) await after.click({ force: true }).catch(() => {})
-  await next.click()
+  await clickSafe(page, next)
   return true
 }
 
@@ -293,7 +313,7 @@ check('games: speed match, the arcade and the daily component puzzle run to a su
 
 check('cards and the garden', async (page) => {
   await page.goto(BASE + '#/cards')
-  await page.waitForSelector('text=二十四节气')
+  await page.waitForSelector('text=The twenty-four solar terms')
   assert((await page.$$('main svg')).length >= 60, 'every card drawn')
   await page.goto(BASE + '#/card/c-zodiac-dragon')
   await page.waitForSelector('text=All cards')
