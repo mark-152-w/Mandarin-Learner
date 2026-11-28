@@ -125,8 +125,14 @@ async function playSession(page, max = 60) {
     if (await page.$('text=Session complete')) return
     if (!(await answerOne(page))) break
   }
-  if (!(await page.$('text=Session complete'))) await page.click('button[aria-label="End session"]')
-  await page.waitForSelector('text=Session complete', { timeout: 10000 })
+  // end it by hand unless it ended itself; a celebration may be in the way, or the button may go as the session ends
+  await dismissOverlays(page)
+  if (!(await page.$('text=Session complete'))) {
+    const end = await page.$('button[aria-label="End session"]')
+    if (end) await end.click({ timeout: 5000 }).catch(async () => (await dismissOverlays(page), await page.$('button[aria-label="End session"]'))?.click({ timeout: 5000 }).catch(() => {}))
+  }
+  await dismissOverlays(page)
+  await page.waitForSelector('text=Session complete', { timeout: 15000 })
 }
 
 const checks = []
