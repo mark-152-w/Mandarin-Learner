@@ -321,6 +321,7 @@ export function StoryView({ listening = false }: { listening?: boolean }) {
                         <span key={ti} className="relative">
                           <button
                             type="button"
+                            aria-label={t.t}
                             onClick={() => setPopup({ t: t.t, py: t.py, word: t.w ? words.get(t.w) : undefined, gloss: t.g, name: t.name })}
                             className={`rounded hover:bg-red/10 ${popup?.t === t.t ? 'bg-red/15' : ''} ${g ? 'underline decoration-dotted decoration-1 underline-offset-8' : ''}`}
                           >

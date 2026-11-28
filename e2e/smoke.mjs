@@ -214,7 +214,7 @@ check('reader: a story with tappable words and a pinyin toggle, its questions, a
   await page.waitForSelector('text=我的家')
   await page.goto(BASE + '#/story/st-l1-01')
   await page.waitForSelector('text=My family')
-  await page.click('main button:has-text("医生")')
+  await page.click('main button[aria-label="医生"]')
   await page.waitForSelector('[role=dialog]:has-text("Word page")')
   await page.click('[role=dialog] button[aria-label="Close"]')
   await page.click('button:has-text("Pinyin: auto")')
@@ -239,11 +239,17 @@ check('listening: the page, a dictation session, a dialogue with its transcript 
   await page.waitForSelector('button:has-text("Show the transcript")')
   await page.click('button:has-text("Show the transcript")')
   await page.waitForSelector('text=服务员：')
+  // headless Chromium has no Mandarin voice: dictation then says so instead of starting
   await page.goto(BASE + '#/listen/dictation')
-  await page.waitForSelector('button[aria-label="End session"]', { timeout: 30000 })
-  for (let i = 0; i < 2; i++) await answerOne(page)
-  await page.click('button[aria-label="End session"]')
-  await page.waitForSelector('text=Session complete', { timeout: 10000 })
+  const started = await Promise.race([
+    page.waitForSelector('button[aria-label="End session"]', { timeout: 30000 }).then(() => true),
+    page.waitForSelector('text=These drills need a Mandarin voice', { timeout: 30000 }).then(() => false),
+  ])
+  if (started) {
+    for (let i = 0; i < 2; i++) await answerOne(page)
+    await page.click('button[aria-label="End session"]')
+    await page.waitForSelector('text=Session complete', { timeout: 10000 })
+  }
 })
 
 check('review: new words join the deck and their cards play', async (page) => {
