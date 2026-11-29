@@ -2,11 +2,13 @@
 // Output is deterministic.
 //   src/data/lexicon/L1…L7.json   HSK 3.0 words by band (word.schema.json)
 //   src/data/lexicon/index.json   [id, numeric pinyin, gloss, level, freq] rows for search
+//   src/data/lexicon/idioms.json  [id, pinyin, level, meanings] for every word with a sense marked (idiom)
 //   src/data/syllables.json       the pinyin syllable inventory (from CC-CEDICT) and a speakable character per
 //                                 syllable+tone (from HSK one-character words), for the grader and the tone trainer
 //   public/data/chars.json        character data for every HSK character (Make Me a Hanzi, LGPL: a separate file)
 //   public/strokes/{core,ext}/*.json  stroke data per character (hanzi-writer-data, Arphic PL); core = HSK 1–4
 //   tools/reports/ingest.md       counts and every judgement call (readings chosen, missing data)
+import { idiomRows } from './lib/idioms.mjs'
 import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { pinyin as pinyinPro } from 'pinyin-pro'
@@ -262,6 +264,8 @@ words.sort((a, b) => LEVELS.indexOf(a.level) - LEVELS.indexOf(b.level) || a.freq
 
 for (const lv of LEVELS) writeJson(`src/data/lexicon/${lv}.json`, { $schema: '../../../schemas/word.schema.json', level: lv, words: words.filter((w) => w.level === lv) })
 writeJson('src/data/lexicon/index.json', words.map((w) => [w.id, w.num, w.gloss, w.level, w.freq]), true)
+// the dictionary's idioms (a sense marked "(idiom)"), so the idiom trainer needn't load every band
+writeJson('src/data/lexicon/idioms.json', idiomRows(words), true)
 
 note(`## Words\n`)
 note(`${words.length} HSK 3.0 words: ${LEVELS.map((l) => `${l} ${words.filter((w) => w.level === l).length}`).join(' · ')}.\n`)

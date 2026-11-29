@@ -336,6 +336,7 @@ for (const file of files('src/data/content', ['.json'])) walk(file, readJson(fil
           if (st.names?.[t.t] !== t.py) err(f, `sentence ${i + 1}: name ${t.t} ${t.py} isn't declared so`)
         } else if (t.w) {
           if (!byId.has(t.w)) err(f, `sentence ${i + 1}: ${t.w} isn't an HSK word`)
+          else if (t.lv !== byId.get(t.w).level) err(f, `sentence ${i + 1}: ${t.w} is ${byId.get(t.w).level}, not ${t.lv} (run node tools/stories.mjs)`)
           else if (!okReading(t.w, num)) err(f, `sentence ${i + 1}: ${t.w} read ${t.py}, not a dictionary reading`)
         } else {
           if (!okReading(t.t, num)) err(f, `sentence ${i + 1}: ${t.t} read ${t.py}, not a CC-CEDICT reading`)

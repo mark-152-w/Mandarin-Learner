@@ -583,6 +583,10 @@ export interface Token {
    */
   w?: string
   /**
+   * L1–L6 = HSK 3.0 bands 1–6, L7 = bands 7–9, S1–S3 = Shanghainese.
+   */
+  lv?: 'L1' | 'L2' | 'L3' | 'L4' | 'L5' | 'L6' | 'L7' | 'S1' | 'S2' | 'S3'
+  /**
    * Gloss: a contextual one ({=…} in the source), or CC-CEDICT's for a word outside HSK.
    */
   g?: string

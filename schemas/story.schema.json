@@ -57,6 +57,7 @@
         "t": {"type": "string", "description": "The text: a word, a name, or punctuation."},
         "py": {"type": "string", "description": "Dictionary pinyin (tone marks, one syllable per character)."},
         "w": {"$ref": "common.schema.json#/$defs/wordId", "description": "The HSK word, when it is one."},
+        "lv": {"$ref": "common.schema.json#/$defs/level", "description": "The HSK word's band (with w)."},
         "g": {"type": "string", "description": "Gloss: a contextual one ({=…} in the source), or CC-CEDICT's for a word outside HSK."},
         "name": {"type": "boolean"}
       }

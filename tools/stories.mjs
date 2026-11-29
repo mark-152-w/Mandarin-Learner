@@ -179,6 +179,10 @@ function tokenize(raw, R, where, level, literary = null) {
     if (storyNames.has(id)) tok.name = true
     else if (w) {
       tok.w = id
+      // the band, so the reader loads only the bands it needs; an HSK 7–9 word also carries its gloss, so the big L7
+      // band is loaded only when the learner taps one
+      tok.lv = w.level
+      if (w.level === 'L7') tok.g = w.gloss
       if (LEVELS.indexOf(w.level) > LEVELS.indexOf(level)) aboveLevel.push(`${t} (${w.level}, ${w.gloss})`)
     } else {
       tok.g = glossOf.get(id) ?? ''
