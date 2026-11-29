@@ -414,8 +414,8 @@ features; in Phase 1 that's Home and Trophies.
 - **The two Shanghainese word lists are build-time only.** rime-yahwe_zaonhe says its table converts rime-wugniu's
   (GPL-3.0), and both lists credit the same original table makers, so their CC0 label is doubtful. Nothing derived
   from them is shipped or committed; they check hand-written phrases at build time, and that check is skipped in CI.
-  Per-character Shanghainese readings ship from Wiktionary (CC BY-SA) instead. **Question for you**: if you'd rather
-  treat them as CC0 and ship data from them, or ask their maintainers about the provenance, say so.
+  Per-character Shanghainese readings ship from Wiktionary (CC BY-SA) instead. **Decided** (Phase 8): keep it so; the
+  lists stay build-time checks and are never shipped, whatever their CC0 label says.
 - **Gloss senses**: CEDICT's first sense unless `tools/overrides.json` names another (HSK 1–2 reviewed by hand).
 - **Build caches** committed in `tools/cache/`: CC-CEDICT readings (3.4 MB) and the Wiktionary Wu index (0.5 MB),
   both CC BY-SA, so the validator runs in CI without the raw downloads. They aren't shipped.
