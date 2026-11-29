@@ -1,0 +1,241 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l7-05",
+  "level": "L7",
+  "number": 5,
+  "title": "Business: money and finance",
+  "zh": "金融",
+  "py": "jīn róng",
+  "theme": "Banks, investment and the economy",
+  "lessons": [
+    {
+      "id": "l7-05-1",
+      "title": "Business: 感、情、董事会…",
+      "words": [
+        "感",
+        "情",
+        "董事会",
+        "预算",
+        "拍卖",
+        "股份",
+        "英镑",
+        "押",
+        "债务",
+        "货币",
+        "报酬",
+        "友情",
+        "税收",
+        "饶",
+        "兑现",
+        "充实",
+        "付费",
+        "懒得",
+        "捐献",
+        "钞票"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-05-2",
+      "title": "Business: 储蓄、来访、贫穷…",
+      "words": [
+        "储蓄",
+        "来访",
+        "贫穷",
+        "盈利",
+        "付款",
+        "富翁",
+        "发财",
+        "筹集",
+        "斩",
+        "同感",
+        "存放",
+        "审核",
+        "税务",
+        "租赁",
+        "纳税人",
+        "纳税",
+        "登机",
+        "养老金",
+        "董事长",
+        "平息"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-05-3",
+      "title": "Business: 利率、饲料、附属…",
+      "words": [
+        "利率",
+        "饲料",
+        "附属",
+        "钱财",
+        "份额",
+        "宝藏",
+        "不经意",
+        "可观",
+        "怀旧",
+        "掏钱",
+        "转型",
+        "好奇心",
+        "富豪",
+        "信贷",
+        "分担",
+        "丰盛",
+        "热衷",
+        "喂养",
+        "摸索",
+        "收买"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-05-4",
+      "title": "Business: 款项、开销、收支…",
+      "words": [
+        "款项",
+        "开销",
+        "收支",
+        "拨款",
+        "吃亏",
+        "出资",
+        "买不起",
+        "高额",
+        "财经",
+        "致富",
+        "定金",
+        "年薪",
+        "感触",
+        "重创",
+        "心里话",
+        "财力",
+        "缴费",
+        "得失",
+        "征收",
+        "退休金"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-05-5",
+      "title": "Business: 集资、本钱、倒卖…",
+      "words": [
+        "集资",
+        "本钱",
+        "倒卖",
+        "缴纳",
+        "挂念",
+        "零花钱",
+        "名利",
+        "大款",
+        "减免",
+        "心酸",
+        "情怀",
+        "浓郁",
+        "赔钱",
+        "指教",
+        "窘迫",
+        "古迹",
+        "交纳",
+        "贫富",
+        "拜见",
+        "食宿"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    }
+  ]
+}

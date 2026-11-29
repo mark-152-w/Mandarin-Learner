@@ -1,0 +1,305 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l5-08",
+  "level": "L5",
+  "number": 8,
+  "title": "Politics",
+  "zh": "政治",
+  "py": "zhèng zhì",
+  "theme": "Government, parties and power",
+  "lessons": [
+    {
+      "id": "l5-08-1",
+      "title": "Politics: 中央、神经、矛盾…",
+      "words": [
+        "中央",
+        "神经",
+        "矛盾",
+        "解放",
+        "大厅",
+        "情形",
+        "改革",
+        "偷偷",
+        "军人",
+        "收购",
+        "势力",
+        "国民",
+        "人力",
+        "国籍"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-08-2",
+      "title": "Core words: 热门、终点、更换…",
+      "words": [
+        "热门",
+        "终点",
+        "更换",
+        "中断",
+        "拜访",
+        "鼓掌",
+        "动态",
+        "频繁",
+        "数目",
+        "当选",
+        "礼拜",
+        "怨",
+        "再也",
+        "前景",
+        "葡萄酒"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-08-3",
+      "title": "Core words: 误解、交代、由此…",
+      "words": [
+        "误解",
+        "交代",
+        "由此",
+        "罚款",
+        "摇头",
+        "不顾",
+        "歇",
+        "来信",
+        "总体",
+        "占有",
+        "消毒",
+        "原先",
+        "强度",
+        "高于",
+        "主导"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-08-4",
+      "title": "Core words: 变动、泉、漏洞…",
+      "words": [
+        "变动",
+        "泉",
+        "漏洞",
+        "铃声",
+        "逃走",
+        "必需",
+        "珍珠",
+        "辅助",
+        "延伸",
+        "加以",
+        "不停",
+        "月球",
+        "挣钱",
+        "拾",
+        "景象"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-08-5",
+      "title": "Core words: 干预、此后、打包…",
+      "words": [
+        "干预",
+        "此后",
+        "打包",
+        "商标",
+        "升高",
+        "远处",
+        "先前",
+        "有毒",
+        "调动",
+        "采购",
+        "牛仔裤",
+        "注视",
+        "称号",
+        "叉",
+        "墙壁"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-08-6",
+      "title": "Core words: 仍旧、预备、斜…",
+      "words": [
+        "仍旧",
+        "预备",
+        "斜",
+        "有害",
+        "看成",
+        "转化",
+        "乙",
+        "梨",
+        "郊区",
+        "有利于",
+        "时常",
+        "高跟鞋",
+        "上涨",
+        "消极",
+        "摔倒"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+id: lit-10-sanguo
+kind: literature
+level: L7
+title: 三国演义·开篇 | The Romance of the Three Kingdoms: the opening
+author: 罗贯中 | Luo Guanzhong (c. 1330–1400), edited by Mao Zonggang
+source: sanguo
+names: 光武=guang1 wu3, 献帝=xian4 di4, 楚=chu3, 汉=han4
+about: The first lines of 《三国演义》, one of the four great classical novels, in the edition by Mao Zonggang (1679), which put a lyric by the Ming poet Yang Shen (1488–1559) at its head: the Yangtze rolling east, washing away the heroes, and two old men by the river who have seen it all. Then the famous first sentence: *the empire, long divided, must unite; long united, must divide*. The language is a mix of classical and early vernacular: 话说 *the story goes*, 遂 *and so*, 及 *when*. 高祖 is the founder of the Han dynasty, Liu Bang, who began his rise (the legend says) by killing a white snake.
+---
+滾滾長江東逝水，浪花淘盡英雄。 | On and on the Yangtze rolls east; its waves have washed away the heroes.
+是非成敗轉頭空：青山依舊在，幾度夕陽紅。 | Right and wrong, success and failure, are gone in the turn of a head; the green hills are still there, and how many times has the sunset reddened them.
+白髮漁樵江渚上，慣看秋月春風。 | White-haired fisherman and woodcutter on the river isle, used to the autumn moon and the spring wind,
+一壺濁酒喜{=glad}相逢：古今多少事，都付笑談{=laughter and talk}中。 | glad to meet over a pot of cloudy wine: all the affairs of past and present they hand over to their laughter and talk.
+
+話說{=话说: the story goes}天下大勢，分久必合，合久必分。 | The story goes that the great trend of the empire is this: long divided, it must unite; long united, it must divide.
+周{=the Zhou dynasty}{/}末{=end}七國分爭，併入於秦。 | At the end of the Zhou the seven states fought each other, until they were absorbed into Qin.
+及秦滅之後，楚、漢分爭，又併入於漢。 | When Qin fell, Chu and Han fought, and all was absorbed into Han.
+漢朝自{/}高祖{=the founding emperor (of the Han)}斬白蛇而起義，一統天下。 | The Han dynasty began when its founder killed a white snake and rose in revolt, and it united the empire.
+後來光武中興，傳至獻帝，遂{=and so}分為三國。 | Later came Guangwu's restoration, and it passed down to Emperor Xian, and then it was divided into three kingdoms.
+---
+? According to the first sentence of the novel, what happens to an empire long divided?
++ It must unite.
+- It must fall.
+- It stays divided.
+? Who sit by the river in the lyric?
++ An old fisherman and a woodcutter.
+- Two emperors.
+- The three heroes of the novel.

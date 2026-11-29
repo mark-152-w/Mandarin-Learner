@@ -1,0 +1,51 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "g-lian",
+  "level": "L4",
+  "title": "连…都/也: even",
+  "zh": "连都",
+  "py": "lián dōu",
+  "summary": "Put **{{zh:连|lián}}** before the thing that is surprising, then **{{zh:都|dōu}}** or **{{zh:也|yě}}** before the verb: {{zh:他连饭都没吃|tā lián fàn dōu méi chī}} *he didn't even eat*. The surprise is the easiest case that still fails.",
+  "tags": [
+    "g.lian"
+  ],
+  "sections": [
+    {
+      "heading": "连 + extreme + 都/也 + verb",
+      "body": "The word after 连 can be a noun, a number phrase or a verb phrase. The verb is usually negative: the point is that even the simplest case did not happen.",
+      "pattern": "连 + A + 都/也 + (不/没) + verb",
+      "examples": [
+        {
+          "zh": "他连饭都没吃就走了。",
+          "py": "tā lián fàn dōu méi chī jiù zǒu le",
+          "en": "He left without even eating."
+        },
+        {
+          "zh": "这个问题连小孩子都知道。",
+          "py": "zhè gè wèn tí lián xiǎo hái zi dōu zhī dào",
+          "en": "Even a child knows this."
+        },
+        {
+          "zh": "我太累了，连话都不想说。",
+          "py": "wǒ tài lèi le lián huà dōu bù xiǎng shuō",
+          "en": "I'm so tired I don't even want to talk."
+        },
+        {
+          "zh": "他连一个汉字也不认识。",
+          "py": "tā lián yī gè hàn zì yě bù rèn shi",
+          "en": "He doesn't know a single character."
+        },
+        {
+          "zh": "他忙得连睡觉的时间都没有。",
+          "py": "tā máng de lián shuì jiào de shí jiān dōu méi yǒu",
+          "en": "He is so busy he has no time even to sleep."
+        }
+      ]
+    },
+    {
+      "heading": "都 or 也, never 就",
+      "body": "都 and 也 both work and mean the same here. 就, 才 and 更 cannot replace them. 连 can be dropped in speech when 一 + measure word is used: {{zh:一个字也不认识|yī gè zì yě bù rèn shi}}."
+    }
+  ],
+  "review": true
+}

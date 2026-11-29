@@ -1,0 +1,231 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l7-13",
+  "level": "L7",
+  "number": 13,
+  "title": "Idioms: the commonest",
+  "zh": "常用成语",
+  "py": "cháng yòng chéng yǔ",
+  "theme": "Four-character idioms you will meet most often",
+  "lessons": [
+    {
+      "id": "l7-13-1",
+      "title": "Idioms: 不可思议、无论如何、与众不同…",
+      "words": [
+        "不可思议",
+        "无论如何",
+        "与众不同",
+        "莫名其妙",
+        "前所未有",
+        "独一无二",
+        "无能为力",
+        "不可避免",
+        "迫不及待",
+        "乱七八糟",
+        "一如既往",
+        "全力以赴",
+        "难以置信",
+        "成千上万",
+        "大吃一惊",
+        "众所周知",
+        "理所当然",
+        "显而易见"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-13-2",
+      "title": "Idioms: 脱颖而出、不知不觉、一塌糊涂…",
+      "words": [
+        "脱颖而出",
+        "不知不觉",
+        "一塌糊涂",
+        "小心翼翼",
+        "全心全意",
+        "一无所有",
+        "情不自禁",
+        "一无所知",
+        "自以为是",
+        "出人意料",
+        "有所不同",
+        "想方设法",
+        "随心所欲",
+        "自然而然",
+        "顺其自然",
+        "一举一动",
+        "名副其实",
+        "微不足道"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-13-3",
+      "title": "Idioms: 不由自主、竭尽全力、胡思乱想…",
+      "words": [
+        "不由自主",
+        "竭尽全力",
+        "胡思乱想",
+        "当务之急",
+        "无话可说",
+        "无家可归",
+        "千方百计",
+        "新陈代谢",
+        "无所事事",
+        "取而代之",
+        "坚持不懈",
+        "念念不忘",
+        "大惊小怪",
+        "史无前例",
+        "相提并论",
+        "齐心协力",
+        "措手不及",
+        "自力更生"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-13-4",
+      "title": "Idioms: 自始至终、一帆风顺、心想事成…",
+      "words": [
+        "自始至终",
+        "一帆风顺",
+        "心想事成",
+        "罪魁祸首",
+        "无济于事",
+        "力所能及",
+        "当之无愧",
+        "源源不断",
+        "一言不发",
+        "诸如此类",
+        "脱口而出",
+        "一目了然",
+        "应有尽有",
+        "无忧无虑",
+        "目瞪口呆",
+        "一成不变",
+        "自由自在",
+        "万无一失"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-13-5",
+      "title": "Idioms: 四面八方、息息相关、实事求是…",
+      "words": [
+        "四面八方",
+        "息息相关",
+        "实事求是",
+        "滔滔不绝",
+        "雪上加霜",
+        "家喻户晓",
+        "惊慌失措",
+        "可想而知",
+        "记忆犹新",
+        "默默无闻",
+        "面目全非",
+        "针锋相对",
+        "提心吊胆",
+        "天长地久",
+        "走投无路",
+        "兴高采烈",
+        "大街小巷",
+        "惊心动魄"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    }
+  ]
+}

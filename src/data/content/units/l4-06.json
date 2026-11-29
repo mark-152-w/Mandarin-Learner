@@ -1,0 +1,297 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l4-06",
+  "level": "L4",
+  "number": 6,
+  "title": "Money",
+  "zh": "金钱",
+  "py": "jīn qián",
+  "theme": "Spending, saving and prices",
+  "lessons": [
+    {
+      "id": "l4-06-1",
+      "title": "Money: 提供、单、投资…",
+      "words": [
+        "提供",
+        "单",
+        "投资",
+        "免费",
+        "货",
+        "投入",
+        "兴趣",
+        "销售",
+        "付出",
+        "利益",
+        "财产",
+        "黄金",
+        "度过"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-06-2",
+      "title": "Core words: 地下、闪、袋…",
+      "words": [
+        "地下",
+        "闪",
+        "袋",
+        "散",
+        "依靠",
+        "弱",
+        "针",
+        "划",
+        "移",
+        "巧克力",
+        "测",
+        "临时",
+        "单独",
+        "大型",
+        "降低",
+        "作出"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-06-3",
+      "title": "Money: 购物、购买、交换…",
+      "words": [
+        "购物",
+        "购买",
+        "交换",
+        "摆脱",
+        "财富",
+        "特征",
+        "供应",
+        "奖金",
+        "出售",
+        "收获",
+        "抓紧",
+        "汇报",
+        "穷"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-06-4",
+      "title": "Core words: 激烈、想念、预测…",
+      "words": [
+        "激烈",
+        "想念",
+        "预测",
+        "固定",
+        "位于",
+        "摇",
+        "无数",
+        "对付",
+        "关闭",
+        "运动员",
+        "航空",
+        "外套",
+        "聚会",
+        "描述",
+        "聚",
+        "运气"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-06-5",
+      "title": "Money: 破产、赞助、收益…",
+      "words": [
+        "破产",
+        "赞助",
+        "收益",
+        "进口",
+        "美金",
+        "考察",
+        "利息",
+        "推销",
+        "穷人",
+        "节省",
+        "看望",
+        "讲究",
+        "发票"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-06-6",
+      "title": "Money: 打折、特价、倒闭…",
+      "words": [
+        "打折",
+        "特价",
+        "倒闭",
+        "高价",
+        "降价",
+        "外汇",
+        "学分",
+        "红包",
+        "汇率",
+        "微信"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

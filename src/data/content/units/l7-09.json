@@ -1,0 +1,241 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l7-09",
+  "level": "L7",
+  "number": 9,
+  "title": "Academic: concepts and thought",
+  "zh": "概念",
+  "py": "gài niàn",
+  "theme": "Ideas, categories and abstractions",
+  "lessons": [
+    {
+      "id": "l7-09-1",
+      "title": "Academic: 德、灵魂、之所以…",
+      "words": [
+        "德",
+        "灵魂",
+        "之所以",
+        "相对",
+        "实话",
+        "邪恶",
+        "天生",
+        "定义",
+        "理念",
+        "效应",
+        "亲戚",
+        "鉴于",
+        "魂",
+        "理性",
+        "人性",
+        "永恒",
+        "尊严",
+        "见识",
+        "限",
+        "设定"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-09-2",
+      "title": "Academic: 极度、思路、念头…",
+      "words": [
+        "极度",
+        "思路",
+        "念头",
+        "瞄准",
+        "极限",
+        "昏迷",
+        "意图",
+        "荣幸",
+        "极为",
+        "姿态",
+        "效力",
+        "视野",
+        "直觉",
+        "副作用",
+        "心意",
+        "着想",
+        "刻意",
+        "内涵",
+        "入手",
+        "贵宾"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-09-3",
+      "title": "Academic: 限于、对准、亩…",
+      "words": [
+        "限于",
+        "对准",
+        "亩",
+        "轰动",
+        "歌舞",
+        "特质",
+        "精华",
+        "诚意",
+        "推理",
+        "士气",
+        "天性",
+        "周到",
+        "同等",
+        "局限",
+        "亲友",
+        "伦理",
+        "现行",
+        "艰巨",
+        "限度",
+        "致使"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-09-4",
+      "title": "Academic: 诚恳、初衷、范畴…",
+      "words": [
+        "诚恳",
+        "初衷",
+        "范畴",
+        "抽象",
+        "超速",
+        "均衡",
+        "本意",
+        "体面",
+        "意向",
+        "性情",
+        "好意",
+        "超标",
+        "用意",
+        "自然界",
+        "和睦",
+        "诚挚",
+        "格局",
+        "选用",
+        "必不可少",
+        "闹事"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-09-5",
+      "title": "Academic: 旨在、界定、实话实说…",
+      "words": [
+        "旨在",
+        "界定",
+        "实话实说",
+        "不正之风",
+        "真挚",
+        "架势",
+        "品德",
+        "见效",
+        "太极",
+        "无故",
+        "界线",
+        "歌颂",
+        "寓意",
+        "遗物",
+        "消沉",
+        "一心一意",
+        "荣获",
+        "弊端",
+        "荒诞",
+        "封建"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    }
+  ]
+}

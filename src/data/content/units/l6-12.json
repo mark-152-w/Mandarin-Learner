@@ -1,0 +1,336 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l6-12",
+  "level": "L6",
+  "number": 12,
+  "title": "Security",
+  "zh": "安全",
+  "py": "ān quán",
+  "theme": "Defence, danger and conflict",
+  "lessons": [
+    {
+      "id": "l6-12-1",
+      "title": "Security: 死亡、队伍、威胁…",
+      "words": [
+        "死亡",
+        "队伍",
+        "威胁",
+        "攻击",
+        "爆炸",
+        "军队",
+        "爆",
+        "进攻",
+        "军事",
+        "危机",
+        "暴力",
+        "险",
+        "炸弹"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-12-2",
+      "title": "Security: 爆发、作战、被告…",
+      "words": [
+        "爆发",
+        "作战",
+        "被告",
+        "防守",
+        "救命",
+        "对抗",
+        "救援",
+        "抵抗",
+        "争夺",
+        "出事",
+        "抗议",
+        "风暴",
+        "反抗"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-12-3",
+      "title": "Security: 伤亡、冲击、急救…",
+      "words": [
+        "伤亡",
+        "冲击",
+        "急救",
+        "纠纷",
+        "出动",
+        "烟花",
+        "防范",
+        "洪水",
+        "顽强",
+        "安检",
+        "挨打",
+        "省钱",
+        "长短"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-12-4",
+      "title": "Core words: 冷气、用得着、双打…",
+      "words": [
+        "冷气",
+        "用得着",
+        "双打",
+        "退票",
+        "果酱",
+        "不料",
+        "笔试",
+        "沿海",
+        "升学",
+        "球拍",
+        "游人",
+        "清明节",
+        "补考"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-12-5",
+      "title": "Core words: 上班族、深化、洗衣粉…",
+      "words": [
+        "上班族",
+        "深化",
+        "洗衣粉",
+        "袖珍",
+        "场馆",
+        "乳制品",
+        "考场",
+        "圆珠笔",
+        "两手",
+        "赶忙",
+        "用法",
+        "果树",
+        "蓝领"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-12-6",
+      "title": "Core words: 好容易、卧铺、道教…",
+      "words": [
+        "好容易",
+        "卧铺",
+        "道教",
+        "园地",
+        "文娱",
+        "车号",
+        "写字台",
+        "必修",
+        "昌盛",
+        "办学",
+        "看得起",
+        "望见",
+        "考题"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-12-7",
+      "title": "Core words: 好学、开夜车、初等…",
+      "words": [
+        "好学",
+        "开夜车",
+        "初等",
+        "慢车",
+        "端午节",
+        "却是",
+        "取款机",
+        "指着",
+        "有没有",
+        "薯片",
+        "表面上"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "g-yuqi",
+  "level": "L6",
+  "title": "与其…不如…: rather than",
+  "zh": "与其不如",
+  "py": "yǔ qí bù rú",
+  "summary": "**{{zh:与其|yǔ qí}}** A **{{zh:不如|bù rú}}** B says *B is better than A*. The speaker has two options in mind and prefers the second; the first is not forbidden, just less sensible.",
+  "tags": [
+    "g.yuqi"
+  ],
+  "sections": [
+    {
+      "heading": "与其 A，不如 B",
+      "body": "Put the weaker option after 与其 and the better one after 不如. The subject usually goes before 与其 or is left out.",
+      "pattern": "与其 + A，不如 + B",
+      "examples": [
+        {
+          "zh": "与其在家看电视，不如出去走走。",
+          "py": "yǔ qí zài jiā kàn diàn shì bù rú chū qù zǒu zǒu",
+          "en": "Rather than watch TV at home, you might as well go out for a walk."
+        },
+        {
+          "zh": "与其等他，不如我们自己去。",
+          "py": "yǔ qí děng tā bù rú wǒ men zì jǐ qù",
+          "en": "Rather than wait for him, let's go ourselves."
+        },
+        {
+          "zh": "与其花钱买药，不如多运动。",
+          "py": "yǔ qí huā qián mǎi yào bù rú duō yùn dòng",
+          "en": "Instead of spending money on medicine, better to exercise more."
+        },
+        {
+          "zh": "与其抱怨，不如行动。",
+          "py": "yǔ qí bào yuàn bù rú xíng dòng",
+          "en": "Rather than complain, act."
+        }
+      ]
+    },
+    {
+      "heading": "与其说…不如说…",
+      "body": "This fixed form corrects a description: *it is better to call it B than A*.",
+      "pattern": "与其说 + A，不如说 + B",
+      "examples": [
+        {
+          "zh": "与其说他聪明，不如说他努力。",
+          "py": "yǔ qí shuō tā cōng ming bù rú shuō tā nǔ lì",
+          "en": "You'd do better to say he is hard-working than clever."
+        }
+      ]
+    }
+  ],
+  "review": true
+}

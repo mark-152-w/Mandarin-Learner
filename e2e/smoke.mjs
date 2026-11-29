@@ -378,8 +378,22 @@ check('settings change the display; export, wipe and import round-trip', async (
   assert((await rows(page, 'kv')).some((r) => r.key === 'settings' && r.value.ruby === 'never'), 'import restored the settings')
 })
 
+check('idioms: the list opens a story, and the practice records 成语 answers', async (page) => {
+  await page.goto(BASE + '#/idioms')
+  await page.waitForSelector('text=Idioms and sayings')
+  await page.click('button[aria-label^="画蛇添足"]')
+  await page.waitForSelector('text=A snake has no feet')
+  await page.click('button:has-text("歇后语")')
+  await page.waitForSelector('button[aria-label^="王婆卖瓜"]')
+  await page.click('text=Practise 10 idioms')
+  const before = (await rows(page, 'attempts')).length
+  await playSession(page, 3)
+  const after = await rows(page, 'attempts')
+  assert(after.length >= before + 2 && after.slice(before).every((r) => r.tags.includes('chengyu')), 'idiom answers are tagged chengyu')
+})
+
 check('the main pages render', async (page) => {
-  for (const route of ['trophies', 'stats', 'attributions', 'settings', 'course', 'trainers', 'dictionary', 'unit/l3-05', 'trainer/chars', 'reader', 'listening', 'story/st-l4-04', 'games', 'cards', 'garden']) {
+  for (const route of ['trophies', 'stats', 'attributions', 'settings', 'course', 'trainers', 'dictionary', 'unit/l3-05', 'trainer/chars', 'reader', 'listening', 'story/st-l4-04', 'games', 'cards', 'garden', 'idioms']) {
     await page.goto(BASE + '#/' + route)
     await page.waitForFunction(() => !document.body.innerText.includes('Loading…'), null, { timeout: 15000 })
     assert(!(await page.$("text=This page didn't load")), `${route} showed the error page`)

@@ -1,0 +1,354 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l5-07",
+  "level": "L5",
+  "number": 7,
+  "title": "The arts",
+  "zh": "艺术",
+  "py": "yì shù",
+  "theme": "Painting, music and literature",
+  "lessons": [
+    {
+      "id": "l5-07-1",
+      "title": "以…为…: take X as Y",
+      "words": [
+        "舞",
+        "展示",
+        "视频",
+        "歌曲",
+        "品",
+        "摄影",
+        "偶像",
+        "尝",
+        "画面",
+        "悲剧",
+        "装饰",
+        "打扮"
+      ],
+      "drills": [
+        {
+          "items": [
+            "ex-g-yiwei-01",
+            "ex-g-yiwei-02",
+            "ex-g-yiwei-03",
+            "ex-g-yiwei-04",
+            "ex-g-yiwei-05"
+          ]
+        },
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ],
+      "article": "g-yiwei"
+    },
+    {
+      "id": "l5-07-2",
+      "title": "The arts: 剧本、漫画、幽默…",
+      "words": [
+        "剧本",
+        "漫画",
+        "幽默",
+        "钢琴",
+        "摄影师",
+        "戏剧",
+        "模样",
+        "特定",
+        "展览",
+        "深度",
+        "西装",
+        "摄像机"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-07-3",
+      "title": "Core words: 停留、边境、将要…",
+      "words": [
+        "停留",
+        "边境",
+        "将要",
+        "如下",
+        "便利",
+        "盆",
+        "学位",
+        "岁月",
+        "占领",
+        "争议",
+        "紫",
+        "肠",
+        "回避",
+        "指甲"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-07-4",
+      "title": "Core words: 铃、气体、低于…",
+      "words": [
+        "铃",
+        "气体",
+        "低于",
+        "洒",
+        "夜间",
+        "传达",
+        "等候",
+        "终止",
+        "彩票",
+        "桃",
+        "法规",
+        "广泛",
+        "阻碍",
+        "相应"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-07-5",
+      "title": "Core words: 近来、沟、地带…",
+      "words": [
+        "近来",
+        "沟",
+        "地带",
+        "品种",
+        "差距",
+        "分成",
+        "证书",
+        "合成",
+        "慌",
+        "饼干",
+        "约束",
+        "葡萄",
+        "胡子",
+        "内在"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-07-6",
+      "title": "Core words: 猴、优惠、答复…",
+      "words": [
+        "猴",
+        "优惠",
+        "答复",
+        "灰色",
+        "跟随",
+        "分类",
+        "充足",
+        "向上",
+        "抢救",
+        "艰苦",
+        "一带"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-07-7",
+      "title": "The arts: 传真、设想、诗歌…",
+      "words": [
+        "传真",
+        "设想",
+        "诗歌",
+        "性能",
+        "台风",
+        "初期",
+        "工艺",
+        "文艺",
+        "相声",
+        "工艺品",
+        "池子",
+        "厂长"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    },
+    {
+      "items": [
+        "ex-g-yiwei-01",
+        "ex-g-yiwei-02",
+        "ex-g-yiwei-03",
+        "ex-g-yiwei-04"
+      ]
+    }
+  ]
+}

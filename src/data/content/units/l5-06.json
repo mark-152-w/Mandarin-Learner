@@ -1,0 +1,336 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l5-06",
+  "level": "L5",
+  "number": 6,
+  "title": "History",
+  "zh": "历史",
+  "py": "lì shǐ",
+  "theme": "Dynasties, eras and traditions",
+  "lessons": [
+    {
+      "id": "l5-06-1",
+      "title": "History: 冠军、年龄、以往…",
+      "words": [
+        "冠军",
+        "年龄",
+        "以往",
+        "博物馆",
+        "一向",
+        "早期",
+        "古老",
+        "周期",
+        "当代",
+        "中药",
+        "成语"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-06-2",
+      "title": "Core words: 指责、闯、处在…",
+      "words": [
+        "指责",
+        "闯",
+        "处在",
+        "困扰",
+        "优先",
+        "紧紧",
+        "减轻",
+        "献",
+        "意志",
+        "坚定",
+        "许可",
+        "打扰",
+        "修复"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-06-3",
+      "title": "Core words: 逃跑、自愿、原始…",
+      "words": [
+        "逃跑",
+        "自愿",
+        "原始",
+        "总算",
+        "传递",
+        "转换",
+        "脸色",
+        "保卫",
+        "眼光",
+        "光荣",
+        "琴",
+        "中毒",
+        "当前"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-06-4",
+      "title": "Core words: 难得、十足、深处…",
+      "words": [
+        "难得",
+        "十足",
+        "深处",
+        "损害",
+        "珍贵",
+        "摘",
+        "糟",
+        "学者",
+        "四周",
+        "等级",
+        "包围",
+        "围绕",
+        "在内"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-06-5",
+      "title": "Core words: 举动、偶然、模糊…",
+      "words": [
+        "举动",
+        "偶然",
+        "模糊",
+        "差别",
+        "更新",
+        "当场",
+        "看待",
+        "打架",
+        "键",
+        "闲",
+        "真理",
+        "猜测",
+        "典礼"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-06-6",
+      "title": "Core words: 转向、放大、乘坐…",
+      "words": [
+        "转向",
+        "放大",
+        "乘坐",
+        "鼓",
+        "过敏",
+        "现状",
+        "上级",
+        "例外",
+        "从中",
+        "现有",
+        "土豆",
+        "严厉",
+        "行驶"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-06-7",
+      "title": "Core words: 客厅、脚步、流动…",
+      "words": [
+        "客厅",
+        "脚步",
+        "流动",
+        "外界",
+        "漫长",
+        "喜剧",
+        "城里",
+        "胆",
+        "乡",
+        "发觉",
+        "回收",
+        "沙漠",
+        "博客"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

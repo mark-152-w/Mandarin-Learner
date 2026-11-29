@@ -1,0 +1,359 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l6-01",
+  "level": "L6",
+  "number": 1,
+  "title": "Ideas",
+  "zh": "思想",
+  "py": "sī xiǎng",
+  "theme": "Concepts, principles and values",
+  "lessons": [
+    {
+      "id": "l6-01-1",
+      "title": "与其…不如…: rather than",
+      "words": [
+        "与",
+        "于",
+        "如",
+        "同",
+        "作",
+        "有关",
+        "另",
+        "嘛",
+        "超",
+        "因",
+        "特",
+        "入",
+        "哇"
+      ],
+      "drills": [
+        {
+          "items": [
+            "ex-g-yuqi-01",
+            "ex-g-yuqi-02",
+            "ex-g-yuqi-03",
+            "ex-g-yuqi-04",
+            "ex-g-yuqi-05"
+          ]
+        },
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ],
+      "article": "g-yuqi"
+    },
+    {
+      "id": "l6-01-2",
+      "title": "Core words: 便、最终、不再…",
+      "words": [
+        "便",
+        "最终",
+        "不再",
+        "据",
+        "清",
+        "逼",
+        "原",
+        "赛",
+        "集",
+        "尽",
+        "利",
+        "副",
+        "若"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-01-3",
+      "title": "Core words: 之类、命、招…",
+      "words": [
+        "之类",
+        "命",
+        "招",
+        "藏",
+        "允许",
+        "错过",
+        "服",
+        "样",
+        "理",
+        "股",
+        "最佳",
+        "混",
+        "遗憾"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-01-4",
+      "title": "Ideas: 说实话、为此、精…",
+      "words": [
+        "说实话",
+        "为此",
+        "精",
+        "心灵",
+        "智慧",
+        "信仰",
+        "鉴定",
+        "哲学",
+        "本质",
+        "理智",
+        "想不到",
+        "不通",
+        "缘故",
+        "觉悟",
+        "升值",
+        "忠心",
+        "增值"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-01-5",
+      "title": "Core words: 为何、解、罪…",
+      "words": [
+        "为何",
+        "解",
+        "罪",
+        "觉",
+        "承诺",
+        "算是",
+        "滴",
+        "印",
+        "酷",
+        "拖",
+        "塞",
+        "炒",
+        "塔"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-01-6",
+      "title": "Core words: 惊喜、搭、泡…",
+      "words": [
+        "惊喜",
+        "搭",
+        "泡",
+        "爽",
+        "娱乐",
+        "踢",
+        "母",
+        "能否",
+        "除",
+        "负",
+        "本身",
+        "端",
+        "不见"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-01-7",
+      "title": "Core words: 扣、挖、要么…",
+      "words": [
+        "扣",
+        "挖",
+        "要么",
+        "透露",
+        "侧",
+        "闭",
+        "异常",
+        "足",
+        "托",
+        "杆",
+        "至于",
+        "绝"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    },
+    {
+      "items": [
+        "ex-g-yuqi-01",
+        "ex-g-yuqi-02",
+        "ex-g-yuqi-03",
+        "ex-g-yuqi-04"
+      ]
+    }
+  ]
+}

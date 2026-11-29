@@ -1,0 +1,51 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "g-yiwei",
+  "level": "L5",
+  "title": "以…为…: take X as Y",
+  "zh": "以…为…",
+  "py": "yǐ wéi",
+  "summary": "**{{zh:以|yǐ}} A {{zh:为|wéi}} B** means *take A as B*: A is treated as the model, the centre, the main thing. It is a written-style pattern found in slogans, news and company descriptions.",
+  "tags": [
+    "g.yiwei"
+  ],
+  "sections": [
+    {
+      "heading": "以 A 为 B",
+      "body": "Here 为 is read **wéi** and means *to be / to treat as*. Many common phrases are fixed: 以…为主 (mainly), 以…为中心 (centred on), 以…为例 (taking … as an example).",
+      "pattern": "以 + A + 为 + B",
+      "examples": [
+        {
+          "zh": "他以老师为榜样。",
+          "py": "tā yǐ lǎo shī wéi bǎng yàng",
+          "en": "He takes his teacher as a role model."
+        },
+        {
+          "zh": "我们的公司以客户为中心。",
+          "py": "wǒ men de gōng sī yǐ kè hù wéi zhōng xīn",
+          "en": "Our company puts the customer first."
+        },
+        {
+          "zh": "这里的人以大米为主食。",
+          "py": "zhè lǐ de rén yǐ dà mǐ wéi zhǔ shí",
+          "en": "People here take rice as their staple."
+        },
+        {
+          "zh": "他以教书为生。",
+          "py": "tā yǐ jiāo shū wéi shēng",
+          "en": "He makes his living by teaching."
+        },
+        {
+          "zh": "这家饭店以做鱼为主。",
+          "py": "zhè jiā fàn diàn yǐ zuò yú wéi zhǔ",
+          "en": "This restaurant mainly serves fish."
+        }
+      ]
+    },
+    {
+      "heading": "Don't confuse with 以为",
+      "body": "以为 (**yǐwéi**) is one word and means *to think (wrongly)*: {{zh:我以为他回家了|wǒ yǐ wéi tā huí jiā le}} *I thought he had gone home*. The words 以 and 为 in the pattern above are separated by A."
+    }
+  ],
+  "review": true
+}

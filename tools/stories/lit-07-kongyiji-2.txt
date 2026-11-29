@@ -1,0 +1,63 @@
+id: lit-07-kongyiji-2
+kind: literature
+level: L7
+title: 孔乙己（下） | Kong Yiji (2)
+author: 鲁迅 | Lu Xun (1881–1936)
+source: kongyiji
+names: 孔乙己, 丁举人=ding1 ju3 ren2, 端午=duan1 wu3
+about: The second half of Lu Xun's story (1919). Some months later the owner notices that Kong Yiji still owes nineteen coppers. The tavern's gossip tells what happened to him, and he comes back once more. Notice how the drinkers' dialogue runs in short, flat lines with no comment from the narrator; the cruelty is left for the reader to feel. A 举人 was a provincial graduate, two examination levels above the 秀才 Kong Yiji never became.
+---
+有一天，大約是中秋前的兩三天，掌櫃正在慢慢的結帳{=accounts (= 账)}，取下粉板，忽然說：『孔乙己長久沒有來了。還欠十九個錢呢！』 | One day, two or three days before the Mid-Autumn Festival, the owner was slowly making up his accounts when he took down the board and said suddenly: "Kong Yiji hasn't been in for a long time. He still owes nineteen coppers!"
+我纔也覺得他的確長久沒有來了。 | Only then did I realise too that he really hadn't come for a long time.
+一個喝酒的人說道，『他怎麽會來？……他打{/}折{=to break}了腿了。』 | One of the drinkers said: "How could he come? … They've broken his legs."
+掌櫃說：『哦！』 | The owner said: "Oh!"
+『他總仍舊是偸。這一回，是自己發昏{=to lose one's head}，竟偸到丁舉人家裏去了。他家的東西，偸得的麽{@ma5}？』 | "He kept on stealing. This time he lost his head and went and stole from Mr Ding the provincial graduate. Things from that house: can you steal those?"
+『後來怎麽樣？』 | "What happened then?"
+『怎麽樣？先寫服辯，後來是打，打了大半夜，再打{/}折{=to break}了腿。』 | "What do you think? First he had to write a confession, then they beat him, beat him most of the night, and then broke his legs."
+『後來呢？』 | "And then?"
+『後來打{/}折{=to break}了腿了。』 | "Then his legs were broken."
+『打{/}折{=to break}了怎樣呢？』 | "And after they broke them?"
+『怎樣？……誰曉得？許{=perhaps}是死了。』 | "After? … Who knows? Maybe he's dead."
+掌櫃也不再問，仍然慢慢的算他的帳{=accounts (= 账)}。 | The owner asked no more, and went on slowly doing his accounts.
+
+中秋過後，秋風是一天涼比一天，看看將近初冬；我整天的靠着{/}火，也須穿上棉襖了。 | After the Mid-Autumn Festival the autumn wind grew colder by the day, and it was nearly the start of winter; though I sat by the fire all day, I had to wear a padded jacket.
+一天的下半天，沒有一個顧客，我正合了眼坐着。 | One afternoon there were no customers, and I was sitting with my eyes closed.
+忽然間聽得一個聲音，『温一碗酒。』 | Suddenly I heard a voice: "Warm a bowl of wine."
+這聲音雖然極低，卻很耳熟。 | The voice was very low, but it sounded familiar.
+看時又全沒有人。 | When I looked, there was nobody there.
+站起來向外一望，那孔乙己便在櫃臺下對了門檻坐着。 | I stood up and looked out: there was Kong Yiji, sitting below the counter facing the threshold.
+他臉上黑而且瘦，已經不成樣子；穿一件破夾襖，盤着兩腿，下面墊一個蒲包，用草繩在肩上掛住；見了我，又說道，『温一碗酒。』 | His face was dark and thin, a wreck of what it had been. He wore a ragged lined jacket and sat cross-legged on a rush mat, which was tied over his shoulders with a straw rope. When he saw me he said again: "Warm a bowl of wine."
+掌櫃也伸出頭去，一面說：『孔乙己麽{@ma5}？你還欠十九個錢呢！』 | The owner leaned out too, saying: "Is that Kong Yiji? You still owe nineteen coppers!"
+孔乙己很頹唐的仰面答道，『這……下回還淸罷{@ba5}。這一回是現錢，酒要好。』 | Kong Yiji looked up, very dejected, and answered: "That… I'll pay it next time. This time it's cash, and the wine must be good."
+掌櫃仍然同平常一樣，笑着對他說，『孔乙己，你又偸了東西了！』 | The owner, just as usual, said to him with a laugh: "Kong Yiji, you've been stealing again!"
+但他這回卻不十分分辯，單說了一句『不要取笑！』 | But this time he didn't protest much, only said: "Don't make fun of me!"
+『取笑？要是不偸，怎麽會打斷腿？』 | "Make fun of you? If you weren't stealing, how did your legs get broken?"
+孔乙己低聲說道：『跌斷，跌，跌……』他的眼色，很像懇求掌櫃，不要再提。 | Kong Yiji said in a low voice: "Broke them falling, fell, fell…" His eyes seemed to be begging the owner not to go on.
+此時已經聚集了幾個{/}人，便和掌櫃都笑了。 | By now a few people had gathered, and they all laughed, the owner too.
+我温了酒，端出去，放在門檻上。 | I warmed the wine, carried it out and set it on the threshold.
+他從破衣袋裏摸出四文大錢，放在我手裏，見他滿手是泥，原來他便用這手走來的。 | He fished four big coppers out of his ragged pocket and put them in my hand; I saw his hands were covered in mud: he had come here walking on them.
+不一會，他喝完酒，便又在旁人的說笑聲中，坐着用這手慢慢走去了。 | Soon he finished the wine and, amid the talk and laughter of the others, went slowly away, sitting, on his hands.
+
+自此以後，又長久沒有看見孔乙己。 | After that, we didn't see Kong Yiji for a long time.
+到了年關，掌櫃取下粉板說：『孔乙己還欠十九個錢呢！』 | At the end of the year the owner took down the board and said: "Kong Yiji still owes nineteen coppers!"
+到第二年的端午，又說：『孔乙己還欠十九個錢呢！』 | At the Dragon Boat Festival the next year he said again: "Kong Yiji still owes nineteen coppers!"
+到中秋可是沒有說，再到年關也沒有看見他。 | But at the Mid-Autumn Festival he didn't say it, and when the year's end came round again we still hadn't seen him.
+
+我到現在終于沒有見——大約孔乙己的確死了。 | I haven't seen him to this day: probably Kong Yiji really is dead.
+---
+? Why hadn't Kong Yiji come to the tavern?
++ He had been beaten and his legs broken for stealing from Mr Ding.
+- He had gone to take the examination.
+- He had found work copying books.
+? How did he get to the tavern the last time?
++ Sitting on a mat, walking on his hands.
+- On crutches.
+- A friend carried him.
+? What does the owner remember about Kong Yiji, again and again?
++ That he owes nineteen coppers.
+- That he was the only one in a long gown.
+- That he wrote a good hand.
+? How does the story end?
++ The boy never sees him again and supposes he is dead.
+- Kong Yiji pays his debt at last.
+- The owner goes to visit him.

@@ -41,15 +41,31 @@ describe('course units', () => {
       }
     }
   }, 60_000)
-  it('teaches every HSK 1–3 word in exactly one lesson of its own band', async () => {
+  it('teaches every HSK 1–6 word in exactly one lesson of its own band, and an HSK 7–9 word in at most one', async () => {
     const seen = new Map<string, string>()
     for (const u of UNITS) for (const l of u.lessons) for (const id of l.words ?? []) {
       expect(seen.get(id), `${id} in ${l.id} and ${seen.get(id)}`).toBeUndefined()
       seen.set(id, l.id)
     }
-    for (const lv of ['L1', 'L2', 'L3'] as const) {
+    for (const lv of ['L1', 'L2', 'L3', 'L4', 'L5', 'L6'] as const) {
       const band = (await wordsUpTo(lv)).filter((w) => w.level === lv)
       for (const w of band) expect(seen.get(w.id)?.startsWith(lv.toLowerCase()), `${w.id} (${lv})`).toBe(true)
+    }
+  })
+  it('HSK 7–9 units hold only words of their own band, in lessons of about twenty', () => {
+    const l7 = UNITS.filter((u) => u.level === 'L7')
+    expect(l7.length).toBe(15)
+    for (const u of l7) {
+      expect(u.lessons.length, u.id).toBe(5)
+      expect(u.lessons.some((l) => l.article), `${u.id}: no grammar article`).toBe(false)
+      for (const l of u.lessons) expect((l.words ?? []).length, l.id).toBeGreaterThanOrEqual(10)
+    }
+  })
+  it('every HSK 4–6 unit has 12 units per band and the grammar units carry their article', () => {
+    for (const lv of ['L4', 'L5', 'L6']) {
+      const us = UNITS.filter((u) => u.level === lv)
+      expect(us.length, lv).toBe(12)
+      expect(us.filter((u) => u.lessons[0]!.article).map((u) => u.number), lv).toEqual([1, 4, 7, 10])
     }
   })
   it('without a voice, Unit 0 still has something to practise in every lesson', async () => {

@@ -1,0 +1,305 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l5-02",
+  "level": "L5",
+  "number": 2,
+  "title": "Careers",
+  "zh": "职业",
+  "py": "zhí yè",
+  "theme": "Skills, ambition and management",
+  "lessons": [
+    {
+      "id": "l5-02-1",
+      "title": "Careers: 组织、执行、协议…",
+      "words": [
+        "组织",
+        "执行",
+        "协议",
+        "竞争",
+        "集团",
+        "辛苦",
+        "使得",
+        "局长",
+        "扮演",
+        "辞职",
+        "代理",
+        "宿舍",
+        "合并",
+        "总裁",
+        "立场"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-02-2",
+      "title": "Core words: 厉害、可怜、屋…",
+      "words": [
+        "厉害",
+        "可怜",
+        "屋",
+        "可惜",
+        "滚",
+        "回忆",
+        "逃",
+        "之外",
+        "熟悉",
+        "撞",
+        "好运",
+        "狂",
+        "为止",
+        "彼此",
+        "猜"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-02-3",
+      "title": "Core words: 真相、暂时、有着…",
+      "words": [
+        "真相",
+        "暂时",
+        "有着",
+        "洞",
+        "尝试",
+        "仔细",
+        "凭",
+        "欣赏",
+        "高度",
+        "碎",
+        "一辈子",
+        "全世界",
+        "说法",
+        "躲",
+        "冒"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-02-4",
+      "title": "Core words: 烂、尤其、醉…",
+      "words": [
+        "烂",
+        "尤其",
+        "醉",
+        "扔",
+        "时光",
+        "礼",
+        "博士",
+        "或是",
+        "道德",
+        "证实",
+        "一路",
+        "剩",
+        "拼",
+        "硬"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-02-5",
+      "title": "Careers: 尽可能、技能、天才…",
+      "words": [
+        "尽可能",
+        "技能",
+        "天才",
+        "职位",
+        "福利",
+        "手法",
+        "劳动",
+        "上下",
+        "竞赛",
+        "师傅",
+        "一流",
+        "休闲",
+        "得以",
+        "签约",
+        "职务"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-02-6",
+      "title": "Careers: 公告、值班、搞好…",
+      "words": [
+        "公告",
+        "值班",
+        "搞好",
+        "信箱",
+        "调解",
+        "治理",
+        "主办",
+        "提倡",
+        "团长",
+        "推行",
+        "修养",
+        "工作日",
+        "职能",
+        "落实",
+        "起到"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

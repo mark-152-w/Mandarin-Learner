@@ -1,0 +1,241 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l7-06",
+  "level": "L7",
+  "number": 6,
+  "title": "Business: companies and contracts",
+  "zh": "公司和合同",
+  "py": "gōng sī hé hé tong",
+  "theme": "Firms, deals and management",
+  "lessons": [
+    {
+      "id": "l7-06-1",
+      "title": "Business: 家伙、唉、业…",
+      "words": [
+        "家伙",
+        "唉",
+        "业",
+        "监控",
+        "伴",
+        "授权",
+        "事务所",
+        "生涯",
+        "履行",
+        "监管",
+        "条例",
+        "监视",
+        "开工",
+        "条款",
+        "赋予",
+        "军官",
+        "辞",
+        "准则",
+        "工地",
+        "开除"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-06-2",
+      "title": "Business: 雇、许可证、上司…",
+      "words": [
+        "雇",
+        "许可证",
+        "上司",
+        "施工",
+        "进度",
+        "运营",
+        "协定",
+        "职员",
+        "步骤",
+        "牌照",
+        "雇佣",
+        "雇员",
+        "日程",
+        "开张",
+        "契约",
+        "协作",
+        "时间表",
+        "做生意",
+        "司令",
+        "患有"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-06-3",
+      "title": "Business: 监察、提早、实地…",
+      "words": [
+        "监察",
+        "提早",
+        "实地",
+        "上任",
+        "聘",
+        "放映",
+        "雇主",
+        "票房",
+        "驱逐",
+        "遥控",
+        "规格",
+        "执照",
+        "离职",
+        "任期",
+        "协同",
+        "双向",
+        "提拔",
+        "厂家",
+        "晋升",
+        "应聘"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-06-4",
+      "title": "Business: 交涉、下岗、聘用…",
+      "words": [
+        "交涉",
+        "下岗",
+        "聘用",
+        "专职",
+        "贯彻",
+        "就职",
+        "辞去",
+        "承包",
+        "督促",
+        "招收",
+        "连任",
+        "在职",
+        "参谋",
+        "演艺圈",
+        "就任",
+        "达标",
+        "并购",
+        "辞退",
+        "如愿以偿",
+        "招标"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-06-5",
+      "title": "Business: 关税、工商界、跳槽…",
+      "words": [
+        "关税",
+        "工商界",
+        "跳槽",
+        "出厂",
+        "职业病",
+        "常态",
+        "调控",
+        "辞呈",
+        "出道",
+        "竣工",
+        "富足",
+        "造价",
+        "过意不去",
+        "长足",
+        "发扬光大",
+        "订立",
+        "亏本",
+        "合作社",
+        "产值",
+        "暴利"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    }
+  ]
+}

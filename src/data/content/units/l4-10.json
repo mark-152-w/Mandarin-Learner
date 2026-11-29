@@ -1,0 +1,315 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l4-10",
+  "level": "L4",
+  "number": 10,
+  "title": "Society",
+  "zh": "社会",
+  "py": "shè huì",
+  "theme": "The public, rules and communities",
+  "lessons": [
+    {
+      "id": "l4-10-1",
+      "title": "不是…而是…: not X but Y",
+      "words": [
+        "政府",
+        "系统",
+        "法",
+        "法律",
+        "律师",
+        "战争",
+        "政治",
+        "权利",
+        "敌人",
+        "处于",
+        "战斗",
+        "官"
+      ],
+      "drills": [
+        {
+          "items": [
+            "ex-g-bushi-01",
+            "ex-g-bushi-02",
+            "ex-g-bushi-03",
+            "ex-g-bushi-04",
+            "ex-g-bushi-05"
+          ]
+        },
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ],
+      "article": "g-bushi"
+    },
+    {
+      "id": "l4-10-2",
+      "title": "Society: 规则、治、士兵…",
+      "words": [
+        "规则",
+        "治",
+        "士兵",
+        "法院",
+        "兵",
+        "居民",
+        "法官",
+        "战士",
+        "县",
+        "平均",
+        "大众",
+        "官方"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-10-3",
+      "title": "Society: 居住、规律、没错…",
+      "words": [
+        "居住",
+        "规律",
+        "没错",
+        "争论",
+        "老家",
+        "辩论",
+        "改正",
+        "方针",
+        "交际",
+        "风俗",
+        "尺子"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-10-4",
+      "title": "Core words: 避、机遇、问候…",
+      "words": [
+        "避",
+        "机遇",
+        "问候",
+        "紧密",
+        "顺序",
+        "图案",
+        "打扫",
+        "上个月",
+        "手套",
+        "总共",
+        "粮食",
+        "推迟",
+        "个别",
+        "潮流",
+        "预订",
+        "袜子"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-10-5",
+      "title": "Core words: 毛巾、趋势、原料…",
+      "words": [
+        "毛巾",
+        "趋势",
+        "原料",
+        "透明",
+        "阳台",
+        "抄",
+        "名片",
+        "智力",
+        "降落",
+        "尾巴",
+        "手工",
+        "来得及",
+        "登录",
+        "符号",
+        "围巾",
+        "宁静"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-10-6",
+      "title": "Core words: 以内、多种、型号…",
+      "words": [
+        "以内",
+        "多种",
+        "型号",
+        "快递",
+        "酸奶",
+        "耳机",
+        "两边",
+        "分布",
+        "梦见",
+        "高尚",
+        "获奖",
+        "咸",
+        "促使",
+        "默默"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    },
+    {
+      "items": [
+        "ex-g-bushi-01",
+        "ex-g-bushi-02",
+        "ex-g-bushi-03",
+        "ex-g-bushi-04"
+      ]
+    }
+  ]
+}

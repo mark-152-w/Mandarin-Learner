@@ -1,0 +1,54 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "g-ningke",
+  "level": "L6",
+  "title": "宁可…也不…: would rather",
+  "zh": "宁可也不",
+  "py": "nìng kě yě bù",
+  "summary": "**{{zh:宁可|nìng kě}}** A **{{zh:也不|yě bù}}** B says *I would rather A than B.* The speaker accepts the costly option A to avoid B. In 与其…不如… the better option comes last; here it comes first.",
+  "tags": [
+    "g.ningke"
+  ],
+  "sections": [
+    {
+      "heading": "宁可 A，也不 B",
+      "body": "A is what you choose, even if it is hard. B is what you refuse. 宁愿 means the same.",
+      "pattern": "(subject) + 宁可 + A，也不 + B",
+      "examples": [
+        {
+          "zh": "我宁可走路，也不坐他的车。",
+          "py": "wǒ nìng kě zǒu lù yě bù zuò tā de chē",
+          "en": "I would rather walk than take his car."
+        },
+        {
+          "zh": "他宁可饿着，也不吃别人的东西。",
+          "py": "tā nìng kě è zhe yě bù chī bié ren de dōng xi",
+          "en": "He would rather go hungry than eat other people's food."
+        },
+        {
+          "zh": "她宁可不要这份工作，也不愿意说谎。",
+          "py": "tā nìng kě bù yào zhè fèn gōng zuò yě bù yuàn yì shuō huǎng",
+          "en": "She would rather give up the job than tell a lie."
+        },
+        {
+          "zh": "我宁可坐一晚上火车，也不想坐飞机。",
+          "py": "wǒ nìng kě zuò yī wǎn shang huǒ chē yě bù xiǎng zuò fēi jī",
+          "en": "I would rather spend a night on a train than fly."
+        }
+      ]
+    },
+    {
+      "heading": "宁可 A，也要 B",
+      "body": "With **也要** the speaker puts up with A in order to get B.",
+      "pattern": "宁可 + A，也要 + B",
+      "examples": [
+        {
+          "zh": "宁可累一点，也要把事情做好。",
+          "py": "nìng kě lèi yī diǎn yě yào bǎ shì qing zuò hǎo",
+          "en": "Even if it's more tiring, I want to do the job well."
+        }
+      ]
+    }
+  ],
+  "review": true
+}

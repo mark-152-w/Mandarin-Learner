@@ -1,0 +1,231 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l7-15",
+  "level": "L7",
+  "number": 15,
+  "title": "Idioms: the rarer ones",
+  "zh": "成语故事",
+  "py": "chéng yǔ gù shi",
+  "theme": "Less frequent idioms for confident readers",
+  "lessons": [
+    {
+      "id": "l7-15-1",
+      "title": "Idioms: 络绎不绝、杂乱无章、举世闻名…",
+      "words": [
+        "络绎不绝",
+        "杂乱无章",
+        "举世闻名",
+        "愁眉苦脸",
+        "争分夺秒",
+        "垂头丧气",
+        "夸夸其谈",
+        "化险为夷",
+        "光明磊落",
+        "千钧一发",
+        "朝气蓬勃",
+        "诚心诚意",
+        "一技之长",
+        "同舟共济",
+        "精益求精",
+        "峰回路转",
+        "鹤立鸡群",
+        "大大咧咧"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-15-2",
+      "title": "Idioms: 理直气壮、一言一行、似是而非…",
+      "words": [
+        "理直气壮",
+        "一言一行",
+        "似是而非",
+        "改邪归正",
+        "敬而远之",
+        "衣食住行",
+        "津津有味",
+        "相辅相成",
+        "半信半疑",
+        "无恶不作",
+        "水涨船高",
+        "得天独厚",
+        "顾全大局",
+        "开天辟地",
+        "众志成城",
+        "有声有色",
+        "左顾右盼",
+        "废寝忘食"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-15-3",
+      "title": "Idioms: 任人宰割、门当户对、川流不息…",
+      "words": [
+        "任人宰割",
+        "门当户对",
+        "川流不息",
+        "鸦雀无声",
+        "千军万马",
+        "哄堂大笑",
+        "可歌可泣",
+        "举世无双",
+        "横七竖八",
+        "眉开眼笑",
+        "斩草除根",
+        "前赴后继",
+        "岂有此理",
+        "画龙点睛",
+        "见仁见智",
+        "画蛇添足",
+        "一概而论",
+        "思前想后"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-15-4",
+      "title": "Idioms: 萍水相逢、引经据典、愚公移山…",
+      "words": [
+        "萍水相逢",
+        "引经据典",
+        "愚公移山",
+        "赞叹不已",
+        "纵横交错",
+        "风餐露宿",
+        "怡然自得",
+        "绘声绘色",
+        "三番五次",
+        "举一反三",
+        "损人利己",
+        "约定俗成",
+        "无情无义",
+        "东奔西走",
+        "有的放矢",
+        "经久不息",
+        "沽名钓誉",
+        "大包大揽"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-15-5",
+      "title": "Idioms: 连滚带爬、朝三暮四、节衣缩食…",
+      "words": [
+        "连滚带爬",
+        "朝三暮四",
+        "节衣缩食",
+        "张灯结彩",
+        "各奔前程",
+        "见钱眼开",
+        "爱理不理",
+        "奇花异草",
+        "有口无心",
+        "半真半假",
+        "万古长青",
+        "一毛不拔",
+        "发愤图强",
+        "势不可当",
+        "出口成章",
+        "刻舟求剑",
+        "一长一短",
+        "鹏程万里"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    }
+  ]
+}

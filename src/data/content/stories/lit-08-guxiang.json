@@ -1,0 +1,2337 @@
+{
+ "$schema": "../../../../schemas/story.schema.json",
+ "id": "lit-08-guxiang",
+ "kind": "literature",
+ "level": "L7",
+ "title": {
+  "zh": "故乡",
+  "py": "gù xiāng",
+  "en": "My old home"
+ },
+ "names": {
+  "闰土": "Rùn tǔ",
+  "水生": "Shuǐ shēng"
+ },
+ "source": {
+  "author": {
+   "zh": "鲁迅",
+   "en": "Lu Xun (1881–1936)"
+  },
+  "about": "Passages from Lu Xun's story of 1921, collected in 《吶喊》 (1923): the narrator's return, after twenty years, to sell the family house; his childhood memory of Runtu, the son of a hired man, guarding the watermelon fields by moonlight; their meeting as grown men; and the closing thoughts on hope, which are among the most quoted lines in modern Chinese. A 猹 is a creature Lu Xun said he only knew from Runtu's description. 老爷 *master, sir* is what a peasant called a man of the gentry: the word that shows the narrator how far apart they have grown. Gaps between the passages are marked by a new paragraph.",
+  "published": "《新青年》 9.1, May 1921; collected in 《吶喊》 (1923)",
+  "edition": "transcribed from the 1938 《魯迅全集》 vol. 1, an unannotated reprint",
+  "url": "https://zh.wikisource.org/w/index.php?oldid=2570945"
+ },
+ "sentences": [
+  {
+   "para": true,
+   "en": "Braving the bitter cold, I went back to my old home, more than two thousand li away, which I had left over twenty years before.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "冒",
+     "py": "mào",
+     "w": "冒"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "严寒",
+     "py": "yán hán",
+     "g": "bitter cold"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "回到",
+     "py": "huí dào",
+     "w": "回到"
+    },
+    {
+     "t": "相隔",
+     "py": "xiāng gé",
+     "g": "separated by (distance or time etc)"
+    },
+    {
+     "t": "二",
+     "py": "èr",
+     "w": "二"
+    },
+    {
+     "t": "千",
+     "py": "qiān",
+     "w": "千"
+    },
+    {
+     "t": "余",
+     "py": "yú",
+     "w": "余"
+    },
+    {
+     "t": "里",
+     "py": "lǐ",
+     "w": "里"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "别",
+     "py": "bié",
+     "w": "别"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "二十",
+     "py": "èr shí",
+     "g": "twenty; 20"
+    },
+    {
+     "t": "余",
+     "py": "yú",
+     "w": "余"
+    },
+    {
+     "t": "年",
+     "py": "nián",
+     "w": "年"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "故乡",
+     "py": "gù xiāng",
+     "w": "故乡"
+    },
+    {
+     "t": "去",
+     "py": "qù",
+     "w": "去"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "It was the depth of winter, and as I drew near home the sky clouded over; a cold wind blew into the cabin of the boat, moaning, and through a crack in the awning I saw, under a sallow sky, a few desolate villages scattered near and far, without a sign of life.",
+   "tokens": [
+    {
+     "t": "时候",
+     "py": "shí hou",
+     "w": "时候"
+    },
+    {
+     "t": "既然",
+     "py": "jì rán",
+     "w": "既然"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "深",
+     "py": "shēn",
+     "w": "深"
+    },
+    {
+     "t": "冬",
+     "py": "dōng",
+     "g": "winter"
+    },
+    {
+     "t": "；"
+    },
+    {
+     "t": "渐近",
+     "py": "jiàn jìn",
+     "g": "to approach gradually"
+    },
+    {
+     "t": "故乡",
+     "py": "gù xiāng",
+     "w": "故乡"
+    },
+    {
+     "t": "时",
+     "py": "shí",
+     "w": "时"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "天气",
+     "py": "tiān qì",
+     "w": "天气"
+    },
+    {
+     "t": "又",
+     "py": "yòu",
+     "w": "又"
+    },
+    {
+     "t": "阴晦",
+     "py": "yīn huì",
+     "g": "overcast"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "冷",
+     "py": "lěng",
+     "w": "冷"
+    },
+    {
+     "t": "风",
+     "py": "fēng",
+     "w": "风"
+    },
+    {
+     "t": "吹",
+     "py": "chuī",
+     "w": "吹"
+    },
+    {
+     "t": "进",
+     "py": "jìn",
+     "w": "进"
+    },
+    {
+     "t": "船舱",
+     "py": "chuán cāng",
+     "g": "hold of ship"
+    },
+    {
+     "t": "中",
+     "py": "zhōng",
+     "w": "中"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "呜呜",
+     "py": "wū wū",
+     "g": "moaning (of the wind)"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "响",
+     "py": "xiǎng",
+     "w": "响"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "从",
+     "py": "cóng",
+     "w": "从"
+    },
+    {
+     "t": "篷",
+     "py": "péng",
+     "g": "covering used for shelter from sun or rain"
+    },
+    {
+     "t": "隙",
+     "py": "xì",
+     "g": "crack"
+    },
+    {
+     "t": "向外",
+     "py": "xiàng wài",
+     "g": "outward"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "望",
+     "py": "wàng",
+     "w": "望"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "苍黄",
+     "py": "cāng huáng",
+     "g": "greenish yellow"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "天",
+     "py": "tiān",
+     "w": "天"
+    },
+    {
+     "t": "底下",
+     "py": "dǐ xia",
+     "w": "底下"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "远近",
+     "py": "yuǎn jìn",
+     "g": "far and near"
+    },
+    {
+     "t": "横",
+     "py": "héng",
+     "w": "横"
+    },
+    {
+     "t": "着",
+     "py": "zhe",
+     "w": "着"
+    },
+    {
+     "t": "几",
+     "py": "jǐ",
+     "w": "几"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "萧索",
+     "py": "xiāo suǒ",
+     "g": "bleak"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "荒村",
+     "py": "huāng cūn",
+     "g": "an abandoned village"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "没有",
+     "py": "méi yǒu",
+     "w": "没有"
+    },
+    {
+     "t": "一些",
+     "py": "yī xiē",
+     "w": "一些"
+    },
+    {
+     "t": "活气",
+     "py": "huó qì",
+     "g": "spirited atmosphere"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "I could not help feeling sad.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "心",
+     "py": "xīn",
+     "w": "心"
+    },
+    {
+     "t": "禁不住",
+     "py": "jīn bu zhù",
+     "w": "禁不住"
+    },
+    {
+     "t": "悲凉",
+     "py": "bēi liáng",
+     "g": "sorrowful"
+    },
+    {
+     "t": "起来",
+     "py": "qi lai",
+     "w": "起来"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "Just then a wonderful picture flashed into my mind: a round golden moon hanging in a deep blue sky, and below it the sandy fields by the sea, planted as far as the eye could see with emerald-green watermelons; among them a boy of eleven or twelve, a silver ring round his neck and a steel pitchfork in his hand, stabbing with all his might at a *zha*, which twisted round and escaped between his legs.",
+   "tokens": [
+    {
+     "t": "这时候",
+     "py": "zhè shí hou",
+     "w": "这时候"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "脑",
+     "py": "nǎo",
+     "g": "brain"
+    },
+    {
+     "t": "里",
+     "py": "lǐ",
+     "w": "里"
+    },
+    {
+     "t": "忽然",
+     "py": "hū rán",
+     "w": "忽然"
+    },
+    {
+     "t": "闪出",
+     "py": "shǎn chū",
+     "g": "to flash"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "幅",
+     "py": "fú",
+     "w": "幅"
+    },
+    {
+     "t": "神异",
+     "py": "shén yì",
+     "g": "magical"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "图画",
+     "py": "tú huà",
+     "w": "图画"
+    },
+    {
+     "t": "来",
+     "py": "lái",
+     "w": "来"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "深蓝",
+     "py": "shēn lán",
+     "g": "dark blue"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "天空",
+     "py": "tiān kōng",
+     "w": "天空"
+    },
+    {
+     "t": "中",
+     "py": "zhōng",
+     "w": "中"
+    },
+    {
+     "t": "挂",
+     "py": "guà",
+     "w": "挂"
+    },
+    {
+     "t": "着",
+     "py": "zhe",
+     "w": "着"
+    },
+    {
+     "t": "一轮",
+     "py": "yī lún",
+     "g": "(measure word for the moon)"
+    },
+    {
+     "t": "金黄",
+     "py": "jīn huáng",
+     "g": "golden yellow; golden"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "圆月",
+     "py": "yuán yuè",
+     "g": "full moon"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "下面",
+     "py": "xià miàn",
+     "w": "下面"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "海边",
+     "py": "hǎi biān",
+     "w": "海边"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "沙地",
+     "py": "shā dì",
+     "g": "sandy beach or river bank"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "都",
+     "py": "dōu",
+     "w": "都"
+    },
+    {
+     "t": "种",
+     "py": "zhòng",
+     "w": "种"
+    },
+    {
+     "t": "着",
+     "py": "zhe",
+     "w": "着"
+    },
+    {
+     "t": "一望无际",
+     "py": "yī wàng wú jì",
+     "g": "as far as the eye can see (idiom)"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "碧绿",
+     "py": "bì lǜ",
+     "w": "碧绿"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "西瓜",
+     "py": "xī guā",
+     "w": "西瓜"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "其间",
+     "py": "qí jiān",
+     "w": "其间"
+    },
+    {
+     "t": "有",
+     "py": "yǒu",
+     "w": "有"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "十一",
+     "py": "shí yī",
+     "g": "eleven"
+    },
+    {
+     "t": "二",
+     "py": "èr",
+     "w": "二"
+    },
+    {
+     "t": "岁",
+     "py": "suì",
+     "w": "岁"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "少年",
+     "py": "shào nián",
+     "w": "少年"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "项",
+     "py": "xiàng",
+     "w": "项"
+    },
+    {
+     "t": "带",
+     "py": "dài",
+     "w": "带"
+    },
+    {
+     "t": "银",
+     "py": "yín",
+     "w": "银"
+    },
+    {
+     "t": "圈",
+     "py": "quān",
+     "w": "圈"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "手",
+     "py": "shǒu",
+     "w": "手"
+    },
+    {
+     "t": "捏",
+     "py": "niē",
+     "w": "捏"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "柄",
+     "py": "bǐng",
+     "g": "handle or shaft (of an axe etc)"
+    },
+    {
+     "t": "钢叉",
+     "py": "gāng chā",
+     "g": "pitchfork"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "向",
+     "py": "xiàng",
+     "w": "向"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "匹",
+     "py": "pǐ",
+     "w": "匹"
+    },
+    {
+     "t": "猹",
+     "py": "chá",
+     "g": "Badger-like wild animal"
+    },
+    {
+     "t": "尽力",
+     "py": "jìn lì",
+     "w": "尽力"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "刺",
+     "py": "cì",
+     "w": "刺"
+    },
+    {
+     "t": "去",
+     "py": "qù",
+     "w": "去"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "那",
+     "py": "nà",
+     "w": "那"
+    },
+    {
+     "t": "猹",
+     "py": "chá",
+     "g": "Badger-like wild animal"
+    },
+    {
+     "t": "却",
+     "py": "què",
+     "w": "却"
+    },
+    {
+     "t": "将",
+     "py": "jiāng",
+     "w": "将"
+    },
+    {
+     "t": "身",
+     "py": "shēn",
+     "g": "body"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "扭",
+     "py": "niǔ",
+     "w": "扭"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "反",
+     "py": "fǎn",
+     "w": "反"
+    },
+    {
+     "t": "从",
+     "py": "cóng",
+     "w": "从"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "胯",
+     "py": "kuà",
+     "g": "crotch"
+    },
+    {
+     "t": "下",
+     "py": "xià",
+     "w": "下"
+    },
+    {
+     "t": "逃走",
+     "py": "táo zǒu",
+     "w": "逃走"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "That boy was Runtu.",
+   "tokens": [
+    {
+     "t": "这",
+     "py": "zhè",
+     "w": "这"
+    },
+    {
+     "t": "少年",
+     "py": "shào nián",
+     "w": "少年"
+    },
+    {
+     "t": "便是",
+     "py": "biàn shì",
+     "w": "便是"
+    },
+    {
+     "t": "闰土",
+     "py": "Rùn tǔ",
+     "name": true
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "The man who had come was Runtu.",
+   "tokens": [
+    {
+     "t": "这",
+     "py": "zhè",
+     "w": "这"
+    },
+    {
+     "t": "来",
+     "py": "lái",
+     "w": "来"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "便是",
+     "py": "biàn shì",
+     "w": "便是"
+    },
+    {
+     "t": "闰土",
+     "py": "Rùn tǔ",
+     "name": true
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "Although I knew at a glance that it was Runtu, he was not the Runtu of my memory.",
+   "tokens": [
+    {
+     "t": "虽然",
+     "py": "suī rán",
+     "w": "虽然"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "见",
+     "py": "jiàn",
+     "w": "见"
+    },
+    {
+     "t": "便",
+     "py": "biàn",
+     "w": "便"
+    },
+    {
+     "t": "知道",
+     "py": "zhī dào",
+     "w": "知道"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "闰土",
+     "py": "Rùn tǔ",
+     "name": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "但",
+     "py": "dàn",
+     "w": "但"
+    },
+    {
+     "t": "又",
+     "py": "yòu",
+     "w": "又"
+    },
+    {
+     "t": "不",
+     "py": "bù",
+     "w": "不"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "这",
+     "py": "zhè",
+     "w": "这"
+    },
+    {
+     "t": "记忆",
+     "py": "jì yì",
+     "w": "记忆"
+    },
+    {
+     "t": "上",
+     "py": "shàng",
+     "w": "上"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "闰土",
+     "py": "Rùn tǔ",
+     "name": true
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "He had grown to twice the size; his round, ruddy face had turned a greyish yellow and was deeply lined; his eyes, like his father's, were red and swollen all round, as I knew is usual for people who farm by the sea and are in the sea wind all day.",
+   "tokens": [
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "身材",
+     "py": "shēn cái",
+     "w": "身材"
+    },
+    {
+     "t": "增加",
+     "py": "zēng jiā",
+     "w": "增加"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "倍",
+     "py": "bèi",
+     "w": "倍"
+    },
+    {
+     "t": "；"
+    },
+    {
+     "t": "先前",
+     "py": "xiān qián",
+     "w": "先前"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "紫色",
+     "py": "zǐ sè",
+     "g": "purple"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "圆",
+     "py": "yuán",
+     "w": "圆"
+    },
+    {
+     "t": "脸",
+     "py": "liǎn",
+     "w": "脸"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "已经",
+     "py": "yǐ jīng",
+     "w": "已经"
+    },
+    {
+     "t": "变作",
+     "py": "biàn zuò",
+     "g": "to change into"
+    },
+    {
+     "t": "灰",
+     "py": "huī",
+     "w": "灰"
+    },
+    {
+     "t": "黄",
+     "py": "huáng",
+     "w": "黄"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "而且",
+     "py": "ér qiě",
+     "w": "而且"
+    },
+    {
+     "t": "加上",
+     "py": "jiā shàng",
+     "w": "加上"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "很",
+     "py": "hěn",
+     "w": "很"
+    },
+    {
+     "t": "深",
+     "py": "shēn",
+     "w": "深"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "皱纹",
+     "py": "zhòu wén",
+     "g": "wrinkle"
+    },
+    {
+     "t": "；"
+    },
+    {
+     "t": "眼睛",
+     "py": "yǎn jing",
+     "w": "眼睛"
+    },
+    {
+     "t": "也",
+     "py": "yě",
+     "w": "也"
+    },
+    {
+     "t": "像",
+     "py": "xiàng",
+     "w": "像"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "父亲",
+     "py": "fù qīn",
+     "w": "父亲"
+    },
+    {
+     "t": "一样",
+     "py": "yī yàng",
+     "w": "一样"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "周围",
+     "py": "zhōu wéi",
+     "w": "周围"
+    },
+    {
+     "t": "都",
+     "py": "dōu",
+     "w": "都"
+    },
+    {
+     "t": "肿",
+     "py": "zhǒng",
+     "w": "肿"
+    },
+    {
+     "t": "得",
+     "py": "de",
+     "w": "得"
+    },
+    {
+     "t": "通红",
+     "py": "tōng hóng",
+     "w": "通红"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "这",
+     "py": "zhè",
+     "w": "这"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "知道",
+     "py": "zhī dào",
+     "w": "知道"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "海边",
+     "py": "hǎi biān",
+     "w": "海边"
+    },
+    {
+     "t": "种",
+     "py": "zhòng",
+     "w": "种"
+    },
+    {
+     "t": "地",
+     "py": "dì",
+     "w": "地"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "人",
+     "py": "rén",
+     "w": "人"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "终日",
+     "py": "zhōng rì",
+     "g": "all day long"
+    },
+    {
+     "t": "吹",
+     "py": "chuī",
+     "w": "吹"
+    },
+    {
+     "t": "着",
+     "py": "zhe",
+     "w": "着"
+    },
+    {
+     "t": "海风",
+     "py": "hǎi fēng",
+     "g": "sea breeze"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "大抵",
+     "py": "dà dǐ",
+     "g": "generally speaking"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "这样",
+     "py": "zhè yàng",
+     "w": "这样"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "He stood still, joy and sadness showing on his face; his lips moved, but he made no sound.",
+   "tokens": [
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "站住",
+     "py": "zhàn zhù",
+     "w": "站住"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "脸",
+     "py": "liǎn",
+     "w": "脸"
+    },
+    {
+     "t": "上",
+     "py": "shàng",
+     "w": "上"
+    },
+    {
+     "t": "现",
+     "py": "xiàn",
+     "g": "to appear"
+    },
+    {
+     "t": "出",
+     "py": "chū",
+     "w": "出"
+    },
+    {
+     "t": "欢喜",
+     "py": "huān xǐ",
+     "g": "happy"
+    },
+    {
+     "t": "和",
+     "py": "hé",
+     "w": "和"
+    },
+    {
+     "t": "凄凉",
+     "py": "qī liáng",
+     "w": "凄凉"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "神情",
+     "py": "shén qíng",
+     "w": "神情"
+    },
+    {
+     "t": "；"
+    },
+    {
+     "t": "动",
+     "py": "dòng",
+     "w": "动"
+    },
+    {
+     "t": "着",
+     "py": "zhe",
+     "w": "着"
+    },
+    {
+     "t": "嘴唇",
+     "py": "zuǐ chún",
+     "w": "嘴唇"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "却",
+     "py": "què",
+     "w": "却"
+    },
+    {
+     "t": "没有",
+     "py": "méi yǒu",
+     "w": "没有"
+    },
+    {
+     "t": "作",
+     "py": "zuò",
+     "w": "作"
+    },
+    {
+     "t": "声",
+     "py": "shēng",
+     "w": "声"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "At last his manner became respectful, and he said clearly:",
+   "tokens": [
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "态度",
+     "py": "tài du",
+     "w": "态度"
+    },
+    {
+     "t": "终于",
+     "py": "zhōng yú",
+     "w": "终于"
+    },
+    {
+     "t": "恭敬",
+     "py": "gōng jìng",
+     "g": "deferential"
+    },
+    {
+     "t": "起来",
+     "py": "qi lai",
+     "w": "起来"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "分明",
+     "py": "fēn míng",
+     "w": "分明"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "叫道",
+     "py": "jiào dào",
+     "g": "to call"
+    },
+    {
+     "t": "："
+    }
+   ]
+  },
+  {
+   "en": "\"Master! …\"",
+   "tokens": [
+    {
+     "t": "“"
+    },
+    {
+     "t": "老爷",
+     "py": "lǎo ye",
+     "g": "(respectful) lord"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "…"
+    },
+    {
+     "t": "…"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "en": "I seemed to shiver; I knew then that a sad, thick wall had grown up between us.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "似乎",
+     "py": "sì hū",
+     "w": "似乎"
+    },
+    {
+     "t": "打",
+     "py": "dǎ",
+     "w": "打"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "寒噤",
+     "py": "hán jìn",
+     "g": "a shiver"
+    },
+    {
+     "t": "；"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "就",
+     "py": "jiù",
+     "w": "就"
+    },
+    {
+     "t": "知道",
+     "py": "zhī dào",
+     "w": "知道"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我们",
+     "py": "wǒ men",
+     "w": "我们"
+    },
+    {
+     "t": "之间",
+     "py": "zhī jiān",
+     "w": "之间"
+    },
+    {
+     "t": "已经",
+     "py": "yǐ jīng",
+     "w": "已经"
+    },
+    {
+     "t": "隔",
+     "py": "gé",
+     "w": "隔"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "一层",
+     "py": "yī céng",
+     "g": "one layer; one level"
+    },
+    {
+     "t": "可悲",
+     "py": "kě bēi",
+     "w": "可悲"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "厚",
+     "py": "hòu",
+     "w": "厚"
+    },
+    {
+     "t": "障壁",
+     "py": "zhàng bì",
+     "g": "barrier"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "I could not speak either.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "也",
+     "py": "yě",
+     "w": "也"
+    },
+    {
+     "t": "说不出",
+     "py": "shuō bu chū",
+     "g": "unable to say"
+    },
+    {
+     "t": "话",
+     "py": "huà",
+     "w": "话"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "When I thought of hope, I was suddenly afraid.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "想到",
+     "py": "xiǎng dào",
+     "w": "想到"
+    },
+    {
+     "t": "希望",
+     "py": "xī wàng",
+     "w": "希望"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "忽然",
+     "py": "hū rán",
+     "w": "忽然"
+    },
+    {
+     "t": "害怕",
+     "py": "hài pà",
+     "w": "害怕"
+    },
+    {
+     "t": "起来",
+     "py": "qi lai",
+     "w": "起来"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "When Runtu had asked for the incense burner and the candlesticks, I had laughed at him inwardly, thinking he worshipped idols and could never forget them.",
+   "tokens": [
+    {
+     "t": "闰土",
+     "py": "Rùn tǔ",
+     "name": true
+    },
+    {
+     "t": "要",
+     "py": "yào",
+     "w": "要"
+    },
+    {
+     "t": "香炉",
+     "py": "xiāng lú",
+     "g": "a censer (for burning incense)"
+    },
+    {
+     "t": "和",
+     "py": "hé",
+     "w": "和"
+    },
+    {
+     "t": "烛台",
+     "py": "zhú tái",
+     "g": "candlestick"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "时候",
+     "py": "shí hou",
+     "w": "时候"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "还",
+     "py": "hái",
+     "w": "还"
+    },
+    {
+     "t": "暗地里",
+     "py": "àn dì li",
+     "w": "暗地里"
+    },
+    {
+     "t": "笑",
+     "py": "xiào",
+     "w": "笑"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "以为",
+     "py": "yǐ wéi",
+     "w": "以为"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "总是",
+     "py": "zǒng shì",
+     "w": "总是"
+    },
+    {
+     "t": "崇拜",
+     "py": "chóng bài",
+     "w": "崇拜"
+    },
+    {
+     "t": "偶像",
+     "py": "ǒu xiàng",
+     "w": "偶像"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "什么",
+     "py": "shén me",
+     "w": "什么"
+    },
+    {
+     "t": "时候",
+     "py": "shí hou",
+     "w": "时候"
+    },
+    {
+     "t": "都",
+     "py": "dōu",
+     "w": "都"
+    },
+    {
+     "t": "不",
+     "py": "bù",
+     "w": "不"
+    },
+    {
+     "t": "忘却",
+     "py": "wàng què",
+     "g": "(literary) to put out of one's mind; to forget"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "But wasn't what I called hope an idol of my own making too?",
+   "tokens": [
+    {
+     "t": "现在",
+     "py": "xiàn zài",
+     "w": "现在"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "所谓",
+     "py": "suǒ wèi",
+     "w": "所谓"
+    },
+    {
+     "t": "希望",
+     "py": "xī wàng",
+     "w": "希望"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "不",
+     "py": "bù",
+     "w": "不"
+    },
+    {
+     "t": "也",
+     "py": "yě",
+     "w": "也"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "自己",
+     "py": "zì jǐ",
+     "w": "自己"
+    },
+    {
+     "t": "手制",
+     "py": "shǒu zhì",
+     "g": "to make by hand"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "偶像",
+     "py": "ǒu xiàng",
+     "w": "偶像"
+    },
+    {
+     "t": "么",
+     "py": "ma",
+     "g": "exclamatory final particle"
+    },
+    {
+     "t": "？"
+    }
+   ]
+  },
+  {
+   "en": "Only his wishes were close at hand, and mine far and vague.",
+   "tokens": [
+    {
+     "t": "只是",
+     "py": "zhǐ shì",
+     "w": "只是"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "愿望",
+     "py": "yuàn wàng",
+     "w": "愿望"
+    },
+    {
+     "t": "切近",
+     "py": "qiè jìn",
+     "g": "close; near"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "愿望",
+     "py": "yuàn wàng",
+     "w": "愿望"
+    },
+    {
+     "t": "茫",
+     "py": "máng",
+     "g": "vast, with no clear boundary"
+    },
+    {
+     "t": "远",
+     "py": "yuǎn",
+     "w": "远"
+    },
+    {
+     "t": "罢了",
+     "py": "bà le",
+     "w": "罢了"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "As I drowsed, an expanse of emerald-green sand by the sea spread before my eyes, and above it a round golden moon hung in a deep blue sky.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "朦胧",
+     "py": "méng lóng",
+     "w": "朦胧"
+    },
+    {
+     "t": "中",
+     "py": "zhōng",
+     "w": "中"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "眼前",
+     "py": "yǎn qián",
+     "w": "眼前"
+    },
+    {
+     "t": "展开",
+     "py": "zhǎn kāi",
+     "w": "展开"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "片",
+     "py": "piàn",
+     "w": "片"
+    },
+    {
+     "t": "海边",
+     "py": "hǎi biān",
+     "w": "海边"
+    },
+    {
+     "t": "碧绿",
+     "py": "bì lǜ",
+     "w": "碧绿"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "沙地",
+     "py": "shā dì",
+     "g": "sandy beach or river bank"
+    },
+    {
+     "t": "来",
+     "py": "lái",
+     "w": "来"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "上面",
+     "py": "shàng miàn",
+     "w": "上面"
+    },
+    {
+     "t": "深蓝",
+     "py": "shēn lán",
+     "g": "dark blue"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "天空",
+     "py": "tiān kōng",
+     "w": "天空"
+    },
+    {
+     "t": "中",
+     "py": "zhōng",
+     "w": "中"
+    },
+    {
+     "t": "挂",
+     "py": "guà",
+     "w": "挂"
+    },
+    {
+     "t": "着",
+     "py": "zhe",
+     "w": "着"
+    },
+    {
+     "t": "一轮",
+     "py": "yī lún",
+     "g": "(measure word for the moon)"
+    },
+    {
+     "t": "金黄",
+     "py": "jīn huáng",
+     "g": "golden yellow; golden"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "圆月",
+     "py": "yuán yuè",
+     "g": "full moon"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "I thought: hope cannot be said to exist, nor can it be said not to exist.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "想",
+     "py": "xiǎng",
+     "w": "想"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "希望",
+     "py": "xī wàng",
+     "w": "希望"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "本",
+     "py": "běn",
+     "w": "本"
+    },
+    {
+     "t": "无所谓",
+     "py": "wú suǒ wèi",
+     "w": "无所谓"
+    },
+    {
+     "t": "有",
+     "py": "yǒu",
+     "w": "有"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "无所谓",
+     "py": "wú suǒ wèi",
+     "w": "无所谓"
+    },
+    {
+     "t": "无",
+     "py": "wú",
+     "w": "无"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "It is just like roads across the earth: there were no roads to begin with, but when many people walk one way, a road is made.",
+   "tokens": [
+    {
+     "t": "这",
+     "py": "zhè",
+     "w": "这"
+    },
+    {
+     "t": "正如",
+     "py": "zhèng rú",
+     "w": "正如"
+    },
+    {
+     "t": "地上",
+     "py": "dì shang",
+     "w": "地上"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "路",
+     "py": "lù",
+     "w": "路"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "其实",
+     "py": "qí shí",
+     "w": "其实"
+    },
+    {
+     "t": "地上",
+     "py": "dì shang",
+     "w": "地上"
+    },
+    {
+     "t": "本",
+     "py": "běn",
+     "w": "本"
+    },
+    {
+     "t": "没有",
+     "py": "méi yǒu",
+     "w": "没有"
+    },
+    {
+     "t": "路",
+     "py": "lù",
+     "w": "路"
+    },
+    {
+     "t": "；"
+    },
+    {
+     "t": "走",
+     "py": "zǒu",
+     "w": "走"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "人",
+     "py": "rén",
+     "w": "人"
+    },
+    {
+     "t": "多",
+     "py": "duō",
+     "w": "多"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "也",
+     "py": "yě",
+     "w": "也"
+    },
+    {
+     "t": "便",
+     "py": "biàn",
+     "w": "便"
+    },
+    {
+     "t": "成",
+     "py": "chéng",
+     "w": "成"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "路",
+     "py": "lù",
+     "w": "路"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q:lit-08-guxiang:1",
+   "type": "choice",
+   "level": "L7",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "What does the narrator remember about Runtu as a boy?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "Guarding the watermelons by moonlight with a pitchfork.",
+    "Fishing with him from a boat.",
+    "Studying together at school."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "id": "q:lit-08-guxiang:2",
+   "type": "choice",
+   "level": "L7",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "What word shows him how far apart they have grown?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "Runtu calls him by his childhood name.",
+    "Runtu refuses to speak to him.",
+    "Runtu calls him 老爷, \"Master\"."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "id": "q:lit-08-guxiang:3",
+   "type": "choice",
+   "level": "L7",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "What does he compare hope to at the end?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "A wall that grows thicker every year.",
+    "A road that is made when many people walk one way.",
+    "A moon that always comes back."
+   ],
+   "answerIndex": 1
+  }
+ ]
+}

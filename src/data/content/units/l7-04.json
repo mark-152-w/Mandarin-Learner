@@ -1,0 +1,241 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l7-04",
+  "level": "L7",
+  "number": 4,
+  "title": "Business: markets and trade",
+  "zh": "市场和贸易",
+  "py": "shì chǎng hé mào yì",
+  "theme": "Selling, buying and brands",
+  "lessons": [
+    {
+      "id": "l7-04-1",
+      "title": "Business: 时尚、剂、公寓…",
+      "words": [
+        "时尚",
+        "剂",
+        "公寓",
+        "房地产",
+        "轿车",
+        "美味",
+        "购",
+        "货车",
+        "别墅",
+        "钻石",
+        "甜蜜",
+        "戒指",
+        "蜜",
+        "卡车",
+        "情侣",
+        "滋味",
+        "香水",
+        "货物",
+        "驾车",
+        "标签"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-04-2",
+      "title": "Business: 首要、销量、出卖…",
+      "words": [
+        "首要",
+        "销量",
+        "出卖",
+        "甜美",
+        "项链",
+        "蜂蜜",
+        "糖果",
+        "储备",
+        "崭新",
+        "柜台",
+        "廉价",
+        "股市",
+        "至关重要",
+        "品尝",
+        "看重",
+        "制品",
+        "物资",
+        "贩卖",
+        "产物",
+        "竞技"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-04-3",
+      "title": "Business: 首饰、零售、车型…",
+      "words": [
+        "首饰",
+        "零售",
+        "车型",
+        "要紧",
+        "风味",
+        "真情",
+        "行情",
+        "低价",
+        "畅销",
+        "补给",
+        "讨价还价",
+        "酗酒",
+        "进出口",
+        "动向",
+        "连锁店",
+        "专卖店",
+        "饮水",
+        "废品",
+        "煲",
+        "光环"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-04-4",
+      "title": "Business: 新房、价位、开发商…",
+      "words": [
+        "新房",
+        "价位",
+        "开发商",
+        "转折",
+        "素食",
+        "批发",
+        "抗衡",
+        "售票",
+        "车速",
+        "甜头",
+        "领略",
+        "清淡",
+        "饮用水",
+        "经商",
+        "伙食",
+        "烹调",
+        "售价",
+        "预赛",
+        "绝技",
+        "供暖"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-04-5",
+      "title": "Business: 专柜、山寨、芬芳…",
+      "words": [
+        "专柜",
+        "山寨",
+        "芬芳",
+        "蕴藏",
+        "特产",
+        "比试",
+        "紧缺",
+        "市场经济",
+        "珍视",
+        "鲜美",
+        "悦耳",
+        "供求",
+        "供不应求",
+        "贮藏",
+        "耗时",
+        "外贸",
+        "伤脑筋",
+        "红薯",
+        "商贩",
+        "菜市场"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    }
+  ]
+}

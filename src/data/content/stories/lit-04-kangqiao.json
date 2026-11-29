@@ -1,0 +1,1076 @@
+{
+ "$schema": "../../../../schemas/story.schema.json",
+ "id": "lit-04-kangqiao",
+ "kind": "literature",
+ "level": "L6",
+ "title": {
+  "zh": "再别康桥",
+  "py": "zài bié Kāng qiáo",
+  "en": "Saying goodbye to Cambridge again"
+ },
+ "names": {
+  "康桥": "Kāng qiáo",
+  "康河": "Kāng hé"
+ },
+ "source": {
+  "author": {
+   "zh": "徐志摩",
+   "en": "Xu Zhimo (1897–1931)"
+  },
+  "about": "Xu Zhimo studied at King's College, Cambridge, in the early 1920s, and wrote this on the ship home after a last visit in 1928; it appeared in the magazine 《新月》 that December. 康桥 is his name for Cambridge, 康河 the Cam. The poem is in the new vernacular verse of the time, with old literary words woven in: 青荇 *floating-heart* (a water plant), 篙 *punt pole*, 笙箫 *reed pipe and flute*. The 1932 printing has old spellings, which the conversion to simplified characters turns into today's: 輭 → 软, and 沈 for 沉 *to sink* in 沉淀 and 沉默. The fifth stanza's first line follows the 1928 magazine (生, *growing*); the 1931 collection printed 上 *on*.",
+  "published": "《新月》 1.10, 10 December 1928",
+  "edition": "transcribed from 《猛虎集》 (1932 reprint); the one line Wikisource marks as different in the 1928 printing (上 → 生) is used in its 1928 form",
+  "url": "https://zh.wikisource.org/w/index.php?oldid=10034898"
+ },
+ "sentences": [
+  {
+   "para": true,
+   "en": "Softly I am leaving,",
+   "tokens": [
+    {
+     "t": "轻轻",
+     "py": "qīng qīng",
+     "g": "lightly; softly"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "走",
+     "py": "zǒu",
+     "w": "走"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "，"
+    }
+   ]
+  },
+  {
+   "en": "just as softly as I came;",
+   "tokens": [
+    {
+     "t": "正如",
+     "py": "zhèng rú",
+     "w": "正如"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "轻轻",
+     "py": "qīng qīng",
+     "g": "lightly; softly"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "来",
+     "py": "lái",
+     "w": "来"
+    },
+    {
+     "t": "；"
+    }
+   ]
+  },
+  {
+   "en": "softly I wave goodbye",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "轻轻",
+     "py": "qīng qīng",
+     "g": "lightly; softly"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "招手",
+     "py": "zhāo shǒu",
+     "w": "招手"
+    },
+    {
+     "t": "，"
+    }
+   ]
+  },
+  {
+   "en": "to the clouds in the western sky.",
+   "tokens": [
+    {
+     "t": "作别",
+     "py": "zuò bié",
+     "g": "to take one's leave"
+    },
+    {
+     "t": "西天",
+     "py": "Xī tiān",
+     "g": "the western sky"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "云彩",
+     "py": "yún cai",
+     "g": "(coll.) cloud"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "The golden willows by the river",
+   "tokens": [
+    {
+     "t": "那",
+     "py": "nà",
+     "w": "那"
+    },
+    {
+     "t": "河畔",
+     "py": "hé pàn",
+     "w": "河畔"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "金",
+     "py": "jīn",
+     "w": "金"
+    },
+    {
+     "t": "柳",
+     "py": "liǔ",
+     "g": "willow"
+    },
+    {
+     "t": "，"
+    }
+   ]
+  },
+  {
+   "en": "are brides in the setting sun;",
+   "tokens": [
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "夕阳",
+     "py": "xī yáng",
+     "g": "sunset"
+    },
+    {
+     "t": "中",
+     "py": "zhōng",
+     "w": "中"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "新娘",
+     "py": "xīn niáng",
+     "w": "新娘"
+    },
+    {
+     "t": "；"
+    }
+   ]
+  },
+  {
+   "en": "their bright reflections in the shimmering water",
+   "tokens": [
+    {
+     "t": "波光",
+     "py": "bō guāng",
+     "g": "gleaming reflection of waves in sunlight"
+    },
+    {
+     "t": "里",
+     "py": "lǐ",
+     "w": "里"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "艳",
+     "py": "yàn",
+     "g": "bright; fresh and attractive; glamorous"
+    },
+    {
+     "t": "影",
+     "py": "yǐng",
+     "g": "reflection"
+    },
+    {
+     "t": "，"
+    }
+   ]
+  },
+  {
+   "en": "ripple in my heart.",
+   "tokens": [
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "心头",
+     "py": "xīn tóu",
+     "g": "one's heart; one's mind"
+    },
+    {
+     "t": "荡漾",
+     "py": "dàng yàng",
+     "w": "荡漾"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "The floating-heart growing in the soft mud",
+   "tokens": [
+    {
+     "t": "软泥",
+     "py": "ruǎn ní",
+     "g": "soft mud"
+    },
+    {
+     "t": "生",
+     "py": "shēng",
+     "w": "生"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "青荇",
+     "py": "qīng xìng",
+     "g": "waterlily"
+    },
+    {
+     "t": "，"
+    }
+   ]
+  },
+  {
+   "en": "sways, glossy, under the water:",
+   "tokens": [
+    {
+     "t": "油油",
+     "py": "yóu yóu",
+     "g": "glossy"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "水底",
+     "py": "shuǐ dǐ",
+     "g": "the bottom of a body of water"
+    },
+    {
+     "t": "招摇",
+     "py": "zhāo yáo",
+     "g": "to rock back and forth"
+    },
+    {
+     "t": "："
+    }
+   ]
+  },
+  {
+   "en": "in the gentle waves of the Cam",
+   "tokens": [
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "康河",
+     "py": "Kāng hé",
+     "name": true
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "柔",
+     "py": "róu",
+     "g": "soft"
+    },
+    {
+     "t": "波",
+     "py": "bō",
+     "g": "wave"
+    },
+    {
+     "t": "里",
+     "py": "lǐ",
+     "w": "里"
+    },
+    {
+     "t": "，"
+    }
+   ]
+  },
+  {
+   "en": "I would gladly be a waterweed!",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "甘心",
+     "py": "gān xīn",
+     "w": "甘心"
+    },
+    {
+     "t": "做",
+     "py": "zuò",
+     "w": "做"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "条",
+     "py": "tiáo",
+     "w": "条"
+    },
+    {
+     "t": "水草",
+     "py": "shuǐ cǎo",
+     "g": "aquatic plants"
+    },
+    {
+     "t": "！"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "The pool in the shade of the elms",
+   "tokens": [
+    {
+     "t": "那",
+     "py": "nà",
+     "w": "那"
+    },
+    {
+     "t": "榆",
+     "py": "yú",
+     "g": "elm"
+    },
+    {
+     "t": "荫",
+     "py": "yìn",
+     "g": "(bound form) shade (of a tree)"
+    },
+    {
+     "t": "下",
+     "py": "xià",
+     "w": "下"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "潭",
+     "py": "tán",
+     "g": "deep pool"
+    },
+    {
+     "t": "，"
+    }
+   ]
+  },
+  {
+   "en": "is not a clear spring but a rainbow from the sky,",
+   "tokens": [
+    {
+     "t": "不",
+     "py": "bù",
+     "w": "不"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "清泉",
+     "py": "qīng quán",
+     "g": "clear spring"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "天上",
+     "py": "tiān shàng",
+     "w": "天上"
+    },
+    {
+     "t": "虹",
+     "py": "hóng",
+     "g": "rainbow"
+    }
+   ]
+  },
+  {
+   "en": "crumpled among the floating weed,",
+   "tokens": [
+    {
+     "t": "揉碎",
+     "py": "róu suì",
+     "g": "to crush"
+    },
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "浮",
+     "py": "fú",
+     "w": "浮"
+    },
+    {
+     "t": "藻",
+     "py": "zǎo",
+     "g": "aquatic grasses"
+    },
+    {
+     "t": "间",
+     "py": "jiān",
+     "w": "间"
+    },
+    {
+     "t": "，"
+    }
+   ]
+  },
+  {
+   "en": "where a rainbow-like dream settles.",
+   "tokens": [
+    {
+     "t": "沉淀",
+     "py": "chén diàn",
+     "w": "沉淀"
+    },
+    {
+     "t": "着",
+     "py": "zhe",
+     "w": "着"
+    },
+    {
+     "t": "彩虹",
+     "py": "cǎi hóng",
+     "w": "彩虹"
+    },
+    {
+     "t": "似的",
+     "py": "shì de",
+     "w": "似的"
+    },
+    {
+     "t": "梦",
+     "py": "mèng",
+     "w": "梦"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "Seek a dream? Take a long punt pole",
+   "tokens": [
+    {
+     "t": "寻",
+     "py": "xún",
+     "w": "寻"
+    },
+    {
+     "t": "梦",
+     "py": "mèng",
+     "w": "梦"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "撑",
+     "py": "chēng",
+     "w": "撑"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "支",
+     "py": "zhī",
+     "w": "支"
+    },
+    {
+     "t": "长",
+     "py": "cháng",
+     "w": "长"
+    },
+    {
+     "t": "篙",
+     "py": "gāo",
+     "g": "pole for punting boats"
+    },
+    {
+     "t": "，"
+    }
+   ]
+  },
+  {
+   "en": "and drift upstream to where the grass grows greener,",
+   "tokens": [
+    {
+     "t": "向",
+     "py": "xiàng",
+     "w": "向"
+    },
+    {
+     "t": "青草",
+     "py": "qīng cǎo",
+     "g": "grass"
+    },
+    {
+     "t": "更",
+     "py": "gèng",
+     "w": "更"
+    },
+    {
+     "t": "青",
+     "py": "qīng",
+     "w": "青"
+    },
+    {
+     "t": "处",
+     "py": "chù",
+     "w": "处"
+    },
+    {
+     "t": "漫",
+     "py": "màn",
+     "w": "漫",
+     "g": "freely, drifting"
+    },
+    {
+     "t": "溯",
+     "py": "sù",
+     "g": "to go upstream"
+    },
+    {
+     "t": "，"
+    }
+   ]
+  },
+  {
+   "en": "the boat loaded with starlight,",
+   "tokens": [
+    {
+     "t": "满载",
+     "py": "mǎn zài",
+     "g": "full to capacity; fully loaded"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "船",
+     "py": "chuán",
+     "w": "船"
+    },
+    {
+     "t": "星",
+     "py": "xīng",
+     "g": "star"
+    },
+    {
+     "t": "辉",
+     "py": "huī",
+     "g": "(bound form) radiance; brilliance; to shine"
+    },
+    {
+     "t": "，"
+    }
+   ]
+  },
+  {
+   "en": "and sing out loud in the bright, scattered starlight.",
+   "tokens": [
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "星",
+     "py": "xīng",
+     "g": "star"
+    },
+    {
+     "t": "辉",
+     "py": "huī",
+     "g": "(bound form) radiance; brilliance; to shine"
+    },
+    {
+     "t": "斑斓",
+     "py": "bān lán",
+     "g": "gorgeous; brightly colored; multicolored"
+    },
+    {
+     "t": "里",
+     "py": "lǐ",
+     "w": "里"
+    },
+    {
+     "t": "放",
+     "py": "fàng",
+     "w": "放"
+    },
+    {
+     "t": "歌",
+     "py": "gē",
+     "w": "歌"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "But I cannot sing out:",
+   "tokens": [
+    {
+     "t": "但",
+     "py": "dàn",
+     "w": "但"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "不",
+     "py": "bù",
+     "w": "不"
+    },
+    {
+     "t": "能",
+     "py": "néng",
+     "w": "能"
+    },
+    {
+     "t": "放",
+     "py": "fàng",
+     "w": "放"
+    },
+    {
+     "t": "歌",
+     "py": "gē",
+     "w": "歌"
+    },
+    {
+     "t": "，"
+    }
+   ]
+  },
+  {
+   "en": "quiet is the music of parting;",
+   "tokens": [
+    {
+     "t": "悄悄",
+     "py": "qiāo qiāo",
+     "w": "悄悄"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "别离",
+     "py": "bié lí",
+     "g": "to take leave of"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "笙箫",
+     "py": "shēng xiāo",
+     "g": "reed-pipe wind instrument and vertical bamboo flute"
+    },
+    {
+     "t": "；"
+    }
+   ]
+  },
+  {
+   "en": "even the summer insects fall silent for me,",
+   "tokens": [
+    {
+     "t": "夏",
+     "py": "xià",
+     "g": "summer"
+    },
+    {
+     "t": "虫",
+     "py": "chóng",
+     "g": "insect"
+    },
+    {
+     "t": "也",
+     "py": "yě",
+     "w": "也"
+    },
+    {
+     "t": "为",
+     "py": "wèi",
+     "w": "为"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "沉默",
+     "py": "chén mò",
+     "w": "沉默"
+    },
+    {
+     "t": "，"
+    }
+   ]
+  },
+  {
+   "en": "silent is Cambridge tonight!",
+   "tokens": [
+    {
+     "t": "沉默",
+     "py": "chén mò",
+     "w": "沉默"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "今晚",
+     "py": "jīn wǎn",
+     "g": "tonight"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "康桥",
+     "py": "Kāng qiáo",
+     "name": true
+    },
+    {
+     "t": "！"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "Quietly I am leaving,",
+   "tokens": [
+    {
+     "t": "悄悄",
+     "py": "qiāo qiāo",
+     "w": "悄悄"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "走",
+     "py": "zǒu",
+     "w": "走"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "，"
+    }
+   ]
+  },
+  {
+   "en": "just as quietly as I came;",
+   "tokens": [
+    {
+     "t": "正如",
+     "py": "zhèng rú",
+     "w": "正如"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "悄悄",
+     "py": "qiāo qiāo",
+     "w": "悄悄"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "来",
+     "py": "lái",
+     "w": "来"
+    },
+    {
+     "t": "；"
+    }
+   ]
+  },
+  {
+   "en": "I wave my sleeve",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "挥",
+     "py": "huī",
+     "w": "挥"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "挥",
+     "py": "huī",
+     "w": "挥"
+    },
+    {
+     "t": "衣袖",
+     "py": "yī xiù",
+     "g": "the sleeve of a garment"
+    },
+    {
+     "t": "，"
+    }
+   ]
+  },
+  {
+   "en": "and take not a single cloud with me.",
+   "tokens": [
+    {
+     "t": "不",
+     "py": "bù",
+     "w": "不"
+    },
+    {
+     "t": "带",
+     "py": "dài",
+     "w": "带"
+    },
+    {
+     "t": "走",
+     "py": "zǒu",
+     "w": "走"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "片",
+     "py": "piàn",
+     "w": "片"
+    },
+    {
+     "t": "云彩",
+     "py": "yún cai",
+     "g": "(coll.) cloud"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q:lit-04-kangqiao:1",
+   "type": "choice",
+   "level": "L6",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "Who are the \"brides in the setting sun\"?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "The golden willows by the river.",
+    "The clouds in the western sky.",
+    "Girls walking by the Cam."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "id": "q:lit-04-kangqiao:2",
+   "type": "choice",
+   "level": "L6",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "What would the poet gladly become in the river?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "A boat.",
+    "A fish.",
+    "A waterweed."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "id": "q:lit-04-kangqiao:3",
+   "type": "choice",
+   "level": "L6",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "Why can't he sing out?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "He is not allowed to.",
+    "Quiet is the music of parting.",
+    "His voice is gone."
+   ],
+   "answerIndex": 1
+  }
+ ]
+}

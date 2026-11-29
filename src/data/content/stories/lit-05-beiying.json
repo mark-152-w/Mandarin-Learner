@@ -1,0 +1,5126 @@
+{
+ "$schema": "../../../../schemas/story.schema.json",
+ "id": "lit-05-beiying",
+ "kind": "literature",
+ "level": "L6",
+ "title": {
+  "zh": "背影",
+  "py": "bèi yǐng",
+  "en": "My father's back"
+ },
+ "names": {
+  "徐州": "Xú zhōu",
+  "浦口": "Pǔ kǒu"
+ },
+ "source": {
+  "author": {
+   "zh": "朱自清",
+   "en": "Zhu Ziqing (1898–1948)"
+  },
+  "about": "Zhu Ziqing wrote this short essay in Beijing in October 1925, and it appeared in the weekly 《文學週報》 that November. It is one of the most loved pieces of modern Chinese prose: a plain account of his father seeing him off at Pukou station in 1917, the year his grandmother died and his father lost his post. The vernacular of the 1920s is close to today's, with a few literary touches (须 *must*, 此地 *here*, 矣 at the end of the letter) and old spellings: 狠 for 很 *very*, 那知 for 哪知 *who would have thought*.",
+  "published": "《文學週報》 no. 200, 22 November 1925",
+  "edition": "transcribed from the first printing (scan SSID-11381220 背影.pdf)",
+  "url": "https://zh.wikisource.org/w/index.php?oldid=2570094"
+ },
+ "sentences": [
+  {
+   "para": true,
+   "en": "I haven't seen my father for more than two years now, and what I can least forget is the sight of his back.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "与",
+     "py": "yǔ",
+     "w": "与"
+    },
+    {
+     "t": "父亲",
+     "py": "fù qīn",
+     "w": "父亲"
+    },
+    {
+     "t": "不",
+     "py": "bù",
+     "w": "不"
+    },
+    {
+     "t": "相见",
+     "py": "xiāng jiàn",
+     "g": "to see each other"
+    },
+    {
+     "t": "已",
+     "py": "yǐ",
+     "w": "已"
+    },
+    {
+     "t": "二",
+     "py": "èr",
+     "w": "二"
+    },
+    {
+     "t": "年",
+     "py": "nián",
+     "w": "年"
+    },
+    {
+     "t": "余",
+     "py": "yú",
+     "w": "余"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "最",
+     "py": "zuì",
+     "w": "最"
+    },
+    {
+     "t": "不",
+     "py": "bù",
+     "w": "不"
+    },
+    {
+     "t": "能",
+     "py": "néng",
+     "w": "能"
+    },
+    {
+     "t": "忘记",
+     "py": "wàng jì",
+     "w": "忘记"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "背影",
+     "py": "bèi yǐng",
+     "g": "the sight of someone's back"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "That winter my grandmother died and my father lost his post: troubles never come singly. I went from Beijing to Xuzhou, meaning to travel home with him for the funeral.",
+   "tokens": [
+    {
+     "t": "那",
+     "py": "nà",
+     "w": "那"
+    },
+    {
+     "t": "年",
+     "py": "nián",
+     "w": "年"
+    },
+    {
+     "t": "冬天",
+     "py": "dōng tiān",
+     "w": "冬天"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "祖母",
+     "py": "zǔ mǔ",
+     "w": "祖母"
+    },
+    {
+     "t": "死",
+     "py": "sǐ",
+     "w": "死"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "父亲",
+     "py": "fù qīn",
+     "w": "父亲"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "差使",
+     "py": "chāi shǐ",
+     "g": "official post"
+    },
+    {
+     "t": "也",
+     "py": "yě",
+     "w": "也"
+    },
+    {
+     "t": "交卸",
+     "py": "jiāo xiè",
+     "g": "to hand over to a successor; to relinquish one's office"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "正是",
+     "py": "zhèng shì",
+     "w": "正是"
+    },
+    {
+     "t": "祸",
+     "py": "huò",
+     "g": "disaster"
+    },
+    {
+     "t": "不",
+     "py": "bù",
+     "w": "不"
+    },
+    {
+     "t": "单",
+     "py": "dān",
+     "w": "单"
+    },
+    {
+     "t": "行",
+     "py": "xíng",
+     "w": "行"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "日子",
+     "py": "rì zi",
+     "w": "日子"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "从",
+     "py": "cóng",
+     "w": "从"
+    },
+    {
+     "t": "北京",
+     "py": "Běi jīng",
+     "w": "北京"
+    },
+    {
+     "t": "到",
+     "py": "dào",
+     "w": "到"
+    },
+    {
+     "t": "徐州",
+     "py": "Xú zhōu",
+     "name": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "打算",
+     "py": "dǎ suàn",
+     "w": "打算"
+    },
+    {
+     "t": "跟",
+     "py": "gēn",
+     "w": "跟"
+    },
+    {
+     "t": "着",
+     "py": "zhe",
+     "w": "着"
+    },
+    {
+     "t": "父亲",
+     "py": "fù qīn",
+     "w": "父亲"
+    },
+    {
+     "t": "奔丧",
+     "py": "bēn sāng",
+     "g": "to hasten home for the funeral of a parent or grandparent"
+    },
+    {
+     "t": "回家",
+     "py": "huí jiā",
+     "w": "回家"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "When I met him in Xuzhou and saw the courtyard full of things in disorder, I thought of my grandmother again and couldn't stop the tears running down.",
+   "tokens": [
+    {
+     "t": "到",
+     "py": "dào",
+     "w": "到"
+    },
+    {
+     "t": "徐州",
+     "py": "Xú zhōu",
+     "name": true
+    },
+    {
+     "t": "见",
+     "py": "jiàn",
+     "w": "见"
+    },
+    {
+     "t": "着",
+     "py": "zháo",
+     "w": "着"
+    },
+    {
+     "t": "父亲",
+     "py": "fù qīn",
+     "w": "父亲"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "看见",
+     "py": "kàn jiàn",
+     "w": "看见"
+    },
+    {
+     "t": "满",
+     "py": "mǎn",
+     "w": "满"
+    },
+    {
+     "t": "院",
+     "py": "yuàn",
+     "w": "院"
+    },
+    {
+     "t": "狼藉",
+     "py": "láng jí",
+     "g": "in a mess"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "东西",
+     "py": "dōng xi",
+     "w": "东西"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "又",
+     "py": "yòu",
+     "w": "又"
+    },
+    {
+     "t": "想起",
+     "py": "xiǎng qǐ",
+     "w": "想起"
+    },
+    {
+     "t": "祖母",
+     "py": "zǔ mǔ",
+     "w": "祖母"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "不禁",
+     "py": "bù jīn",
+     "w": "不禁"
+    },
+    {
+     "t": "簌簌",
+     "py": "sù sù",
+     "g": "very slight sound"
+    },
+    {
+     "t": "地",
+     "py": "de",
+     "w": "地"
+    },
+    {
+     "t": "流",
+     "py": "liú",
+     "w": "流"
+    },
+    {
+     "t": "下",
+     "py": "xià",
+     "w": "下"
+    },
+    {
+     "t": "眼泪",
+     "py": "yǎn lèi",
+     "w": "眼泪"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "My father said: \"It's happened; there's no point grieving. Heaven never closes every road.\"",
+   "tokens": [
+    {
+     "t": "父亲",
+     "py": "fù qīn",
+     "w": "父亲"
+    },
+    {
+     "t": "说",
+     "py": "shuō",
+     "w": "说"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "事",
+     "py": "shì",
+     "w": "事"
+    },
+    {
+     "t": "已",
+     "py": "yǐ",
+     "w": "已"
+    },
+    {
+     "t": "如此",
+     "py": "rú cǐ",
+     "w": "如此"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "不必",
+     "py": "bù bì",
+     "w": "不必"
+    },
+    {
+     "t": "难过",
+     "py": "nán guò",
+     "w": "难过"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "好",
+     "py": "hǎo",
+     "w": "好"
+    },
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "天无绝人之路",
+     "py": "tiān wú jué rén zhī lù",
+     "g": "Heaven never bars one's way (idiom); don't despair and you will find a way through."
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "At home, by selling and pawning things, he paid off his debts, and he borrowed money for the funeral.",
+   "tokens": [
+    {
+     "t": "回家",
+     "py": "huí jiā",
+     "w": "回家"
+    },
+    {
+     "t": "变卖",
+     "py": "biàn mài",
+     "g": "to sell off (one's property)"
+    },
+    {
+     "t": "典质",
+     "py": "diǎn zhì",
+     "g": "to mortgage"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "父亲",
+     "py": "fù qīn",
+     "w": "父亲"
+    },
+    {
+     "t": "还",
+     "py": "hái",
+     "w": "还"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "亏空",
+     "py": "kuī kōng",
+     "g": "in debt"
+    },
+    {
+     "t": "；"
+    },
+    {
+     "t": "又",
+     "py": "yòu",
+     "w": "又"
+    },
+    {
+     "t": "借钱",
+     "py": "jiè qián",
+     "g": "to borrow money; to lend money"
+    },
+    {
+     "t": "办",
+     "py": "bàn",
+     "w": "办"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "丧事",
+     "py": "sāng shì",
+     "g": "funeral arrangements"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "Those were bleak days for the family, half because of the funeral, half because my father was out of work.",
+   "tokens": [
+    {
+     "t": "这些",
+     "py": "zhè xiē",
+     "w": "这些"
+    },
+    {
+     "t": "日子",
+     "py": "rì zi",
+     "w": "日子"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "家",
+     "py": "jiā",
+     "w": "家"
+    },
+    {
+     "t": "中",
+     "py": "zhōng",
+     "w": "中"
+    },
+    {
+     "t": "光景",
+     "py": "guāng jǐng",
+     "g": "circumstances"
+    },
+    {
+     "t": "很",
+     "py": "hěn",
+     "w": "很"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "惨",
+     "py": "cǎn",
+     "w": "惨"
+    },
+    {
+     "t": "澹",
+     "py": "dàn",
+     "g": "bleak"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "一半",
+     "py": "yī bàn",
+     "w": "一半"
+    },
+    {
+     "t": "为了",
+     "py": "wèi le",
+     "w": "为了"
+    },
+    {
+     "t": "丧事",
+     "py": "sāng shì",
+     "g": "funeral arrangements"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "一半",
+     "py": "yī bàn",
+     "w": "一半"
+    },
+    {
+     "t": "为了",
+     "py": "wèi le",
+     "w": "为了"
+    },
+    {
+     "t": "父亲",
+     "py": "fù qīn",
+     "w": "父亲"
+    },
+    {
+     "t": "赋闲",
+     "py": "fù xián",
+     "g": "to stay idle at home"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "When the funeral was over, he had to go to Nanjing to look for work, and I had to go back to my studies in Beijing, so we travelled together.",
+   "tokens": [
+    {
+     "t": "丧事",
+     "py": "sāng shì",
+     "g": "funeral arrangements"
+    },
+    {
+     "t": "完毕",
+     "py": "wán bì",
+     "w": "完毕"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "父亲",
+     "py": "fù qīn",
+     "w": "父亲"
+    },
+    {
+     "t": "要",
+     "py": "yào",
+     "w": "要"
+    },
+    {
+     "t": "到",
+     "py": "dào",
+     "w": "到"
+    },
+    {
+     "t": "南京",
+     "py": "Nán jīng",
+     "g": "Nanjing, capital of the Ming dynasty (1368–1421) and of the Republic of China (1927–1937 and 1946–1949)"
+    },
+    {
+     "t": "谋事",
+     "py": "móu shì",
+     "g": "to plan matters"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "也",
+     "py": "yě",
+     "w": "也"
+    },
+    {
+     "t": "要",
+     "py": "yào",
+     "w": "要"
+    },
+    {
+     "t": "回",
+     "py": "huí",
+     "w": "回"
+    },
+    {
+     "t": "北京",
+     "py": "Běi jīng",
+     "w": "北京"
+    },
+    {
+     "t": "念书",
+     "py": "niàn shū",
+     "w": "念书"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我们",
+     "py": "wǒ men",
+     "w": "我们"
+    },
+    {
+     "t": "便",
+     "py": "biàn",
+     "w": "便"
+    },
+    {
+     "t": "同行",
+     "py": "tóng xíng",
+     "w": "同行"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "In Nanjing a friend invited us out sightseeing and we stayed a day; the next morning I was to cross the river to Pukou and take the afternoon train north.",
+   "tokens": [
+    {
+     "t": "到",
+     "py": "dào",
+     "w": "到"
+    },
+    {
+     "t": "南京",
+     "py": "Nán jīng",
+     "g": "Nanjing, capital of the Ming dynasty (1368–1421) and of the Republic of China (1927–1937 and 1946–1949)"
+    },
+    {
+     "t": "时",
+     "py": "shí",
+     "w": "时"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "有",
+     "py": "yǒu",
+     "w": "有"
+    },
+    {
+     "t": "朋友",
+     "py": "péng you",
+     "w": "朋友"
+    },
+    {
+     "t": "约",
+     "py": "yuē",
+     "w": "约"
+    },
+    {
+     "t": "去",
+     "py": "qù",
+     "w": "去"
+    },
+    {
+     "t": "游逛",
+     "py": "yóu guàng",
+     "g": "to go sightseeing"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "勾留",
+     "py": "gōu liú",
+     "g": "to stay"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "日",
+     "py": "rì",
+     "w": "日"
+    },
+    {
+     "t": "；"
+    },
+    {
+     "t": "第二",
+     "py": "dì èr",
+     "w": "第二"
+    },
+    {
+     "t": "日",
+     "py": "rì",
+     "w": "日"
+    },
+    {
+     "t": "上午",
+     "py": "shàng wǔ",
+     "w": "上午"
+    },
+    {
+     "t": "便",
+     "py": "biàn",
+     "w": "便"
+    },
+    {
+     "t": "须",
+     "py": "xū",
+     "w": "须",
+     "g": "must"
+    },
+    {
+     "t": "渡江",
+     "py": "dù jiāng",
+     "g": "to cross a river"
+    },
+    {
+     "t": "到",
+     "py": "dào",
+     "w": "到"
+    },
+    {
+     "t": "浦口",
+     "py": "Pǔ kǒu",
+     "name": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "下午",
+     "py": "xià wǔ",
+     "w": "下午"
+    },
+    {
+     "t": "上车",
+     "py": "shàng chē",
+     "w": "上车"
+    },
+    {
+     "t": "北",
+     "py": "běi",
+     "w": "北"
+    },
+    {
+     "t": "去",
+     "py": "qù",
+     "w": "去"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "Because he was busy, my father had already said he wouldn't see me off, and asked a waiter he knew at the hotel to go with me.",
+   "tokens": [
+    {
+     "t": "父亲",
+     "py": "fù qīn",
+     "w": "父亲"
+    },
+    {
+     "t": "因为",
+     "py": "yīn wèi",
+     "w": "因为"
+    },
+    {
+     "t": "事",
+     "py": "shì",
+     "w": "事"
+    },
+    {
+     "t": "忙",
+     "py": "máng",
+     "w": "忙"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "本",
+     "py": "běn",
+     "w": "本"
+    },
+    {
+     "t": "已",
+     "py": "yǐ",
+     "w": "已"
+    },
+    {
+     "t": "说",
+     "py": "shuō",
+     "w": "说"
+    },
+    {
+     "t": "定",
+     "py": "dìng",
+     "w": "定"
+    },
+    {
+     "t": "不",
+     "py": "bù",
+     "w": "不"
+    },
+    {
+     "t": "送",
+     "py": "sòng",
+     "w": "送"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "叫",
+     "py": "jiào",
+     "w": "叫"
+    },
+    {
+     "t": "旅馆",
+     "py": "lǚ guǎn",
+     "w": "旅馆"
+    },
+    {
+     "t": "里",
+     "py": "lǐ",
+     "w": "里"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "熟识",
+     "py": "shú shi",
+     "g": "to be well acquainted with"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "茶房",
+     "py": "chá fáng",
+     "g": "waiter"
+    },
+    {
+     "t": "陪",
+     "py": "péi",
+     "w": "陪"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "同",
+     "py": "tóng",
+     "w": "同"
+    },
+    {
+     "t": "去",
+     "py": "qù",
+     "w": "去"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "He gave the waiter instructions over and over, very carefully.",
+   "tokens": [
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "再三",
+     "py": "zài sān",
+     "w": "再三"
+    },
+    {
+     "t": "嘱",
+     "py": "zhǔ",
+     "g": "to enjoin"
+    },
+    {
+     "t": "付",
+     "py": "fù",
+     "w": "付"
+    },
+    {
+     "t": "茶房",
+     "py": "chá fáng",
+     "g": "waiter"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "甚是",
+     "py": "shèn shì",
+     "g": "(literary) very; extremely"
+    },
+    {
+     "t": "仔细",
+     "py": "zǐ xì",
+     "w": "仔细"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "But in the end he still wasn't at ease, afraid the waiter wouldn't manage properly, and hesitated for quite a while.",
+   "tokens": [
+    {
+     "t": "但",
+     "py": "dàn",
+     "w": "但"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "终于",
+     "py": "zhōng yú",
+     "w": "终于"
+    },
+    {
+     "t": "不",
+     "py": "bù",
+     "w": "不"
+    },
+    {
+     "t": "放心",
+     "py": "fàng xīn",
+     "w": "放心"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "怕",
+     "py": "pà",
+     "w": "怕"
+    },
+    {
+     "t": "茶房",
+     "py": "chá fáng",
+     "g": "waiter"
+    },
+    {
+     "t": "不",
+     "py": "bù",
+     "w": "不"
+    },
+    {
+     "t": "妥帖",
+     "py": "tuǒ tiē",
+     "g": "properly"
+    },
+    {
+     "t": "；"
+    },
+    {
+     "t": "颇",
+     "py": "pō",
+     "w": "颇"
+    },
+    {
+     "t": "踌躇",
+     "py": "chóu chú",
+     "g": "to hesitate"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "会",
+     "py": "huì",
+     "w": "会"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "In fact I was already twenty that year and had made the journey to Beijing two or three times; there was nothing to worry about.",
+   "tokens": [
+    {
+     "t": "其实",
+     "py": "qí shí",
+     "w": "其实"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "那",
+     "py": "nà",
+     "w": "那"
+    },
+    {
+     "t": "年",
+     "py": "nián",
+     "w": "年"
+    },
+    {
+     "t": "已",
+     "py": "yǐ",
+     "w": "已"
+    },
+    {
+     "t": "二十",
+     "py": "èr shí",
+     "g": "twenty; 20"
+    },
+    {
+     "t": "岁",
+     "py": "suì",
+     "w": "岁"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "北京",
+     "py": "Běi jīng",
+     "w": "北京"
+    },
+    {
+     "t": "已",
+     "py": "yǐ",
+     "w": "已"
+    },
+    {
+     "t": "来往",
+     "py": "lái wǎng",
+     "w": "来往"
+    },
+    {
+     "t": "过",
+     "py": "guò",
+     "w": "过"
+    },
+    {
+     "t": "两",
+     "py": "liǎng",
+     "w": "两"
+    },
+    {
+     "t": "三",
+     "py": "sān",
+     "w": "三"
+    },
+    {
+     "t": "次",
+     "py": "cì",
+     "w": "次"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "没有",
+     "py": "méi yǒu",
+     "w": "没有"
+    },
+    {
+     "t": "甚",
+     "py": "shén",
+     "g": "excessive; undue"
+    },
+    {
+     "t": "么",
+     "py": "me",
+     "g": "甚麽: old spelling of 什么 what"
+    },
+    {
+     "t": "要紧",
+     "py": "yào jǐn",
+     "w": "要紧"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "He hesitated a while, and finally decided to take me himself after all.",
+   "tokens": [
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "踌躇",
+     "py": "chóu chú",
+     "g": "to hesitate"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "会",
+     "py": "huì",
+     "w": "会"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "终于",
+     "py": "zhōng yú",
+     "w": "终于"
+    },
+    {
+     "t": "决定",
+     "py": "jué dìng",
+     "w": "决定"
+    },
+    {
+     "t": "还是",
+     "py": "hái shi",
+     "w": "还是"
+    },
+    {
+     "t": "自己",
+     "py": "zì jǐ",
+     "w": "自己"
+    },
+    {
+     "t": "送",
+     "py": "sòng",
+     "w": "送"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "去",
+     "py": "qù",
+     "w": "去"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "Two or three times I told him he needn't come; he only said, \"It doesn't matter. It won't be right if they go!\"",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "两",
+     "py": "liǎng",
+     "w": "两"
+    },
+    {
+     "t": "三",
+     "py": "sān",
+     "w": "三"
+    },
+    {
+     "t": "回",
+     "py": "huí",
+     "w": "回"
+    },
+    {
+     "t": "劝",
+     "py": "quàn",
+     "w": "劝"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "不必",
+     "py": "bù bì",
+     "w": "不必"
+    },
+    {
+     "t": "去",
+     "py": "qù",
+     "w": "去"
+    },
+    {
+     "t": "；"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "只",
+     "py": "zhǐ",
+     "w": "只"
+    },
+    {
+     "t": "说",
+     "py": "shuō",
+     "w": "说"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "不要紧",
+     "py": "bù yào jǐn",
+     "w": "不要紧"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "他们",
+     "py": "tā men",
+     "w": "他们"
+    },
+    {
+     "t": "去",
+     "py": "qù",
+     "w": "去"
+    },
+    {
+     "t": "不",
+     "py": "bù",
+     "w": "不"
+    },
+    {
+     "t": "好",
+     "py": "hǎo",
+     "w": "好"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "We crossed the river and went into the station.",
+   "tokens": [
+    {
+     "t": "我们",
+     "py": "wǒ men",
+     "w": "我们"
+    },
+    {
+     "t": "过",
+     "py": "guò",
+     "w": "过"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "江",
+     "py": "jiāng",
+     "w": "江"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "进",
+     "py": "jìn",
+     "w": "进"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "车站",
+     "py": "chē zhàn",
+     "w": "车站"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "I bought the ticket while he busied himself with the luggage.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "买票",
+     "py": "mǎi piào",
+     "g": "to buy tickets"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "忙着",
+     "py": "máng zhe",
+     "g": "to be occupied with (doing sth)"
+    },
+    {
+     "t": "照看",
+     "py": "zhào kàn",
+     "g": "to look after"
+    },
+    {
+     "t": "行李",
+     "py": "xíng li",
+     "w": "行李"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "There was so much of it that we had to tip the porters to get it through.",
+   "tokens": [
+    {
+     "t": "行李",
+     "py": "xíng li",
+     "w": "行李"
+    },
+    {
+     "t": "太",
+     "py": "tài",
+     "w": "太"
+    },
+    {
+     "t": "多",
+     "py": "duō",
+     "w": "多"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "得",
+     "py": "děi",
+     "w": "得"
+    },
+    {
+     "t": "向",
+     "py": "xiàng",
+     "w": "向"
+    },
+    {
+     "t": "脚夫",
+     "py": "jiǎo fū",
+     "g": "porter"
+    },
+    {
+     "t": "行",
+     "py": "xíng",
+     "w": "行"
+    },
+    {
+     "t": "些",
+     "py": "xiē",
+     "w": "些"
+    },
+    {
+     "t": "小费",
+     "py": "xiǎo fèi",
+     "w": "小费"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "才",
+     "py": "cái",
+     "w": "才"
+    },
+    {
+     "t": "可",
+     "py": "kě",
+     "w": "可"
+    },
+    {
+     "t": "过去",
+     "py": "guò qu",
+     "w": "过去"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "So he busied himself again, bargaining with them.",
+   "tokens": [
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "便",
+     "py": "biàn",
+     "w": "便"
+    },
+    {
+     "t": "又",
+     "py": "yòu",
+     "w": "又"
+    },
+    {
+     "t": "忙着",
+     "py": "máng zhe",
+     "g": "to be occupied with (doing sth)"
+    },
+    {
+     "t": "和",
+     "py": "hé",
+     "w": "和"
+    },
+    {
+     "t": "他们",
+     "py": "tā men",
+     "w": "他们"
+    },
+    {
+     "t": "讲",
+     "py": "jiǎng",
+     "w": "讲"
+    },
+    {
+     "t": "价钱",
+     "py": "jià qian",
+     "w": "价钱"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "I was far too clever then: I kept feeling he didn't put things well, and just had to butt in.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "那时",
+     "py": "nà shí",
+     "w": "那时"
+    },
+    {
+     "t": "真",
+     "py": "zhēn",
+     "w": "真"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "聪明",
+     "py": "cōng ming",
+     "w": "聪明"
+    },
+    {
+     "t": "过分",
+     "py": "guò fèn",
+     "w": "过分"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "总",
+     "py": "zǒng",
+     "w": "总"
+    },
+    {
+     "t": "觉",
+     "py": "jué",
+     "w": "觉"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "说话",
+     "py": "shuō huà",
+     "w": "说话"
+    },
+    {
+     "t": "不大",
+     "py": "bù dà",
+     "w": "不大"
+    },
+    {
+     "t": "漂亮",
+     "py": "piào liang",
+     "w": "漂亮"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "非",
+     "py": "fēi",
+     "w": "非"
+    },
+    {
+     "t": "自己",
+     "py": "zì jǐ",
+     "w": "自己"
+    },
+    {
+     "t": "插嘴",
+     "py": "chā zuǐ",
+     "w": "插嘴"
+    },
+    {
+     "t": "不",
+     "py": "bù",
+     "w": "不"
+    },
+    {
+     "t": "可",
+     "py": "kě",
+     "w": "可"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "But he settled the price in the end, and saw me onto the train.",
+   "tokens": [
+    {
+     "t": "但",
+     "py": "dàn",
+     "w": "但"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "终于",
+     "py": "zhōng yú",
+     "w": "终于"
+    },
+    {
+     "t": "讲",
+     "py": "jiǎng",
+     "w": "讲"
+    },
+    {
+     "t": "定",
+     "py": "dìng",
+     "w": "定"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "价钱",
+     "py": "jià qian",
+     "w": "价钱"
+    },
+    {
+     "t": "；"
+    },
+    {
+     "t": "就",
+     "py": "jiù",
+     "w": "就"
+    },
+    {
+     "t": "送",
+     "py": "sòng",
+     "w": "送"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "上车",
+     "py": "shàng chē",
+     "w": "上车"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "He picked me a seat by the carriage door, and I spread the purple fur-lined coat he'd had made for me over it.",
+   "tokens": [
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "给",
+     "py": "gěi",
+     "w": "给"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "拣",
+     "py": "jiǎn",
+     "w": "拣"
+    },
+    {
+     "t": "定",
+     "py": "dìng",
+     "w": "定"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "靠",
+     "py": "kào",
+     "w": "靠"
+    },
+    {
+     "t": "车门",
+     "py": "chē mén",
+     "g": "car door"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "张",
+     "py": "zhāng",
+     "w": "张"
+    },
+    {
+     "t": "椅子",
+     "py": "yǐ zi",
+     "w": "椅子"
+    },
+    {
+     "t": "；"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "将",
+     "py": "jiāng",
+     "w": "将"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "给",
+     "py": "gěi",
+     "w": "给"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "做",
+     "py": "zuò",
+     "w": "做"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "紫",
+     "py": "zǐ",
+     "w": "紫"
+    },
+    {
+     "t": "毛",
+     "py": "máo",
+     "w": "毛"
+    },
+    {
+     "t": "大衣",
+     "py": "dà yī",
+     "w": "大衣"
+    },
+    {
+     "t": "铺",
+     "py": "pù",
+     "w": "铺"
+    },
+    {
+     "t": "好",
+     "py": "hǎo",
+     "w": "好"
+    },
+    {
+     "t": "坐",
+     "py": "zuò",
+     "w": "坐"
+    },
+    {
+     "t": "位",
+     "py": "wèi",
+     "w": "位"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "He told me to take care on the way, to sleep lightly at night and not catch cold.",
+   "tokens": [
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "嘱",
+     "py": "zhǔ",
+     "g": "to enjoin"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "路上",
+     "py": "lù shang",
+     "w": "路上"
+    },
+    {
+     "t": "小心",
+     "py": "xiǎo xīn",
+     "w": "小心"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "夜里",
+     "py": "yè li",
+     "w": "夜里"
+    },
+    {
+     "t": "要",
+     "py": "yào",
+     "w": "要"
+    },
+    {
+     "t": "警醒",
+     "py": "jǐng xǐng",
+     "g": "to be alert"
+    },
+    {
+     "t": "些",
+     "py": "xiē",
+     "w": "些"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "不要",
+     "py": "bù yào",
+     "w": "不要"
+    },
+    {
+     "t": "受凉",
+     "py": "shòu liáng",
+     "g": "to catch cold"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "And he asked the attendants to look after me well.",
+   "tokens": [
+    {
+     "t": "又",
+     "py": "yòu",
+     "w": "又"
+    },
+    {
+     "t": "嘱托",
+     "py": "zhǔ tuō",
+     "g": "to entrust a task to sb else"
+    },
+    {
+     "t": "茶房",
+     "py": "chá fáng",
+     "g": "waiter"
+    },
+    {
+     "t": "好好",
+     "py": "hǎo hǎo",
+     "w": "好好"
+    },
+    {
+     "t": "照应",
+     "py": "zhào yìng",
+     "g": "to look after"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "Inside I laughed at how old-fashioned he was: all they cared about was money, and asking them was simply a waste of breath!",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "心里",
+     "py": "xīn li",
+     "w": "心里"
+    },
+    {
+     "t": "暗笑",
+     "py": "àn xiào",
+     "g": "laugh in (up) one's sleeve"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "迂",
+     "py": "yū",
+     "g": "literal-minded"
+    },
+    {
+     "t": "；"
+    },
+    {
+     "t": "他们",
+     "py": "tā men",
+     "w": "他们"
+    },
+    {
+     "t": "只",
+     "py": "zhī",
+     "w": "只"
+    },
+    {
+     "t": "认得",
+     "py": "rèn de",
+     "w": "认得"
+    },
+    {
+     "t": "钱",
+     "py": "qián",
+     "w": "钱"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "托",
+     "py": "tuō",
+     "w": "托"
+    },
+    {
+     "t": "他们",
+     "py": "tā men",
+     "w": "他们"
+    },
+    {
+     "t": "直",
+     "py": "zhí",
+     "w": "直"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "白",
+     "py": "bái",
+     "w": "白"
+    },
+    {
+     "t": "托",
+     "py": "tuō",
+     "w": "托"
+    },
+    {
+     "t": "！"
+    }
+   ]
+  },
+  {
+   "en": "Besides, at my age, couldn't I look after myself?",
+   "tokens": [
+    {
+     "t": "而且",
+     "py": "ér qiě",
+     "w": "而且"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "这样",
+     "py": "zhè yàng",
+     "w": "这样"
+    },
+    {
+     "t": "大",
+     "py": "dà",
+     "w": "大"
+    },
+    {
+     "t": "年纪",
+     "py": "nián jì",
+     "w": "年纪"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "人",
+     "py": "rén",
+     "w": "人"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "难道",
+     "py": "nán dào",
+     "w": "难道"
+    },
+    {
+     "t": "还",
+     "py": "hái",
+     "w": "还"
+    },
+    {
+     "t": "不",
+     "py": "bù",
+     "w": "不"
+    },
+    {
+     "t": "能",
+     "py": "néng",
+     "w": "能"
+    },
+    {
+     "t": "料理",
+     "py": "liào lǐ",
+     "w": "料理"
+    },
+    {
+     "t": "自己",
+     "py": "zì jǐ",
+     "w": "自己"
+    },
+    {
+     "t": "么",
+     "py": "ma",
+     "g": "exclamatory final particle"
+    },
+    {
+     "t": "？"
+    }
+   ]
+  },
+  {
+   "en": "Ah, when I think about it now, I really was too clever then!",
+   "tokens": [
+    {
+     "t": "唉",
+     "py": "ài",
+     "w": "唉"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "现在",
+     "py": "xiàn zài",
+     "w": "现在"
+    },
+    {
+     "t": "想",
+     "py": "xiǎng",
+     "w": "想"
+    },
+    {
+     "t": "想",
+     "py": "xiǎng",
+     "w": "想"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "那时",
+     "py": "nà shí",
+     "w": "那时"
+    },
+    {
+     "t": "真",
+     "py": "zhēn",
+     "w": "真"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "太",
+     "py": "tài",
+     "w": "太"
+    },
+    {
+     "t": "聪明",
+     "py": "cōng ming",
+     "w": "聪明"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "！"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "I said, \"Go on, Dad.\"",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "说道",
+     "py": "shuō dào",
+     "w": "说道"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "爸爸",
+     "py": "bà ba",
+     "w": "爸爸"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "你",
+     "py": "nǐ",
+     "w": "你"
+    },
+    {
+     "t": "走",
+     "py": "zǒu",
+     "w": "走"
+    },
+    {
+     "t": "吧",
+     "py": "ba",
+     "w": "吧"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "en": "He looked out of the train and said, \"I'll go and buy you some tangerines. You stay here, don't wander off.\"",
+   "tokens": [
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "望",
+     "py": "wàng",
+     "w": "望",
+     "g": "towards"
+    },
+    {
+     "t": "车",
+     "py": "chē",
+     "w": "车"
+    },
+    {
+     "t": "外",
+     "py": "wài",
+     "w": "外"
+    },
+    {
+     "t": "看",
+     "py": "kàn",
+     "w": "看"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "看",
+     "py": "kàn",
+     "w": "看"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "说",
+     "py": "shuō",
+     "w": "说"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "买",
+     "py": "mǎi",
+     "w": "买"
+    },
+    {
+     "t": "几",
+     "py": "jǐ",
+     "w": "几"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "橘子",
+     "py": "jú zi",
+     "w": "橘子"
+    },
+    {
+     "t": "去",
+     "py": "qù",
+     "w": "去"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "你",
+     "py": "nǐ",
+     "w": "你"
+    },
+    {
+     "t": "就",
+     "py": "jiù",
+     "w": "就"
+    },
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "此地",
+     "py": "cǐ dì",
+     "g": "here"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "不要",
+     "py": "bù yào",
+     "w": "不要"
+    },
+    {
+     "t": "走动",
+     "py": "zǒu dòng",
+     "g": "to walk around; to move about"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "en": "I saw some vendors waiting for customers beyond the railings of the platform opposite.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "看",
+     "py": "kàn",
+     "w": "看"
+    },
+    {
+     "t": "那边",
+     "py": "nà bian",
+     "w": "那边"
+    },
+    {
+     "t": "月台",
+     "py": "yuè tái",
+     "g": "railway platform"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "栅栏",
+     "py": "zhà lán",
+     "g": "fence"
+    },
+    {
+     "t": "外",
+     "py": "wài",
+     "w": "外"
+    },
+    {
+     "t": "有",
+     "py": "yǒu",
+     "w": "有"
+    },
+    {
+     "t": "几",
+     "py": "jǐ",
+     "w": "几"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "卖",
+     "py": "mài",
+     "w": "卖"
+    },
+    {
+     "t": "东西",
+     "py": "dōng xi",
+     "w": "东西"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "等",
+     "py": "děng",
+     "w": "等"
+    },
+    {
+     "t": "着",
+     "py": "zhe",
+     "w": "着"
+    },
+    {
+     "t": "顾客",
+     "py": "gù kè",
+     "w": "顾客"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "To get to that platform you had to cross the track: jump down, then climb up again.",
+   "tokens": [
+    {
+     "t": "走",
+     "py": "zǒu",
+     "w": "走"
+    },
+    {
+     "t": "到",
+     "py": "dào",
+     "w": "到"
+    },
+    {
+     "t": "那边",
+     "py": "nà bian",
+     "w": "那边"
+    },
+    {
+     "t": "月台",
+     "py": "yuè tái",
+     "g": "railway platform"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "须",
+     "py": "xū",
+     "w": "须",
+     "g": "must"
+    },
+    {
+     "t": "穿过",
+     "py": "chuān guò",
+     "w": "穿过"
+    },
+    {
+     "t": "铁道",
+     "py": "tiě dào",
+     "g": "railway line"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "须",
+     "py": "xū",
+     "w": "须",
+     "g": "must"
+    },
+    {
+     "t": "跳",
+     "py": "tiào",
+     "w": "跳"
+    },
+    {
+     "t": "下去",
+     "py": "xià qù",
+     "w": "下去"
+    },
+    {
+     "t": "又",
+     "py": "yòu",
+     "w": "又"
+    },
+    {
+     "t": "爬",
+     "py": "pá",
+     "w": "爬"
+    },
+    {
+     "t": "上去",
+     "py": "shàng qù",
+     "w": "上去"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "My father was a heavy man, so of course it was harder for him.",
+   "tokens": [
+    {
+     "t": "父亲",
+     "py": "fù qīn",
+     "w": "父亲"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "胖子",
+     "py": "pàng zi",
+     "w": "胖子"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "走",
+     "py": "zǒu",
+     "w": "走"
+    },
+    {
+     "t": "过去",
+     "py": "guò qu",
+     "w": "过去"
+    },
+    {
+     "t": "自然",
+     "py": "zì rán",
+     "w": "自然"
+    },
+    {
+     "t": "要",
+     "py": "yào",
+     "w": "要"
+    },
+    {
+     "t": "费事",
+     "py": "fèi shì",
+     "g": "troublesome"
+    },
+    {
+     "t": "些",
+     "py": "xiē",
+     "w": "些"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "I wanted to go, but he wouldn't hear of it, so I had to let him.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "本来",
+     "py": "běn lái",
+     "w": "本来"
+    },
+    {
+     "t": "要",
+     "py": "yào",
+     "w": "要"
+    },
+    {
+     "t": "去",
+     "py": "qù",
+     "w": "去"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "不肯",
+     "py": "bù kěn",
+     "w": "不肯"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "只好",
+     "py": "zhǐ hǎo",
+     "w": "只好"
+    },
+    {
+     "t": "让",
+     "py": "ràng",
+     "w": "让"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "去",
+     "py": "qù",
+     "w": "去"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "I watched him, in his little black cloth cap, his black cloth riding jacket and his dark blue padded gown, shuffle to the edge of the track and lower himself slowly down; that wasn't too hard.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "看见",
+     "py": "kàn jiàn",
+     "w": "看见"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "戴",
+     "py": "dài",
+     "w": "戴"
+    },
+    {
+     "t": "着",
+     "py": "zhe",
+     "w": "着"
+    },
+    {
+     "t": "黑",
+     "py": "hēi",
+     "w": "黑"
+    },
+    {
+     "t": "布",
+     "py": "bù",
+     "w": "布"
+    },
+    {
+     "t": "小",
+     "py": "xiǎo",
+     "w": "小"
+    },
+    {
+     "t": "帽",
+     "py": "mào",
+     "g": "hat"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "穿",
+     "py": "chuān",
+     "w": "穿"
+    },
+    {
+     "t": "着",
+     "py": "zhe",
+     "w": "着"
+    },
+    {
+     "t": "黑",
+     "py": "hēi",
+     "w": "黑"
+    },
+    {
+     "t": "布",
+     "py": "bù",
+     "w": "布"
+    },
+    {
+     "t": "大",
+     "py": "dà",
+     "w": "大"
+    },
+    {
+     "t": "马褂",
+     "py": "mǎ guà",
+     "g": "buttoned mandarin jacket of the Qing dynasty 清代[Qing1 dai4] (1644-1911)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "深",
+     "py": "shēn",
+     "w": "深"
+    },
+    {
+     "t": "青",
+     "py": "qīng",
+     "w": "青"
+    },
+    {
+     "t": "布",
+     "py": "bù",
+     "w": "布"
+    },
+    {
+     "t": "棉",
+     "py": "mián",
+     "w": "棉"
+    },
+    {
+     "t": "袍",
+     "py": "páo",
+     "g": "gown (lined)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "蹒跚",
+     "py": "pán shān",
+     "g": "to walk unsteadily; to stagger; to lurch; to hobble; to totter"
+    },
+    {
+     "t": "地",
+     "py": "de",
+     "w": "地"
+    },
+    {
+     "t": "走",
+     "py": "zǒu",
+     "w": "走"
+    },
+    {
+     "t": "到",
+     "py": "dào",
+     "w": "到"
+    },
+    {
+     "t": "铁道",
+     "py": "tiě dào",
+     "g": "railway line"
+    },
+    {
+     "t": "边",
+     "py": "biān",
+     "w": "边"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "慢慢",
+     "py": "màn màn",
+     "w": "慢慢"
+    },
+    {
+     "t": "探身",
+     "py": "tàn shēn",
+     "g": "to lean forward"
+    },
+    {
+     "t": "下去",
+     "py": "xià qù",
+     "w": "下去"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "尚",
+     "py": "shàng",
+     "w": "尚"
+    },
+    {
+     "t": "不大",
+     "py": "bù dà",
+     "w": "不大"
+    },
+    {
+     "t": "难",
+     "py": "nán",
+     "w": "难"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "But when he had crossed the track and had to climb up onto the far platform, it was not easy.",
+   "tokens": [
+    {
+     "t": "可是",
+     "py": "kě shì",
+     "w": "可是"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "穿过",
+     "py": "chuān guò",
+     "w": "穿过"
+    },
+    {
+     "t": "铁道",
+     "py": "tiě dào",
+     "g": "railway line"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "要",
+     "py": "yào",
+     "w": "要"
+    },
+    {
+     "t": "爬上",
+     "py": "pá shàng",
+     "g": "to climb up"
+    },
+    {
+     "t": "那边",
+     "py": "nà bian",
+     "w": "那边"
+    },
+    {
+     "t": "月台",
+     "py": "yuè tái",
+     "g": "railway platform"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "就",
+     "py": "jiù",
+     "w": "就"
+    },
+    {
+     "t": "不",
+     "py": "bù",
+     "w": "不"
+    },
+    {
+     "t": "容易",
+     "py": "róng yì",
+     "w": "容易"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "He held onto the top with both hands and drew his feet up; his heavy body leaned a little to the left, and you could see the effort.",
+   "tokens": [
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "用",
+     "py": "yòng",
+     "w": "用"
+    },
+    {
+     "t": "两手",
+     "py": "liǎng shǒu",
+     "w": "两手"
+    },
+    {
+     "t": "攀",
+     "py": "pān",
+     "w": "攀"
+    },
+    {
+     "t": "着",
+     "py": "zhe",
+     "w": "着"
+    },
+    {
+     "t": "上面",
+     "py": "shàng miàn",
+     "w": "上面"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "两",
+     "py": "liǎng",
+     "w": "两"
+    },
+    {
+     "t": "脚",
+     "py": "jiǎo",
+     "w": "脚"
+    },
+    {
+     "t": "再",
+     "py": "zài",
+     "w": "再"
+    },
+    {
+     "t": "向上",
+     "py": "xiàng shàng",
+     "w": "向上"
+    },
+    {
+     "t": "缩",
+     "py": "suō",
+     "w": "缩"
+    },
+    {
+     "t": "；"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "肥胖",
+     "py": "féi pàng",
+     "w": "肥胖"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "身子",
+     "py": "shēn zi",
+     "w": "身子"
+    },
+    {
+     "t": "向",
+     "py": "xiàng",
+     "w": "向"
+    },
+    {
+     "t": "左",
+     "py": "zuǒ",
+     "w": "左"
+    },
+    {
+     "t": "微",
+     "py": "wēi",
+     "g": "tiny"
+    },
+    {
+     "t": "倾",
+     "py": "qīng",
+     "g": "to overturn"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "显出",
+     "py": "xiǎn chū",
+     "w": "显出"
+    },
+    {
+     "t": "努力",
+     "py": "nǔ lì",
+     "w": "努力"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "样子",
+     "py": "yàng zi",
+     "w": "样子"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "Then, as I watched his back, my tears came at once.",
+   "tokens": [
+    {
+     "t": "这时",
+     "py": "zhè shí",
+     "w": "这时"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "看见",
+     "py": "kàn jiàn",
+     "w": "看见"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "背影",
+     "py": "bèi yǐng",
+     "g": "rear view"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "泪",
+     "py": "lèi",
+     "w": "泪"
+    },
+    {
+     "t": "很",
+     "py": "hěn",
+     "w": "很"
+    },
+    {
+     "t": "快",
+     "py": "kuài",
+     "w": "快"
+    },
+    {
+     "t": "地",
+     "py": "de",
+     "w": "地"
+    },
+    {
+     "t": "流",
+     "py": "liú",
+     "w": "流"
+    },
+    {
+     "t": "下来",
+     "py": "xià lai",
+     "w": "下来"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "I quickly wiped them dry, afraid he would see, and afraid others would too.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "赶紧",
+     "py": "gǎn jǐn",
+     "w": "赶紧"
+    },
+    {
+     "t": "拭",
+     "py": "shì",
+     "g": "to wipe"
+    },
+    {
+     "t": "干",
+     "py": "gān",
+     "w": "干"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "泪",
+     "py": "lèi",
+     "w": "泪"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "怕",
+     "py": "pà",
+     "w": "怕"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "看见",
+     "py": "kàn jiàn",
+     "w": "看见"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "也",
+     "py": "yě",
+     "w": "也"
+    },
+    {
+     "t": "怕",
+     "py": "pà",
+     "w": "怕"
+    },
+    {
+     "t": "别人",
+     "py": "bié ren",
+     "w": "别人"
+    },
+    {
+     "t": "看见",
+     "py": "kàn jiàn",
+     "w": "看见"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "When I looked out again, he was already on his way back, his arms full of bright red tangerines.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "再",
+     "py": "zài",
+     "w": "再"
+    },
+    {
+     "t": "向外",
+     "py": "xiàng wài",
+     "g": "outward"
+    },
+    {
+     "t": "看",
+     "py": "kàn",
+     "w": "看"
+    },
+    {
+     "t": "时",
+     "py": "shí",
+     "w": "时"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "已",
+     "py": "yǐ",
+     "w": "已"
+    },
+    {
+     "t": "抱",
+     "py": "bào",
+     "w": "抱"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "朱红",
+     "py": "zhū hóng",
+     "w": "朱红"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "橘子",
+     "py": "jú zi",
+     "w": "橘子"
+    },
+    {
+     "t": "望",
+     "py": "wàng",
+     "w": "望",
+     "g": "towards"
+    },
+    {
+     "t": "回",
+     "py": "huí",
+     "w": "回"
+    },
+    {
+     "t": "走",
+     "py": "zǒu",
+     "w": "走"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "At the track he first put the tangerines down on the ground, climbed slowly down, then picked them up again and walked on.",
+   "tokens": [
+    {
+     "t": "过",
+     "py": "guò",
+     "w": "过"
+    },
+    {
+     "t": "铁道",
+     "py": "tiě dào",
+     "g": "railway line"
+    },
+    {
+     "t": "时",
+     "py": "shí",
+     "w": "时"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "先",
+     "py": "xiān",
+     "w": "先"
+    },
+    {
+     "t": "将",
+     "py": "jiāng",
+     "w": "将"
+    },
+    {
+     "t": "橘子",
+     "py": "jú zi",
+     "w": "橘子"
+    },
+    {
+     "t": "散",
+     "py": "sàn",
+     "w": "散"
+    },
+    {
+     "t": "放",
+     "py": "fàng",
+     "w": "放"
+    },
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "地上",
+     "py": "dì shang",
+     "w": "地上"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "自己",
+     "py": "zì jǐ",
+     "w": "自己"
+    },
+    {
+     "t": "慢慢",
+     "py": "màn màn",
+     "w": "慢慢"
+    },
+    {
+     "t": "爬",
+     "py": "pá",
+     "w": "爬"
+    },
+    {
+     "t": "下",
+     "py": "xià",
+     "w": "下"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "再",
+     "py": "zài",
+     "w": "再"
+    },
+    {
+     "t": "抱",
+     "py": "bào",
+     "w": "抱"
+    },
+    {
+     "t": "起",
+     "py": "qǐ",
+     "w": "起"
+    },
+    {
+     "t": "橘子",
+     "py": "jú zi",
+     "w": "橘子"
+    },
+    {
+     "t": "走",
+     "py": "zǒu",
+     "w": "走"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "When he reached my side, I hurried to help him up.",
+   "tokens": [
+    {
+     "t": "到",
+     "py": "dào",
+     "w": "到"
+    },
+    {
+     "t": "这边",
+     "py": "zhè biān",
+     "w": "这边"
+    },
+    {
+     "t": "时",
+     "py": "shí",
+     "w": "时"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "赶紧",
+     "py": "gǎn jǐn",
+     "w": "赶紧"
+    },
+    {
+     "t": "去",
+     "py": "qù",
+     "w": "去"
+    },
+    {
+     "t": "搀",
+     "py": "chān",
+     "w": "搀"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "He came with me onto the train and dropped the whole lot of tangerines onto my fur coat.",
+   "tokens": [
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "和",
+     "py": "hé",
+     "w": "和"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "走",
+     "py": "zǒu",
+     "w": "走"
+    },
+    {
+     "t": "到",
+     "py": "dào",
+     "w": "到"
+    },
+    {
+     "t": "车上",
+     "py": "chē shàng",
+     "w": "车上"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "将",
+     "py": "jiāng",
+     "w": "将"
+    },
+    {
+     "t": "橘子",
+     "py": "jú zi",
+     "w": "橘子"
+    },
+    {
+     "t": "一股脑",
+     "py": "yī gǔ nǎo",
+     "g": "all of it"
+    },
+    {
+     "t": "儿",
+     "py": "r",
+     "g": "child"
+    },
+    {
+     "t": "放",
+     "py": "fàng",
+     "w": "放"
+    },
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "皮",
+     "py": "pí",
+     "w": "皮"
+    },
+    {
+     "t": "大衣",
+     "py": "dà yī",
+     "w": "大衣"
+    },
+    {
+     "t": "上",
+     "py": "shàng",
+     "w": "上"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "Then he brushed the dust off his clothes, looking much relieved, and after a moment said, \"I'm off. Write when you get there!\"",
+   "tokens": [
+    {
+     "t": "于是",
+     "py": "yú shì",
+     "w": "于是"
+    },
+    {
+     "t": "扑",
+     "py": "pū",
+     "w": "扑"
+    },
+    {
+     "t": "扑",
+     "py": "pū",
+     "w": "扑"
+    },
+    {
+     "t": "衣",
+     "py": "yī",
+     "g": "clothes"
+    },
+    {
+     "t": "上",
+     "py": "shàng",
+     "w": "上"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "泥土",
+     "py": "ní tǔ",
+     "w": "泥土"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "心里",
+     "py": "xīn li",
+     "w": "心里"
+    },
+    {
+     "t": "狠",
+     "py": "hěn",
+     "w": "狠",
+     "g": "very (old spelling of 很)"
+    },
+    {
+     "t": "轻松",
+     "py": "qīng sōng",
+     "w": "轻松"
+    },
+    {
+     "t": "似的",
+     "py": "shì de",
+     "w": "似的"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "过",
+     "py": "guò",
+     "w": "过"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "会",
+     "py": "huì",
+     "w": "会"
+    },
+    {
+     "t": "说",
+     "py": "shuō",
+     "w": "说"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "走",
+     "py": "zǒu",
+     "w": "走"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "；"
+    },
+    {
+     "t": "到",
+     "py": "dào",
+     "w": "到"
+    },
+    {
+     "t": "那边",
+     "py": "nà bian",
+     "w": "那边"
+    },
+    {
+     "t": "来信",
+     "py": "lái xìn",
+     "w": "来信"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "en": "I watched him walk away.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "望",
+     "py": "wàng",
+     "w": "望",
+     "g": "to watch"
+    },
+    {
+     "t": "着",
+     "py": "zhe",
+     "w": "着"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "走",
+     "py": "zǒu",
+     "w": "走"
+    },
+    {
+     "t": "出去",
+     "py": "chū qù",
+     "w": "出去"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "After a few steps he turned round, saw me, and said, \"Go back in. There's nobody inside.\"",
+   "tokens": [
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "走",
+     "py": "zǒu",
+     "w": "走"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "几",
+     "py": "jǐ",
+     "w": "几"
+    },
+    {
+     "t": "步",
+     "py": "bù",
+     "w": "步"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "回",
+     "py": "huí",
+     "w": "回"
+    },
+    {
+     "t": "过",
+     "py": "guò",
+     "w": "过"
+    },
+    {
+     "t": "头",
+     "py": "tóu",
+     "w": "头"
+    },
+    {
+     "t": "看见",
+     "py": "kàn jiàn",
+     "w": "看见"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "说",
+     "py": "shuō",
+     "w": "说"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "进去",
+     "py": "jìn qù",
+     "w": "进去"
+    },
+    {
+     "t": "吧",
+     "py": "ba",
+     "w": "吧"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "里边",
+     "py": "lǐ bian",
+     "w": "里边"
+    },
+    {
+     "t": "没",
+     "py": "méi",
+     "w": "没"
+    },
+    {
+     "t": "人",
+     "py": "rén",
+     "w": "人"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "en": "When his back had vanished among the people coming and going and I couldn't find it any more, I went in and sat down, and the tears came again.",
+   "tokens": [
+    {
+     "t": "等",
+     "py": "děng",
+     "w": "等"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "背影",
+     "py": "bèi yǐng",
+     "g": "rear view"
+    },
+    {
+     "t": "混入",
+     "py": "hùn rù",
+     "g": "to sneak into"
+    },
+    {
+     "t": "来",
+     "py": "lái",
+     "w": "来"
+    },
+    {
+     "t": "来",
+     "py": "lái",
+     "w": "来"
+    },
+    {
+     "t": "往往",
+     "py": "wǎng wǎng",
+     "w": "往往"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "人",
+     "py": "rén",
+     "w": "人"
+    },
+    {
+     "t": "里",
+     "py": "lǐ",
+     "w": "里"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "再",
+     "py": "zài",
+     "w": "再"
+    },
+    {
+     "t": "找",
+     "py": "zhǎo",
+     "w": "找"
+    },
+    {
+     "t": "不",
+     "py": "bù",
+     "w": "不"
+    },
+    {
+     "t": "着",
+     "py": "zháo",
+     "w": "着"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "便",
+     "py": "biàn",
+     "w": "便"
+    },
+    {
+     "t": "进来",
+     "py": "jìn lái",
+     "w": "进来"
+    },
+    {
+     "t": "坐下",
+     "py": "zuò xia",
+     "w": "坐下"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "眼泪",
+     "py": "yǎn lèi",
+     "w": "眼泪"
+    },
+    {
+     "t": "又",
+     "py": "yòu",
+     "w": "又"
+    },
+    {
+     "t": "来",
+     "py": "lái",
+     "w": "来"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "In recent years my father and I have both been on the move, and the family's fortunes have got worse by the day.",
+   "tokens": [
+    {
+     "t": "近几年",
+     "py": "jìn jǐ nián",
+     "g": "in recent years"
+    },
+    {
+     "t": "来",
+     "py": "lái",
+     "w": "来"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "父亲",
+     "py": "fù qīn",
+     "w": "父亲"
+    },
+    {
+     "t": "和",
+     "py": "hé",
+     "w": "和"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "都",
+     "py": "dōu",
+     "w": "都"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "东奔西走",
+     "py": "dōng bēn xī zǒu",
+     "w": "东奔西走"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "家",
+     "py": "jiā",
+     "w": "家"
+    },
+    {
+     "t": "中",
+     "py": "zhōng",
+     "w": "中"
+    },
+    {
+     "t": "光景",
+     "py": "guāng jǐng",
+     "g": "circumstances"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "一日不如一日",
+     "py": "yī rì bù rú yī rì",
+     "g": "to be getting worse by the day"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "He left home young to make a living, stood on his own feet and did a great deal.",
+   "tokens": [
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "少年",
+     "py": "shào nián",
+     "w": "少年"
+    },
+    {
+     "t": "出外",
+     "py": "chū wài",
+     "g": "to go out"
+    },
+    {
+     "t": "谋生",
+     "py": "móu shēng",
+     "w": "谋生"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "独立",
+     "py": "dú lì",
+     "w": "独立"
+    },
+    {
+     "t": "支持",
+     "py": "zhī chí",
+     "w": "支持"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "做",
+     "py": "zuò",
+     "w": "做"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "许多",
+     "py": "xǔ duō",
+     "w": "许多"
+    },
+    {
+     "t": "大事",
+     "py": "dà shì",
+     "w": "大事"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "Who would have thought his old age would be so dismal!",
+   "tokens": [
+    {
+     "t": "那",
+     "py": "nǎ",
+     "w": "那"
+    },
+    {
+     "t": "知",
+     "py": "zhī",
+     "g": "那知: who would have thought"
+    },
+    {
+     "t": "老境",
+     "py": "lǎo jìng",
+     "g": "advanced years"
+    },
+    {
+     "t": "却",
+     "py": "què",
+     "w": "却"
+    },
+    {
+     "t": "如此",
+     "py": "rú cǐ",
+     "w": "如此"
+    },
+    {
+     "t": "颓唐",
+     "py": "tuí táng",
+     "g": "dispirited"
+    },
+    {
+     "t": "！"
+    }
+   ]
+  },
+  {
+   "en": "Everything he saw saddened him, and naturally he couldn't contain his feelings.",
+   "tokens": [
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "触目",
+     "py": "chù mù",
+     "g": "to meet the eye"
+    },
+    {
+     "t": "伤怀",
+     "py": "shāng huái",
+     "g": "grieved"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "自然",
+     "py": "zì rán",
+     "w": "自然"
+    },
+    {
+     "t": "情",
+     "py": "qíng",
+     "w": "情"
+    },
+    {
+     "t": "不能自已",
+     "py": "bù néng zì yǐ",
+     "g": "unable to control oneself"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "Feelings pent up inside must come out somehow, and the little things of family life would often make him angry.",
+   "tokens": [
+    {
+     "t": "情",
+     "py": "qíng",
+     "w": "情"
+    },
+    {
+     "t": "郁",
+     "py": "yù",
+     "g": "pent up"
+    },
+    {
+     "t": "于",
+     "py": "yú",
+     "w": "于"
+    },
+    {
+     "t": "中",
+     "py": "zhōng",
+     "w": "中"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "自然",
+     "py": "zì rán",
+     "w": "自然"
+    },
+    {
+     "t": "要",
+     "py": "yào",
+     "w": "要"
+    },
+    {
+     "t": "发",
+     "py": "fā",
+     "w": "发"
+    },
+    {
+     "t": "之",
+     "py": "zhī",
+     "w": "之"
+    },
+    {
+     "t": "于",
+     "py": "yú",
+     "w": "于"
+    },
+    {
+     "t": "外",
+     "py": "wài",
+     "w": "外"
+    },
+    {
+     "t": "；"
+    },
+    {
+     "t": "家庭",
+     "py": "jiā tíng",
+     "w": "家庭"
+    },
+    {
+     "t": "琐屑",
+     "py": "suǒ xiè",
+     "g": "trivial matters"
+    },
+    {
+     "t": "便",
+     "py": "biàn",
+     "w": "便"
+    },
+    {
+     "t": "往往",
+     "py": "wǎng wǎng",
+     "w": "往往"
+    },
+    {
+     "t": "触",
+     "py": "chù",
+     "g": "to touch"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "之",
+     "py": "zhī",
+     "w": "之"
+    },
+    {
+     "t": "怒",
+     "py": "nù",
+     "g": "anger"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "Little by little he treated me differently from before.",
+   "tokens": [
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "待",
+     "py": "dài",
+     "w": "待"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "渐渐",
+     "py": "jiàn jiàn",
+     "w": "渐渐"
+    },
+    {
+     "t": "不同",
+     "py": "bù tóng",
+     "w": "不同"
+    },
+    {
+     "t": "往日",
+     "py": "wǎng rì",
+     "w": "往日"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "But after these last two years apart, he has at last forgotten my faults; he only thinks of me, and of my son.",
+   "tokens": [
+    {
+     "t": "但",
+     "py": "dàn",
+     "w": "但"
+    },
+    {
+     "t": "最近",
+     "py": "zuì jìn",
+     "w": "最近"
+    },
+    {
+     "t": "两",
+     "py": "liǎng",
+     "w": "两"
+    },
+    {
+     "t": "年",
+     "py": "nián",
+     "w": "年"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "不见",
+     "py": "bù jiàn",
+     "w": "不见"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "终于",
+     "py": "zhōng yú",
+     "w": "终于"
+    },
+    {
+     "t": "忘却",
+     "py": "wàng què",
+     "g": "(literary) to put out of one's mind; to forget"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "不",
+     "py": "bù",
+     "w": "不"
+    },
+    {
+     "t": "好",
+     "py": "hǎo",
+     "w": "好"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "只是",
+     "py": "zhǐ shì",
+     "w": "只是"
+    },
+    {
+     "t": "惦记",
+     "py": "diàn jì",
+     "w": "惦记"
+    },
+    {
+     "t": "着",
+     "py": "zhe",
+     "w": "着"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "惦记",
+     "py": "diàn jì",
+     "w": "惦记"
+    },
+    {
+     "t": "着",
+     "py": "zhe",
+     "w": "着"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "儿子",
+     "py": "ér zi",
+     "w": "儿子"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "After I came north he wrote me a letter that said: \"I am well, except that my arm hurts badly; holding chopsticks or a pen is hard. I suppose the day of my great departure is not far off.\"",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "北",
+     "py": "běi",
+     "w": "北"
+    },
+    {
+     "t": "来",
+     "py": "lái",
+     "w": "来"
+    },
+    {
+     "t": "后",
+     "py": "hòu",
+     "w": "后"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "写",
+     "py": "xiě",
+     "w": "写"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "封",
+     "py": "fēng",
+     "w": "封"
+    },
+    {
+     "t": "信",
+     "py": "xìn",
+     "w": "信"
+    },
+    {
+     "t": "给",
+     "py": "gěi",
+     "w": "给"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "信",
+     "py": "xìn",
+     "w": "信"
+    },
+    {
+     "t": "中",
+     "py": "zhōng",
+     "w": "中"
+    },
+    {
+     "t": "说道",
+     "py": "shuō dào",
+     "w": "说道"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "身体",
+     "py": "shēn tǐ",
+     "w": "身体"
+    },
+    {
+     "t": "平安",
+     "py": "píng ān",
+     "w": "平安"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "惟",
+     "py": "wéi",
+     "g": "only, except that"
+    },
+    {
+     "t": "膀子",
+     "py": "bǎng zi",
+     "g": "upper arm"
+    },
+    {
+     "t": "疼痛",
+     "py": "téng tòng",
+     "w": "疼痛"
+    },
+    {
+     "t": "利害",
+     "py": "lì hai",
+     "w": "利害",
+     "g": "badly (= 厉害)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "举",
+     "py": "jǔ",
+     "w": "举"
+    },
+    {
+     "t": "箸",
+     "py": "zhù",
+     "g": "(literary) chopsticks"
+    },
+    {
+     "t": "提笔",
+     "py": "tí bǐ",
+     "g": "to take up one's pen"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "诸多",
+     "py": "zhū duō",
+     "w": "诸多"
+    },
+    {
+     "t": "不便",
+     "py": "bù biàn",
+     "w": "不便"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "大约",
+     "py": "dà yuē",
+     "w": "大约"
+    },
+    {
+     "t": "大",
+     "py": "dà",
+     "w": "大"
+    },
+    {
+     "t": "去",
+     "py": "qù",
+     "w": "去"
+    },
+    {
+     "t": "之",
+     "py": "zhī",
+     "w": "之"
+    },
+    {
+     "t": "期",
+     "py": "qī",
+     "w": "期"
+    },
+    {
+     "t": "不",
+     "py": "bù",
+     "w": "不"
+    },
+    {
+     "t": "远",
+     "py": "yuǎn",
+     "w": "远"
+    },
+    {
+     "t": "矣",
+     "py": "yǐ",
+     "w": "矣"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "en": "When I read this, through the glistening of my tears I saw again that heavy figure from behind, in the blue padded gown and the black riding jacket.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "读",
+     "py": "dú",
+     "w": "读"
+    },
+    {
+     "t": "到",
+     "py": "dào",
+     "w": "到"
+    },
+    {
+     "t": "此处",
+     "py": "cǐ chù",
+     "w": "此处"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "晶莹",
+     "py": "jīng yíng",
+     "w": "晶莹"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "泪光",
+     "py": "lèi guāng",
+     "g": "glistening teardrops"
+    },
+    {
+     "t": "中",
+     "py": "zhōng",
+     "w": "中"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "又",
+     "py": "yòu",
+     "w": "又"
+    },
+    {
+     "t": "看见",
+     "py": "kàn jiàn",
+     "w": "看见"
+    },
+    {
+     "t": "那",
+     "py": "nà",
+     "w": "那"
+    },
+    {
+     "t": "肥胖",
+     "py": "féi pàng",
+     "w": "肥胖"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "青",
+     "py": "qīng",
+     "w": "青"
+    },
+    {
+     "t": "布",
+     "py": "bù",
+     "w": "布"
+    },
+    {
+     "t": "棉",
+     "py": "mián",
+     "w": "棉"
+    },
+    {
+     "t": "袍",
+     "py": "páo",
+     "g": "gown (lined)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "黑",
+     "py": "hēi",
+     "w": "黑"
+    },
+    {
+     "t": "布",
+     "py": "bù",
+     "w": "布"
+    },
+    {
+     "t": "马褂",
+     "py": "mǎ guà",
+     "g": "buttoned mandarin jacket of the Qing dynasty 清代[Qing1 dai4] (1644-1911)"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "背影",
+     "py": "bèi yǐng",
+     "g": "rear view"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "Ah! I don't know when I shall see him again!",
+   "tokens": [
+    {
+     "t": "唉",
+     "py": "ài",
+     "w": "唉"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "不知",
+     "py": "bù zhī",
+     "w": "不知"
+    },
+    {
+     "t": "何时",
+     "py": "hé shí",
+     "w": "何时"
+    },
+    {
+     "t": "再",
+     "py": "zài",
+     "w": "再"
+    },
+    {
+     "t": "能",
+     "py": "néng",
+     "w": "能"
+    },
+    {
+     "t": "与",
+     "py": "yǔ",
+     "w": "与"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "相见",
+     "py": "xiāng jiàn",
+     "g": "to see each other"
+    },
+    {
+     "t": "！"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q:lit-05-beiying:1",
+   "type": "choice",
+   "level": "L6",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "Why was the family's situation so bleak that winter?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "The grandmother had died and the father had lost his post.",
+    "The father was ill and couldn't work.",
+    "The house had been sold to pay for the son's studies."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "id": "q:lit-05-beiying:2",
+   "type": "choice",
+   "level": "L6",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "Why did the son think there was no need for his father to come?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "The station was too far from the hotel.",
+    "His father had an important meeting.",
+    "He was twenty and had made the journey before."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "id": "q:lit-05-beiying:3",
+   "type": "choice",
+   "level": "L6",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "What did the father go to buy?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "A newspaper.",
+    "Tangerines.",
+    "A ticket."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "id": "q:lit-05-beiying:4",
+   "type": "choice",
+   "level": "L6",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "What made the son cry the first time?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "Watching his father's back as he climbed onto the platform.",
+    "Reading his father's letter.",
+    "Saying goodbye at the hotel."
+   ],
+   "answerIndex": 0,
+   "reason": "The letter comes at the end, two years later."
+  }
+ ]
+}

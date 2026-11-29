@@ -1,0 +1,69 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "g-chu",
+  "level": "L4",
+  "title": "除了…以外: except, and as well as",
+  "zh": "除了以外",
+  "py": "chú le yǐ wài",
+  "summary": "**{{zh:除了|chú le}}…{{zh:以外|yǐ wài}}** sets something apart from the rest. What comes after decides the meaning: **都** = *everyone/everything else, but not this one*; **还** or **也** = *this one, and more besides*.",
+  "tags": [
+    "g.chu"
+  ],
+  "sections": [
+    {
+      "heading": "Except: 除了…以外，…都…",
+      "body": "The thing you take out comes first; the rest are all described with {{zh:都|dōu}}. 以外 can be left out when the sentence is short.",
+      "pattern": "除了 + A + 以外，(其他) + 都 + …",
+      "examples": [
+        {
+          "zh": "除了小王以外，我们都去过上海。",
+          "py": "chú le xiǎo wáng yǐ wài wǒ men dōu qù guò Shàng hǎi",
+          "en": "Apart from Xiao Wang, we have all been to Shanghai."
+        },
+        {
+          "zh": "除了星期天，我每天都上班。",
+          "py": "chú le Xīng qī tiān wǒ měi tiān dōu shàng bān",
+          "en": "I go to work every day except Sunday."
+        },
+        {
+          "zh": "除了他以外，大家都同意。",
+          "py": "chú le tā yǐ wài dà jiā dōu tóng yì",
+          "en": "Everyone agrees except him."
+        },
+        {
+          "zh": "他什么饮料都不喝，除了水以外。",
+          "py": "tā shén me yǐn liào dōu bù hē chú le shuǐ yǐ wài",
+          "en": "He drinks no drinks at all except water."
+        }
+      ]
+    },
+    {
+      "heading": "As well as: 除了…以外，还/也…",
+      "body": "Here the extra thing is added to the first, so the second part uses {{zh:还|hái}} or {{zh:也|yě}}, never 都.",
+      "pattern": "除了 + A + 以外，(主语) + 还/也 + B",
+      "examples": [
+        {
+          "zh": "除了英语以外，他还会说日语。",
+          "py": "chú le Yīng yǔ yǐ wài tā hái huì shuō Rì yǔ",
+          "en": "Besides English, he can also speak Japanese."
+        },
+        {
+          "zh": "除了苹果以外，我还买了香蕉。",
+          "py": "chú le píng guǒ yǐ wài wǒ hái mǎi le xiāng jiāo",
+          "en": "As well as apples, I bought bananas."
+        },
+        {
+          "zh": "她除了会唱歌，也会跳舞。",
+          "py": "tā chú le huì chàng gē yě huì tiào wǔ",
+          "en": "She can sing, and she can dance too."
+        },
+        {
+          "zh": "除了上课以外，我也在一家公司工作。",
+          "py": "chú le shàng kè yǐ wài wǒ yě zài yī jiā gōng sī gōng zuò",
+          "en": "Besides classes, I also work at a company."
+        }
+      ]
+    }
+  ],
+  "review": true
+}

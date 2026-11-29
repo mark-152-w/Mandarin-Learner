@@ -39,6 +39,8 @@ const BossPage = lazy(() => import('./pages/Boss'))
 const CardsPage = lazy(() => import('./pages/Cards').then((m) => ({ default: m.CardsPage })))
 const CardPage = lazy(() => import('./pages/Cards').then((m) => ({ default: m.CardPage })))
 const Garden = lazy(() => import('./pages/Garden'))
+const IdiomsPage = lazy(() => import('./pages/Idioms').then((m) => ({ default: m.IdiomsPage })))
+const IdiomsPractice = lazy(() => import('./pages/Idioms').then((m) => ({ default: m.IdiomsPractice })))
 const CoursePage = lazy(() => import('./pages/Course').then((m) => ({ default: m.CoursePage })))
 const UnitPage = lazy(() => import('./pages/Course').then((m) => ({ default: m.UnitPage })))
 const LessonPage = lazy(() => import('./pages/Course').then((m) => ({ default: m.LessonPage })))
@@ -246,6 +248,8 @@ function Pages() {
           <Route path="/cards" element={<CardsPage />} />
           <Route path="/card/:id" element={<CardPage />} />
           <Route path="/garden" element={<Garden />} />
+          <Route path="/idioms" element={<IdiomsPage />} />
+          <Route path="/idioms/practice" element={<IdiomsPractice />} />
           <Route path="/trainers" element={<TrainersHub />} />
           <Route path="/trainer/:id" element={<TrainerPage />} />
           <Route path="/trainer/:id/:mode" element={<TrainerRun />} />

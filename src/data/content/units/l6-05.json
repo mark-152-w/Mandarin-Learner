@@ -1,0 +1,341 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l6-05",
+  "level": "L6",
+  "number": 5,
+  "title": "Civilisation",
+  "zh": "文明",
+  "py": "wén míng",
+  "theme": "Empires, wars and heritage",
+  "lessons": [
+    {
+      "id": "l6-05-1",
+      "title": "Civilisation: 英雄、剑、部队…",
+      "words": [
+        "英雄",
+        "剑",
+        "部队",
+        "时期",
+        "仪式",
+        "上帝",
+        "斗争",
+        "公主",
+        "宫",
+        "天堂",
+        "海军",
+        "宗教"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-05-2",
+      "title": "Civilisation: 一时、国王、王子…",
+      "words": [
+        "一时",
+        "国王",
+        "王子",
+        "天下",
+        "战场",
+        "仓库",
+        "新人",
+        "箭",
+        "皇帝",
+        "崇拜",
+        "炮",
+        "教堂"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-05-3",
+      "title": "Core words: 占据、薯条、赶上…",
+      "words": [
+        "占据",
+        "薯条",
+        "赶上",
+        "嘉宾",
+        "掏",
+        "赌博",
+        "残酷",
+        "实践",
+        "好转",
+        "指数",
+        "极端",
+        "扁",
+        "搭档",
+        "深深",
+        "丧失"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-05-4",
+      "title": "Core words: 旋转、吞、跪…",
+      "words": [
+        "旋转",
+        "吞",
+        "跪",
+        "晓得",
+        "顾",
+        "接收",
+        "打造",
+        "影响力",
+        "发起",
+        "场地",
+        "驻",
+        "景",
+        "缺陷",
+        "查出",
+        "阴影"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-05-5",
+      "title": "Core words: 超出、纠正、难忘…",
+      "words": [
+        "超出",
+        "纠正",
+        "难忘",
+        "用心",
+        "奉献",
+        "挨",
+        "救助",
+        "一同",
+        "珠宝",
+        "提交",
+        "游行",
+        "赖",
+        "重组",
+        "专用",
+        "认同"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-05-6",
+      "title": "Core words: 外出、派出、织…",
+      "words": [
+        "外出",
+        "派出",
+        "织",
+        "头疼",
+        "担忧",
+        "飞行员",
+        "嫌",
+        "犯规",
+        "融合",
+        "牢",
+        "同胞",
+        "变形",
+        "大力"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-05-7",
+      "title": "Civilisation: 舌头、病房、陆军…",
+      "words": [
+        "舌头",
+        "病房",
+        "陆军",
+        "战友",
+        "一代",
+        "弯曲",
+        "王后",
+        "军舰",
+        "同期",
+        "本期",
+        "中华",
+        "名胜"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

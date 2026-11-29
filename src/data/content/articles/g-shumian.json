@@ -1,0 +1,64 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "g-shumian",
+  "level": "L6",
+  "title": "Written style: 之, 其, 于, 以",
+  "zh": "书面语",
+  "py": "shū miàn yǔ",
+  "summary": "News, reports and formal writing are full of single characters that speech replaces with two: **{{zh:之|zhī}}** (的), **{{zh:其|qí}}** (他的 / 它的, 他们的), **{{zh:于|yú}}** (在, 从, 比) and **{{zh:以|yǐ}}** (用, 为了). You will read them far more often than you will say them.",
+  "tags": [
+    "g.shumian"
+  ],
+  "sections": [
+    {
+      "heading": "之 and 其",
+      "body": "之 links like 的: in fractions ({{zh:三分之二|sān fēn zhī èr}}), in 之一 (*one of*) and in 之前 / 之后 / 之间. 其 stands for a person or thing already mentioned: 其中 (*among them*), 其他 (*other*), 其实 (*in fact*).",
+      "pattern": "…之一  ·  A分之B  ·  其中 / 其他",
+      "examples": [
+        {
+          "zh": "这是世界上最大的城市之一。",
+          "py": "zhè shì shì jiè shàng zuì dà de chéng shì zhī yī",
+          "en": "This is one of the largest cities in the world."
+        },
+        {
+          "zh": "这个学校的学生，三分之二来自国外。",
+          "py": "zhè gè xué xiào de xué sheng sān fēn zhī èr lái zì guó wài",
+          "en": "Two thirds of the students at this school come from abroad."
+        },
+        {
+          "zh": "我们班有三十个学生，其中十个是女生。",
+          "py": "wǒ men bān yǒu sān shí gè xué sheng qí zhōng shí gè shì nǚ shēng",
+          "en": "There are thirty students in our class, ten of them girls."
+        },
+        {
+          "zh": "每个国家都有其独特的文化。",
+          "py": "měi gè guó jiā dōu yǒu qí dú tè de wén huà",
+          "en": "Every country has its own distinctive culture."
+        }
+      ]
+    },
+    {
+      "heading": "于 and 以",
+      "body": "于 means *in, at, from, than*: {{zh:位于|wèi yú}} (*be located at*), {{zh:生于|shēng yú}} (*born in*), {{zh:大于|dà yú}} (*greater than*). 以 means *with / by means of*: {{zh:以优异的成绩|yǐ yōu yì de chéng jì}} (*with excellent results*), and sits in {{zh:以便|yǐ biàn}} and {{zh:以免|yǐ miǎn}}.",
+      "pattern": "位于 / 生于 + place or time  ·  以 + means",
+      "examples": [
+        {
+          "zh": "这座城市位于长江边。",
+          "py": "zhè zuò chéng shì wèi yú cháng jiāng biān",
+          "en": "The city lies on the Yangtze."
+        },
+        {
+          "zh": "他生于上海。",
+          "py": "tā shēng yú Shàng hǎi",
+          "en": "He was born in Shanghai."
+        },
+        {
+          "zh": "他以优异的成绩毕业。",
+          "py": "tā yǐ yōu yì de chéng jì bì yè",
+          "en": "He graduated with outstanding results."
+        }
+      ]
+    }
+  ],
+  "review": true
+}

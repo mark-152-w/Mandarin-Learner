@@ -1,0 +1,56 @@
+id: lit-04-kangqiao
+kind: literature
+level: L6
+title: 再别康桥 | Saying goodbye to Cambridge again
+author: 徐志摩 | Xu Zhimo (1897–1931)
+source: kangqiao
+about: Xu Zhimo studied at King's College, Cambridge, in the early 1920s, and wrote this on the ship home after a last visit in 1928; it appeared in the magazine 《新月》 that December. 康桥 is his name for Cambridge, 康河 the Cam. The poem is in the new vernacular verse of the time, with old literary words woven in: 青荇 *floating-heart* (a water plant), 篙 *punt pole*, 笙箫 *reed pipe and flute*. The 1932 printing has old spellings, which the conversion to simplified characters turns into today's: 輭 → 软, and 沈 for 沉 *to sink* in 沉淀 and 沉默. The fifth stanza's first line follows the 1928 magazine (生, *growing*); the 1931 collection printed 上 *on*.
+names: 康桥=kang1 qiao2, 康河=kang1 he2
+---
+輕輕的我走了， | Softly I am leaving,
+　正如我輕輕的來； | just as softly as I came;
+我輕輕的招手， | softly I wave goodbye
+　作別西天{=the western sky}的雲彩。 | to the clouds in the western sky.
+
+那河畔的金柳， | The golden willows by the river
+　是夕陽中的新娘； | are brides in the setting sun;
+波光裏的豔影{=reflection}， | their bright reflections in the shimmering water
+　在我的心頭蕩漾。 | ripple in my heart.
+
+輭泥生{~上}的靑荇， | The floating-heart growing in the soft mud
+　油油{=glossy}的在水底招搖： | sways, glossy, under the water:
+在康河的柔波裏， | in the gentle waves of the Cam
+　我甘心做一條水草！ | I would gladly be a waterweed!
+
+那楡蔭下的一潭， | The pool in the shade of the elms
+　不是淸泉，是天上虹 | is not a clear spring but a rainbow from the sky,
+揉碎在浮藻間， | crumpled among the floating weed,
+　沈澱着彩虹似的夢。 | where a rainbow-like dream settles.
+
+尋夢？撑一支長篙， | Seek a dream? Take a long punt pole
+　向靑草更靑處漫{=freely, drifting}溯， | and drift upstream to where the grass grows greener,
+滿載一船星輝， | the boat loaded with starlight,
+　在星輝斑斕裏放歌。 | and sing out loud in the bright, scattered starlight.
+
+但我不能放歌， | But I cannot sing out:
+　悄悄是別離的笙簫； | quiet is the music of parting;
+夏蟲{=insect}也爲我沈默， | even the summer insects fall silent for me,
+　沈默是今晚的康橋！ | silent is Cambridge tonight!
+
+悄悄的我走了， | Quietly I am leaving,
+　正如我悄悄的來； | just as quietly as I came;
+我揮一揮衣袖， | I wave my sleeve
+　不帶走一片雲彩。 | and take not a single cloud with me.
+---
+? Who are the "brides in the setting sun"?
++ The golden willows by the river.
+- The clouds in the western sky.
+- Girls walking by the Cam.
+? What would the poet gladly become in the river?
++ A waterweed.
+- A boat.
+- A fish.
+? Why can't he sing out?
++ Quiet is the music of parting.
+- His voice is gone.
+- He is not allowed to.

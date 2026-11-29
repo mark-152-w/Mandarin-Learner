@@ -9,7 +9,20 @@
   "properties": {
     "$schema": {"type": "string"},
     "id": {"$ref": "common.schema.json#/$defs/id"},
-    "kind": {"enum": ["story", "dialogue"]},
+    "kind": {"enum": ["story", "dialogue", "literature"]},
+    "source": {
+      "type": "object",
+      "description": "A literary text (kind literature): a public-domain original from a pinned Wikisource revision, converted to simplified characters by tools/stories.mjs.",
+      "required": ["author", "about", "published", "edition", "url"],
+      "additionalProperties": false,
+      "properties": {
+        "author": {"type": "object", "required": ["zh", "en"], "additionalProperties": false, "properties": {"zh": {"type": "string"}, "en": {"type": "string"}}},
+        "about": {"$ref": "common.schema.json#/$defs/markdown"},
+        "published": {"type": "string"},
+        "edition": {"type": "string"},
+        "url": {"type": "string"}
+      }
+    },
     "level": {"$ref": "common.schema.json#/$defs/level"},
     "title": {
       "type": "object",

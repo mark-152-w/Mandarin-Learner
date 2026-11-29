@@ -1,0 +1,646 @@
+{
+ "$schema": "../../../../schemas/story.schema.json",
+ "id": "lit-10-sanguo",
+ "kind": "literature",
+ "level": "L7",
+ "title": {
+  "zh": "三国演义·开篇",
+  "py": "Sān guó Yǎn yì kāi piān",
+  "en": "The Romance of the Three Kingdoms: the opening"
+ },
+ "names": {
+  "光武": "Guāng wǔ",
+  "献帝": "Xiàn dì",
+  "楚": "Chǔ",
+  "汉": "Hàn"
+ },
+ "source": {
+  "author": {
+   "zh": "罗贯中",
+   "en": "Luo Guanzhong (c. 1330–1400), edited by Mao Zonggang"
+  },
+  "about": "The first lines of 《三国演义》, one of the four great classical novels, in the edition by Mao Zonggang (1679), which put a lyric by the Ming poet Yang Shen (1488–1559) at its head: the Yangtze rolling east, washing away the heroes, and two old men by the river who have seen it all. Then the famous first sentence: *the empire, long divided, must unite; long united, must divide*. The language is a mix of classical and early vernacular: 话说 *the story goes*, 遂 *and so*, 及 *when*. 高祖 is the founder of the Han dynasty, Liu Bang, who began his rise (the legend says) by killing a white snake.",
+  "published": "the Mao edition, 1679",
+  "edition": "the received Mao Zonggang text",
+  "url": "https://zh.wikisource.org/w/index.php?oldid=2583915"
+ },
+ "sentences": [
+  {
+   "para": true,
+   "en": "On and on the Yangtze rolls east; its waves have washed away the heroes.",
+   "tokens": [
+    {
+     "t": "滚滚",
+     "py": "gǔn gǔn",
+     "g": "to surge on"
+    },
+    {
+     "t": "长江",
+     "py": "Cháng Jiāng",
+     "g": "Yangtze River, or Chang Jiang"
+    },
+    {
+     "t": "东",
+     "py": "dōng",
+     "w": "东"
+    },
+    {
+     "t": "逝",
+     "py": "shì",
+     "g": "(of flowing water or time) to pass by"
+    },
+    {
+     "t": "水",
+     "py": "shuǐ",
+     "w": "水"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "浪花",
+     "py": "làng huā",
+     "g": "spray"
+    },
+    {
+     "t": "淘",
+     "py": "táo",
+     "w": "淘"
+    },
+    {
+     "t": "尽",
+     "py": "jìn",
+     "w": "尽"
+    },
+    {
+     "t": "英雄",
+     "py": "yīng xióng",
+     "w": "英雄"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "Right and wrong, success and failure, are gone in the turn of a head; the green hills are still there, and how many times has the sunset reddened them.",
+   "tokens": [
+    {
+     "t": "是非",
+     "py": "shì fēi",
+     "w": "是非"
+    },
+    {
+     "t": "成败",
+     "py": "chéng bài",
+     "g": "success or failure"
+    },
+    {
+     "t": "转头",
+     "py": "zhuǎn tóu",
+     "g": "to turn one's head"
+    },
+    {
+     "t": "空",
+     "py": "kōng",
+     "w": "空"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "青山",
+     "py": "qīng shān",
+     "g": "green hills"
+    },
+    {
+     "t": "依旧",
+     "py": "yī jiù",
+     "w": "依旧"
+    },
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "几度",
+     "py": "jǐ dù",
+     "g": "how many times"
+    },
+    {
+     "t": "夕阳",
+     "py": "xī yáng",
+     "g": "sunset"
+    },
+    {
+     "t": "红",
+     "py": "hóng",
+     "w": "红"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "White-haired fisherman and woodcutter on the river isle, used to the autumn moon and the spring wind,",
+   "tokens": [
+    {
+     "t": "白发",
+     "py": "bái fà",
+     "g": "white or gray hair"
+    },
+    {
+     "t": "渔樵",
+     "py": "yú qiáo",
+     "g": "(literary) fishermen and woodcutters (used to refer to rustic people or a simple, pastoral lifestyle)"
+    },
+    {
+     "t": "江",
+     "py": "jiāng",
+     "w": "江"
+    },
+    {
+     "t": "渚",
+     "py": "zhǔ",
+     "g": "islet"
+    },
+    {
+     "t": "上",
+     "py": "shàng",
+     "w": "上"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "惯",
+     "py": "guàn",
+     "w": "惯"
+    },
+    {
+     "t": "看",
+     "py": "kàn",
+     "w": "看"
+    },
+    {
+     "t": "秋",
+     "py": "qiū",
+     "g": "autumn"
+    },
+    {
+     "t": "月",
+     "py": "yuè",
+     "w": "月"
+    },
+    {
+     "t": "春风",
+     "py": "chūn fēng",
+     "g": "spring breeze"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "glad to meet over a pot of cloudy wine: all the affairs of past and present they hand over to their laughter and talk.",
+   "tokens": [
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "壶",
+     "py": "hú",
+     "w": "壶"
+    },
+    {
+     "t": "浊酒",
+     "py": "zhuó jiǔ",
+     "g": "unfiltered rice wine"
+    },
+    {
+     "t": "喜",
+     "py": "xǐ",
+     "g": "glad"
+    },
+    {
+     "t": "相逢",
+     "py": "xiāng féng",
+     "g": "to meet (by chance)"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "古今",
+     "py": "gǔ jīn",
+     "g": "then and now"
+    },
+    {
+     "t": "多少",
+     "py": "duō shao",
+     "w": "多少"
+    },
+    {
+     "t": "事",
+     "py": "shì",
+     "w": "事"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "都",
+     "py": "dōu",
+     "w": "都"
+    },
+    {
+     "t": "付",
+     "py": "fù",
+     "w": "付"
+    },
+    {
+     "t": "笑谈",
+     "py": "xiào tán",
+     "g": "laughter and talk"
+    },
+    {
+     "t": "中",
+     "py": "zhōng",
+     "w": "中"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "The story goes that the great trend of the empire is this: long divided, it must unite; long united, it must divide.",
+   "tokens": [
+    {
+     "t": "话",
+     "py": "huà",
+     "w": "话"
+    },
+    {
+     "t": "说",
+     "py": "shuō",
+     "w": "说",
+     "g": "话说: the story goes"
+    },
+    {
+     "t": "天下大势",
+     "py": "tiān xià dà shì",
+     "g": "the overall state of affairs in the world (esp. in political or historical terms); the prevailing trend across the nation or empire"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "分",
+     "py": "fēn",
+     "w": "分"
+    },
+    {
+     "t": "久",
+     "py": "jiǔ",
+     "w": "久"
+    },
+    {
+     "t": "必",
+     "py": "bì",
+     "w": "必"
+    },
+    {
+     "t": "合",
+     "py": "hé",
+     "w": "合"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "合",
+     "py": "hé",
+     "w": "合"
+    },
+    {
+     "t": "久",
+     "py": "jiǔ",
+     "w": "久"
+    },
+    {
+     "t": "必",
+     "py": "bì",
+     "w": "必"
+    },
+    {
+     "t": "分",
+     "py": "fēn",
+     "w": "分"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "At the end of the Zhou the seven states fought each other, until they were absorbed into Qin.",
+   "tokens": [
+    {
+     "t": "周",
+     "py": "zhōu",
+     "w": "周",
+     "g": "the Zhou dynasty"
+    },
+    {
+     "t": "末",
+     "py": "mò",
+     "w": "末",
+     "g": "end"
+    },
+    {
+     "t": "七",
+     "py": "qī",
+     "w": "七"
+    },
+    {
+     "t": "国",
+     "py": "guó",
+     "w": "国"
+    },
+    {
+     "t": "分争",
+     "py": "fēn zhēng",
+     "g": "to dispute"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "并入",
+     "py": "bìng rù",
+     "g": "to merge into"
+    },
+    {
+     "t": "于",
+     "py": "yú",
+     "w": "于"
+    },
+    {
+     "t": "秦",
+     "py": "Qín",
+     "g": "Qin dynasty (221–207 BC) of the first emperor 秦始皇[Qin2 Shi3 huang2]"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "When Qin fell, Chu and Han fought, and all was absorbed into Han.",
+   "tokens": [
+    {
+     "t": "及",
+     "py": "jí",
+     "w": "及"
+    },
+    {
+     "t": "秦",
+     "py": "Qín",
+     "g": "Qin dynasty (221–207 BC) of the first emperor 秦始皇[Qin2 Shi3 huang2]"
+    },
+    {
+     "t": "灭",
+     "py": "miè",
+     "w": "灭"
+    },
+    {
+     "t": "之后",
+     "py": "zhī hòu",
+     "w": "之后"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "楚",
+     "py": "Chǔ",
+     "name": true
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "汉",
+     "py": "Hàn",
+     "name": true
+    },
+    {
+     "t": "分争",
+     "py": "fēn zhēng",
+     "g": "to dispute"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "又",
+     "py": "yòu",
+     "w": "又"
+    },
+    {
+     "t": "并入",
+     "py": "bìng rù",
+     "g": "to merge into"
+    },
+    {
+     "t": "于",
+     "py": "yú",
+     "w": "于"
+    },
+    {
+     "t": "汉",
+     "py": "Hàn",
+     "name": true
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "The Han dynasty began when its founder killed a white snake and rose in revolt, and it united the empire.",
+   "tokens": [
+    {
+     "t": "汉朝",
+     "py": "Hàn cháo",
+     "g": "Han Dynasty (206 BC-220 AD)"
+    },
+    {
+     "t": "自",
+     "py": "zì",
+     "w": "自"
+    },
+    {
+     "t": "高",
+     "py": "gāo",
+     "w": "高"
+    },
+    {
+     "t": "祖",
+     "py": "zǔ",
+     "g": "the founding emperor (of the Han)"
+    },
+    {
+     "t": "斩",
+     "py": "zhǎn",
+     "w": "斩"
+    },
+    {
+     "t": "白",
+     "py": "bái",
+     "w": "白"
+    },
+    {
+     "t": "蛇",
+     "py": "shé",
+     "w": "蛇"
+    },
+    {
+     "t": "而",
+     "py": "ér",
+     "w": "而"
+    },
+    {
+     "t": "起义",
+     "py": "qǐ yì",
+     "g": "uprising"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "一统",
+     "py": "yī tǒng",
+     "g": "to unify"
+    },
+    {
+     "t": "天下",
+     "py": "tiān xià",
+     "w": "天下"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "Later came Guangwu's restoration, and it passed down to Emperor Xian, and then it was divided into three kingdoms.",
+   "tokens": [
+    {
+     "t": "后来",
+     "py": "hòu lái",
+     "w": "后来"
+    },
+    {
+     "t": "光武",
+     "py": "Guāng wǔ",
+     "name": true
+    },
+    {
+     "t": "中兴",
+     "py": "zhōng xīng",
+     "g": "resurgence"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "传",
+     "py": "chuán",
+     "w": "传"
+    },
+    {
+     "t": "至",
+     "py": "zhì",
+     "w": "至"
+    },
+    {
+     "t": "献帝",
+     "py": "Xiàn dì",
+     "name": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "遂",
+     "py": "suì",
+     "g": "and so"
+    },
+    {
+     "t": "分为",
+     "py": "fēn wéi",
+     "w": "分为"
+    },
+    {
+     "t": "三国",
+     "py": "Sān guó",
+     "g": "Three Kingdoms period (220–280) in Chinese history"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q:lit-10-sanguo:1",
+   "type": "choice",
+   "level": "L7",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "According to the first sentence of the novel, what happens to an empire long divided?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "It stays divided.",
+    "It must unite.",
+    "It must fall."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "id": "q:lit-10-sanguo:2",
+   "type": "choice",
+   "level": "L7",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "Who sit by the river in the lyric?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "An old fisherman and a woodcutter.",
+    "Two emperors.",
+    "The three heroes of the novel."
+   ],
+   "answerIndex": 0
+  }
+ ]
+}

@@ -1,0 +1,241 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l7-08",
+  "level": "L7",
+  "number": 8,
+  "title": "Academic: science and nature",
+  "zh": "科学",
+  "py": "kē xué",
+  "theme": "Matter, life and the universe",
+  "lessons": [
+    {
+      "id": "l7-08-1",
+      "title": "Academic: 之、生物、金属…",
+      "words": [
+        "之",
+        "生物",
+        "金属",
+        "基因",
+        "能源",
+        "宇宙",
+        "临床",
+        "引擎",
+        "免疫",
+        "纤维",
+        "麻",
+        "辐射",
+        "治愈",
+        "鹰",
+        "毫不",
+        "生理",
+        "脂肪",
+        "酒精",
+        "动脉",
+        "硬盘"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-08-2",
+      "title": "Academic: 无线、氧、摇滚…",
+      "words": [
+        "无线",
+        "氧",
+        "摇滚",
+        "空白",
+        "疗法",
+        "大地",
+        "水晶",
+        "用力",
+        "星座",
+        "麻醉",
+        "喘",
+        "激光",
+        "地理",
+        "液体",
+        "有机",
+        "激素",
+        "蛋白质",
+        "岩石",
+        "克隆",
+        "处方"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-08-3",
+      "title": "Academic: 疲劳、碳、天地…",
+      "words": [
+        "疲劳",
+        "碳",
+        "天地",
+        "浇",
+        "大气",
+        "外星人",
+        "肥胖",
+        "丰厚",
+        "实质",
+        "事项",
+        "航天",
+        "总的来说",
+        "艰辛",
+        "化验",
+        "外公",
+        "泥土",
+        "难堪",
+        "忽悠",
+        "急诊",
+        "地质"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-08-4",
+      "title": "Academic: 辛勤、真空、素材…",
+      "words": [
+        "辛勤",
+        "真空",
+        "素材",
+        "体能",
+        "下一代",
+        "矣",
+        "科幻",
+        "刻苦",
+        "停车位",
+        "二氧化碳",
+        "抑郁症",
+        "磁带",
+        "摇晃",
+        "坚硬",
+        "受苦",
+        "后人",
+        "实物",
+        "液晶",
+        "勤劳",
+        "理科"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-08-5",
+      "title": "Academic: 力争、联网、喘息…",
+      "words": [
+        "力争",
+        "联网",
+        "喘息",
+        "汹涌",
+        "大体",
+        "争气",
+        "下功夫",
+        "科普",
+        "就医",
+        "世代",
+        "燃气",
+        "原材料",
+        "化肥",
+        "冷门",
+        "风气",
+        "磁盘",
+        "苦练",
+        "吃苦",
+        "症结",
+        "伯父"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    }
+  ]
+}

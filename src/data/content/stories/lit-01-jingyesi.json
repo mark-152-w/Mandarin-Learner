@@ -1,0 +1,172 @@
+{
+ "$schema": "../../../../schemas/story.schema.json",
+ "id": "lit-01-jingyesi",
+ "kind": "literature",
+ "level": "L5",
+ "title": {
+  "zh": "静夜思",
+  "py": "jìng yè sī",
+  "en": "Quiet night thoughts"
+ },
+ "source": {
+  "author": {
+   "zh": "李白",
+   "en": "Li Bai (701–762)"
+  },
+  "about": "Probably the best-known poem in Chinese: every child learns it, and many adults can still recite it. Li Bai, far from home, wakes to moonlight on the floor. The text is the one printed in the anthology *Three Hundred Tang Poems* (1763); older collections read 看月光 *look at the moonlight* in the first line and 望山月 *gaze at the mountain moon* in the third. Classical poems use single-syllable words: 床 *bed*, 疑 *suspect*, 举头 *raise the head*, 思 *think of, miss*.",
+  "published": "Tang dynasty",
+  "edition": "the 《唐詩三百首》 (1763) text",
+  "url": "https://zh.wikisource.org/w/index.php?oldid=13721771"
+ },
+ "sentences": [
+  {
+   "para": true,
+   "en": "Before my bed, the bright moonlight:",
+   "tokens": [
+    {
+     "t": "床",
+     "py": "chuáng",
+     "w": "床"
+    },
+    {
+     "t": "前",
+     "py": "qián",
+     "w": "前"
+    },
+    {
+     "t": "明月",
+     "py": "míng yuè",
+     "g": "bright moon"
+    },
+    {
+     "t": "光",
+     "py": "guāng",
+     "w": "光"
+    },
+    {
+     "t": "，"
+    }
+   ]
+  },
+  {
+   "en": "I took it for frost upon the ground.",
+   "tokens": [
+    {
+     "t": "疑",
+     "py": "yí",
+     "g": "to suspect, take for"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "地上",
+     "py": "dì shang",
+     "w": "地上"
+    },
+    {
+     "t": "霜",
+     "py": "shuāng",
+     "w": "霜"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "I raise my head and gaze at the bright moon,",
+   "tokens": [
+    {
+     "t": "举",
+     "py": "jǔ",
+     "w": "举"
+    },
+    {
+     "t": "头",
+     "py": "tóu",
+     "w": "头"
+    },
+    {
+     "t": "望",
+     "py": "wàng",
+     "w": "望",
+     "g": "to gaze at"
+    },
+    {
+     "t": "明月",
+     "py": "míng yuè",
+     "g": "bright moon"
+    },
+    {
+     "t": "，"
+    }
+   ]
+  },
+  {
+   "en": "I lower my head and think of home.",
+   "tokens": [
+    {
+     "t": "低头",
+     "py": "dī tóu",
+     "w": "低头"
+    },
+    {
+     "t": "思",
+     "py": "sī",
+     "g": "to think of, miss"
+    },
+    {
+     "t": "故乡",
+     "py": "gù xiāng",
+     "w": "故乡"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q:lit-01-jingyesi:1",
+   "type": "choice",
+   "level": "L5",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "What does the poet first take the moonlight for?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "A lamp by the bed.",
+    "Frost on the ground.",
+    "Snow on the roof."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "id": "q:lit-01-jingyesi:2",
+   "type": "choice",
+   "level": "L5",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "What does he do when he lowers his head?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "He thinks of his home.",
+    "He falls asleep again.",
+    "He writes a letter."
+   ],
+   "answerIndex": 0
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+id: lit-03-guanquelou
+kind: literature
+level: L5
+title: 登鹳雀楼 | Climbing Stork Tower
+author: 王之涣 | Wang Zhihuan (688–742)
+source: guanquelou
+names: 鹳雀楼=guan4 que4 lou2
+about: Stork Tower stood above the Yellow River in what is now Shanxi. Wang Zhihuan climbs it at sunset; the last two lines became a saying for aiming higher: to see further, go up another floor. The text is the one in the *Complete Tang Poems* (1705). 尽 is *to end, be used up*, 穷 here *to reach the limit of*, 更 *further*.
+---
+白日{=the sun}依{=to lean on; here: to sink behind}山盡{=to come to an end}， | The white sun sinks behind the mountains,
+黃河入海流。 | the Yellow River flows into the sea.
+欲{=to wish to}窮{=to go to the limit of}千里目{=sight, view}， | If you want to see a thousand miles,
+更上一層樓{=to climb one more storey; also: to do even better}。 | climb one more storey.
+---
+? Where does the Yellow River flow?
++ Into the sea.
+- Into the mountains.
+- Round the tower.
+? What do the last two lines advise?
++ To see further, climb higher.
+- Rest before you climb.
+- Look back at where you came from.

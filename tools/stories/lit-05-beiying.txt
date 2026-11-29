@@ -1,0 +1,87 @@
+id: lit-05-beiying
+kind: literature
+level: L6
+title: 背影 | My father's back
+author: 朱自清 | Zhu Ziqing (1898–1948)
+source: beiying
+names: 徐州=xu2 zhou1, 浦口=pu3 kou3
+about: Zhu Ziqing wrote this short essay in Beijing in October 1925, and it appeared in the weekly 《文學週報》 that November. It is one of the most loved pieces of modern Chinese prose: a plain account of his father seeing him off at Pukou station in 1917, the year his grandmother died and his father lost his post. The vernacular of the 1920s is close to today's, with a few literary touches (须 *must*, 此地 *here*, 矣 at the end of the letter) and old spellings: 狠 for 很 *very*, 那知 for 哪知 *who would have thought*.
+---
+我與父親不相見已二年餘了，我最不能忘記的是他的背影{=the sight of someone's back}。 | I haven't seen my father for more than two years now, and what I can least forget is the sight of his back.
+那年冬天，祖母死了，父親的差使{=official post}也交卸了，正是禍不單行的日子，我從北京到徐州，打算跟着父親奔喪囘家。 | That winter my grandmother died and my father lost his post: troubles never come singly. I went from Beijing to Xuzhou, meaning to travel home with him for the funeral.
+到徐州見着父親，看見滿院狼藉的東西，又想起祖母，不禁簌簌地流下眼淚。 | When I met him in Xuzhou and saw the courtyard full of things in disorder, I thought of my grandmother again and couldn't stop the tears running down.
+父親說，「事已如此，不必難過，好在天無絕人之路！」 | My father said: "It's happened; there's no point grieving. Heaven never closes every road."
+
+囘家變賣典質，父親還了虧空；又借錢辦了喪事。 | At home, by selling and pawning things, he paid off his debts, and he borrowed money for the funeral.
+這些日子，家中光景很是慘澹{=bleak}，一半爲了喪事，一半爲了父親賦閒。 | Those were bleak days for the family, half because of the funeral, half because my father was out of work.
+喪事完畢，父親要到南京謀事，我也要囘北京念書，我們便同行{@tong2 xing2}。 | When the funeral was over, he had to go to Nanjing to look for work, and I had to go back to my studies in Beijing, so we travelled together.
+
+到南京時，有朋友約去游逛，勾留了一日；第二日上午便須{=must}渡江到浦口，下午上車北去。 | In Nanjing a friend invited us out sightseeing and we stayed a day; the next morning I was to cross the river to Pukou and take the afternoon train north.
+父親因爲事忙，本已說定不送我，叫旅館裏一個熟識的茶房陪我同去。 | Because he was busy, my father had already said he wouldn't see me off, and asked a waiter he knew at the hotel to go with me.
+他再三囑付茶房，甚是仔細。 | He gave the waiter instructions over and over, very carefully.
+但他終於不放心，怕茶房不妥帖；頗躊躇了一會。 | But in the end he still wasn't at ease, afraid the waiter wouldn't manage properly, and hesitated for quite a while.
+其實我那年已二十歲，北京已來往過兩三次，是沒有甚{@shen2}麽{=甚麽: old spelling of 什么 what}要緊的了。 | In fact I was already twenty that year and had made the journey to Beijing two or three times; there was nothing to worry about.
+他躊躇了一會，終於決定還是自己送我去。 | He hesitated a while, and finally decided to take me himself after all.
+我兩三囘勸他不必去；他只{@zhi3}說，「不要緊，他們去不好！」 | Two or three times I told him he needn't come; he only said, "It doesn't matter. It won't be right if they go!"
+
+我們過了江，進了車站。 | We crossed the river and went into the station.
+我買票，他忙着照看行李。 | I bought the ticket while he busied himself with the luggage.
+行李太多了，得{@dei3}向腳夫行些小費，才可過去。 | There was so much of it that we had to tip the porters to get it through.
+他便又忙着和他們講價錢。 | So he busied himself again, bargaining with them.
+我那時眞是聰明過分，總覺他說話不大漂亮，非自己插嘴不可。 | I was far too clever then: I kept feeling he didn't put things well, and just had to butt in.
+但他終於講定了價錢；就送我上車。 | But he settled the price in the end, and saw me onto the train.
+他給我揀定了靠車門的一張椅子；我將他給我做的紫毛大衣鋪好坐位。 | He picked me a seat by the carriage door, and I spread the purple fur-lined coat he'd had made for me over it.
+他囑我路上小心，夜裏要警醒些，不要受涼。 | He told me to take care on the way, to sleep lightly at night and not catch cold.
+又囑託茶房好好照應{=to look after}我。 | And he asked the attendants to look after me well.
+我心裏暗笑他的迂；他們只認得錢，託他們直是白{/}託！ | Inside I laughed at how old-fashioned he was: all they cared about was money, and asking them was simply a waste of breath!
+而且我這樣大年紀的人，難道還不能料理自己麽{@ma5}？ | Besides, at my age, couldn't I look after myself?
+唉，我現在想想，那時眞是太聰明了！ | Ah, when I think about it now, I really was too clever then!
+
+我說道，「爸爸，你走吧。」 | I said, "Go on, Dad."
+他望{=towards}車外看了看，說，「我買幾個橘子去。你就在此地，不要走動。」 | He looked out of the train and said, "I'll go and buy you some tangerines. You stay here, don't wander off."
+我看那邊月臺的柵欄外有幾個賣東西的等着顧客。 | I saw some vendors waiting for customers beyond the railings of the platform opposite.
+走到那邊月臺，須{=must}穿過鐵道，須{=must}跳下去又爬上去。 | To get to that platform you had to cross the track: jump down, then climb up again.
+父親是一個胖子，走過去自然要費事些。 | My father was a heavy man, so of course it was harder for him.
+我本來要去的，他不肯，只好讓他去。 | I wanted to go, but he wouldn't hear of it, so I had to let him.
+我看見他戴着黑布小帽，穿着黑布大馬褂，深靑布棉袍，蹣跚地走到鐵道邊，慢慢探身下去，尚不大難{@nan2}。 | I watched him, in his little black cloth cap, his black cloth riding jacket and his dark blue padded gown, shuffle to the edge of the track and lower himself slowly down; that wasn't too hard.
+可是他穿過鐵道，要爬上那邊月臺，就不容易了。 | But when he had crossed the track and had to climb up onto the far platform, it was not easy.
+他用兩手攀着上面，兩腳再向上縮；他肥胖的身子向左微傾，顯出努力的樣子。 | He held onto the top with both hands and drew his feet up; his heavy body leaned a little to the left, and you could see the effort.
+這時我看見他的背影，我的淚很快地流下來了。 | Then, as I watched his back, my tears came at once.
+我趕緊拭乾了淚，怕他看見，也怕別人看見。 | I quickly wiped them dry, afraid he would see, and afraid others would too.
+我再向外看時，他已抱了朱紅的橘子望{=towards}囘走了。 | When I looked out again, he was already on his way back, his arms full of bright red tangerines.
+過鐵道時，他先將橘子散放在地上，自己慢慢爬下，再抱起橘子走。 | At the track he first put the tangerines down on the ground, climbed slowly down, then picked them up again and walked on.
+到這邊時，我趕緊去攙他。 | When he reached my side, I hurried to help him up.
+他和我走到車上，將橘子一股腦兒{@r5}放在我的皮大衣上。 | He came with me onto the train and dropped the whole lot of tangerines onto my fur coat.
+於是撲撲衣上的泥土，心裏狠{=very (old spelling of 很)}輕鬆似的，過一會說，「我走了；到那邊來信！」 | Then he brushed the dust off his clothes, looking much relieved, and after a moment said, "I'm off. Write when you get there!"
+我望{=to watch}着他走出去。 | I watched him walk away.
+他走了幾步，囘過{/}頭看見我，說，「進去吧，裏邊沒人。」 | After a few steps he turned round, saw me, and said, "Go back in. There's nobody inside."
+等他的背影混入來來往往的人裏，再找不着了，我便進來坐下，我的眼淚又{/}來了。 | When his back had vanished among the people coming and going and I couldn't find it any more, I went in and sat down, and the tears came again.
+
+近幾年來，父親和我都是東奔西走，家中光景是一日不如一日。 | In recent years my father and I have both been on the move, and the family's fortunes have got worse by the day.
+他少年出外謀生，獨立支持，做了許多大事。 | He left home young to make a living, stood on his own feet and did a great deal.
+那{@na3}知{=那知: who would have thought}老境却如此頹唐！ | Who would have thought his old age would be so dismal!
+他觸目傷懷，自然情不能自已。 | Everything he saw saddened him, and naturally he couldn't contain his feelings.
+情鬱{=pent up}於中，自然要發之於外；家庭瑣屑便往往觸他之怒。 | Feelings pent up inside must come out somehow, and the little things of family life would often make him angry.
+他待我漸漸不同往日。 | Little by little he treated me differently from before.
+但最近兩年的不見，他終於忘却我的不好，只是惦記着我，惦記着我的兒子。 | But after these last two years apart, he has at last forgotten my faults; he only thinks of me, and of my son.
+我北來後，他寫了一封信給我，信中說道，「我身體平安，惟{=only, except that}膀子疼痛利害{@li4 hai5}{=badly (= 厉害)}，舉箸提筆，諸多不便，大約大去之期不遠矣。」 | After I came north he wrote me a letter that said: "I am well, except that my arm hurts badly; holding chopsticks or a pen is hard. I suppose the day of my great departure is not far off."
+我讀到此處，在晶瑩的淚光中，又看見那肥胖的，靑布棉袍，黑布馬褂的背影。 | When I read this, through the glistening of my tears I saw again that heavy figure from behind, in the blue padded gown and the black riding jacket.
+唉！我不知何時再能與他相見！ | Ah! I don't know when I shall see him again!
+---
+? Why was the family's situation so bleak that winter?
++ The grandmother had died and the father had lost his post.
+- The father was ill and couldn't work.
+- The house had been sold to pay for the son's studies.
+? Why did the son think there was no need for his father to come?
++ He was twenty and had made the journey before.
+- The station was too far from the hotel.
+- His father had an important meeting.
+? What did the father go to buy?
++ Tangerines.
+- A ticket.
+- A newspaper.
+? What made the son cry the first time?
++ Watching his father's back as he climbed onto the platform.
+- Reading his father's letter.
+- Saying goodbye at the hotel.
+! The letter comes at the end, two years later.

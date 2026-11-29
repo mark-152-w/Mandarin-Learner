@@ -13,6 +13,7 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import { join } from 'node:path'
 import * as OpenCC from 'opencc-js'
+import { pinyin as pinyinPro } from 'pinyin-pro'
 import { isHan, toMarked, toNumeric } from '../src/lib/pinyin.ts'
 import { isWiktionaryReading, loadWiktionaryCache, wiktionaryChecks, wuReading } from './lib/wuphrase.mjs'
 import { declaredSchema, loadValidator } from './lib/schemas.mjs'
@@ -236,6 +237,29 @@ function walk(file, v) {
 }
 for (const file of files('src/data/content', ['.json'])) walk(file, readJson(file))
 
+// ------------------------------------------------------------------ idioms
+{
+  const strip = (s) => s.replace(/[，。！？、；：,.!?;:"“”‘’（）()…—\s]/g, '')
+  const known = new Set(Object.keys(cedict).map(strip))
+  const ids = new Set()
+  for (const f of files('src/data/content/idioms', ['.json'])) {
+    for (const it of readJson(f).items) {
+      const where = `${f}: ${it.id}`
+      if (ids.has(it.id)) err(f, `duplicate idiom id ${it.id}`)
+      ids.add(it.id)
+      if (!known.has(strip(it.zh))) err(where, `${it.zh} isn't in CC-CEDICT`)
+      if (it.kind === 'chengyu' && [...it.zh].length !== 4) err(where, `a 成语 has four characters: ${it.zh}`)
+      const w = byId.get(it.zh)
+      if (w && w.level !== it.level) err(where, `level ${it.level}, but the word list has ${w.level}`)
+      if (!w && it.level !== 'L7') warn(where, `not in the word list: level L7 expected, not ${it.level}`)
+      // every example uses the idiom (for a 歇后语, at least its first half)
+      for (const k of ['meaning', 'literal']) if (it[k] && isHan([...it[k]].find((c) => isHan(c)) ?? ' ')) err(where, `${k} is shown in English choices; no hanzi in it: ${it[k]}`)
+      const head = it.zh.split('——')[0]
+      for (const e of it.examples) if (!strip(e.zh).includes(strip(head))) err(where, `example doesn't use ${head}: ${e.zh}`)
+    }
+  }
+}
+
 // ------------------------------------------------------------------ Shanghainese
 {
   const wk = loadWiktionaryCache()
@@ -293,6 +317,10 @@ for (const file of files('src/data/content', ['.json'])) walk(file, readJson(fil
       pairs++
       checkPair(f, st.title.zh, st.title.py)
     }
+    // a literary text may give a single character a reading pinyin-pro lists for it (说 yuè, classical = 悦)
+    const okReading = (piece, num) =>
+      readingsOf(piece).has(num) ||
+      (st.kind === 'literature' && [...piece].length === 1 && pinyinPro(piece, { multiple: true, type: 'array', toneType: 'num' }).map((x) => x.replace(/0$/, '5')).includes(num))
     st.sentences.forEach((s, i) => {
       for (const t of s.tokens) {
         const han = [...t.t].filter(isHan).length
@@ -308,9 +336,9 @@ for (const file of files('src/data/content', ['.json'])) walk(file, readJson(fil
           if (st.names?.[t.t] !== t.py) err(f, `sentence ${i + 1}: name ${t.t} ${t.py} isn't declared so`)
         } else if (t.w) {
           if (!byId.has(t.w)) err(f, `sentence ${i + 1}: ${t.w} isn't an HSK word`)
-          else if (!readingsOf(t.w).has(num)) err(f, `sentence ${i + 1}: ${t.w} read ${t.py}, not a dictionary reading`)
+          else if (!okReading(t.w, num)) err(f, `sentence ${i + 1}: ${t.w} read ${t.py}, not a dictionary reading`)
         } else {
-          if (!readingsOf(t.t).has(num)) err(f, `sentence ${i + 1}: ${t.t} read ${t.py}, not a CC-CEDICT reading`)
+          if (!okReading(t.t, num)) err(f, `sentence ${i + 1}: ${t.t} read ${t.py}, not a CC-CEDICT reading`)
           if (!t.g) err(f, `sentence ${i + 1}: ${t.t} is outside HSK and has no gloss`)
         }
         if (t2s(t.t) !== t.t) err(f, `sentence ${i + 1}: ${t.t} isn't simplified`)

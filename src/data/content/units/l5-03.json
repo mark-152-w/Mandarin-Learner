@@ -1,0 +1,305 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l5-03",
+  "level": "L5",
+  "number": 3,
+  "title": "The economy",
+  "zh": "经济",
+  "py": "jīng jì",
+  "theme": "Trade, markets and growth",
+  "lessons": [
+    {
+      "id": "l5-03-1",
+      "title": "The economy: 基金、损失、欠…",
+      "words": [
+        "基金",
+        "损失",
+        "欠",
+        "价",
+        "贷款",
+        "库",
+        "业务",
+        "代价",
+        "资产",
+        "补偿",
+        "买卖",
+        "利润",
+        "赔偿",
+        "产业",
+        "贸易",
+        "用户",
+        "成本"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-03-2",
+      "title": "Core words: 恋爱、只不过、弹…",
+      "words": [
+        "恋爱",
+        "只不过",
+        "弹",
+        "必",
+        "试图",
+        "玻璃",
+        "咬",
+        "所在",
+        "缺乏",
+        "瘦",
+        "锁",
+        "害",
+        "立",
+        "骂"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-03-3",
+      "title": "Core words: 稍、滑、达成…",
+      "words": [
+        "稍",
+        "滑",
+        "达成",
+        "鼓励",
+        "突破",
+        "回头",
+        "答",
+        "奖励",
+        "之下",
+        "青",
+        "到来",
+        "清理",
+        "一句话",
+        "旁"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-03-4",
+      "title": "Core words: 插、详细、臭…",
+      "words": [
+        "插",
+        "详细",
+        "臭",
+        "堆",
+        "男性",
+        "当年",
+        "盒",
+        "不足",
+        "驾驶",
+        "乘",
+        "甲",
+        "神奇",
+        "挤",
+        "瞧"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-03-5",
+      "title": "Core words: 之内、厅、随着…",
+      "words": [
+        "之内",
+        "厅",
+        "随着",
+        "展现",
+        "全都",
+        "软",
+        "用于",
+        "今日",
+        "届",
+        "挡",
+        "认",
+        "在场",
+        "摔"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-03-6",
+      "title": "The economy: 赔、资助、存款…",
+      "words": [
+        "赔",
+        "资助",
+        "存款",
+        "增产",
+        "抬头",
+        "资本",
+        "岸",
+        "经费",
+        "出差",
+        "消费者",
+        "特性",
+        "物业",
+        "水产品",
+        "涨价",
+        "物价",
+        "实惠",
+        "豆制品"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

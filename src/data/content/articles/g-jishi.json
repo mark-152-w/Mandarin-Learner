@@ -1,0 +1,59 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "g-jishi",
+  "level": "L4",
+  "title": "即使…也: even if",
+  "zh": "即使也",
+  "py": "jí shǐ yě",
+  "summary": "**{{zh:即使|jí shǐ}}** (or the more spoken **{{zh:哪怕|nǎ pà}}**) grants a condition, and **{{zh:也|yě}}** says the result stays the same anyway. For something that is already a fact, use **{{zh:尽管|jǐn guǎn}}** and **还是**.",
+  "tags": [
+    "g.jishi"
+  ],
+  "sections": [
+    {
+      "heading": "即使/哪怕 … 也 …",
+      "body": "The first part may not be true yet (*even if it rains*) or may be an extreme case (*even if only one person comes*). The second part holds regardless.",
+      "pattern": "即使/哪怕 + situation，(subject) + 也 + result",
+      "examples": [
+        {
+          "zh": "即使明天下雨，我们也要去。",
+          "py": "jí shǐ míng tiān xià yǔ wǒ men yě yào qù",
+          "en": "Even if it rains tomorrow, we will still go."
+        },
+        {
+          "zh": "即使你不说，我也知道。",
+          "py": "jí shǐ nǐ bù shuō wǒ yě zhī dào",
+          "en": "Even if you don't say it, I know."
+        },
+        {
+          "zh": "哪怕只有一个人来，他也会开始上课。",
+          "py": "nǎ pà zhǐ yǒu yī gè rén lái tā yě huì kāi shǐ shàng kè",
+          "en": "Even if only one person comes, he will start the class."
+        },
+        {
+          "zh": "即使再忙，也要吃早饭。",
+          "py": "jí shǐ zài máng yě yào chī zǎo fàn",
+          "en": "However busy you are, you must eat breakfast."
+        }
+      ]
+    },
+    {
+      "heading": "A fact: 尽管…还是…",
+      "body": "尽管 means *although* for something that really happened, and the result is usually introduced by 还是 or 但是.",
+      "pattern": "尽管 + fact，(subject) + 还是 + result",
+      "examples": [
+        {
+          "zh": "尽管很累，他还是坚持工作。",
+          "py": "jǐn guǎn hěn lèi tā hái shi jiān chí gōng zuò",
+          "en": "Although he was tired, he kept on working."
+        },
+        {
+          "zh": "尽管天气不好，比赛还是照常进行。",
+          "py": "jǐn guǎn tiān qì bù hǎo bǐ sài hái shi zhào cháng jìn xíng",
+          "en": "Although the weather was bad, the match went ahead as usual."
+        }
+      ]
+    }
+  ],
+  "review": true
+}

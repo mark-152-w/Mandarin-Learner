@@ -67,6 +67,34 @@ readings ship from Wiktionary instead.
 - NGLI/rime-wugniu_zaonhe (no licence), rime/rime-wugniu (GPL-3.0), wugniu.com data (no licence), the Speech Accent
   Archive (non-commercial).
 
+## Literary texts (public domain)
+
+`src/data/content/stories/lit-*.json`, built by `tools/stories.mjs` from `tools/stories/lit-*.txt`. Each text is in the
+public domain **in both the UK and the US**: the author died before 1956 (UK: life + 70 years) **and** the work was first
+published before 1931 (US: 95 years from publication). The text is the original, never a modern annotated, abridged or
+simplified-character edition. It comes from Wikisource, at the pinned revision below, where it is transcribed from the
+edition named. `tools/stories.mjs` checks that every line occurs verbatim in that revision. It converts the old
+character forms 靑 淸 楡 輭 囘 偸 儍 煑 汚 嬾 鄕 揑 to the standard ones, then converts the text to simplified
+characters with OpenCC. It also turns corner brackets into curly quotes. The translations, introductions, glosses and
+questions are the app's own (CC BY-SA 4.0).
+
+| File | Work | Author (died) | First published | Edition transcribed | Source (Wikisource revision) |
+|---|---|---|---|---|---|
+| `lit-01-jingyesi` | 靜夜思 | Li Bai 李白 (762) | Tang dynasty | 《唐詩三百首》 (1763) | [靜夜思, rev. 13721771](https://zh.wikisource.org/w/index.php?oldid=13721771) |
+| `lit-02-chunxiao` | 春曉 | Meng Haoran 孟浩然 (740) | Tang dynasty | 《孟浩然集》 (四部叢刊) | [春曉 (孟浩然), rev. 11123475](https://zh.wikisource.org/w/index.php?oldid=11123475) |
+| `lit-03-guanquelou` | 登鸛雀樓 | Wang Zhihuan 王之渙 (742) | Tang dynasty | 《御定全唐詩》 (1705) | [登鸛雀樓 (王之渙), rev. 12807586](https://zh.wikisource.org/w/index.php?oldid=12807586) |
+| `lit-04-kangqiao` | 再別康橋 | Xu Zhimo 徐志摩 (1931) | 《新月》 1.10, 10 Dec 1928 | 《猛虎集》 (1932 reprint), one line in its 1928 form (below) | [再別康橋, rev. 10034898](https://zh.wikisource.org/w/index.php?oldid=10034898) |
+| `lit-05-beiying` | 背影 | Zhu Ziqing 朱自清 (1948) | 《文學週報》 no. 200, 22 Nov 1925 | the first printing | [背影, rev. 2570094](https://zh.wikisource.org/w/index.php?oldid=2570094) |
+| `lit-06-kongyiji-1`, `-2` | 孔乙己 (whole story) | Lu Xun 魯迅 (1936) | 《新青年》 6.4, 1919 | 《魯迅全集》 vol. 1 (1938), an unannotated reprint | [孔乙己, rev. 2605389](https://zh.wikisource.org/w/index.php?oldid=2605389) |
+| `lit-08-guxiang` | 故鄉 (passages) | Lu Xun 魯迅 (1936) | 《新青年》 9.1, May 1921 | 《魯迅全集》 vol. 1 (1938) | [故鄉, rev. 2570945](https://zh.wikisource.org/w/index.php?oldid=2570945) |
+| `lit-09-lunyu` | 論語·學而 (1.1, 1.3, 1.4) | the disciples of Confucius | Warring States | the received text (punctuation modern, as in every printing) | [論語/學而第一, rev. 12807585](https://zh.wikisource.org/w/index.php?oldid=12807585) |
+| `lit-10-sanguo` | 三國演義, ch. 1 (opening lyric and first paragraph) | Luo Guanzhong 羅貫中 (c. 1400); Mao Zonggang's edition | 1679 (Mao edition) | the received Mao text | [三國演義/第001回, rev. 2583915](https://zh.wikisource.org/w/index.php?oldid=2583915) |
+
+**再別康橋.** The poem was first printed in 《新月》 in December 1928; the collection 《猛虎集》 (August 1931) changed
+one character, and Wikisource notes it. The app uses the 1928 reading 輭泥生的靑荇 (marked `{~上}` in the source
+file), so every word shipped was published before 1931. Xu Zhimo died in 1931, so the poem is also out of copyright in
+the UK.
+
 ## Hand-written content
 
 Course content written for the app (grammar explanations, stories, dialogues, Shanghainese phrases, card texts) is

@@ -1,0 +1,323 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l5-10",
+  "level": "L5",
+  "number": 10,
+  "title": "Nature",
+  "zh": "自然",
+  "py": "zì rán",
+  "theme": "Animals, plants and the planet",
+  "lessons": [
+    {
+      "id": "l5-10-1",
+      "title": "无论/不管…都…: no matter",
+      "words": [
+        "疯狂",
+        "忍",
+        "熊",
+        "搜索",
+        "鼠",
+        "虎",
+        "污染",
+        "蛇",
+        "搜",
+        "地震",
+        "蔬菜",
+        "兔",
+        "忍受",
+        "灾难",
+        "朵",
+        "人间"
+      ],
+      "drills": [
+        {
+          "items": [
+            "ex-g-wulun-01",
+            "ex-g-wulun-02",
+            "ex-g-wulun-03",
+            "ex-g-wulun-04",
+            "ex-g-wulun-05"
+          ]
+        },
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ],
+      "article": "g-wulun"
+    },
+    {
+      "id": "l5-10-2",
+      "title": "Nature: 气象、灾、天然气…",
+      "words": [
+        "气象",
+        "灾",
+        "天然气",
+        "山区",
+        "雨水",
+        "丰收",
+        "灾害",
+        "农产品",
+        "岸上",
+        "园林",
+        "灾区",
+        "受灾",
+        "救灾",
+        "水灾",
+        "桃树"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-10-3",
+      "title": "Core words: 增大、课题、门诊…",
+      "words": [
+        "增大",
+        "课题",
+        "门诊",
+        "开幕",
+        "窗帘",
+        "胜负",
+        "开幕式",
+        "特有",
+        "领带",
+        "主观",
+        "烤肉",
+        "对应",
+        "明亮",
+        "总数",
+        "剪刀"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-10-4",
+      "title": "Core words: 大于、水库、成效…",
+      "words": [
+        "大于",
+        "水库",
+        "成效",
+        "转让",
+        "动员",
+        "火腿",
+        "增多",
+        "齐全",
+        "不能不",
+        "输出",
+        "硬件",
+        "游泳池",
+        "配套",
+        "驾照",
+        "水分"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-10-5",
+      "title": "Core words: 辈、单一、幅度…",
+      "words": [
+        "辈",
+        "单一",
+        "幅度",
+        "率领",
+        "创立",
+        "薄弱",
+        "公认",
+        "平原",
+        "西红柿",
+        "勤奋",
+        "划分",
+        "原有",
+        "地形",
+        "风度",
+        "皮鞋"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-10-6",
+      "title": "Core words: 柜子、亚军、振动…",
+      "words": [
+        "柜子",
+        "亚军",
+        "振动",
+        "学科",
+        "号召",
+        "报答",
+        "大都",
+        "南北",
+        "香肠",
+        "餐饮",
+        "舍得",
+        "火柴",
+        "为期"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    },
+    {
+      "items": [
+        "ex-g-wulun-01",
+        "ex-g-wulun-02",
+        "ex-g-wulun-03",
+        "ex-g-wulun-04"
+      ]
+    }
+  ]
+}

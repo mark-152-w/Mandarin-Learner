@@ -1,0 +1,359 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l6-04",
+  "level": "L6",
+  "number": 4,
+  "title": "Engineering",
+  "zh": "工程",
+  "py": "gōng chéng",
+  "theme": "Science, structures and systems",
+  "lessons": [
+    {
+      "id": "l6-04-1",
+      "title": "宁可…也不…: would rather",
+      "words": [
+        "将军",
+        "细胞",
+        "料",
+        "装备",
+        "主持人",
+        "火箭",
+        "屏幕",
+        "机械",
+        "电力",
+        "机关",
+        "线路",
+        "轨道",
+        "平台",
+        "直升机",
+        "上演"
+      ],
+      "drills": [
+        {
+          "items": [
+            "ex-g-ningke-01",
+            "ex-g-ningke-02",
+            "ex-g-ningke-03",
+            "ex-g-ningke-04",
+            "ex-g-ningke-05"
+          ]
+        },
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ],
+      "article": "g-ningke"
+    },
+    {
+      "id": "l6-04-2",
+      "title": "Core words: 途径、遭受、企图…",
+      "words": [
+        "途径",
+        "遭受",
+        "企图",
+        "前来",
+        "扑",
+        "抵达",
+        "忽略",
+        "捐",
+        "此次",
+        "酱",
+        "支撑",
+        "边缘",
+        "元素"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-04-3",
+      "title": "Core words: 开通、四处、浮…",
+      "words": [
+        "开通",
+        "四处",
+        "浮",
+        "磨",
+        "清洁",
+        "内衣",
+        "焦点",
+        "故障",
+        "联赛",
+        "欺负",
+        "吊",
+        "无效",
+        "融入"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-04-4",
+      "title": "Core words: 刚好、孤儿、正当…",
+      "words": [
+        "刚好",
+        "孤儿",
+        "正当",
+        "常规",
+        "依赖",
+        "此事",
+        "误",
+        "添",
+        "分裂",
+        "空军",
+        "抱歉",
+        "尖",
+        "扭"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-04-5",
+      "title": "Engineering: 飞船、管道、窗口…",
+      "words": [
+        "飞船",
+        "管道",
+        "窗口",
+        "棉",
+        "仪器",
+        "水泥",
+        "车展",
+        "演奏",
+        "研发",
+        "总监",
+        "电器",
+        "电动",
+        "总经理",
+        "通行",
+        "地下室"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-04-6",
+      "title": "Core words: 搭配、净、活跃…",
+      "words": [
+        "搭配",
+        "净",
+        "活跃",
+        "沿",
+        "诞生",
+        "用品",
+        "重建",
+        "串",
+        "横",
+        "看好"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-04-7",
+      "title": "Engineering: 科研、发电、太阳能…",
+      "words": [
+        "科研",
+        "发电",
+        "太阳能",
+        "站台",
+        "秘书长",
+        "调研",
+        "栏目",
+        "田径",
+        "游戏机",
+        "电车",
+        "节能",
+        "机动车",
+        "录音机",
+        "高科技",
+        "家电"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    },
+    {
+      "items": [
+        "ex-g-ningke-01",
+        "ex-g-ningke-02",
+        "ex-g-ningke-03",
+        "ex-g-ningke-04"
+      ]
+    }
+  ]
+}

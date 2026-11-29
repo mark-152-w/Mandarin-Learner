@@ -1,0 +1,341 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l6-02",
+  "level": "L6",
+  "number": 2,
+  "title": "Finance",
+  "zh": "金融",
+  "py": "jīn róng",
+  "theme": "Capital, markets and risk",
+  "lessons": [
+    {
+      "id": "l6-02-1",
+      "title": "Finance: 赚、品牌、股票…",
+      "words": [
+        "赚",
+        "品牌",
+        "股票",
+        "税",
+        "赚钱",
+        "账户",
+        "金钱",
+        "金融",
+        "股东",
+        "债",
+        "办公",
+        "上市"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-02-2",
+      "title": "Core words: 给予、露、因素…",
+      "words": [
+        "给予",
+        "露",
+        "因素",
+        "形",
+        "原谅",
+        "埋",
+        "大赛",
+        "顺",
+        "妇女",
+        "愉快",
+        "煮",
+        "餐",
+        "族",
+        "障碍",
+        "全新"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-02-3",
+      "title": "Core words: 护、毁、晕…",
+      "words": [
+        "护",
+        "毁",
+        "晕",
+        "就算",
+        "孤独",
+        "贡献",
+        "赌",
+        "蒙",
+        "物品",
+        "骄傲",
+        "止",
+        "界",
+        "平衡",
+        "偏",
+        "涉及"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-02-4",
+      "title": "Core words: 炸、踩、策略…",
+      "words": [
+        "炸",
+        "踩",
+        "策略",
+        "牺牲",
+        "陷入",
+        "档",
+        "肯",
+        "愤怒",
+        "全力",
+        "道歉",
+        "趟",
+        "通道",
+        "混乱",
+        "大师",
+        "提升"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-02-5",
+      "title": "Core words: 战略、章、定位…",
+      "words": [
+        "战略",
+        "章",
+        "定位",
+        "撑",
+        "遭到",
+        "职责",
+        "远远",
+        "无关",
+        "厕所",
+        "遭遇",
+        "猛",
+        "踏",
+        "当作",
+        "运作"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-02-6",
+      "title": "Finance: 审查、花费、信用…",
+      "words": [
+        "审查",
+        "花费",
+        "信用",
+        "同行",
+        "隐私",
+        "账",
+        "探讨",
+        "追究",
+        "出入",
+        "储存",
+        "巩固",
+        "切实"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-02-7",
+      "title": "Finance: 定价、生活费、取款…",
+      "words": [
+        "定价",
+        "生活费",
+        "取款",
+        "房价",
+        "工商",
+        "扎实",
+        "铜牌",
+        "外币",
+        "炒股",
+        "出访",
+        "外资"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

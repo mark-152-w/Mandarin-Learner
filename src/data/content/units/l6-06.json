@@ -1,0 +1,341 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l6-06",
+  "level": "L6",
+  "number": 6,
+  "title": "Literature",
+  "zh": "文学",
+  "py": "wén xué",
+  "theme": "Writing, style and imagination",
+  "lessons": [
+    {
+      "id": "l6-06-1",
+      "title": "Literature: 剧、舞蹈、创意…",
+      "words": [
+        "剧",
+        "舞蹈",
+        "创意",
+        "收藏",
+        "幻想",
+        "设计师",
+        "策划",
+        "混合",
+        "成分",
+        "出场",
+        "节奏",
+        "指定",
+        "阴谋",
+        "时装"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-06-2",
+      "title": "Literature: 掌声、歌词、上台…",
+      "words": [
+        "掌声",
+        "歌词",
+        "上台",
+        "艺人",
+        "古典",
+        "奏",
+        "绘画",
+        "短片",
+        "影迷",
+        "影星",
+        "识字",
+        "乐曲",
+        "民歌",
+        "戏曲"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-06-3",
+      "title": "Core words: 种种、清洗、传出…",
+      "words": [
+        "种种",
+        "清洗",
+        "传出",
+        "不仅仅",
+        "渡",
+        "杂",
+        "捉",
+        "打断",
+        "懒",
+        "撤销",
+        "干涉",
+        "操纵",
+        "行程",
+        "前方"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-06-4",
+      "title": "Core words: 天然、金额、原告…",
+      "words": [
+        "天然",
+        "金额",
+        "原告",
+        "美容",
+        "特意",
+        "拿走",
+        "过后",
+        "墓",
+        "传输",
+        "感人",
+        "高档",
+        "灵活",
+        "没收",
+        "恰恰"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-06-5",
+      "title": "Core words: 村庄、外部、打动…",
+      "words": [
+        "村庄",
+        "外部",
+        "打动",
+        "预约",
+        "亲眼",
+        "供给",
+        "撤离",
+        "听取",
+        "出名",
+        "杰出",
+        "平凡",
+        "花生",
+        "发言人",
+        "出路"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-06-6",
+      "title": "Core words: 券、次数、起点…",
+      "words": [
+        "券",
+        "次数",
+        "起点",
+        "创建",
+        "走私",
+        "租金",
+        "差异",
+        "裂",
+        "粥",
+        "层面",
+        "波动",
+        "传言",
+        "开头",
+        "一次性"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-06-7",
+      "title": "Core words: 拐、发放、互动…",
+      "words": [
+        "拐",
+        "发放",
+        "互动",
+        "歌唱",
+        "维生素",
+        "笑声",
+        "一贯",
+        "低头",
+        "强势",
+        "面向"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l5-12",
+  "level": "L5",
+  "number": 12,
+  "title": "Body and daily life",
+  "zh": "生活",
+  "py": "shēng huó",
+  "theme": "Health, food, home and clothes",
+  "lessons": [
+    {
+      "id": "l5-12-1",
+      "title": "Body and daily life: 建筑、皮肤、吐…",
+      "words": [
+        "建筑",
+        "皮肤",
+        "吐",
+        "病毒",
+        "蛋糕",
+        "能量",
+        "剪",
+        "脑子",
+        "胃",
+        "厨房",
+        "环节",
+        "餐厅",
+        "活力"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-12-2",
+      "title": "Body and daily life: 注射、动手、耳朵…",
+      "words": [
+        "注射",
+        "动手",
+        "耳朵",
+        "饮料",
+        "大脑",
+        "鼻子",
+        "期望",
+        "软件",
+        "严肃",
+        "肌肉",
+        "双手",
+        "锅",
+        "建造"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-12-3",
+      "title": "Body and daily life: 饼、电池、卧室…",
+      "words": [
+        "饼",
+        "电池",
+        "卧室",
+        "肩",
+        "睡眠",
+        "部位",
+        "餐馆",
+        "饮食",
+        "披",
+        "清晨",
+        "光线",
+        "递",
+        "递给"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-12-4",
+      "title": "Body and daily life: 一身、修建、制成…",
+      "words": [
+        "一身",
+        "修建",
+        "制成",
+        "先后",
+        "生成",
+        "比方",
+        "主体",
+        "书法",
+        "脸盆",
+        "电饭锅",
+        "杀毒"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-12-5",
+      "title": "Core words: 雄伟、差点儿、两岸…",
+      "words": [
+        "雄伟",
+        "差点儿",
+        "两岸",
+        "盒饭",
+        "扇子",
+        "不免",
+        "虚心",
+        "个儿",
+        "闭幕",
+        "叉子",
+        "选修",
+        "烤鸭",
+        "慌忙",
+        "剪子",
+        "书柜"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-12-6",
+      "title": "Core words: 只见、酸甜苦辣、便条…",
+      "words": [
+        "只见",
+        "酸甜苦辣",
+        "便条",
+        "闭幕式",
+        "不敢当",
+        "阅览室",
+        "月饼",
+        "羽绒服",
+        "毛笔",
+        "中秋节",
+        "差一点儿",
+        "小偷儿",
+        "胡同儿",
+        "二维码",
+        "微博"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

@@ -1692,6 +1692,1944 @@
         "了"
       ],
       "explanation": "把 + object + verb + result."
+    },
+    {
+      "id": "ex-g-chu-01",
+      "type": "cloze",
+      "level": "L4",
+      "tags": [
+        "g.chu"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "___小王以外，我们都去过上海。",
+        "py": "___ xiǎo wáng yǐ wài wǒ men dōu qù guò Shàng hǎi",
+        "en": "Apart from Xiao Wang, we have all been to Shanghai.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "除了"
+      ],
+      "distractors": [
+        {
+          "zh": "比",
+          "error": "grammar.wrong",
+          "why": "The pattern opens with **除了**: 除了 + A + 以外."
+        },
+        {
+          "zh": "对",
+          "error": "grammar.wrong",
+          "why": "The pattern opens with **除了**: 除了 + A + 以外."
+        }
+      ],
+      "reason": "The pattern opens with **除了**: 除了 + A + 以外.",
+      "review": true
+    },
+    {
+      "id": "ex-g-chu-02",
+      "type": "cloze",
+      "level": "L4",
+      "tags": [
+        "g.chu"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "除了咖啡以外，他什么___不喝。",
+        "py": "chú le kā fēi yǐ wài tā shén me ___ bù hē",
+        "en": "He drinks nothing but coffee.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "都",
+        "也"
+      ],
+      "distractors": [
+        {
+          "zh": "才",
+          "error": "grammar.wrong",
+          "why": "After 什么 the verb takes **都** or **也** (*nothing at all*); 才 and 就 cannot stand here."
+        },
+        {
+          "zh": "就",
+          "error": "grammar.wrong",
+          "why": "After 什么 the verb takes **都** or **也** (*nothing at all*); 才 and 就 cannot stand here."
+        }
+      ],
+      "reason": "After 什么 the verb takes **都** or **也** (*nothing at all*); 才 and 就 cannot stand here.",
+      "review": true
+    },
+    {
+      "id": "ex-g-chu-03",
+      "type": "cloze",
+      "level": "L4",
+      "tags": [
+        "g.chu"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "除了词典以外，我___买了一本书。",
+        "py": "chú le cí diǎn yǐ wài wǒ ___ mǎi le yī běn shū",
+        "en": "Besides the dictionary, I bought a book.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "还",
+        "也"
+      ],
+      "distractors": [
+        {
+          "zh": "都",
+          "error": "grammar.wrong",
+          "why": "Adding one more thing uses **还** or **也**; **都** needs a whole group to cover."
+        },
+        {
+          "zh": "被",
+          "error": "grammar.wrong",
+          "why": "Adding one more thing uses **还** or **也**; **都** needs a whole group to cover."
+        }
+      ],
+      "reason": "Adding one more thing uses **还** or **也**; **都** needs a whole group to cover.",
+      "review": true
+    },
+    {
+      "id": "ex-g-chu-04",
+      "type": "cloze",
+      "level": "L4",
+      "tags": [
+        "g.chu"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "除了小王以外，我们___去过上海。",
+        "py": "chú le xiǎo wáng yǐ wài wǒ men ___ qù guò Shàng hǎi",
+        "en": "Apart from Xiao Wang, we have all been to Shanghai.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "都"
+      ],
+      "distractors": [
+        {
+          "zh": "不",
+          "error": "grammar.wrong",
+          "why": "Everyone else is covered by **都**. Past experience is denied with 没, never 不, and 越 only works in 越…越…."
+        },
+        {
+          "zh": "越",
+          "error": "grammar.wrong",
+          "why": "Everyone else is covered by **都**. Past experience is denied with 没, never 不, and 越 only works in 越…越…."
+        }
+      ],
+      "reason": "Everyone else is covered by **都**. Past experience is denied with 没, never 不, and 越 only works in 越…越….",
+      "review": true
+    },
+    {
+      "id": "ex-g-chu-05",
+      "type": "cloze",
+      "level": "L4",
+      "tags": [
+        "g.chu"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "她除了会唱歌，___会跳舞。",
+        "py": "tā chú le huì chàng gē ___ huì tiào wǔ",
+        "en": "As well as singing, she can dance.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "还",
+        "也"
+      ],
+      "distractors": [
+        {
+          "zh": "被",
+          "error": "grammar.wrong",
+          "why": "The extra item takes **还** or **也**; 被 and 比 have other jobs."
+        },
+        {
+          "zh": "比",
+          "error": "grammar.wrong",
+          "why": "The extra item takes **还** or **也**; 被 and 比 have other jobs."
+        }
+      ],
+      "reason": "The extra item takes **还** or **也**; 被 and 比 have other jobs.",
+      "review": true
+    },
+    {
+      "id": "ex-g-lian-01",
+      "type": "cloze",
+      "level": "L4",
+      "tags": [
+        "g.lian"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "他太忙了，___饭都没吃就走了。",
+        "py": "tā tài máng le ___ fàn dōu méi chī jiù zǒu le",
+        "en": "He was so busy that he left without even eating.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "连"
+      ],
+      "distractors": [
+        {
+          "zh": "比",
+          "error": "grammar.wrong",
+          "why": "**连** marks the surprising extreme: 连 + A + 都/也."
+        },
+        {
+          "zh": "对",
+          "error": "grammar.wrong",
+          "why": "**连** marks the surprising extreme: 连 + A + 都/也."
+        }
+      ],
+      "reason": "**连** marks the surprising extreme: 连 + A + 都/也.",
+      "review": true
+    },
+    {
+      "id": "ex-g-lian-02",
+      "type": "cloze",
+      "level": "L4",
+      "tags": [
+        "g.lian"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "这个问题连小孩子___知道。",
+        "py": "zhè gè wèn tí lián xiǎo hái zi ___ zhī dào",
+        "en": "Even a child knows this question.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "都",
+        "也"
+      ],
+      "distractors": [
+        {
+          "zh": "才",
+          "error": "grammar.wrong",
+          "why": "After 连 + A the verb needs **都** or **也**."
+        },
+        {
+          "zh": "就",
+          "error": "grammar.wrong",
+          "why": "After 连 + A the verb needs **都** or **也**."
+        }
+      ],
+      "reason": "After 连 + A the verb needs **都** or **也**.",
+      "review": true
+    },
+    {
+      "id": "ex-g-lian-03",
+      "type": "cloze",
+      "level": "L4",
+      "tags": [
+        "g.lian"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "他连一个汉字___不认识。",
+        "py": "tā lián yī gè hàn zì ___ bù rèn shi",
+        "en": "He doesn't recognise a single character.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "也",
+        "都"
+      ],
+      "distractors": [
+        {
+          "zh": "更",
+          "error": "grammar.wrong",
+          "why": "连 + 一个… + **也/都** + 不: *not even one*."
+        },
+        {
+          "zh": "就",
+          "error": "grammar.wrong",
+          "why": "连 + 一个… + **也/都** + 不: *not even one*."
+        }
+      ],
+      "reason": "连 + 一个… + **也/都** + 不: *not even one*.",
+      "review": true
+    },
+    {
+      "id": "ex-g-lian-04",
+      "type": "cloze",
+      "level": "L4",
+      "tags": [
+        "g.lian"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "我太累了，连话___不想说。",
+        "py": "wǒ tài lèi le lián huà ___ bù xiǎng shuō",
+        "en": "I'm so tired I don't even want to speak.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "都",
+        "也"
+      ],
+      "distractors": [
+        {
+          "zh": "才",
+          "error": "grammar.wrong",
+          "why": "连 + A + **都/也** + verb."
+        },
+        {
+          "zh": "更",
+          "error": "grammar.wrong",
+          "why": "连 + A + **都/也** + verb."
+        }
+      ],
+      "reason": "连 + A + **都/也** + verb.",
+      "review": true
+    },
+    {
+      "id": "ex-g-lian-05",
+      "type": "cloze",
+      "level": "L4",
+      "tags": [
+        "g.lian"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "他___朋友的名字都忘了。",
+        "py": "tā ___ péng you de míng zi dōu wàng le",
+        "en": "He even forgot his friend's name.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "连"
+      ],
+      "distractors": [
+        {
+          "zh": "对",
+          "error": "grammar.wrong",
+          "why": "The surprising case is introduced by **连**."
+        },
+        {
+          "zh": "比",
+          "error": "grammar.wrong",
+          "why": "The surprising case is introduced by **连**."
+        }
+      ],
+      "reason": "The surprising case is introduced by **连**.",
+      "review": true
+    },
+    {
+      "id": "ex-g-jishi-01",
+      "type": "cloze",
+      "level": "L4",
+      "tags": [
+        "g.jishi"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "___明天下雨，我们也要去。",
+        "py": "___ míng tiān xià yǔ wǒ men yě yào qù",
+        "en": "Even if it rains tomorrow, we will still go.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "即使",
+        "哪怕"
+      ],
+      "distractors": [
+        {
+          "zh": "只有",
+          "error": "grammar.wrong",
+          "why": "**即使** / **哪怕** grants the condition and the 也 clause follows. 只有 needs 才, and 不但 needs 而且."
+        },
+        {
+          "zh": "不但",
+          "error": "grammar.wrong",
+          "why": "**即使** / **哪怕** grants the condition and the 也 clause follows. 只有 needs 才, and 不但 needs 而且."
+        }
+      ],
+      "reason": "**即使** / **哪怕** grants the condition and the 也 clause follows. 只有 needs 才, and 不但 needs 而且.",
+      "review": true
+    },
+    {
+      "id": "ex-g-jishi-02",
+      "type": "cloze",
+      "level": "L4",
+      "tags": [
+        "g.jishi"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "即使你不说，我___知道。",
+        "py": "jí shǐ nǐ bù shuō wǒ ___ zhī dào",
+        "en": "Even if you don't say it, I know.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "也",
+        "还"
+      ],
+      "distractors": [
+        {
+          "zh": "越",
+          "error": "grammar.wrong",
+          "why": "The result after 即使 is introduced by **也** (or 还/都)."
+        },
+        {
+          "zh": "被",
+          "error": "grammar.wrong",
+          "why": "The result after 即使 is introduced by **也** (or 还/都)."
+        }
+      ],
+      "reason": "The result after 即使 is introduced by **也** (or 还/都).",
+      "review": true
+    },
+    {
+      "id": "ex-g-jishi-03",
+      "type": "cloze",
+      "level": "L4",
+      "tags": [
+        "g.jishi"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "___很累，他还是坚持工作。",
+        "py": "___ hěn lèi tā hái shi jiān chí gōng zuò",
+        "en": "Although he was tired, he kept on working.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "尽管"
+      ],
+      "distractors": [
+        {
+          "zh": "只要",
+          "error": "grammar.wrong",
+          "why": "A real fact followed by 还是 takes **尽管** (*although*). 只要 needs 就, and 不但 needs 而且."
+        },
+        {
+          "zh": "不但",
+          "error": "grammar.wrong",
+          "why": "A real fact followed by 还是 takes **尽管** (*although*). 只要 needs 就, and 不但 needs 而且."
+        }
+      ],
+      "reason": "A real fact followed by 还是 takes **尽管** (*although*). 只要 needs 就, and 不但 needs 而且.",
+      "review": true
+    },
+    {
+      "id": "ex-g-jishi-04",
+      "type": "cloze",
+      "level": "L4",
+      "tags": [
+        "g.jishi"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "哪怕只有一个人来，他___会开始上课。",
+        "py": "nǎ pà zhǐ yǒu yī gè rén lái tā ___ huì kāi shǐ shàng kè",
+        "en": "Even if only one person comes, he will start the class.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "也",
+        "都"
+      ],
+      "distractors": [
+        {
+          "zh": "越",
+          "error": "grammar.wrong",
+          "why": "The 哪怕 clause is followed by **也** or 都."
+        },
+        {
+          "zh": "把",
+          "error": "grammar.wrong",
+          "why": "The 哪怕 clause is followed by **也** or 都."
+        }
+      ],
+      "reason": "The 哪怕 clause is followed by **也** or 都.",
+      "review": true
+    },
+    {
+      "id": "ex-g-jishi-05",
+      "type": "cloze",
+      "level": "L4",
+      "tags": [
+        "g.jishi"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "即使再忙，___要吃早饭。",
+        "py": "jí shǐ zài máng ___ yào chī zǎo fàn",
+        "en": "However busy you are, you must eat breakfast.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "也"
+      ],
+      "distractors": [
+        {
+          "zh": "被",
+          "error": "grammar.wrong",
+          "why": "即使 + 再 + adjective leads to **也**."
+        },
+        {
+          "zh": "越",
+          "error": "grammar.wrong",
+          "why": "即使 + 再 + adjective leads to **也**."
+        }
+      ],
+      "reason": "即使 + 再 + adjective leads to **也**.",
+      "review": true
+    },
+    {
+      "id": "ex-g-bushi-01",
+      "type": "cloze",
+      "level": "L4",
+      "tags": [
+        "g.bushi"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "他不是老师，___医生。",
+        "py": "tā bù shì lǎo shī ___ yī shēng",
+        "en": "He is not a teacher but a doctor.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "而是"
+      ],
+      "distractors": [
+        {
+          "zh": "但是",
+          "error": "grammar.wrong",
+          "why": "**而是** puts the right answer after 不是 A; 但是 and 所以 cannot be followed by a bare noun here."
+        },
+        {
+          "zh": "所以",
+          "error": "grammar.wrong",
+          "why": "**而是** puts the right answer after 不是 A; 但是 and 所以 cannot be followed by a bare noun here."
+        }
+      ],
+      "reason": "**而是** puts the right answer after 不是 A; 但是 and 所以 cannot be followed by a bare noun here.",
+      "review": true
+    },
+    {
+      "id": "ex-g-bushi-02",
+      "type": "cloze",
+      "level": "L4",
+      "tags": [
+        "g.bushi"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "他___老师，而是医生。",
+        "py": "tā ___ lǎo shī ér shì yī shēng",
+        "en": "He is not a teacher but a doctor.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "不是"
+      ],
+      "distractors": [
+        {
+          "zh": "没有",
+          "error": "grammar.wrong",
+          "why": "The pattern starts with **不是**. 没有 negates 有 and bare 不 cannot link two nouns."
+        },
+        {
+          "zh": "不",
+          "error": "grammar.wrong",
+          "why": "The pattern starts with **不是**. 没有 negates 有 and bare 不 cannot link two nouns."
+        }
+      ],
+      "reason": "The pattern starts with **不是**. 没有 negates 有 and bare 不 cannot link two nouns.",
+      "review": true
+    },
+    {
+      "id": "ex-g-bushi-03",
+      "type": "cloze",
+      "level": "L4",
+      "tags": [
+        "g.bushi"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "这不是我的书，___是我哥哥的。",
+        "py": "zhè bù shì wǒ de shū ___ shì wǒ gē ge de",
+        "en": "This is not my book but my brother's.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "而"
+      ],
+      "distractors": [
+        {
+          "zh": "把",
+          "error": "grammar.wrong",
+          "why": "**而是** needs both parts: 而 + 是."
+        },
+        {
+          "zh": "比",
+          "error": "grammar.wrong",
+          "why": "**而是** needs both parts: 而 + 是."
+        }
+      ],
+      "reason": "**而是** needs both parts: 而 + 是.",
+      "review": true
+    },
+    {
+      "id": "ex-g-bushi-04",
+      "type": "cloze",
+      "level": "L4",
+      "tags": [
+        "g.bushi"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "他不是在睡觉，而是在___书。",
+        "py": "tā bù shì zài shuì jiào ér shì zài ___ shū",
+        "en": "He is not sleeping but reading.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "看"
+      ],
+      "distractors": [
+        {
+          "zh": "是",
+          "error": "grammar.wrong",
+          "why": "After 而是 comes a full phrase: 在 + verb + object. 是 cannot follow 在 and 把 needs a different structure."
+        },
+        {
+          "zh": "把",
+          "error": "grammar.wrong",
+          "why": "After 而是 comes a full phrase: 在 + verb + object. 是 cannot follow 在 and 把 needs a different structure."
+        }
+      ],
+      "reason": "After 而是 comes a full phrase: 在 + verb + object. 是 cannot follow 在 and 把 needs a different structure.",
+      "review": true
+    },
+    {
+      "id": "ex-g-bushi-05",
+      "type": "cloze",
+      "level": "L4",
+      "tags": [
+        "g.bushi"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "我不是不想去，___是没有时间。",
+        "py": "wǒ bù shì bù xiǎng qù ___ shì méi yǒu shí jiān",
+        "en": "It's not that I don't want to go; I have no time.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "而"
+      ],
+      "distractors": [
+        {
+          "zh": "被",
+          "error": "grammar.wrong",
+          "why": "不是…**而是**…: the 而 cannot be replaced by 被 or 把."
+        },
+        {
+          "zh": "把",
+          "error": "grammar.wrong",
+          "why": "不是…**而是**…: the 而 cannot be replaced by 被 or 把."
+        }
+      ],
+      "reason": "不是…**而是**…: the 而 cannot be replaced by 被 or 把.",
+      "review": true
+    },
+    {
+      "id": "ex-g-fan-01",
+      "type": "cloze",
+      "level": "L5",
+      "tags": [
+        "g.fan"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "路修好了，车___更多了。",
+        "py": "lù xiū hǎo le chē ___ gèng duō le",
+        "en": "The road was repaired, and yet there are more cars.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "反而"
+      ],
+      "distractors": [
+        {
+          "zh": "而且",
+          "error": "grammar.wrong",
+          "why": "**反而** is an adverb after the subject. 而且 and 但是 are conjunctions and cannot come between 车 and 更多."
+        },
+        {
+          "zh": "但是",
+          "error": "grammar.wrong",
+          "why": "**反而** is an adverb after the subject. 而且 and 但是 are conjunctions and cannot come between 车 and 更多."
+        }
+      ],
+      "reason": "**反而** is an adverb after the subject. 而且 and 但是 are conjunctions and cannot come between 车 and 更多.",
+      "review": true
+    },
+    {
+      "id": "ex-g-fan-02",
+      "type": "cloze",
+      "level": "L5",
+      "tags": [
+        "g.fan"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "他不但没生气，心情___更好了。",
+        "py": "tā bù dàn méi shēng qì xīn qíng ___ gèng hǎo le",
+        "en": "Not only was he not angry, his mood got better.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "反而"
+      ],
+      "distractors": [
+        {
+          "zh": "而且",
+          "error": "grammar.wrong",
+          "why": "Between a subject (心情) and its verb phrase only the adverb **反而** fits."
+        },
+        {
+          "zh": "所以",
+          "error": "grammar.wrong",
+          "why": "Between a subject (心情) and its verb phrase only the adverb **反而** fits."
+        }
+      ],
+      "reason": "Between a subject (心情) and its verb phrase only the adverb **反而** fits.",
+      "review": true
+    },
+    {
+      "id": "ex-g-fan-03",
+      "type": "cloze",
+      "level": "L5",
+      "tags": [
+        "g.fan"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "他不但不难过，心里___很高兴。",
+        "py": "tā bù dàn bù nán guò xīn li ___ hěn gāo xìng",
+        "en": "Far from being sad, he was happy inside.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "反而"
+      ],
+      "distractors": [
+        {
+          "zh": "而且",
+          "error": "grammar.wrong",
+          "why": "**反而** after the subject 心里. 而且 and 并且 join clauses and cannot follow a subject like this."
+        },
+        {
+          "zh": "并且",
+          "error": "grammar.wrong",
+          "why": "**反而** after the subject 心里. 而且 and 并且 join clauses and cannot follow a subject like this."
+        }
+      ],
+      "reason": "**反而** after the subject 心里. 而且 and 并且 join clauses and cannot follow a subject like this.",
+      "review": true
+    },
+    {
+      "id": "ex-g-fan-04",
+      "type": "cloze",
+      "level": "L5",
+      "tags": [
+        "g.fan"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "天气___没变凉，反而更热了。",
+        "py": "tiān qì ___ méi biàn liáng fǎn ér gèng rè le",
+        "en": "The weather did not get cooler, it got hotter.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "不但",
+        "不仅"
+      ],
+      "distractors": [
+        {
+          "zh": "虽然",
+          "error": "grammar.wrong",
+          "why": "**不但** / 不仅 + 没 + verb sets up 反而. 虽然 needs 但是, and 只要 needs 就."
+        },
+        {
+          "zh": "只要",
+          "error": "grammar.wrong",
+          "why": "**不但** / 不仅 + 没 + verb sets up 反而. 虽然 needs 但是, and 只要 needs 就."
+        }
+      ],
+      "reason": "**不但** / 不仅 + 没 + verb sets up 反而. 虽然 needs 但是, and 只要 needs 就.",
+      "review": true
+    },
+    {
+      "id": "ex-g-fan-05",
+      "type": "cloze",
+      "level": "L5",
+      "tags": [
+        "g.fan"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "他不但___感谢我，反而怪我。",
+        "py": "tā bù dàn ___ gǎn xiè wǒ fǎn ér guài wǒ",
+        "en": "He not only didn't thank me, he blamed me.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "不",
+        "没"
+      ],
+      "distractors": [
+        {
+          "zh": "把",
+          "error": "grammar.wrong",
+          "why": "不但 is followed by a negative, **不** or **没**, before 反而."
+        },
+        {
+          "zh": "被",
+          "error": "grammar.wrong",
+          "why": "不但 is followed by a negative, **不** or **没**, before 反而."
+        }
+      ],
+      "reason": "不但 is followed by a negative, **不** or **没**, before 反而.",
+      "review": true
+    },
+    {
+      "id": "ex-g-zhisuo-01",
+      "type": "cloze",
+      "level": "L5",
+      "tags": [
+        "g.zhisuo"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "他___迟到，是因为路上堵车。",
+        "py": "tā ___ chí dào shì yīn wèi lù shang dǔ chē",
+        "en": "The reason he was late is the traffic.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "之所以"
+      ],
+      "distractors": [
+        {
+          "zh": "因为",
+          "error": "grammar.wrong",
+          "why": "**之所以** introduces the result. 因为 and 即使 can't be followed by 是因为 in this way."
+        },
+        {
+          "zh": "即使",
+          "error": "grammar.wrong",
+          "why": "**之所以** introduces the result. 因为 and 即使 can't be followed by 是因为 in this way."
+        }
+      ],
+      "reason": "**之所以** introduces the result. 因为 and 即使 can't be followed by 是因为 in this way.",
+      "review": true
+    },
+    {
+      "id": "ex-g-zhisuo-02",
+      "type": "cloze",
+      "level": "L5",
+      "tags": [
+        "g.zhisuo"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "他之所以迟到，___路上堵车。",
+        "py": "tā zhī suǒ yǐ chí dào ___ lù shang dǔ chē",
+        "en": "The reason he was late is the traffic.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "是因为"
+      ],
+      "distractors": [
+        {
+          "zh": "所以",
+          "error": "grammar.wrong",
+          "why": "之所以 is answered by **是因为** + cause; 所以 and 因此 introduce a result."
+        },
+        {
+          "zh": "因此",
+          "error": "grammar.wrong",
+          "why": "之所以 is answered by **是因为** + cause; 所以 and 因此 introduce a result."
+        }
+      ],
+      "reason": "之所以 is answered by **是因为** + cause; 所以 and 因此 introduce a result.",
+      "review": true
+    },
+    {
+      "id": "ex-g-zhisuo-03",
+      "type": "cloze",
+      "level": "L5",
+      "tags": [
+        "g.zhisuo"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "因为路上堵车，___他迟到了。",
+        "py": "yīn wèi lù shang dǔ chē ___ tā chí dào le",
+        "en": "Because of the traffic, he was late.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "所以"
+      ],
+      "distractors": [
+        {
+          "zh": "是因为",
+          "error": "grammar.wrong",
+          "why": "因为 + cause is answered by **所以** + result."
+        },
+        {
+          "zh": "之所以",
+          "error": "grammar.wrong",
+          "why": "因为 + cause is answered by **所以** + result."
+        }
+      ],
+      "reason": "因为 + cause is answered by **所以** + result.",
+      "review": true
+    },
+    {
+      "id": "ex-g-zhisuo-04",
+      "type": "cloze",
+      "level": "L5",
+      "tags": [
+        "g.zhisuo"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "她之所以不高兴，是___你没有来看她。",
+        "py": "tā zhī suǒ yǐ bù gāo xìng shì ___ nǐ méi yǒu lái kàn tā",
+        "en": "The reason she is unhappy is that you didn't visit her.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "因为"
+      ],
+      "distractors": [
+        {
+          "zh": "所以",
+          "error": "grammar.wrong",
+          "why": "**是因为**: the cause follows 因为."
+        },
+        {
+          "zh": "但是",
+          "error": "grammar.wrong",
+          "why": "**是因为**: the cause follows 因为."
+        }
+      ],
+      "reason": "**是因为**: the cause follows 因为.",
+      "review": true
+    },
+    {
+      "id": "ex-g-zhisuo-05",
+      "type": "cloze",
+      "level": "L5",
+      "tags": [
+        "g.zhisuo"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "这个城市___出名，是因为它的历史。",
+        "py": "zhè gè chéng shì ___ chū míng shì yīn wèi tā de lì shǐ",
+        "en": "The reason this city is famous is its history.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "之所以"
+      ],
+      "distractors": [
+        {
+          "zh": "因为",
+          "error": "grammar.wrong",
+          "why": "The result 出名 is introduced by **之所以**."
+        },
+        {
+          "zh": "所以",
+          "error": "grammar.wrong",
+          "why": "The result 出名 is introduced by **之所以**."
+        }
+      ],
+      "reason": "The result 出名 is introduced by **之所以**.",
+      "review": true
+    },
+    {
+      "id": "ex-g-yiwei-01",
+      "type": "cloze",
+      "level": "L5",
+      "tags": [
+        "g.yiwei"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "他___老师为榜样。",
+        "py": "tā ___ lǎo shī wéi bǎng yàng",
+        "en": "He takes his teacher as a role model.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "以"
+      ],
+      "distractors": [
+        {
+          "zh": "把",
+          "error": "grammar.wrong",
+          "why": "The pattern starts with **以**: 以 + A + 为 + B."
+        },
+        {
+          "zh": "比",
+          "error": "grammar.wrong",
+          "why": "The pattern starts with **以**: 以 + A + 为 + B."
+        }
+      ],
+      "reason": "The pattern starts with **以**: 以 + A + 为 + B.",
+      "review": true
+    },
+    {
+      "id": "ex-g-yiwei-02",
+      "type": "cloze",
+      "level": "L5",
+      "tags": [
+        "g.yiwei"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "我们的公司以客户___中心。",
+        "py": "wǒ men de gōng sī yǐ kè hù ___ zhōng xīn",
+        "en": "Our company puts the customer first.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "为"
+      ],
+      "distractors": [
+        {
+          "zh": "是",
+          "error": "grammar.wrong",
+          "why": "**为** (wéi) completes 以 A 为 B; 是 and 有 cannot replace it."
+        },
+        {
+          "zh": "有",
+          "error": "grammar.wrong",
+          "why": "**为** (wéi) completes 以 A 为 B; 是 and 有 cannot replace it."
+        }
+      ],
+      "reason": "**为** (wéi) completes 以 A 为 B; 是 and 有 cannot replace it.",
+      "review": true
+    },
+    {
+      "id": "ex-g-yiwei-03",
+      "type": "cloze",
+      "level": "L5",
+      "tags": [
+        "g.yiwei"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "他以教书___生。",
+        "py": "tā yǐ jiāo shū ___ shēng",
+        "en": "He makes his living by teaching.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "为"
+      ],
+      "distractors": [
+        {
+          "zh": "是",
+          "error": "grammar.wrong",
+          "why": "以教书**为**生 is a fixed phrase."
+        },
+        {
+          "zh": "做",
+          "error": "grammar.wrong",
+          "why": "以教书**为**生 is a fixed phrase."
+        }
+      ],
+      "reason": "以教书**为**生 is a fixed phrase.",
+      "review": true
+    },
+    {
+      "id": "ex-g-yiwei-04",
+      "type": "cloze",
+      "level": "L5",
+      "tags": [
+        "g.yiwei"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "这家饭店以做鱼___主。",
+        "py": "zhè jiā fàn diàn yǐ zuò yú ___ zhǔ",
+        "en": "This restaurant mainly serves fish.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "为"
+      ],
+      "distractors": [
+        {
+          "zh": "是",
+          "error": "grammar.wrong",
+          "why": "以…**为**主 means *mainly*."
+        },
+        {
+          "zh": "有",
+          "error": "grammar.wrong",
+          "why": "以…**为**主 means *mainly*."
+        }
+      ],
+      "reason": "以…**为**主 means *mainly*.",
+      "review": true
+    },
+    {
+      "id": "ex-g-yiwei-05",
+      "type": "cloze",
+      "level": "L5",
+      "tags": [
+        "g.yiwei"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "这里的人___大米为主食。",
+        "py": "zhè lǐ de rén ___ dà mǐ wéi zhǔ shí",
+        "en": "People here take rice as their staple.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "以"
+      ],
+      "distractors": [
+        {
+          "zh": "把",
+          "error": "grammar.wrong",
+          "why": "Start the pattern with **以**."
+        },
+        {
+          "zh": "对",
+          "error": "grammar.wrong",
+          "why": "Start the pattern with **以**."
+        }
+      ],
+      "reason": "Start the pattern with **以**.",
+      "review": true
+    },
+    {
+      "id": "ex-g-wulun-01",
+      "type": "cloze",
+      "level": "L5",
+      "tags": [
+        "g.wulun"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "___你去哪儿，我都跟你去。",
+        "py": "___ nǐ qù nǎ r wǒ dōu gēn nǐ qù",
+        "en": "Wherever you go, I will go with you.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "无论",
+        "不管"
+      ],
+      "distractors": [
+        {
+          "zh": "只要",
+          "error": "grammar.wrong",
+          "why": "**无论 / 不管** + 哪儿 leaves the place open. 只要 needs 就, and 因为 gives a reason."
+        },
+        {
+          "zh": "因为",
+          "error": "grammar.wrong",
+          "why": "**无论 / 不管** + 哪儿 leaves the place open. 只要 needs 就, and 因为 gives a reason."
+        }
+      ],
+      "reason": "**无论 / 不管** + 哪儿 leaves the place open. 只要 needs 就, and 因为 gives a reason.",
+      "review": true
+    },
+    {
+      "id": "ex-g-wulun-02",
+      "type": "cloze",
+      "level": "L5",
+      "tags": [
+        "g.wulun"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "无论你说什么，他___不听。",
+        "py": "wú lùn nǐ shuō shén me tā ___ bù tīng",
+        "en": "Whatever you say, he won't listen.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "都",
+        "也"
+      ],
+      "distractors": [
+        {
+          "zh": "越",
+          "error": "grammar.wrong",
+          "why": "The result after 无论 is introduced by **都** (or 也)."
+        },
+        {
+          "zh": "被",
+          "error": "grammar.wrong",
+          "why": "The result after 无论 is introduced by **都** (or 也)."
+        }
+      ],
+      "reason": "The result after 无论 is introduced by **都** (or 也).",
+      "review": true
+    },
+    {
+      "id": "ex-g-wulun-03",
+      "type": "cloze",
+      "level": "L5",
+      "tags": [
+        "g.wulun"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "不管多难，我___要学会。",
+        "py": "bù guǎn duō nán wǒ ___ yào xué huì",
+        "en": "However hard it is, I will learn it.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "也",
+        "都"
+      ],
+      "distractors": [
+        {
+          "zh": "越",
+          "error": "grammar.wrong",
+          "why": "不管 + 多 + adjective is answered by **也 / 都**."
+        },
+        {
+          "zh": "被",
+          "error": "grammar.wrong",
+          "why": "不管 + 多 + adjective is answered by **也 / 都**."
+        }
+      ],
+      "reason": "不管 + 多 + adjective is answered by **也 / 都**.",
+      "review": true
+    },
+    {
+      "id": "ex-g-wulun-04",
+      "type": "cloze",
+      "level": "L5",
+      "tags": [
+        "g.wulun"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "无论大人___小孩，都喜欢这个电影。",
+        "py": "wú lùn dà ren ___ xiǎo hái dōu xǐ huan zhè gè diàn yǐng",
+        "en": "Adults and children alike like this film.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "还是"
+      ],
+      "distractors": [
+        {
+          "zh": "所以",
+          "error": "grammar.wrong",
+          "why": "无论 needs an either/or: A **还是** B."
+        },
+        {
+          "zh": "吗",
+          "error": "grammar.wrong",
+          "why": "无论 needs an either/or: A **还是** B."
+        }
+      ],
+      "reason": "无论 needs an either/or: A **还是** B.",
+      "review": true
+    },
+    {
+      "id": "ex-g-wulun-05",
+      "type": "cloze",
+      "level": "L5",
+      "tags": [
+        "g.wulun"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "不管天气好不好，他___去跑步。",
+        "py": "bù guǎn tiān qì hǎo bu hǎo tā ___ qù pǎo bù",
+        "en": "Whether the weather is good or not, he goes running.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "都",
+        "也"
+      ],
+      "distractors": [
+        {
+          "zh": "被",
+          "error": "grammar.wrong",
+          "why": "不管 + A不A is followed by **都** or 也."
+        },
+        {
+          "zh": "比",
+          "error": "grammar.wrong",
+          "why": "不管 + A不A is followed by **都** or 也."
+        }
+      ],
+      "reason": "不管 + A不A is followed by **都** or 也.",
+      "review": true
+    },
+    {
+      "id": "ex-g-yuqi-01",
+      "type": "cloze",
+      "level": "L6",
+      "tags": [
+        "g.yuqi"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "___在家看电视，不如出去走走。",
+        "py": "___ zài jiā kàn diàn shì bù rú chū qù zǒu zǒu",
+        "en": "Rather than watch TV at home, you might as well go out.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "与其"
+      ],
+      "distractors": [
+        {
+          "zh": "虽然",
+          "error": "grammar.wrong",
+          "why": "**与其** opens the weaker option. 虽然 needs 但是, and 只要 needs 就."
+        },
+        {
+          "zh": "只要",
+          "error": "grammar.wrong",
+          "why": "**与其** opens the weaker option. 虽然 needs 但是, and 只要 needs 就."
+        }
+      ],
+      "reason": "**与其** opens the weaker option. 虽然 needs 但是, and 只要 needs 就.",
+      "review": true
+    },
+    {
+      "id": "ex-g-yuqi-02",
+      "type": "cloze",
+      "level": "L6",
+      "tags": [
+        "g.yuqi"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "与其等他，___我们自己去。",
+        "py": "yǔ qí děng tā ___ wǒ men zì jǐ qù",
+        "en": "Rather than wait for him, let's go ourselves.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "不如"
+      ],
+      "distractors": [
+        {
+          "zh": "所以",
+          "error": "grammar.wrong",
+          "why": "与其 A is answered by **不如** B."
+        },
+        {
+          "zh": "不但",
+          "error": "grammar.wrong",
+          "why": "与其 A is answered by **不如** B."
+        }
+      ],
+      "reason": "与其 A is answered by **不如** B.",
+      "review": true
+    },
+    {
+      "id": "ex-g-yuqi-03",
+      "type": "cloze",
+      "level": "L6",
+      "tags": [
+        "g.yuqi"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "与其花钱买药，___多运动。",
+        "py": "yǔ qí huā qián mǎi yào ___ duō yùn dòng",
+        "en": "Rather than spending on medicine, exercise more.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "不如"
+      ],
+      "distractors": [
+        {
+          "zh": "所以",
+          "error": "grammar.wrong",
+          "why": "与其…**不如**…."
+        },
+        {
+          "zh": "虽然",
+          "error": "grammar.wrong",
+          "why": "与其…**不如**…."
+        }
+      ],
+      "reason": "与其…**不如**….",
+      "review": true
+    },
+    {
+      "id": "ex-g-yuqi-04",
+      "type": "cloze",
+      "level": "L6",
+      "tags": [
+        "g.yuqi"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "与其___他聪明，不如说他努力。",
+        "py": "yǔ qí ___ tā cōng ming bù rú shuō tā nǔ lì",
+        "en": "Better to say he is hard-working than clever.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "说"
+      ],
+      "distractors": [
+        {
+          "zh": "把",
+          "error": "grammar.wrong",
+          "why": "The fixed form is 与其**说**…，不如**说**…."
+        },
+        {
+          "zh": "比",
+          "error": "grammar.wrong",
+          "why": "The fixed form is 与其**说**…，不如**说**…."
+        }
+      ],
+      "reason": "The fixed form is 与其**说**…，不如**说**….",
+      "review": true
+    },
+    {
+      "id": "ex-g-yuqi-05",
+      "type": "cloze",
+      "level": "L6",
+      "tags": [
+        "g.yuqi"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "与其在这里等，___去找他。",
+        "py": "yǔ qí zài zhè lǐ děng ___ qù zhǎo tā",
+        "en": "Rather than wait here, go and find him.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "不如"
+      ],
+      "distractors": [
+        {
+          "zh": "把",
+          "error": "grammar.wrong",
+          "why": "不如 introduces the better option."
+        },
+        {
+          "zh": "被",
+          "error": "grammar.wrong",
+          "why": "不如 introduces the better option."
+        }
+      ],
+      "reason": "不如 introduces the better option.",
+      "review": true
+    },
+    {
+      "id": "ex-g-ningke-01",
+      "type": "cloze",
+      "level": "L6",
+      "tags": [
+        "g.ningke"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "我宁可走路，___不坐他的车。",
+        "py": "wǒ nìng kě zǒu lù ___ bù zuò tā de chē",
+        "en": "I would rather walk than take his car.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "也"
+      ],
+      "distractors": [
+        {
+          "zh": "被",
+          "error": "grammar.wrong",
+          "why": "宁可 A，**也**不 B."
+        },
+        {
+          "zh": "越",
+          "error": "grammar.wrong",
+          "why": "宁可 A，**也**不 B."
+        }
+      ],
+      "reason": "宁可 A，**也**不 B.",
+      "review": true
+    },
+    {
+      "id": "ex-g-ningke-02",
+      "type": "cloze",
+      "level": "L6",
+      "tags": [
+        "g.ningke"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "他___饿着，也不吃别人的东西。",
+        "py": "tā ___ è zhe yě bù chī bié ren de dōng xi",
+        "en": "He would rather go hungry than eat other people's food.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "宁可",
+        "宁愿"
+      ],
+      "distractors": [
+        {
+          "zh": "与其",
+          "error": "grammar.wrong",
+          "why": "**宁可 / 宁愿** goes with 也不. 与其 goes with 不如, and 只要 with 就."
+        },
+        {
+          "zh": "只要",
+          "error": "grammar.wrong",
+          "why": "**宁可 / 宁愿** goes with 也不. 与其 goes with 不如, and 只要 with 就."
+        }
+      ],
+      "reason": "**宁可 / 宁愿** goes with 也不. 与其 goes with 不如, and 只要 with 就.",
+      "review": true
+    },
+    {
+      "id": "ex-g-ningke-03",
+      "type": "cloze",
+      "level": "L6",
+      "tags": [
+        "g.ningke"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "她宁可不要这份工作，也___愿意说谎。",
+        "py": "tā nìng kě bù yào zhè fèn gōng zuò yě ___ yuàn yì shuō huǎng",
+        "en": "She would rather give up the job than lie.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "不"
+      ],
+      "distractors": [
+        {
+          "zh": "被",
+          "error": "grammar.wrong",
+          "why": "宁可…也**不**…."
+        },
+        {
+          "zh": "把",
+          "error": "grammar.wrong",
+          "why": "宁可…也**不**…."
+        }
+      ],
+      "reason": "宁可…也**不**….",
+      "review": true
+    },
+    {
+      "id": "ex-g-ningke-04",
+      "type": "cloze",
+      "level": "L6",
+      "tags": [
+        "g.ningke"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "宁可累一点，___要把事情做好。",
+        "py": "nìng kě lèi yī diǎn ___ yào bǎ shì qing zuò hǎo",
+        "en": "Even if it is more tiring, I will do the job well.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "也"
+      ],
+      "distractors": [
+        {
+          "zh": "被",
+          "error": "grammar.wrong",
+          "why": "宁可 A，**也**要 B."
+        },
+        {
+          "zh": "比",
+          "error": "grammar.wrong",
+          "why": "宁可 A，**也**要 B."
+        }
+      ],
+      "reason": "宁可 A，**也**要 B.",
+      "review": true
+    },
+    {
+      "id": "ex-g-ningke-05",
+      "type": "cloze",
+      "level": "L6",
+      "tags": [
+        "g.ningke"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "我___坐一晚上火车，也不想坐飞机。",
+        "py": "wǒ ___ zuò yī wǎn shang huǒ chē yě bù xiǎng zuò fēi jī",
+        "en": "I would rather spend a night on a train than fly.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "宁可",
+        "宁愿"
+      ],
+      "distractors": [
+        {
+          "zh": "与其",
+          "error": "grammar.wrong",
+          "why": "宁可 + the option you choose; 与其 would need 不如 after it."
+        },
+        {
+          "zh": "虽然",
+          "error": "grammar.wrong",
+          "why": "宁可 + the option you choose; 与其 would need 不如 after it."
+        }
+      ],
+      "reason": "宁可 + the option you choose; 与其 would need 不如 after it.",
+      "review": true
+    },
+    {
+      "id": "ex-g-fei-01",
+      "type": "cloze",
+      "level": "L6",
+      "tags": [
+        "g.fei"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "病这么重，___住院不可。",
+        "py": "bìng zhè me zhòng ___ zhù yuàn bù kě",
+        "en": "The illness is so serious that he must go into hospital.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "非"
+      ],
+      "distractors": [
+        {
+          "zh": "没",
+          "error": "grammar.wrong",
+          "why": "**非** + verb + 不可 is the *must* pattern."
+        },
+        {
+          "zh": "别",
+          "error": "grammar.wrong",
+          "why": "**非** + verb + 不可 is the *must* pattern."
+        }
+      ],
+      "reason": "**非** + verb + 不可 is the *must* pattern.",
+      "review": true
+    },
+    {
+      "id": "ex-g-fei-02",
+      "type": "cloze",
+      "level": "L6",
+      "tags": [
+        "g.fei"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "你非去___可。",
+        "py": "nǐ fēi qù ___ kě",
+        "en": "You absolutely must go.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "不"
+      ],
+      "distractors": [
+        {
+          "zh": "没",
+          "error": "grammar.wrong",
+          "why": "非…**不**可: the second half is 不可."
+        },
+        {
+          "zh": "别",
+          "error": "grammar.wrong",
+          "why": "非…**不**可: the second half is 不可."
+        }
+      ],
+      "reason": "非…**不**可: the second half is 不可.",
+      "review": true
+    },
+    {
+      "id": "ex-g-fei-03",
+      "type": "cloze",
+      "level": "L6",
+      "tags": [
+        "g.fei"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "明天考试，我今天___复习不可。",
+        "py": "míng tiān kǎo shì wǒ jīn tiān ___ fù xí bù kě",
+        "en": "The exam is tomorrow, I must revise today.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "非"
+      ],
+      "distractors": [
+        {
+          "zh": "才",
+          "error": "grammar.wrong",
+          "why": "Start with **非**; 才 cannot begin the pattern."
+        },
+        {
+          "zh": "被",
+          "error": "grammar.wrong",
+          "why": "Start with **非**; 才 cannot begin the pattern."
+        }
+      ],
+      "reason": "Start with **非**; 才 cannot begin the pattern.",
+      "review": true
+    },
+    {
+      "id": "ex-g-fei-04",
+      "type": "cloze",
+      "level": "L6",
+      "tags": [
+        "g.fei"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "他___要买那辆车不可。",
+        "py": "tā ___ yào mǎi nà liàng chē bù kě",
+        "en": "He insists on buying that car.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "非"
+      ],
+      "distractors": [
+        {
+          "zh": "被",
+          "error": "grammar.wrong",
+          "why": "**非要** + verb + 不可."
+        },
+        {
+          "zh": "比",
+          "error": "grammar.wrong",
+          "why": "**非要** + verb + 不可."
+        }
+      ],
+      "reason": "**非要** + verb + 不可.",
+      "review": true
+    },
+    {
+      "id": "ex-g-fei-05",
+      "type": "cloze",
+      "level": "L6",
+      "tags": [
+        "g.fei"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "想学好汉语，非多练习___。",
+        "py": "xiǎng xué hǎo Hàn yǔ fēi duō liàn xí ___",
+        "en": "To learn Chinese well you must practise a lot.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "不可",
+        "不行"
+      ],
+      "distractors": [
+        {
+          "zh": "可以",
+          "error": "grammar.wrong",
+          "why": "The pattern closes with **不可 / 不行**; 可以 means *may*."
+        },
+        {
+          "zh": "不是",
+          "error": "grammar.wrong",
+          "why": "The pattern closes with **不可 / 不行**; 可以 means *may*."
+        }
+      ],
+      "reason": "The pattern closes with **不可 / 不行**; 可以 means *may*.",
+      "review": true
+    },
+    {
+      "id": "ex-g-shumian-01",
+      "type": "cloze",
+      "level": "L6",
+      "tags": [
+        "g.shumian"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "他是中国最有名的作家___一。",
+        "py": "tā shì Zhōng guó zuì yǒu míng de zuò jiā ___ yī",
+        "en": "He is one of China's most famous writers.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "之"
+      ],
+      "distractors": [
+        {
+          "zh": "的",
+          "error": "grammar.wrong",
+          "why": "**之一** is the written way to say *one of*."
+        },
+        {
+          "zh": "把",
+          "error": "grammar.wrong",
+          "why": "**之一** is the written way to say *one of*."
+        }
+      ],
+      "reason": "**之一** is the written way to say *one of*.",
+      "review": true
+    },
+    {
+      "id": "ex-g-shumian-02",
+      "type": "cloze",
+      "level": "L6",
+      "tags": [
+        "g.shumian"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "我们班有三十个学生，___中十个是女生。",
+        "py": "wǒ men bān yǒu sān shí gè xué sheng ___ zhōng shí gè shì nǚ shēng",
+        "en": "There are thirty students in our class, ten of them girls.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "其"
+      ],
+      "distractors": [
+        {
+          "zh": "这",
+          "error": "grammar.wrong",
+          "why": "**其中** means *among them*."
+        },
+        {
+          "zh": "被",
+          "error": "grammar.wrong",
+          "why": "**其中** means *among them*."
+        }
+      ],
+      "reason": "**其中** means *among them*.",
+      "review": true
+    },
+    {
+      "id": "ex-g-shumian-03",
+      "type": "cloze",
+      "level": "L6",
+      "tags": [
+        "g.shumian"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "这座城市位___长江边。",
+        "py": "zhè zuò chéng shì wèi ___ cháng jiāng biān",
+        "en": "The city lies on the Yangtze.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "于"
+      ],
+      "distractors": [
+        {
+          "zh": "以",
+          "error": "grammar.wrong",
+          "why": "**位于** + place means *be located at*."
+        },
+        {
+          "zh": "之",
+          "error": "grammar.wrong",
+          "why": "**位于** + place means *be located at*."
+        }
+      ],
+      "reason": "**位于** + place means *be located at*.",
+      "review": true
+    },
+    {
+      "id": "ex-g-shumian-04",
+      "type": "cloze",
+      "level": "L6",
+      "tags": [
+        "g.shumian"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "他___优异的成绩毕业。",
+        "py": "tā ___ yōu yì de chéng jì bì yè",
+        "en": "He graduated with outstanding results.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "以"
+      ],
+      "distractors": [
+        {
+          "zh": "于",
+          "error": "grammar.wrong",
+          "why": "**以** + noun means *with / by means of*."
+        },
+        {
+          "zh": "其",
+          "error": "grammar.wrong",
+          "why": "**以** + noun means *with / by means of*."
+        }
+      ],
+      "reason": "**以** + noun means *with / by means of*.",
+      "review": true
+    },
+    {
+      "id": "ex-g-shumian-05",
+      "type": "cloze",
+      "level": "L6",
+      "tags": [
+        "g.shumian"
+      ],
+      "source": "handwritten",
+      "prompt": {
+        "zh": "他生___北京。",
+        "py": "tā shēng ___ Běi jīng",
+        "en": "He was born in Beijing.",
+        "instruction": "Fill the gap"
+      },
+      "accept": [
+        "于"
+      ],
+      "distractors": [
+        {
+          "zh": "以",
+          "error": "grammar.wrong",
+          "why": "**生于** + place or year means *born in*."
+        },
+        {
+          "zh": "之",
+          "error": "grammar.wrong",
+          "why": "**生于** + place or year means *born in*."
+        }
+      ],
+      "reason": "**生于** + place or year means *born in*.",
+      "review": true
     }
   ]
 }

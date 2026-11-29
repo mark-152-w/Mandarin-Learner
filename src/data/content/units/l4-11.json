@@ -1,0 +1,297 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l4-11",
+  "level": "L4",
+  "number": 11,
+  "title": "Technology",
+  "zh": "科技",
+  "py": "kē jì",
+  "theme": "Machines, devices and the net",
+  "lessons": [
+    {
+      "id": "l4-11-1",
+      "title": "Technology: 研究、空间、网络…",
+      "words": [
+        "研究",
+        "空间",
+        "网络",
+        "数据",
+        "移动",
+        "工程",
+        "装置",
+        "设置",
+        "设施",
+        "冰箱",
+        "下载",
+        "维修"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-11-2",
+      "title": "Technology: 拉开、修理、数码…",
+      "words": [
+        "拉开",
+        "修理",
+        "数码",
+        "电源",
+        "智能",
+        "研制",
+        "闹钟",
+        "长途",
+        "充电器",
+        "电灯",
+        "近代"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-11-3",
+      "title": "Core words: 未必、英勇、步行…",
+      "words": [
+        "未必",
+        "英勇",
+        "步行",
+        "热心",
+        "纷纷",
+        "流传",
+        "简历",
+        "专心",
+        "使劲",
+        "中奖",
+        "征求",
+        "赏",
+        "引进",
+        "列入",
+        "排列"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-11-4",
+      "title": "Core words: 迫切、分为、难免…",
+      "words": [
+        "迫切",
+        "分为",
+        "难免",
+        "体检",
+        "称赞",
+        "宝石",
+        "着火",
+        "积累",
+        "光临",
+        "逐步",
+        "可见",
+        "食堂",
+        "转动",
+        "格外",
+        "离不开"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-11-5",
+      "title": "Core words: 海水、动摇、体操…",
+      "words": [
+        "海水",
+        "动摇",
+        "体操",
+        "零食",
+        "盘子",
+        "表扬",
+        "扩展",
+        "西瓜",
+        "平稳",
+        "家务",
+        "海鲜",
+        "一般来说",
+        "描写",
+        "缩短",
+        "气球"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-11-6",
+      "title": "Core words: 春季、赞赏、议论…",
+      "words": [
+        "春季",
+        "赞赏",
+        "议论",
+        "熟练",
+        "构造",
+        "虫子",
+        "一再",
+        "培育",
+        "轮椅",
+        "鲜明",
+        "黄瓜",
+        "二手",
+        "味儿"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

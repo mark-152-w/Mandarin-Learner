@@ -1,0 +1,177 @@
+{
+ "$schema": "../../../../schemas/story.schema.json",
+ "id": "lit-02-chunxiao",
+ "kind": "literature",
+ "level": "L5",
+ "title": {
+  "zh": "春晓",
+  "py": "chūn xiǎo",
+  "en": "Spring dawn"
+ },
+ "source": {
+  "author": {
+   "zh": "孟浩然",
+   "en": "Meng Haoran (689–740)"
+  },
+  "about": "Four lines of a lazy spring morning by Meng Haoran, a poet of quiet country life. He oversleeps, hears birds everywhere, and remembers the storm in the night. The text is the one in Meng Haoran's collected poems (四部叢刊 edition). 晓 is *dawn*, 啼鸟 *birds calling*, and 知多少 is a question here: *who knows how many?*",
+  "published": "Tang dynasty",
+  "edition": "the 《孟浩然集》 (四部叢刊) text",
+  "url": "https://zh.wikisource.org/w/index.php?oldid=11123475"
+ },
+ "sentences": [
+  {
+   "para": true,
+   "en": "Sleeping in spring, I didn't notice the dawn;",
+   "tokens": [
+    {
+     "t": "春",
+     "py": "chūn",
+     "g": "spring (season)"
+    },
+    {
+     "t": "眠",
+     "py": "mián",
+     "g": "to sleep"
+    },
+    {
+     "t": "不觉",
+     "py": "bù jué",
+     "g": "without noticing"
+    },
+    {
+     "t": "晓",
+     "py": "xiǎo",
+     "g": "dawn"
+    },
+    {
+     "t": "，"
+    }
+   ]
+  },
+  {
+   "en": "everywhere I hear the birds calling.",
+   "tokens": [
+    {
+     "t": "处处",
+     "py": "chù chù",
+     "w": "处处"
+    },
+    {
+     "t": "闻",
+     "py": "wén",
+     "w": "闻",
+     "g": "to hear"
+    },
+    {
+     "t": "啼",
+     "py": "tí",
+     "g": "to call (of birds)"
+    },
+    {
+     "t": "鸟",
+     "py": "niǎo",
+     "w": "鸟"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "In the night came the sound of wind and rain:",
+   "tokens": [
+    {
+     "t": "夜",
+     "py": "yè",
+     "w": "夜"
+    },
+    {
+     "t": "来",
+     "py": "lái",
+     "w": "来"
+    },
+    {
+     "t": "风雨",
+     "py": "fēng yǔ",
+     "w": "风雨"
+    },
+    {
+     "t": "声",
+     "py": "shēng",
+     "w": "声"
+    },
+    {
+     "t": "，"
+    }
+   ]
+  },
+  {
+   "en": "who knows how many flowers have fallen?",
+   "tokens": [
+    {
+     "t": "花",
+     "py": "huā",
+     "w": "花"
+    },
+    {
+     "t": "落",
+     "py": "luò",
+     "w": "落"
+    },
+    {
+     "t": "知",
+     "py": "zhī",
+     "g": "to know"
+    },
+    {
+     "t": "多少",
+     "py": "duō shao",
+     "w": "多少"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q:lit-02-chunxiao:1",
+   "type": "choice",
+   "level": "L5",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "Why didn't the poet notice the dawn?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "He was sleeping soundly in spring.",
+    "He was working through the night.",
+    "The sky was dark with rain."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "id": "q:lit-02-chunxiao:2",
+   "type": "choice",
+   "level": "L5",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "What happened in the night?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "It snowed.",
+    "The birds sang.",
+    "There was wind and rain."
+   ],
+   "answerIndex": 2
+  }
+ ]
+}

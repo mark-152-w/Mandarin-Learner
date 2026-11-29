@@ -149,5 +149,98 @@
   "provenance": "A reference, not data: the citation-tone and sandhi values it tabulates from Xu Baohua & Tang Zhenzhu, 上海市区方言志 (1988), pp. 15–25, and its grammar descriptions (after Zhu Xiaonong 2006, Qian Nairong 1997, Shen 2016), were read while writing the S0–S2 articles and src/lib/wugniu.ts. Facts are restated in the app's own words with the original works cited; no text was copied.",
   "changes": "none shipped",
   "revised": "2026-11-01 (the page as last edited then; read 2026-11-27)"
- }
+ },
+  "wikisource": {
+    "name": "Wikisource (zh): public-domain Chinese texts, pinned revisions",
+    "url": "https://zh.wikisource.org/",
+    "licence": "Public domain",
+    "licenceUrl": "https://zh.wikisource.org/wiki/Wikisource:版權信息",
+    "provenance": "Excerpts of the original texts (never a modern annotated, abridged or simplified edition) for the reader’s literature shelf. Each work’s author died before 1956 and it was first published before 1931, so it is in the public domain in both the UK and the US. tools/stories.mjs checks that every line of a literary text occurs verbatim in the pinned revision.",
+    "changes": "Excerpted; old character forms (靑 淸 楡 輭 囘 偸 儍 煑 汚 嬾 鄕 揑) normalised, then converted to simplified characters with OpenCC (t → cn) and corner brackets to curly quotes (outer “”, inner ‘’) by tools/stories.mjs; translations and notes are the app’s own.",
+    "texts": [
+      {
+        "key": "kongyiji",
+        "title": "孔乙己",
+        "revision": 2605389,
+        "author": "Lu Xun 魯迅 (1881–1936)",
+        "published": "《新青年》 6.4, 1919; collected in 《吶喊》 (1923)",
+        "edition": "transcribed from the 1938 《魯迅全集》 vol. 1 (scan 魯迅全集01_(1948).pdf), an unannotated reprint"
+      },
+      {
+        "key": "guxiang",
+        "title": "故鄉",
+        "revision": 2570945,
+        "author": "Lu Xun 魯迅 (1881–1936)",
+        "published": "《新青年》 9.1, May 1921; collected in 《吶喊》 (1923)",
+        "edition": "transcribed from the 1938 《魯迅全集》 vol. 1, an unannotated reprint"
+      },
+      {
+        "key": "beiying",
+        "title": "背影",
+        "revision": 2570094,
+        "author": "Zhu Ziqing 朱自清 (1898–1948)",
+        "published": "《文學週報》 no. 200, 22 November 1925",
+        "edition": "transcribed from the first printing (scan SSID-11381220 背影.pdf)"
+      },
+      {
+        "key": "kangqiao",
+        "title": "再別康橋",
+        "revision": 10034898,
+        "author": "Xu Zhimo 徐志摩 (1897–1931)",
+        "published": "《新月》 1.10, 10 December 1928",
+        "edition": "transcribed from 《猛虎集》 (1932 reprint); the one line Wikisource marks as different in the 1928 printing (上 → 生) is used in its 1928 form"
+      },
+      {
+        "key": "jingyesi",
+        "title": "靜夜思",
+        "revision": 13721771,
+        "author": "Li Bai 李白 (701–762)",
+        "published": "Tang dynasty",
+        "edition": "the 《唐詩三百首》 (1763) text"
+      },
+      {
+        "key": "chunxiao",
+        "title": "春曉 (孟浩然)",
+        "revision": 11123475,
+        "author": "Meng Haoran 孟浩然 (689–740)",
+        "published": "Tang dynasty",
+        "edition": "the 《孟浩然集》 (四部叢刊) text"
+      },
+      {
+        "key": "guanquelou",
+        "title": "登鸛雀樓 (王之渙)",
+        "revision": 12807586,
+        "author": "Wang Zhihuan 王之渙 (688–742)",
+        "published": "Tang dynasty",
+        "edition": "the 《御定全唐詩》 (1705) text"
+      },
+      {
+        "key": "lunyu",
+        "title": "論語/學而第一",
+        "revision": 12807585,
+        "author": "the disciples of Confucius 孔子",
+        "published": "Warring States period",
+        "edition": "the received text; punctuation as on Wikisource"
+      },
+      {
+        "key": "sanguo",
+        "title": "三國演義/第001回",
+        "revision": 2583915,
+        "author": "Luo Guanzhong 羅貫中 (c. 1330–1400), edited by Mao Zonggang 毛宗崗",
+        "published": "the Mao edition, 1679",
+        "edition": "the received Mao Zonggang text"
+      }
+    ],
+    "files": {
+      "wikisource/kongyiji.html": "https://zh.wikisource.org/w/index.php?oldid=2605389&action=render",
+      "wikisource/guxiang.html": "https://zh.wikisource.org/w/index.php?oldid=2570945&action=render",
+      "wikisource/beiying.html": "https://zh.wikisource.org/w/index.php?oldid=2570094&action=render",
+      "wikisource/kangqiao.html": "https://zh.wikisource.org/w/index.php?oldid=10034898&action=render",
+      "wikisource/jingyesi.html": "https://zh.wikisource.org/w/index.php?oldid=13721771&action=render",
+      "wikisource/chunxiao.html": "https://zh.wikisource.org/w/index.php?oldid=11123475&action=render",
+      "wikisource/guanquelou.html": "https://zh.wikisource.org/w/index.php?oldid=12807586&action=render",
+      "wikisource/lunyu.html": "https://zh.wikisource.org/w/index.php?oldid=12807585&action=render",
+      "wikisource/sanguo.html": "https://zh.wikisource.org/w/index.php?oldid=2583915&action=render"
+    }
+  }
 }

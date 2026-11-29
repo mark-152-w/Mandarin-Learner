@@ -7,7 +7,8 @@ import { UNITS } from '../lib/content'
 export type Stats = Record<string, number>
 
 /** Units per level, for the "complete HSK n" achievements (Unit 0 counts towards HSK 1). */
-const UNIT_COUNT = { L1: 0, L2: 0, L3: 0, ...Object.fromEntries(['L1', 'L2', 'L3'].map((l) => [l, UNITS.filter((u) => u.level === l).length])) } as Record<'L1' | 'L2' | 'L3', number>
+const COURSE_LEVELS = ['L1', 'L2', 'L3', 'L4', 'L5', 'L6', 'L7'] as const
+const UNIT_COUNT = Object.fromEntries(COURSE_LEVELS.map((l) => [l, UNITS.filter((u) => u.level === l).length])) as Record<(typeof COURSE_LEVELS)[number], number>
 
 export interface AchievementDef {
   id: string
@@ -108,6 +109,10 @@ export const ACHIEVEMENTS: AchievementDef[] = [
   def('hsk-1', '入门', 'rù mén', 'Through the door', 'Complete every HSK 1 unit.', 'unitsL1', UNIT_COUNT.L1, { feature: 'course', xp: 300 }),
   def('hsk-2', '进步', 'jìn bù', 'Progress', 'Complete every HSK 2 unit.', 'unitsL2', UNIT_COUNT.L2, { feature: 'course', xp: 500 }),
   def('hsk-3', '登堂入室', 'dēng táng rù shì', 'Into the inner hall', 'Complete every HSK 3 unit.', 'unitsL3', UNIT_COUNT.L3, { feature: 'course', xp: 800 }),
+  def('hsk-4', '更上一层楼', 'gèng shàng yī céng lóu', 'One storey higher', 'Complete every HSK 4 unit.', 'unitsL4', UNIT_COUNT.L4, { feature: 'course', xp: 1000 }),
+  def('hsk-5', '渐入佳境', 'jiàn rù jiā jìng', 'Getting better and better', 'Complete every HSK 5 unit.', 'unitsL5', UNIT_COUNT.L5, { feature: 'course', xp: 1200 }),
+  def('hsk-6', '融会贯通', 'róng huì guàn tōng', 'It all clicks', 'Complete every HSK 6 unit.', 'unitsL6', UNIT_COUNT.L6, { feature: 'course', xp: 1500 }),
+  def('hsk-7-9', '炉火纯青', 'lú huǒ chún qīng', 'Mastery', 'Complete every HSK 7–9 unit.', 'unitsL7', UNIT_COUNT.L7, { feature: 'course', xp: 2000 }),
   def('idiom-1', '成语', 'chéng yǔ', 'First idiom', 'Get your first 成语 right.', 'idiomsCorrect', 1, { feature: 'idioms', xp: 30 }),
   def('idioms-50', '出口成章', 'chū kǒu chéng zhāng', 'A way with words', 'Get 50 idiom meanings right.', 'idiomsCorrect', 50, { feature: 'idioms', xp: 150 }),
   // practice

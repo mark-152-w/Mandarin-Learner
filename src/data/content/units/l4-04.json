@@ -1,0 +1,315 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l4-04",
+  "level": "L4",
+  "number": 4,
+  "title": "Media",
+  "zh": "媒体",
+  "py": "méi tǐ",
+  "theme": "News, television and the internet",
+  "lessons": [
+    {
+      "id": "l4-04-1",
+      "title": "连…都/也: even",
+      "words": [
+        "优秀",
+        "既",
+        "期间",
+        "手里",
+        "距离",
+        "切",
+        "戴",
+        "究竟",
+        "然而",
+        "赢得",
+        "替",
+        "人家",
+        "摆"
+      ],
+      "drills": [
+        {
+          "items": [
+            "ex-g-lian-01",
+            "ex-g-lian-02",
+            "ex-g-lian-03",
+            "ex-g-lian-04",
+            "ex-g-lian-05"
+          ]
+        },
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ],
+      "article": "g-lian"
+    },
+    {
+      "id": "l4-04-2",
+      "title": "Media: 程序、阶段、方案…",
+      "words": [
+        "程序",
+        "阶段",
+        "方案",
+        "镜头",
+        "拍照",
+        "名人",
+        "反映",
+        "唱片",
+        "日记",
+        "台上",
+        "镜子",
+        "记载",
+        "大爷",
+        "相片",
+        "动画片",
+        "率先"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-04-3",
+      "title": "Core words: 立即、色、内部…",
+      "words": [
+        "立即",
+        "色",
+        "内部",
+        "在于",
+        "发挥",
+        "符合",
+        "编",
+        "独立",
+        "躺",
+        "针对",
+        "即将",
+        "宝",
+        "答案"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-04-4",
+      "title": "Core words: 依然、擦、一致…",
+      "words": [
+        "依然",
+        "擦",
+        "一致",
+        "贴",
+        "显著",
+        "尽快",
+        "确认",
+        "出色",
+        "冰",
+        "结",
+        "转移",
+        "卷",
+        "透"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-04-5",
+      "title": "Core words: 措施、号码、避免…",
+      "words": [
+        "措施",
+        "号码",
+        "避免",
+        "量",
+        "闹",
+        "系列",
+        "原则",
+        "盖",
+        "奖",
+        "列",
+        "良好",
+        "思考",
+        "户"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-04-6",
+      "title": "Core words: 归、不然、追求…",
+      "words": [
+        "归",
+        "不然",
+        "追求",
+        "脱",
+        "挑",
+        "阻止",
+        "苦",
+        "箱",
+        "承担",
+        "面临",
+        "神秘",
+        "下降",
+        "登记"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    },
+    {
+      "items": [
+        "ex-g-lian-01",
+        "ex-g-lian-02",
+        "ex-g-lian-03",
+        "ex-g-lian-04"
+      ]
+    }
+  ]
+}

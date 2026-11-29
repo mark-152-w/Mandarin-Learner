@@ -1,0 +1,305 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l5-05",
+  "level": "L5",
+  "number": 5,
+  "title": "Science and technology",
+  "zh": "科学",
+  "py": "kē xué",
+  "theme": "Research, machines and method",
+  "lessons": [
+    {
+      "id": "l5-05-1",
+      "title": "Science and technology: 分析、手段、启动…",
+      "words": [
+        "分析",
+        "手段",
+        "启动",
+        "物质",
+        "毕竟",
+        "模式",
+        "诊断",
+        "评估",
+        "专辑",
+        "卫星",
+        "检验",
+        "加速",
+        "太空",
+        "包装",
+        "模仿",
+        "逻辑"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-05-2",
+      "title": "Core words: 不许、不止、返回…",
+      "words": [
+        "不许",
+        "不止",
+        "返回",
+        "过度",
+        "明明",
+        "群众",
+        "按摩",
+        "敲",
+        "迟",
+        "脾气",
+        "涨",
+        "吨",
+        "广",
+        "起码",
+        "乡村"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-05-3",
+      "title": "Core words: 过于、染、码头…",
+      "words": [
+        "过于",
+        "染",
+        "码头",
+        "完了",
+        "超越",
+        "从而",
+        "不利",
+        "漏",
+        "倒是",
+        "此刻",
+        "稍微",
+        "汗",
+        "向前",
+        "场面",
+        "一下子"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-05-4",
+      "title": "Core words: 伸、有力、脱离…",
+      "words": [
+        "伸",
+        "有力",
+        "脱离",
+        "解除",
+        "寸",
+        "情节",
+        "预期",
+        "迷人",
+        "干扰",
+        "干脆",
+        "增强",
+        "握",
+        "不良",
+        "真诚",
+        "继承"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-05-5",
+      "title": "Core words: 依据、挣、暂停…",
+      "words": [
+        "依据",
+        "挣",
+        "暂停",
+        "也好",
+        "众多",
+        "失误",
+        "决不",
+        "依旧",
+        "强迫",
+        "增",
+        "回顾",
+        "前提"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-05-6",
+      "title": "Science and technology: 示范、带有、体力…",
+      "words": [
+        "示范",
+        "带有",
+        "体力",
+        "机制",
+        "联想",
+        "原理",
+        "研究所",
+        "温和",
+        "模范",
+        "进化",
+        "摩托",
+        "公式",
+        "体积",
+        "乘车",
+        "考核",
+        "招手"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,341 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l6-03",
+  "level": "L6",
+  "number": 3,
+  "title": "Justice",
+  "zh": "司法",
+  "py": "sī fǎ",
+  "theme": "Courts, crime and punishment",
+  "lessons": [
+    {
+      "id": "l6-03-1",
+      "title": "Justice: 啦、犯罪、权…",
+      "words": [
+        "啦",
+        "犯罪",
+        "权",
+        "犯",
+        "权力",
+        "法庭",
+        "起诉",
+        "监督",
+        "合约",
+        "侵犯",
+        "凶手"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-03-2",
+      "title": "Core words: 判、夺、本地…",
+      "words": [
+        "判",
+        "夺",
+        "本地",
+        "核心",
+        "扎",
+        "惨",
+        "升级",
+        "播",
+        "当天",
+        "井",
+        "钻",
+        "大街",
+        "佛",
+        "一番",
+        "暴露"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-03-3",
+      "title": "Core words: 协助、主角、潜力…",
+      "words": [
+        "协助",
+        "主角",
+        "潜力",
+        "地板",
+        "罢了",
+        "算了",
+        "狠",
+        "蹲",
+        "牵",
+        "当成",
+        "远离",
+        "适当",
+        "和谐",
+        "高手",
+        "参赛"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-03-4",
+      "title": "Core words: 刮、录像、查看…",
+      "words": [
+        "刮",
+        "录像",
+        "查看",
+        "大道",
+        "会见",
+        "富有",
+        "倾向",
+        "持有",
+        "沿着",
+        "探索",
+        "灭",
+        "支援",
+        "娃娃",
+        "热线",
+        "关联"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-03-5",
+      "title": "Core words: 捡、消灭、街头…",
+      "words": [
+        "捡",
+        "消灭",
+        "街头",
+        "惊人",
+        "路过",
+        "同一",
+        "循环",
+        "从没",
+        "膜",
+        "铺",
+        "场景",
+        "跨",
+        "战术",
+        "跌",
+        "仿佛"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-03-6",
+      "title": "Core words: 妙、足以、祖国…",
+      "words": [
+        "妙",
+        "足以",
+        "祖国",
+        "凶",
+        "约定",
+        "援助",
+        "虽",
+        "知名",
+        "推出",
+        "名义",
+        "从不",
+        "肿"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-03-7",
+      "title": "Justice: 罪恶、官司、监测…",
+      "words": [
+        "罪恶",
+        "官司",
+        "监测",
+        "人权",
+        "强壮",
+        "强盗",
+        "盗版",
+        "打官司",
+        "试点",
+        "整治",
+        "民警"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

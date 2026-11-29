@@ -12,6 +12,8 @@ export interface StoryMeta {
   kind: Story['kind']
   level: string
   title: { zh: string; py: string; en: string }
+  /** A literary text's author (English). */
+  author?: string
   sentences: number
   words: number
   questions: number

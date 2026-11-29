@@ -1,0 +1,336 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l5-09",
+  "level": "L5",
+  "number": 9,
+  "title": "The mind",
+  "zh": "心理",
+  "py": "xīn lǐ",
+  "theme": "Thought, habit and decisions",
+  "lessons": [
+    {
+      "id": "l5-09-1",
+      "title": "The mind: 尽管、意识、鬼…",
+      "words": [
+        "尽管",
+        "意识",
+        "鬼",
+        "估计",
+        "恨",
+        "掌握",
+        "记忆",
+        "打击",
+        "后悔",
+        "不幸",
+        "敏感",
+        "抱怨",
+        "悲伤"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-09-2",
+      "title": "The mind: 随意、耐心、思维…",
+      "words": [
+        "随意",
+        "耐心",
+        "思维",
+        "震惊",
+        "无疑",
+        "认定",
+        "目光",
+        "动机",
+        "绝望",
+        "大胆",
+        "自豪",
+        "犹豫",
+        "信念"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-09-3",
+      "title": "The mind: 愁、层次、视为…",
+      "words": [
+        "愁",
+        "层次",
+        "视为",
+        "注重",
+        "心态",
+        "启发",
+        "风光",
+        "为难",
+        "舍不得",
+        "迷信",
+        "感想",
+        "白酒",
+        "心疼"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-09-4",
+      "title": "Core words: 活泼、支配、支出…",
+      "words": [
+        "活泼",
+        "支配",
+        "支出",
+        "分解",
+        "热量",
+        "签证",
+        "亏",
+        "直线",
+        "口号",
+        "键盘",
+        "拆除",
+        "繁荣",
+        "册"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-09-5",
+      "title": "Core words: 长度、煤、形态…",
+      "words": [
+        "长度",
+        "煤",
+        "形态",
+        "不曾",
+        "摄像",
+        "鸭子",
+        "间接",
+        "背包",
+        "车主",
+        "题材",
+        "通用",
+        "用不着",
+        "大致"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-09-6",
+      "title": "Core words: 配备、泼、加热…",
+      "words": [
+        "配备",
+        "泼",
+        "加热",
+        "赠送",
+        "流通",
+        "不时",
+        "不得了",
+        "正规",
+        "高大",
+        "高温",
+        "为主",
+        "草原",
+        "依照"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-09-7",
+      "title": "Core words: 无奈、煤气、脆…",
+      "words": [
+        "无奈",
+        "煤气",
+        "脆",
+        "大象",
+        "补贴",
+        "印刷",
+        "赠",
+        "敲门",
+        "因而",
+        "污水",
+        "被动"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

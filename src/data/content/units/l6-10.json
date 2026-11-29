@@ -1,0 +1,359 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l6-10",
+  "level": "L6",
+  "number": 10,
+  "title": "Language",
+  "zh": "语言",
+  "py": "yǔ yán",
+  "theme": "Words, rhetoric and expression",
+  "lessons": [
+    {
+      "id": "l6-10-1",
+      "title": "Written style: 之, 其, 于, 以",
+      "words": [
+        "镇",
+        "聊",
+        "再说",
+        "咨询",
+        "笑容",
+        "通讯",
+        "留言",
+        "回应",
+        "通话",
+        "长久",
+        "拨打",
+        "应急",
+        "消耗"
+      ],
+      "drills": [
+        {
+          "items": [
+            "ex-g-shumian-01",
+            "ex-g-shumian-02",
+            "ex-g-shumian-03",
+            "ex-g-shumian-04",
+            "ex-g-shumian-05"
+          ]
+        },
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ],
+      "article": "g-shumian"
+    },
+    {
+      "id": "l6-10-2",
+      "title": "Language: 评、通报、协商…",
+      "words": [
+        "评",
+        "通报",
+        "协商",
+        "应对",
+        "就是说",
+        "长远",
+        "传媒",
+        "打发",
+        "中期",
+        "茄子",
+        "日语",
+        "很难说",
+        "解说"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-10-3",
+      "title": "Core words: 外观、采纳、分工…",
+      "words": [
+        "外观",
+        "采纳",
+        "分工",
+        "阔",
+        "钟头",
+        "构建",
+        "儿科",
+        "看得见",
+        "歌星",
+        "网吧",
+        "脚印",
+        "母子",
+        "佛教",
+        "革新"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-10-4",
+      "title": "Core words: 商城、成品、炒作…",
+      "words": [
+        "商城",
+        "成品",
+        "炒作",
+        "一齐",
+        "山坡",
+        "增进",
+        "音量",
+        "精品",
+        "三明治",
+        "依次",
+        "景点",
+        "照耀",
+        "畅通",
+        "截至"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-10-5",
+      "title": "Language: 自言自语、议题、显出…",
+      "words": [
+        "自言自语",
+        "议题",
+        "显出",
+        "报刊",
+        "西班牙语",
+        "反问",
+        "快车",
+        "这就是说",
+        "特快",
+        "口试",
+        "此致",
+        "聊天儿"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-10-6",
+      "title": "Core words: 楼房、暴风雨、送礼…",
+      "words": [
+        "楼房",
+        "暴风雨",
+        "送礼",
+        "好似",
+        "长假",
+        "定时",
+        "音像",
+        "简介",
+        "座谈会",
+        "借鉴",
+        "旅店",
+        "近日",
+        "地名",
+        "作废"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-10-7",
+      "title": "Core words: 只得、清洁工、小于…",
+      "words": [
+        "只得",
+        "清洁工",
+        "小于",
+        "多媒体",
+        "打印机",
+        "奶粉",
+        "波浪",
+        "修车",
+        "墨水",
+        "父女",
+        "礼堂",
+        "时而",
+        "柱子",
+        "岁数"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    },
+    {
+      "items": [
+        "ex-g-shumian-01",
+        "ex-g-shumian-02",
+        "ex-g-shumian-03",
+        "ex-g-shumian-04"
+      ]
+    }
+  ]
+}

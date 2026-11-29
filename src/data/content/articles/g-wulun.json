@@ -1,0 +1,51 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "g-wulun",
+  "level": "L5",
+  "title": "无论/不管…都…: no matter",
+  "zh": "无论都",
+  "py": "wú lùn dōu",
+  "summary": "**{{zh:无论|wú lùn}}** or **{{zh:不管|bù guǎn}}** + an open question + **都/也** says the result is the same whatever the answer. The open part is a question word, an either/or, or a *how adj* phrase. 无论 is a little more formal.",
+  "tags": [
+    "g.wulun"
+  ],
+  "sections": [
+    {
+      "heading": "无论/不管 + open choice，都…",
+      "body": "The first half must leave the answer open: 什么, 谁, 哪儿, 怎么, 多 + adjective, A 还是 B, or A 不 A.",
+      "pattern": "无论/不管 + question word / A还是B / 多+adj，(subject) + 都/也 + …",
+      "examples": [
+        {
+          "zh": "无论你去哪儿，我都跟你去。",
+          "py": "wú lùn nǐ qù nǎ r wǒ dōu gēn nǐ qù",
+          "en": "Wherever you go, I will go with you."
+        },
+        {
+          "zh": "不管天气好不好，他都去跑步。",
+          "py": "bù guǎn tiān qì hǎo bu hǎo tā dōu qù pǎo bù",
+          "en": "Whether the weather is good or not, he goes running."
+        },
+        {
+          "zh": "不管多难，我也要学会。",
+          "py": "bù guǎn duō nán wǒ yě yào xué huì",
+          "en": "However hard it is, I will learn it."
+        },
+        {
+          "zh": "无论大人还是小孩，都喜欢这个电影。",
+          "py": "wú lùn dà ren hái shi xiǎo hái dōu xǐ huan zhè gè diàn yǐng",
+          "en": "Adults and children alike like this film."
+        },
+        {
+          "zh": "不管你说什么，他都不听。",
+          "py": "bù guǎn nǐ shuō shén me tā dōu bù tīng",
+          "en": "Whatever you say, he won't listen."
+        }
+      ]
+    },
+    {
+      "heading": "Not 如果 or 只要",
+      "body": "如果 and 只要 state a condition that matters. 无论 says the condition does not matter at all."
+    }
+  ],
+  "review": true
+}

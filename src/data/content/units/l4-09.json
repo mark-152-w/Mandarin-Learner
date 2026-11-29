@@ -1,0 +1,297 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l4-09",
+  "level": "L4",
+  "number": 9,
+  "title": "Education",
+  "zh": "教育",
+  "py": "jiào yù",
+  "theme": "Schools, degrees and exams",
+  "lessons": [
+    {
+      "id": "l4-09-1",
+      "title": "Education: 了解、些、测试…",
+      "words": [
+        "了解",
+        "些",
+        "测试",
+        "教授",
+        "毕业",
+        "主题",
+        "检测",
+        "经典",
+        "培养",
+        "教训",
+        "演讲",
+        "翻译",
+        "论文"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-09-2",
+      "title": "Education: 阅读、比分、录取…",
+      "words": [
+        "阅读",
+        "比分",
+        "录取",
+        "幼儿园",
+        "纪律",
+        "毕业生",
+        "字母",
+        "学术",
+        "研究生",
+        "奖学金",
+        "充电",
+        "常识",
+        "列为"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-09-3",
+      "title": "Core words: 浓、担保、弯…",
+      "words": [
+        "浓",
+        "担保",
+        "弯",
+        "忽视",
+        "招呼",
+        "小型",
+        "浅",
+        "力气",
+        "情景",
+        "业余",
+        "对比",
+        "保密",
+        "打败",
+        "缩小",
+        "含有"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-09-4",
+      "title": "Core words: 潮、大规模、赞成…",
+      "words": [
+        "潮",
+        "大规模",
+        "赞成",
+        "复制",
+        "包裹",
+        "善于",
+        "大多",
+        "包含",
+        "毛衣",
+        "集合",
+        "宝贵",
+        "童年",
+        "市区",
+        "封闭",
+        "遗传"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-09-5",
+      "title": "Core words: 参考、缓解、测量…",
+      "words": [
+        "参考",
+        "缓解",
+        "测量",
+        "汇",
+        "来不及",
+        "替代",
+        "安置",
+        "严",
+        "了不起",
+        "尺寸",
+        "穿上",
+        "征服",
+        "延续",
+        "鲜"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-09-6",
+      "title": "Education: 讲座、及格、词汇…",
+      "words": [
+        "讲座",
+        "及格",
+        "词汇",
+        "试卷",
+        "语法",
+        "学问",
+        "培训班",
+        "本科",
+        "学年",
+        "口语",
+        "学时"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

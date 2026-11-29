@@ -1,0 +1,315 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l4-01",
+  "level": "L4",
+  "number": 1,
+  "title": "People and character",
+  "zh": "人物",
+  "py": "rén wù",
+  "theme": "Who people are and what they are like",
+  "lessons": [
+    {
+      "id": "l4-01-1",
+      "title": "除了…以外: except, and as well as",
+      "words": [
+        "而",
+        "却",
+        "之后",
+        "无",
+        "选择",
+        "此",
+        "作为",
+        "呀",
+        "之间",
+        "关于",
+        "甚至",
+        "之前"
+      ],
+      "drills": [
+        {
+          "items": [
+            "ex-g-chu-01",
+            "ex-g-chu-02",
+            "ex-g-chu-03",
+            "ex-g-chu-04",
+            "ex-g-chu-05"
+          ]
+        },
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ],
+      "article": "g-chu"
+    },
+    {
+      "id": "l4-01-2",
+      "title": "Core words: 无法、对于、处…",
+      "words": [
+        "无法",
+        "对于",
+        "处",
+        "曾",
+        "是否",
+        "以及",
+        "自",
+        "定",
+        "考虑",
+        "根据",
+        "获得"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-01-3",
+      "title": "People and character: 严重、宝贝、附近…",
+      "words": [
+        "严重",
+        "宝贝",
+        "附近",
+        "兄弟",
+        "妻子",
+        "丈夫",
+        "老婆",
+        "秘密",
+        "儿童",
+        "轻松",
+        "宝宝",
+        "美女",
+        "女士",
+        "夫人",
+        "严格"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-01-4",
+      "title": "People and character: 老公、恶心、类型…",
+      "words": [
+        "老公",
+        "恶心",
+        "类型",
+        "勇敢",
+        "密码",
+        "姐妹",
+        "夫妇",
+        "夫妻",
+        "叔叔",
+        "大哥",
+        "锻炼",
+        "笨",
+        "大楼",
+        "善良",
+        "青春"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-01-5",
+      "title": "People and character: 小伙子、好友、阿姨…",
+      "words": [
+        "小伙子",
+        "好友",
+        "阿姨",
+        "新娘",
+        "色彩",
+        "老实",
+        "品质",
+        "诚实",
+        "男士",
+        "上门",
+        "沉重",
+        "孙子",
+        "天真",
+        "热闹",
+        "语音"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-01-6",
+      "title": "People and character: 童话、帅哥、新型…",
+      "words": [
+        "童话",
+        "帅哥",
+        "新型",
+        "优美",
+        "种类",
+        "大方",
+        "新郎",
+        "大姐",
+        "不要紧",
+        "细致",
+        "孙女",
+        "大妈",
+        "粗心"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    },
+    {
+      "items": [
+        "ex-g-chu-01",
+        "ex-g-chu-02",
+        "ex-g-chu-03",
+        "ex-g-chu-04"
+      ]
+    }
+  ]
+}

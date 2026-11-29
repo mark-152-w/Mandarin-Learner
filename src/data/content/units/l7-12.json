@@ -1,0 +1,241 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l7-12",
+  "level": "L7",
+  "number": 12,
+  "title": "Literature: people and description",
+  "zh": "描写",
+  "py": "miáo xiě",
+  "theme": "Looks, manner, stories and style",
+  "lessons": [
+    {
+      "id": "l7-12-1",
+      "title": "Literature: 所谓、婚姻、家族…",
+      "words": [
+        "所谓",
+        "婚姻",
+        "家族",
+        "魅力",
+        "单身",
+        "穿着",
+        "婴儿",
+        "天使",
+        "老大",
+        "温柔",
+        "恶",
+        "脖子",
+        "人体",
+        "发型",
+        "传奇",
+        "少女",
+        "头部",
+        "优雅",
+        "化妆",
+        "姿势"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-12-2",
+      "title": "Literature: 肩膀、怪物、牙齿…",
+      "words": [
+        "肩膀",
+        "怪物",
+        "牙齿",
+        "手臂",
+        "人格",
+        "残忍",
+        "胳膊",
+        "傻瓜",
+        "作风",
+        "美妙",
+        "保姆",
+        "气质",
+        "魔鬼",
+        "疯子",
+        "嘴唇",
+        "膝盖",
+        "笨蛋",
+        "语气",
+        "喉咙",
+        "身子"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-12-3",
+      "title": "Literature: 婚纱、临、口气…",
+      "words": [
+        "婚纱",
+        "临",
+        "口气",
+        "丫头",
+        "言论",
+        "嫩",
+        "面部",
+        "行走",
+        "美人",
+        "幼稚",
+        "剧情",
+        "才华",
+        "胎儿",
+        "体温",
+        "刊登",
+        "扛",
+        "身心",
+        "嗓子",
+        "歹徒",
+        "求婚"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-12-4",
+      "title": "Literature: 长相、小品、显现…",
+      "words": [
+        "长相",
+        "小品",
+        "显现",
+        "老人家",
+        "好心",
+        "头顶",
+        "丢人",
+        "外形",
+        "英俊",
+        "绅士",
+        "引领",
+        "发热",
+        "当面",
+        "一头",
+        "露面",
+        "发脾气",
+        "描绘",
+        "牙膏",
+        "气势",
+        "丢脸"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-12-5",
+      "title": "Literature: 手势、观赏、亲生…",
+      "words": [
+        "手势",
+        "观赏",
+        "亲生",
+        "内幕",
+        "丑陋",
+        "颈部",
+        "懂事",
+        "祖先",
+        "耳光",
+        "看似",
+        "人品",
+        "平和",
+        "家教",
+        "苗",
+        "着眼",
+        "掉头",
+        "愣",
+        "大家庭",
+        "审视",
+        "柔和"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l5-11",
+  "level": "L5",
+  "number": 11,
+  "title": "Communication",
+  "zh": "交流",
+  "py": "jiāo liú",
+  "theme": "Media, speech and information",
+  "lessons": [
+    {
+      "id": "l5-11-1",
+      "title": "Communication: 声、颗、版…",
+      "words": [
+        "声",
+        "颗",
+        "版",
+        "意味着",
+        "签",
+        "评论",
+        "编辑",
+        "发布",
+        "频道",
+        "报警",
+        "出版",
+        "注册",
+        "回报",
+        "签名",
+        "提示",
+        "沟通"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-11-2",
+      "title": "Communication: 询问、发行、象征…",
+      "words": [
+        "询问",
+        "发行",
+        "象征",
+        "签字",
+        "会谈",
+        "悄悄",
+        "言语",
+        "查询",
+        "咳",
+        "签订",
+        "指标",
+        "神情",
+        "华语",
+        "回信",
+        "启事",
+        "电子版"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-11-3",
+      "title": "Core words: 面貌、南极、正如…",
+      "words": [
+        "面貌",
+        "南极",
+        "正如",
+        "高原",
+        "寿司",
+        "对立",
+        "胆小",
+        "一口气",
+        "确立",
+        "酒鬼",
+        "北极",
+        "除夕",
+        "长寿",
+        "接连",
+        "不耐烦"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-11-4",
+      "title": "Core words: 跟前、便于、快活…",
+      "words": [
+        "跟前",
+        "便于",
+        "快活",
+        "制约",
+        "招生",
+        "附件",
+        "化石",
+        "入门",
+        "大奖赛",
+        "大伙儿",
+        "倡导",
+        "鲜艳",
+        "竹子",
+        "晴朗",
+        "出汗"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-11-5",
+      "title": "Core words: 向导、胶带、散文…",
+      "words": [
+        "向导",
+        "胶带",
+        "散文",
+        "吃力",
+        "防治",
+        "羽毛球",
+        "押金",
+        "汇款",
+        "书桌",
+        "桃花",
+        "不易",
+        "宽度",
+        "年前",
+        "元旦",
+        "平坦"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-11-6",
+      "title": "Core words: 钢笔、鼠标、天文…",
+      "words": [
+        "钢笔",
+        "鼠标",
+        "天文",
+        "朗读",
+        "大纲",
+        "胶水",
+        "共计",
+        "时事",
+        "相等",
+        "比重",
+        "辞典",
+        "大熊猫"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

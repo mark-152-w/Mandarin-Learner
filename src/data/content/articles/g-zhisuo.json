@@ -1,0 +1,54 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "g-zhisuo",
+  "level": "L5",
+  "title": "之所以…是因为…: the reason why",
+  "zh": "之所以",
+  "py": "zhī suǒ yǐ",
+  "summary": "**{{zh:之所以|zhī suǒ yǐ}}** marks the result you want to explain, and **{{zh:是因为|shì yīn wèi}}** gives the cause: *the reason why X is that Y*. The cause comes second, the opposite order to 因为…所以….",
+  "tags": [
+    "g.zhisuo"
+  ],
+  "sections": [
+    {
+      "heading": "之所以 + result，是因为 + cause",
+      "body": "Use it when the result is already known and you explain it. 之所以 goes straight after the subject.",
+      "pattern": "(subject) + 之所以 + result，是因为 + cause",
+      "examples": [
+        {
+          "zh": "他之所以迟到，是因为路上堵车。",
+          "py": "tā zhī suǒ yǐ chí dào shì yīn wèi lù shang dǔ chē",
+          "en": "The reason he was late is that there was a traffic jam."
+        },
+        {
+          "zh": "我之所以学中文，是因为我喜欢中国文化。",
+          "py": "wǒ zhī suǒ yǐ xué Zhōng wén shì yīn wèi wǒ xǐ huan Zhōng guó wén huà",
+          "en": "The reason I study Chinese is that I like Chinese culture."
+        },
+        {
+          "zh": "她之所以不高兴，是因为你没有来看她。",
+          "py": "tā zhī suǒ yǐ bù gāo xìng shì yīn wèi nǐ méi yǒu lái kàn tā",
+          "en": "The reason she is unhappy is that you didn't visit her."
+        },
+        {
+          "zh": "这个城市之所以出名，是因为它的历史。",
+          "py": "zhè gè chéng shì zhī suǒ yǐ chū míng shì yīn wèi tā de lì shǐ",
+          "en": "The reason this city is famous is its history."
+        }
+      ]
+    },
+    {
+      "heading": "Cause first: 因为…所以…",
+      "body": "If you start with the cause, use 因为…所以…. Don't put 所以 after 之所以: one of the two is enough.",
+      "pattern": "因为 + cause，所以 + result",
+      "examples": [
+        {
+          "zh": "因为路上堵车，所以他迟到了。",
+          "py": "yīn wèi lù shang dǔ chē suǒ yǐ tā chí dào le",
+          "en": "Because of the traffic jam, he was late."
+        }
+      ]
+    }
+  ],
+  "review": true
+}

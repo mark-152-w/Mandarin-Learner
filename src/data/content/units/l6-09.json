@@ -1,0 +1,341 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l6-09",
+  "level": "L6",
+  "number": 9,
+  "title": "Ecology",
+  "zh": "生态",
+  "py": "shēng tài",
+  "theme": "Resources, climate and farming",
+  "lessons": [
+    {
+      "id": "l6-09-1",
+      "title": "Ecology: 岛、野、圣诞节…",
+      "words": [
+        "岛",
+        "野",
+        "圣诞节",
+        "气氛",
+        "田",
+        "隐藏",
+        "海洋",
+        "首席",
+        "泥",
+        "宠物",
+        "园",
+        "港口",
+        "渠道",
+        "洋"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-09-2",
+      "title": "Ecology: 矿、热水、海底…",
+      "words": [
+        "矿",
+        "热水",
+        "海底",
+        "赛场",
+        "残疾",
+        "自来水",
+        "冷水",
+        "跳水",
+        "海浪",
+        "时节",
+        "热水器",
+        "绿化",
+        "让座"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-09-3",
+      "title": "Core words: 一路上、要素、不成…",
+      "words": [
+        "一路上",
+        "要素",
+        "不成",
+        "必将",
+        "背心",
+        "领取",
+        "揭",
+        "亲属",
+        "创办",
+        "山谷",
+        "多半",
+        "远方",
+        "名额",
+        "优质"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-09-4",
+      "title": "Core words: 盼望、拖鞋、变更…",
+      "words": [
+        "盼望",
+        "拖鞋",
+        "变更",
+        "配置",
+        "意想不到",
+        "船只",
+        "半决赛",
+        "姑姑",
+        "说明书",
+        "开设",
+        "百分点",
+        "勺",
+        "变换",
+        "低温"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-09-5",
+      "title": "Core words: 暴雨、吉利、高考…",
+      "words": [
+        "暴雨",
+        "吉利",
+        "高考",
+        "微波炉",
+        "补助",
+        "热点",
+        "先锋",
+        "蓝天",
+        "基督教",
+        "养老",
+        "花瓶",
+        "挨着",
+        "打牌",
+        "酱油"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-09-6",
+      "title": "Core words: 反响、祖父、球星…",
+      "words": [
+        "反响",
+        "祖父",
+        "球星",
+        "整顿",
+        "外衣",
+        "峰会",
+        "白领",
+        "仰",
+        "徒弟",
+        "如一",
+        "测定",
+        "产量",
+        "治病",
+        "盲人"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-09-7",
+      "title": "Core words: 伤员、用处、化解…",
+      "words": [
+        "伤员",
+        "用处",
+        "化解",
+        "排行榜",
+        "母女",
+        "日夜",
+        "大批",
+        "厂商",
+        "食欲",
+        "祖母",
+        "布满"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

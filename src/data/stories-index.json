@@ -208,6 +208,146 @@
    "sentences": 11,
    "words": 82,
    "questions": 3
+  },
+  {
+   "id": "lit-01-jingyesi",
+   "kind": "literature",
+   "level": "L5",
+   "title": {
+    "zh": "静夜思",
+    "py": "jìng yè sī",
+    "en": "Quiet night thoughts"
+   },
+   "author": "Li Bai (701–762)",
+   "sentences": 4,
+   "words": 11,
+   "questions": 2
+  },
+  {
+   "id": "lit-02-chunxiao",
+   "kind": "literature",
+   "level": "L5",
+   "title": {
+    "zh": "春晓",
+    "py": "chūn xiǎo",
+    "en": "Spring dawn"
+   },
+   "author": "Meng Haoran (689–740)",
+   "sentences": 4,
+   "words": 10,
+   "questions": 2
+  },
+  {
+   "id": "lit-03-guanquelou",
+   "kind": "literature",
+   "level": "L5",
+   "title": {
+    "zh": "登鹳雀楼",
+    "py": "dēng Guàn què lóu",
+    "en": "Climbing Stork Tower"
+   },
+   "author": "Wang Zhihuan (688–742)",
+   "sentences": 4,
+   "words": 7,
+   "questions": 2
+  },
+  {
+   "id": "lit-04-kangqiao",
+   "kind": "literature",
+   "level": "L6",
+   "title": {
+    "zh": "再别康桥",
+    "py": "zài bié Kāng qiáo",
+    "en": "Saying goodbye to Cambridge again"
+   },
+   "author": "Xu Zhimo (1897–1931)",
+   "sentences": 28,
+   "words": 52,
+   "questions": 3
+  },
+  {
+   "id": "lit-05-beiying",
+   "kind": "literature",
+   "level": "L6",
+   "title": {
+    "zh": "背影",
+    "py": "bèi yǐng",
+    "en": "My father's back"
+   },
+   "author": "Zhu Ziqing (1898–1948)",
+   "sentences": 55,
+   "words": 312,
+   "questions": 4
+  },
+  {
+   "id": "lit-06-kongyiji-1",
+   "kind": "literature",
+   "level": "L7",
+   "title": {
+    "zh": "孔乙己（上）",
+    "py": "Kǒng Yǐ jǐ shàng",
+    "en": "Kong Yiji (1)"
+   },
+   "author": "Lu Xun (1881–1936)",
+   "sentences": 56,
+   "words": 347,
+   "questions": 4
+  },
+  {
+   "id": "lit-07-kongyiji-2",
+   "kind": "literature",
+   "level": "L7",
+   "title": {
+    "zh": "孔乙己（下）",
+    "py": "Kǒng Yǐ jǐ xià",
+    "en": "Kong Yiji (2)"
+   },
+   "author": "Lu Xun (1881–1936)",
+   "sentences": 34,
+   "words": 177,
+   "questions": 4
+  },
+  {
+   "id": "lit-08-guxiang",
+   "kind": "literature",
+   "level": "L7",
+   "title": {
+    "zh": "故乡",
+    "py": "gù xiāng",
+    "en": "My old home"
+   },
+   "author": "Lu Xun (1881–1936)",
+   "sentences": 20,
+   "words": 166,
+   "questions": 3
+  },
+  {
+   "id": "lit-09-lunyu",
+   "kind": "literature",
+   "level": "L7",
+   "title": {
+    "zh": "论语·学而",
+    "py": "Lún yǔ xué ér",
+    "en": "The Analects: \"Learning\""
+   },
+   "author": "The disciples of Confucius",
+   "sentences": 3,
+   "words": 28,
+   "questions": 2
+  },
+  {
+   "id": "lit-10-sanguo",
+   "kind": "literature",
+   "level": "L7",
+   "title": {
+    "zh": "三国演义·开篇",
+    "py": "Sān guó Yǎn yì kāi piān",
+    "en": "The Romance of the Three Kingdoms: the opening"
+   },
+   "author": "Luo Guanzhong (c. 1330–1400), edited by Mao Zonggang",
+   "sentences": 9,
+   "words": 48,
+   "questions": 2
   }
  ]
 }

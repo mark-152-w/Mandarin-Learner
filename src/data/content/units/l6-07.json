@@ -1,0 +1,328 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l6-07",
+  "level": "L6",
+  "number": 7,
+  "title": "Diplomacy",
+  "zh": "外交",
+  "py": "wài jiāo",
+  "theme": "States, treaties and foreign affairs",
+  "lessons": [
+    {
+      "id": "l6-07-1",
+      "title": "非…不可: must",
+      "words": [
+        "投票",
+        "党",
+        "政策",
+        "联盟",
+        "市民",
+        "选举",
+        "民主",
+        "领袖",
+        "国会",
+        "病情",
+        "大使",
+        "首相",
+        "会长",
+        "番",
+        "都市",
+        "决策",
+        "对外"
+      ],
+      "drills": [
+        {
+          "items": [
+            "ex-g-fei-01",
+            "ex-g-fei-02",
+            "ex-g-fei-03",
+            "ex-g-fei-04",
+            "ex-g-fei-05"
+          ]
+        },
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ],
+      "article": "g-fei"
+    },
+    {
+      "id": "l6-07-2",
+      "title": "Diplomacy: 宴会、外来、政权…",
+      "words": [
+        "宴会",
+        "外来",
+        "政权",
+        "开关",
+        "评选",
+        "首脑",
+        "编制",
+        "城区",
+        "政党",
+        "一行",
+        "加盟",
+        "出台",
+        "内外",
+        "国歌",
+        "中外",
+        "送行",
+        "城乡"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-07-3",
+      "title": "Core words: 迎来、再生、高峰…",
+      "words": [
+        "迎来",
+        "再生",
+        "高峰",
+        "船长",
+        "奇妙",
+        "枝",
+        "悬",
+        "车牌",
+        "薪水",
+        "衡量",
+        "师父",
+        "好不容易",
+        "绝大多数",
+        "户外",
+        "炸药"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-07-4",
+      "title": "Core words: 本土、恰当、马车…",
+      "words": [
+        "本土",
+        "恰当",
+        "马车",
+        "看作",
+        "壶",
+        "名誉",
+        "图书",
+        "厨师",
+        "选拔",
+        "要不然",
+        "恰好",
+        "便是",
+        "自在",
+        "寺",
+        "识"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-07-5",
+      "title": "Core words: 往后、处处、不至于…",
+      "words": [
+        "往后",
+        "处处",
+        "不至于",
+        "海外",
+        "醋",
+        "罢工",
+        "不便",
+        "招聘",
+        "不禁",
+        "早晚",
+        "坡",
+        "面对面",
+        "父子",
+        "悲惨",
+        "昏"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-07-6",
+      "title": "Core words: 收养、一模一样、残疾人…",
+      "words": [
+        "收养",
+        "一模一样",
+        "残疾人",
+        "入学",
+        "收取",
+        "强化",
+        "夺取",
+        "特地",
+        "区分",
+        "富人",
+        "捕",
+        "光辉",
+        "船员",
+        "黑夜",
+        "过渡"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    },
+    {
+      "items": [
+        "ex-g-fei-01",
+        "ex-g-fei-02",
+        "ex-g-fei-03",
+        "ex-g-fei-04"
+      ]
+    }
+  ]
+}

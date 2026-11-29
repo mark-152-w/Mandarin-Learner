@@ -1,0 +1,241 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l7-11",
+  "level": "L7",
+  "number": 11,
+  "title": "Literature: scenery and nature",
+  "zh": "景色",
+  "py": "jǐng sè",
+  "theme": "Sky, water, seasons and landscape",
+  "lessons": [
+    {
+      "id": "l7-11-1",
+      "title": "Literature: 丝、凌晨、素…",
+      "words": [
+        "丝",
+        "凌晨",
+        "素",
+        "望",
+        "夜晚",
+        "瓦",
+        "玫瑰",
+        "挥",
+        "浪",
+        "狮子",
+        "角落",
+        "当晚",
+        "距",
+        "隧道",
+        "缠",
+        "凤凰",
+        "走廊",
+        "屋顶",
+        "遥远",
+        "棉花"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-11-2",
+      "title": "Literature: 糊涂、沙滩、火炬…",
+      "words": [
+        "糊涂",
+        "沙滩",
+        "火炬",
+        "深夜",
+        "光芒",
+        "海滩",
+        "翅膀",
+        "一早",
+        "火焰",
+        "水面",
+        "下场",
+        "温泉",
+        "一大早",
+        "远程",
+        "蜡烛",
+        "全程",
+        "巨星",
+        "淘",
+        "纱",
+        "发光"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-11-3",
+      "title": "Literature: 黎明、点心、株…",
+      "words": [
+        "黎明",
+        "点心",
+        "株",
+        "落地",
+        "河流",
+        "土壤",
+        "通宵",
+        "晚间",
+        "暗中",
+        "树木",
+        "熬夜",
+        "水管",
+        "红灯",
+        "水源",
+        "景观",
+        "金子",
+        "海滨",
+        "气管",
+        "流水",
+        "雪山"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-11-4",
+      "title": "Literature: 美景、海绵、照明…",
+      "words": [
+        "美景",
+        "海绵",
+        "照明",
+        "灯泡",
+        "开拓",
+        "风筝",
+        "夜班",
+        "夜总会",
+        "底层",
+        "偏僻",
+        "四季",
+        "海域",
+        "丝绸",
+        "黄昏",
+        "风雨",
+        "高山",
+        "结晶",
+        "蜜月",
+        "热潮",
+        "蜡"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-11-5",
+      "title": "Literature: 曲折、海面、海拔…",
+      "words": [
+        "曲折",
+        "海面",
+        "海拔",
+        "低谷",
+        "横向",
+        "陈旧",
+        "直视",
+        "冰山",
+        "曙光",
+        "嫂子",
+        "姓氏",
+        "牲畜",
+        "上头",
+        "明媚",
+        "与其",
+        "黑马",
+        "字体",
+        "路灯",
+        "瞅",
+        "新款"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "g-bushi",
+  "level": "L4",
+  "title": "不是…而是…: not X but Y",
+  "zh": "不是而是",
+  "py": "bù shì ér shì",
+  "summary": "**{{zh:不是|bù shì}}…{{zh:而是|ér shì}}…** corrects a wrong idea: *it is not X, it is Y.* Don't mix it up with **不是…就是…**, which means *either X or Y*.",
+  "tags": [
+    "g.bushi"
+  ],
+  "sections": [
+    {
+      "heading": "Correcting: 不是 A，而是 B",
+      "body": "不是 rejects A and 而是 puts B in its place. A and B are the same kind of thing: two nouns, two verb phrases, two reasons.",
+      "pattern": "不是 + A，而是 + B",
+      "examples": [
+        {
+          "zh": "他不是老师，而是医生。",
+          "py": "tā bù shì lǎo shī ér shì yī shēng",
+          "en": "He is not a teacher, but a doctor."
+        },
+        {
+          "zh": "这不是我的书，而是我哥哥的。",
+          "py": "zhè bù shì wǒ de shū ér shì wǒ gē ge de",
+          "en": "This is not my book, it's my brother's."
+        },
+        {
+          "zh": "我不是不想去，而是没有时间。",
+          "py": "wǒ bù shì bù xiǎng qù ér shì méi yǒu shí jiān",
+          "en": "It's not that I don't want to go, I have no time."
+        },
+        {
+          "zh": "他不是在睡觉，而是在看书。",
+          "py": "tā bù shì zài shuì jiào ér shì zài kàn shū",
+          "en": "He is not sleeping, he is reading."
+        }
+      ]
+    },
+    {
+      "heading": "Either…or: 不是…就是…",
+      "body": "With **就是** the speaker says there are only two possibilities.",
+      "pattern": "不是 + A，就是 + B",
+      "examples": [
+        {
+          "zh": "他不是在看电视，就是在玩游戏。",
+          "py": "tā bù shì zài kàn diàn shì jiù shì zài wán yóu xì",
+          "en": "He is either watching TV or playing games."
+        },
+        {
+          "zh": "周末他不是去爬山，就是去游泳。",
+          "py": "zhōu mò tā bù shì qù pá shān jiù shì qù yóu yǒng",
+          "en": "At the weekend he either goes hiking or swimming."
+        }
+      ]
+    }
+  ],
+  "review": true
+}

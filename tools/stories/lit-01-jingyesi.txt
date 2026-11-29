@@ -1,0 +1,21 @@
+id: lit-01-jingyesi
+kind: literature
+level: L5
+title: 静夜思 | Quiet night thoughts
+author: 李白 | Li Bai (701–762)
+source: jingyesi
+about: Probably the best-known poem in Chinese: every child learns it, and many adults can still recite it. Li Bai, far from home, wakes to moonlight on the floor. The text is the one printed in the anthology *Three Hundred Tang Poems* (1763); older collections read 看月光 *look at the moonlight* in the first line and 望山月 *gaze at the mountain moon* in the third. Classical poems use single-syllable words: 床 *bed*, 疑 *suspect*, 举头 *raise the head*, 思 *think of, miss*.
+---
+牀前明月光， | Before my bed, the bright moonlight:
+疑{=to suspect, take for}是地上霜。 | I took it for frost upon the ground.
+舉頭望{=to gaze at}明月， | I raise my head and gaze at the bright moon,
+低頭思{=to think of, miss}故鄉。 | I lower my head and think of home.
+---
+? What does the poet first take the moonlight for?
++ Frost on the ground.
+- Snow on the roof.
+- A lamp by the bed.
+? What does he do when he lowers his head?
++ He thinks of his home.
+- He falls asleep again.
+- He writes a letter.

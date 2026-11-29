@@ -1,0 +1,315 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l4-07",
+  "level": "L4",
+  "number": 7,
+  "title": "Emotions",
+  "zh": "情绪",
+  "py": "qíng xù",
+  "theme": "Moods, worries and what moves you",
+  "lessons": [
+    {
+      "id": "l4-07-1",
+      "title": "即使…也: even if",
+      "words": [
+        "担心",
+        "竟然",
+        "安",
+        "怀疑",
+        "兴奋",
+        "表情",
+        "激动",
+        "无聊",
+        "刺激",
+        "烦",
+        "失望",
+        "微笑"
+      ],
+      "drills": [
+        {
+          "items": [
+            "ex-g-jishi-01",
+            "ex-g-jishi-02",
+            "ex-g-jishi-03",
+            "ex-g-jishi-04",
+            "ex-g-jishi-05"
+          ]
+        },
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ],
+      "article": "g-jishi"
+    },
+    {
+      "id": "l4-07-2",
+      "title": "Emotions: 放松、自信、摸…",
+      "words": [
+        "放松",
+        "自信",
+        "摸",
+        "冷静",
+        "勇气",
+        "平静",
+        "投诉",
+        "喜爱",
+        "乐趣",
+        "亲密",
+        "着急",
+        "吃惊"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-07-3",
+      "title": "Core words: 典型、结论、清醒…",
+      "words": [
+        "典型",
+        "结论",
+        "清醒",
+        "总之",
+        "地面",
+        "纯",
+        "稳",
+        "统一",
+        "腰",
+        "运用",
+        "逐渐",
+        "酸",
+        "沉默",
+        "独特",
+        "遇见",
+        "折"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-07-4",
+      "title": "Core words: 模型、隔、宽…",
+      "words": [
+        "模型",
+        "隔",
+        "宽",
+        "统计",
+        "事物",
+        "相反",
+        "帽子",
+        "战胜",
+        "过分",
+        "密",
+        "反而",
+        "培训",
+        "独自",
+        "扩大",
+        "此外",
+        "盐"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-07-5",
+      "title": "Core words: 迟到、怀念、假如…",
+      "words": [
+        "迟到",
+        "怀念",
+        "假如",
+        "改善",
+        "晒",
+        "减",
+        "引导",
+        "约会",
+        "末",
+        "形势",
+        "受不了",
+        "厚",
+        "堵",
+        "轻易"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-07-6",
+      "title": "Emotions: 同情、误会、暗示…",
+      "words": [
+        "同情",
+        "误会",
+        "暗示",
+        "密切",
+        "疑问",
+        "影子",
+        "含义",
+        "得意",
+        "台阶",
+        "爱国",
+        "圆满"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    },
+    {
+      "items": [
+        "ex-g-jishi-01",
+        "ex-g-jishi-02",
+        "ex-g-jishi-03",
+        "ex-g-jishi-04"
+      ]
+    }
+  ]
+}

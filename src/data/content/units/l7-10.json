@@ -1,0 +1,241 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l7-10",
+  "level": "L7",
+  "number": 10,
+  "title": "Literature: feelings and moods",
+  "zh": "感情",
+  "py": "gǎn qíng",
+  "theme": "Emotion, longing and sorrow",
+  "lessons": [
+    {
+      "id": "l7-10-1",
+      "title": "Literature: 恐怖、眼神、尴尬…",
+      "words": [
+        "恐怖",
+        "眼神",
+        "尴尬",
+        "惊讶",
+        "奇迹",
+        "恐惧",
+        "寂寞",
+        "独",
+        "感激",
+        "折磨",
+        "诱惑",
+        "情人",
+        "烦恼",
+        "嫉妒",
+        "欲望",
+        "祈祷",
+        "羡慕",
+        "保佑",
+        "挣扎",
+        "温馨"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-10-2",
+      "title": "Literature: 视觉、视线、焦虑…",
+      "words": [
+        "视觉",
+        "视线",
+        "焦虑",
+        "悲哀",
+        "欢呼",
+        "哭泣",
+        "感恩",
+        "梦幻",
+        "压抑",
+        "盼",
+        "回想",
+        "害羞",
+        "何况",
+        "傲",
+        "流泪",
+        "人情",
+        "恐慌",
+        "伤感",
+        "仇恨",
+        "仇"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-10-3",
+      "title": "Literature: 喜悦、惊奇、抑郁…",
+      "words": [
+        "喜悦",
+        "惊奇",
+        "抑郁",
+        "宠",
+        "向往",
+        "心声",
+        "光彩",
+        "别扭",
+        "反感",
+        "操心",
+        "失恋",
+        "悲痛",
+        "深情",
+        "可耻",
+        "忧虑",
+        "讨好",
+        "贪",
+        "牵挂",
+        "忍心",
+        "满怀"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-10-4",
+      "title": "Literature: 亲热、恨不得、畏惧…",
+      "words": [
+        "亲热",
+        "恨不得",
+        "畏惧",
+        "有望",
+        "惭愧",
+        "惊慌",
+        "恩怨",
+        "拼搏",
+        "美满",
+        "仪表",
+        "主人公",
+        "别看",
+        "欢快",
+        "游览",
+        "妖怪",
+        "人道",
+        "一眼",
+        "铭记",
+        "奢望",
+        "风趣"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-10-5",
+      "title": "Literature: 厌烦、正视、新奇…",
+      "words": [
+        "厌烦",
+        "正视",
+        "新奇",
+        "呵护",
+        "欣喜",
+        "妒忌",
+        "身躯",
+        "羞愧",
+        "小看",
+        "光泽",
+        "忌",
+        "寻觅",
+        "亲情",
+        "心胸",
+        "悼念",
+        "美化",
+        "厚道",
+        "肩负",
+        "安逸",
+        "惋惜"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    }
+  ]
+}

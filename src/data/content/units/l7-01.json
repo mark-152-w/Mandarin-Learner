@@ -1,0 +1,241 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l7-01",
+  "level": "L7",
+  "number": 1,
+  "title": "News: politics and society",
+  "zh": "政治和社会",
+  "py": "zhèng zhì hé shè huì",
+  "theme": "Government, policy and public life",
+  "lessons": [
+    {
+      "id": "l7-01-1",
+      "title": "News: 同志、委员会、制…",
+      "words": [
+        "同志",
+        "委员会",
+        "制",
+        "主义",
+        "官员",
+        "执法",
+        "诉讼",
+        "联邦",
+        "改革开放",
+        "荣誉",
+        "财务",
+        "行政",
+        "评委",
+        "勋章",
+        "财政",
+        "民众",
+        "议员",
+        "事务",
+        "体系",
+        "候选人"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-01-2",
+      "title": "News: 帝国、宪法、提名…",
+      "words": [
+        "帝国",
+        "宪法",
+        "提名",
+        "竞选",
+        "使命",
+        "议会",
+        "权威",
+        "狂欢",
+        "皇后",
+        "工会",
+        "陈述",
+        "平民",
+        "说道",
+        "公积金",
+        "爵士",
+        "贵族",
+        "组建",
+        "任命",
+        "社交",
+        "体制"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-01-3",
+      "title": "News: 委员、王国、社会主义…",
+      "words": [
+        "委员",
+        "王国",
+        "社会主义",
+        "宣言",
+        "民办",
+        "小人",
+        "表决",
+        "董事",
+        "国防",
+        "公关",
+        "内阁",
+        "裁决",
+        "低下",
+        "元首",
+        "阶级",
+        "公务",
+        "选民",
+        "资本主义",
+        "舆论",
+        "价值观"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-01-4",
+      "title": "News: 公益、医务、大选…",
+      "words": [
+        "公益",
+        "医务",
+        "大选",
+        "阶层",
+        "阵营",
+        "古人",
+        "还原",
+        "重量级",
+        "裁定",
+        "公款",
+        "君子",
+        "职权",
+        "身价",
+        "表彰",
+        "电网",
+        "缘分",
+        "逃亡",
+        "皇室",
+        "解雇",
+        "公共场所"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-01-5",
+      "title": "News: 媳妇、奖牌、发电机…",
+      "words": [
+        "媳妇",
+        "奖牌",
+        "发电机",
+        "世界级",
+        "当众",
+        "民用",
+        "公益性",
+        "书记",
+        "国有",
+        "刑法",
+        "体质",
+        "岳父",
+        "应酬",
+        "上流",
+        "公用",
+        "公墓",
+        "公立",
+        "口碑",
+        "团员",
+        "干事"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    }
+  ]
+}

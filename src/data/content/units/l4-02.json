@@ -1,0 +1,297 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l4-02",
+  "level": "L4",
+  "number": 2,
+  "title": "Work life",
+  "zh": "工作",
+  "py": "gōng zuò",
+  "theme": "Jobs, colleagues and the office",
+  "lessons": [
+    {
+      "id": "l4-02-1",
+      "title": "Work life: 局、项目、总统…",
+      "words": [
+        "局",
+        "项目",
+        "总统",
+        "申请",
+        "合同",
+        "采访",
+        "材料",
+        "企业",
+        "主席",
+        "行业",
+        "大会",
+        "分手",
+        "操作",
+        "伙伴"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-02-2",
+      "title": "Core words: 未来、看来、包括…",
+      "words": [
+        "未来",
+        "看来",
+        "包括",
+        "项",
+        "底",
+        "不管",
+        "解释",
+        "之一",
+        "梦",
+        "非",
+        "似乎",
+        "应",
+        "几乎"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-02-3",
+      "title": "Core words: 位置、方、参与…",
+      "words": [
+        "位置",
+        "方",
+        "参与",
+        "而是",
+        "王",
+        "加入",
+        "遇到",
+        "轮",
+        "地址",
+        "无论",
+        "投",
+        "于是",
+        "心理"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-02-4",
+      "title": "Core words: 根、停下、亲爱…",
+      "words": [
+        "根",
+        "停下",
+        "亲爱",
+        "引起",
+        "共",
+        "或许",
+        "抱",
+        "导致",
+        "反",
+        "冲",
+        "期待",
+        "承认",
+        "怪"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-02-5",
+      "title": "Work life: 义务、负担、面试…",
+      "words": [
+        "义务",
+        "负担",
+        "面试",
+        "担任",
+        "会计",
+        "秘书",
+        "失业",
+        "待遇",
+        "办事",
+        "效率",
+        "著作",
+        "总理",
+        "期限",
+        "商务"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-02-6",
+      "title": "Work life: 加班、营业、准时…",
+      "words": [
+        "加班",
+        "营业",
+        "准时",
+        "促进",
+        "按时",
+        "个体",
+        "中介",
+        "实用",
+        "用途",
+        "促销",
+        "晚点",
+        "邮局",
+        "制订",
+        "填空"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

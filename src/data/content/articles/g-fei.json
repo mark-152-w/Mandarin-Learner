@@ -1,0 +1,58 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "g-fei",
+  "level": "L6",
+  "title": "非…不可: must",
+  "zh": "非不可",
+  "py": "fēi bù kě",
+  "summary": "**{{zh:非|fēi}}** A **{{zh:不可|bù kě}}** is a strong *must*: *nothing but A will do.* It is two negatives in one: not-A is not allowed. {{zh:不行|bù xíng}} is the spoken alternative to 不可.",
+  "tags": [
+    "g.fei"
+  ],
+  "sections": [
+    {
+      "heading": "非 + verb/noun + 不可",
+      "body": "Place the required action or person between 非 and 不可. Add 要 for extra force: {{zh:非要…不可|fēi yào bù kě}}.",
+      "pattern": "非 + A + 不可/不行",
+      "examples": [
+        {
+          "zh": "你非去不可。",
+          "py": "nǐ fēi qù bù kě",
+          "en": "You absolutely must go."
+        },
+        {
+          "zh": "病这么重，非住院不可。",
+          "py": "bìng zhè me zhòng fēi zhù yuàn bù kě",
+          "en": "The illness is so serious that he has to go into hospital."
+        },
+        {
+          "zh": "明天考试，我今天非复习不可。",
+          "py": "míng tiān kǎo shì wǒ jīn tiān fēi fù xí bù kě",
+          "en": "The exam is tomorrow, so I have to revise today."
+        },
+        {
+          "zh": "他非要买那辆车不可。",
+          "py": "tā fēi yào mǎi nà liàng chē bù kě",
+          "en": "He insists on buying that car."
+        },
+        {
+          "zh": "想学好汉语，非多练习不可。",
+          "py": "xiǎng xué hǎo Hàn yǔ fēi duō liàn xí bù kě",
+          "en": "If you want to learn Chinese well, you simply have to practise a lot."
+        }
+      ]
+    },
+    {
+      "heading": "With a person",
+      "body": "非 + person + 不可 means *only that person will do*: {{zh:这件事非他不可|zhè jiàn shì fēi tā bù kě}}.",
+      "examples": [
+        {
+          "zh": "这件事非他不可。",
+          "py": "zhè jiàn shì fēi tā bù kě",
+          "en": "Nobody but him can do this."
+        }
+      ]
+    }
+  ],
+  "review": true
+}

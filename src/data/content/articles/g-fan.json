@@ -1,0 +1,59 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "g-fan",
+  "level": "L5",
+  "title": "不但不…反而…: the opposite happens",
+  "zh": "不但不反而",
+  "py": "bù dàn bù fǎn ér",
+  "summary": "**{{zh:反而|fǎn ér}}** says the result is the opposite of what you would expect, and often goes with **不但不 / 不但没**: {{zh:他不但没生气，反而笑了|tā bù dàn méi shēng qì fǎn ér xiào le}} *not only did he not get angry, he laughed*.",
+  "tags": [
+    "g.fan"
+  ],
+  "sections": [
+    {
+      "heading": "不但不/没…，反而…",
+      "body": "The first clause says what should have happened did not. 反而 is an adverb, so it sits after the subject, before the verb.",
+      "pattern": "不但 + 不/没 + verb，(subject) + 反而 + …",
+      "examples": [
+        {
+          "zh": "吃了药，他的病不但没好，反而更重了。",
+          "py": "chī le yào tā de bìng bù dàn méi hǎo fǎn ér gèng zhòng le",
+          "en": "After taking the medicine, he did not get better; he got worse."
+        },
+        {
+          "zh": "我不但没生气，反而觉得很好笑。",
+          "py": "wǒ bù dàn méi shēng qì fǎn ér jué de hěn hǎo xiào",
+          "en": "Far from being angry, I found it funny."
+        },
+        {
+          "zh": "路修好了，车反而更多了。",
+          "py": "lù xiū hǎo le chē fǎn ér gèng duō le",
+          "en": "The road was repaired, but there are more cars, not fewer."
+        },
+        {
+          "zh": "他不但不感谢我，反而怪我。",
+          "py": "tā bù dàn bù gǎn xiè wǒ fǎn ér guài wǒ",
+          "en": "Not only did he not thank me, he blamed me."
+        },
+        {
+          "zh": "下雨以后，天气不但没变凉，反而更热了。",
+          "py": "xià yǔ yǐ hòu tiān qì bù dàn méi biàn liáng fǎn ér gèng rè le",
+          "en": "After the rain it didn't get cooler; it got hotter."
+        }
+      ]
+    },
+    {
+      "heading": "Not the same as 不但…而且…",
+      "body": "不但…而且… adds a second thing in the same direction: {{zh:他不但会说英语，而且会说日语|tā bù dàn huì shuō Yīng yǔ ér qiě huì shuō Rì yǔ}}. 而且 is a conjunction and cannot sit between the subject and the verb as 反而 does.",
+      "pattern": "不但 + A，而且 + B",
+      "examples": [
+        {
+          "zh": "他不但会说英语，而且会说日语。",
+          "py": "tā bù dàn huì shuō Yīng yǔ ér qiě huì shuō Rì yǔ",
+          "en": "He can speak not only English but also Japanese."
+        }
+      ]
+    }
+  ],
+  "review": true
+}

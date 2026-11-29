@@ -1,0 +1,3152 @@
+{
+ "$schema": "../../../../schemas/story.schema.json",
+ "id": "lit-07-kongyiji-2",
+ "kind": "literature",
+ "level": "L7",
+ "title": {
+  "zh": "孔乙己（下）",
+  "py": "Kǒng Yǐ jǐ xià",
+  "en": "Kong Yiji (2)"
+ },
+ "names": {
+  "孔乙己": "Kǒng Yǐ jǐ",
+  "丁举人": "Dīng jǔ rén",
+  "端午": "Duān wǔ"
+ },
+ "source": {
+  "author": {
+   "zh": "鲁迅",
+   "en": "Lu Xun (1881–1936)"
+  },
+  "about": "The second half of Lu Xun's story (1919). Some months later the owner notices that Kong Yiji still owes nineteen coppers. The tavern's gossip tells what happened to him, and he comes back once more. Notice how the drinkers' dialogue runs in short, flat lines with no comment from the narrator; the cruelty is left for the reader to feel. A 举人 was a provincial graduate, two examination levels above the 秀才 Kong Yiji never became.",
+  "published": "《新青年》 6.4, 1919; collected in 《吶喊》 (1923)",
+  "edition": "transcribed from the 1938 《魯迅全集》 vol. 1 (scan 魯迅全集01_(1948).pdf), an unannotated reprint",
+  "url": "https://zh.wikisource.org/w/index.php?oldid=2605389"
+ },
+ "sentences": [
+  {
+   "para": true,
+   "en": "One day, two or three days before the Mid-Autumn Festival, the owner was slowly making up his accounts when he took down the board and said suddenly: \"Kong Yiji hasn't been in for a long time. He still owes nineteen coppers!\"",
+   "tokens": [
+    {
+     "t": "有",
+     "py": "yǒu",
+     "w": "有"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "天",
+     "py": "tiān",
+     "w": "天"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "大约",
+     "py": "dà yuē",
+     "w": "大约"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "中秋",
+     "py": "Zhōng qiū",
+     "g": "the Mid-autumn festival, the traditional moon-viewing festival on the 15th of the 8th lunar month"
+    },
+    {
+     "t": "前",
+     "py": "qián",
+     "w": "前"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "两",
+     "py": "liǎng",
+     "w": "两"
+    },
+    {
+     "t": "三",
+     "py": "sān",
+     "w": "三"
+    },
+    {
+     "t": "天",
+     "py": "tiān",
+     "w": "天"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "掌柜",
+     "py": "zhǎng guì",
+     "g": "shopkeeper"
+    },
+    {
+     "t": "正在",
+     "py": "zhèng zài",
+     "w": "正在"
+    },
+    {
+     "t": "慢慢",
+     "py": "màn màn",
+     "w": "慢慢"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "结",
+     "py": "jié",
+     "w": "结"
+    },
+    {
+     "t": "帐",
+     "py": "zhàng",
+     "g": "accounts (= 账)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "取",
+     "py": "qǔ",
+     "w": "取"
+    },
+    {
+     "t": "下",
+     "py": "xià",
+     "w": "下"
+    },
+    {
+     "t": "粉板",
+     "py": "fěn bǎn",
+     "g": "blackboard"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "忽然",
+     "py": "hū rán",
+     "w": "忽然"
+    },
+    {
+     "t": "说",
+     "py": "shuō",
+     "w": "说"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "孔乙己",
+     "py": "Kǒng Yǐ jǐ",
+     "name": true
+    },
+    {
+     "t": "长久",
+     "py": "cháng jiǔ",
+     "w": "长久"
+    },
+    {
+     "t": "没有",
+     "py": "méi yǒu",
+     "w": "没有"
+    },
+    {
+     "t": "来",
+     "py": "lái",
+     "w": "来"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "还",
+     "py": "hái",
+     "w": "还"
+    },
+    {
+     "t": "欠",
+     "py": "qiàn",
+     "w": "欠"
+    },
+    {
+     "t": "十九",
+     "py": "shí jiǔ",
+     "g": "nineteen"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "钱",
+     "py": "qián",
+     "w": "钱"
+    },
+    {
+     "t": "呢",
+     "py": "ne",
+     "w": "呢"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "en": "Only then did I realise too that he really hadn't come for a long time.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "才",
+     "py": "cái",
+     "w": "才"
+    },
+    {
+     "t": "也",
+     "py": "yě",
+     "w": "也"
+    },
+    {
+     "t": "觉得",
+     "py": "jué de",
+     "w": "觉得"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "的确",
+     "py": "dí què",
+     "w": "的确"
+    },
+    {
+     "t": "长久",
+     "py": "cháng jiǔ",
+     "w": "长久"
+    },
+    {
+     "t": "没有",
+     "py": "méi yǒu",
+     "w": "没有"
+    },
+    {
+     "t": "来",
+     "py": "lái",
+     "w": "来"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "One of the drinkers said: \"How could he come? … They've broken his legs.\"",
+   "tokens": [
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "喝酒",
+     "py": "hē jiǔ",
+     "g": "to drink (alcohol)"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "人",
+     "py": "rén",
+     "w": "人"
+    },
+    {
+     "t": "说道",
+     "py": "shuō dào",
+     "w": "说道"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "怎么",
+     "py": "zěn me",
+     "w": "怎么"
+    },
+    {
+     "t": "会",
+     "py": "huì",
+     "w": "会"
+    },
+    {
+     "t": "来",
+     "py": "lái",
+     "w": "来"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "…"
+    },
+    {
+     "t": "…"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "打",
+     "py": "dǎ",
+     "w": "打"
+    },
+    {
+     "t": "折",
+     "py": "zhé",
+     "w": "折",
+     "g": "to break"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "腿",
+     "py": "tuǐ",
+     "w": "腿"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "en": "The owner said: \"Oh!\"",
+   "tokens": [
+    {
+     "t": "掌柜",
+     "py": "zhǎng guì",
+     "g": "shopkeeper"
+    },
+    {
+     "t": "说",
+     "py": "shuō",
+     "w": "说"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "哦",
+     "py": "ò",
+     "w": "哦"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "en": "\"He kept on stealing. This time he lost his head and went and stole from Mr Ding the provincial graduate. Things from that house: can you steal those?\"",
+   "tokens": [
+    {
+     "t": "“"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "总",
+     "py": "zǒng",
+     "w": "总"
+    },
+    {
+     "t": "仍旧",
+     "py": "réng jiù",
+     "w": "仍旧"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "偷",
+     "py": "tōu",
+     "w": "偷"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "这",
+     "py": "zhè",
+     "w": "这"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "回",
+     "py": "huí",
+     "w": "回"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "自己",
+     "py": "zì jǐ",
+     "w": "自己"
+    },
+    {
+     "t": "发昏",
+     "py": "fā hūn",
+     "g": "to lose one's head"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "竟",
+     "py": "jìng",
+     "w": "竟"
+    },
+    {
+     "t": "偷",
+     "py": "tōu",
+     "w": "偷"
+    },
+    {
+     "t": "到",
+     "py": "dào",
+     "w": "到"
+    },
+    {
+     "t": "丁举人",
+     "py": "Dīng jǔ rén",
+     "name": true
+    },
+    {
+     "t": "家里",
+     "py": "jiā lǐ",
+     "w": "家里"
+    },
+    {
+     "t": "去",
+     "py": "qù",
+     "w": "去"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "家",
+     "py": "jiā",
+     "w": "家"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "东西",
+     "py": "dōng xi",
+     "w": "东西"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "偷",
+     "py": "tōu",
+     "w": "偷"
+    },
+    {
+     "t": "得",
+     "py": "de",
+     "w": "得"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "么",
+     "py": "ma",
+     "g": "exclamatory final particle"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "en": "\"What happened then?\"",
+   "tokens": [
+    {
+     "t": "“"
+    },
+    {
+     "t": "后来",
+     "py": "hòu lái",
+     "w": "后来"
+    },
+    {
+     "t": "怎么样",
+     "py": "zěn me yàng",
+     "w": "怎么样"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "en": "\"What do you think? First he had to write a confession, then they beat him, beat him most of the night, and then broke his legs.\"",
+   "tokens": [
+    {
+     "t": "“"
+    },
+    {
+     "t": "怎么样",
+     "py": "zěn me yàng",
+     "w": "怎么样"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "先",
+     "py": "xiān",
+     "w": "先"
+    },
+    {
+     "t": "写",
+     "py": "xiě",
+     "w": "写"
+    },
+    {
+     "t": "服辩",
+     "py": "fú biàn",
+     "g": "written confession"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "后来",
+     "py": "hòu lái",
+     "w": "后来"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "打",
+     "py": "dǎ",
+     "w": "打"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "打",
+     "py": "dǎ",
+     "w": "打"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "大半夜",
+     "py": "dà bàn yè",
+     "g": "the middle of the night"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "再",
+     "py": "zài",
+     "w": "再"
+    },
+    {
+     "t": "打",
+     "py": "dǎ",
+     "w": "打"
+    },
+    {
+     "t": "折",
+     "py": "zhé",
+     "w": "折",
+     "g": "to break"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "腿",
+     "py": "tuǐ",
+     "w": "腿"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "en": "\"And then?\"",
+   "tokens": [
+    {
+     "t": "“"
+    },
+    {
+     "t": "后来",
+     "py": "hòu lái",
+     "w": "后来"
+    },
+    {
+     "t": "呢",
+     "py": "ne",
+     "w": "呢"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "en": "\"Then his legs were broken.\"",
+   "tokens": [
+    {
+     "t": "“"
+    },
+    {
+     "t": "后来",
+     "py": "hòu lái",
+     "w": "后来"
+    },
+    {
+     "t": "打",
+     "py": "dǎ",
+     "w": "打"
+    },
+    {
+     "t": "折",
+     "py": "zhé",
+     "w": "折",
+     "g": "to break"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "腿",
+     "py": "tuǐ",
+     "w": "腿"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "en": "\"And after they broke them?\"",
+   "tokens": [
+    {
+     "t": "“"
+    },
+    {
+     "t": "打",
+     "py": "dǎ",
+     "w": "打"
+    },
+    {
+     "t": "折",
+     "py": "zhé",
+     "w": "折",
+     "g": "to break"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "怎样",
+     "py": "zěn yàng",
+     "w": "怎样"
+    },
+    {
+     "t": "呢",
+     "py": "ne",
+     "w": "呢"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "en": "\"After? … Who knows? Maybe he's dead.\"",
+   "tokens": [
+    {
+     "t": "“"
+    },
+    {
+     "t": "怎样",
+     "py": "zěn yàng",
+     "w": "怎样"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "…"
+    },
+    {
+     "t": "…"
+    },
+    {
+     "t": "谁",
+     "py": "shéi",
+     "w": "谁"
+    },
+    {
+     "t": "晓得",
+     "py": "xiǎo de",
+     "w": "晓得"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "许",
+     "py": "xǔ",
+     "w": "许",
+     "g": "perhaps"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "死",
+     "py": "sǐ",
+     "w": "死"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "en": "The owner asked no more, and went on slowly doing his accounts.",
+   "tokens": [
+    {
+     "t": "掌柜",
+     "py": "zhǎng guì",
+     "g": "shopkeeper"
+    },
+    {
+     "t": "也",
+     "py": "yě",
+     "w": "也"
+    },
+    {
+     "t": "不再",
+     "py": "bù zài",
+     "w": "不再"
+    },
+    {
+     "t": "问",
+     "py": "wèn",
+     "w": "问"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "仍然",
+     "py": "réng rán",
+     "w": "仍然"
+    },
+    {
+     "t": "慢慢",
+     "py": "màn màn",
+     "w": "慢慢"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "算",
+     "py": "suàn",
+     "w": "算"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "帐",
+     "py": "zhàng",
+     "g": "accounts (= 账)"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "After the Mid-Autumn Festival the autumn wind grew colder by the day, and it was nearly the start of winter; though I sat by the fire all day, I had to wear a padded jacket.",
+   "tokens": [
+    {
+     "t": "中秋",
+     "py": "Zhōng qiū",
+     "g": "the Mid-autumn festival, the traditional moon-viewing festival on the 15th of the 8th lunar month"
+    },
+    {
+     "t": "过后",
+     "py": "guò hòu",
+     "w": "过后"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "秋",
+     "py": "qiū",
+     "g": "autumn"
+    },
+    {
+     "t": "风",
+     "py": "fēng",
+     "w": "风"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "天",
+     "py": "tiān",
+     "w": "天"
+    },
+    {
+     "t": "凉",
+     "py": "liáng",
+     "w": "凉"
+    },
+    {
+     "t": "比",
+     "py": "bǐ",
+     "w": "比"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "天",
+     "py": "tiān",
+     "w": "天"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "看",
+     "py": "kàn",
+     "w": "看"
+    },
+    {
+     "t": "看",
+     "py": "kàn",
+     "w": "看"
+    },
+    {
+     "t": "将近",
+     "py": "jiāng jìn",
+     "w": "将近"
+    },
+    {
+     "t": "初冬",
+     "py": "chū dōng",
+     "g": "early winter"
+    },
+    {
+     "t": "；"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "整天",
+     "py": "zhěng tiān",
+     "w": "整天"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "靠",
+     "py": "kào",
+     "w": "靠"
+    },
+    {
+     "t": "着",
+     "py": "zhe",
+     "w": "着"
+    },
+    {
+     "t": "火",
+     "py": "huǒ",
+     "w": "火"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "也",
+     "py": "yě",
+     "w": "也"
+    },
+    {
+     "t": "须",
+     "py": "xū",
+     "w": "须"
+    },
+    {
+     "t": "穿上",
+     "py": "chuān shang",
+     "w": "穿上"
+    },
+    {
+     "t": "棉袄",
+     "py": "mián ǎo",
+     "g": "cotton-padded jacket"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "One afternoon there were no customers, and I was sitting with my eyes closed.",
+   "tokens": [
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "天",
+     "py": "tiān",
+     "w": "天"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "下半天",
+     "py": "xià bàn tiān",
+     "g": "afternoon"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "没有",
+     "py": "méi yǒu",
+     "w": "没有"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "顾客",
+     "py": "gù kè",
+     "w": "顾客"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "正",
+     "py": "zhèng",
+     "w": "正"
+    },
+    {
+     "t": "合",
+     "py": "hé",
+     "w": "合"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "眼",
+     "py": "yǎn",
+     "w": "眼"
+    },
+    {
+     "t": "坐",
+     "py": "zuò",
+     "w": "坐"
+    },
+    {
+     "t": "着",
+     "py": "zhe",
+     "w": "着"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "Suddenly I heard a voice: \"Warm a bowl of wine.\"",
+   "tokens": [
+    {
+     "t": "忽然",
+     "py": "hū rán",
+     "w": "忽然"
+    },
+    {
+     "t": "间",
+     "py": "jiān",
+     "w": "间"
+    },
+    {
+     "t": "听",
+     "py": "tīng",
+     "w": "听"
+    },
+    {
+     "t": "得",
+     "py": "de",
+     "w": "得"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "声音",
+     "py": "shēng yīn",
+     "w": "声音"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "温",
+     "py": "wēn",
+     "g": "warm; lukewarm"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "碗",
+     "py": "wǎn",
+     "w": "碗"
+    },
+    {
+     "t": "酒",
+     "py": "jiǔ",
+     "w": "酒"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "en": "The voice was very low, but it sounded familiar.",
+   "tokens": [
+    {
+     "t": "这",
+     "py": "zhè",
+     "w": "这"
+    },
+    {
+     "t": "声音",
+     "py": "shēng yīn",
+     "w": "声音"
+    },
+    {
+     "t": "虽然",
+     "py": "suī rán",
+     "w": "虽然"
+    },
+    {
+     "t": "极",
+     "py": "jí",
+     "w": "极"
+    },
+    {
+     "t": "低",
+     "py": "dī",
+     "w": "低"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "却",
+     "py": "què",
+     "w": "却"
+    },
+    {
+     "t": "很",
+     "py": "hěn",
+     "w": "很"
+    },
+    {
+     "t": "耳熟",
+     "py": "ěr shú",
+     "g": "to sound familiar"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "When I looked, there was nobody there.",
+   "tokens": [
+    {
+     "t": "看",
+     "py": "kàn",
+     "w": "看"
+    },
+    {
+     "t": "时",
+     "py": "shí",
+     "w": "时"
+    },
+    {
+     "t": "又",
+     "py": "yòu",
+     "w": "又"
+    },
+    {
+     "t": "全",
+     "py": "quán",
+     "w": "全"
+    },
+    {
+     "t": "没有",
+     "py": "méi yǒu",
+     "w": "没有"
+    },
+    {
+     "t": "人",
+     "py": "rén",
+     "w": "人"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "I stood up and looked out: there was Kong Yiji, sitting below the counter facing the threshold.",
+   "tokens": [
+    {
+     "t": "站起来",
+     "py": "zhàn qǐ lai",
+     "g": "to stand up"
+    },
+    {
+     "t": "向外",
+     "py": "xiàng wài",
+     "g": "outward"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "望",
+     "py": "wàng",
+     "w": "望"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "那",
+     "py": "nà",
+     "w": "那"
+    },
+    {
+     "t": "孔乙己",
+     "py": "Kǒng Yǐ jǐ",
+     "name": true
+    },
+    {
+     "t": "便",
+     "py": "biàn",
+     "w": "便"
+    },
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "柜台",
+     "py": "guì tái",
+     "w": "柜台"
+    },
+    {
+     "t": "下",
+     "py": "xià",
+     "w": "下"
+    },
+    {
+     "t": "对",
+     "py": "duì",
+     "w": "对"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "门槛",
+     "py": "mén kǎn",
+     "w": "门槛"
+    },
+    {
+     "t": "坐",
+     "py": "zuò",
+     "w": "坐"
+    },
+    {
+     "t": "着",
+     "py": "zhe",
+     "w": "着"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "His face was dark and thin, a wreck of what it had been. He wore a ragged lined jacket and sat cross-legged on a rush mat, which was tied over his shoulders with a straw rope. When he saw me he said again: \"Warm a bowl of wine.\"",
+   "tokens": [
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "脸",
+     "py": "liǎn",
+     "w": "脸"
+    },
+    {
+     "t": "上",
+     "py": "shàng",
+     "w": "上"
+    },
+    {
+     "t": "黑",
+     "py": "hēi",
+     "w": "黑"
+    },
+    {
+     "t": "而且",
+     "py": "ér qiě",
+     "w": "而且"
+    },
+    {
+     "t": "瘦",
+     "py": "shòu",
+     "w": "瘦"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "已经",
+     "py": "yǐ jīng",
+     "w": "已经"
+    },
+    {
+     "t": "不成样子",
+     "py": "bù chéng yàng zi",
+     "g": "shapeless"
+    },
+    {
+     "t": "；"
+    },
+    {
+     "t": "穿",
+     "py": "chuān",
+     "w": "穿"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "件",
+     "py": "jiàn",
+     "w": "件"
+    },
+    {
+     "t": "破",
+     "py": "pò",
+     "w": "破"
+    },
+    {
+     "t": "夹袄",
+     "py": "jiá ǎo",
+     "g": "lined jacket"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "盘",
+     "py": "pán",
+     "w": "盘"
+    },
+    {
+     "t": "着",
+     "py": "zhe",
+     "w": "着"
+    },
+    {
+     "t": "两",
+     "py": "liǎng",
+     "w": "两"
+    },
+    {
+     "t": "腿",
+     "py": "tuǐ",
+     "w": "腿"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "下面",
+     "py": "xià miàn",
+     "w": "下面"
+    },
+    {
+     "t": "垫",
+     "py": "diàn",
+     "w": "垫"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "蒲包",
+     "py": "pú bāo",
+     "g": "cattail bag"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "用",
+     "py": "yòng",
+     "w": "用"
+    },
+    {
+     "t": "草",
+     "py": "cǎo",
+     "w": "草"
+    },
+    {
+     "t": "绳",
+     "py": "shéng",
+     "g": "rope"
+    },
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "肩",
+     "py": "jiān",
+     "w": "肩"
+    },
+    {
+     "t": "上",
+     "py": "shàng",
+     "w": "上"
+    },
+    {
+     "t": "挂住",
+     "py": "guà zhù",
+     "g": "to get caught (entangled)"
+    },
+    {
+     "t": "；"
+    },
+    {
+     "t": "见",
+     "py": "jiàn",
+     "w": "见"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "又",
+     "py": "yòu",
+     "w": "又"
+    },
+    {
+     "t": "说道",
+     "py": "shuō dào",
+     "w": "说道"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "温",
+     "py": "wēn",
+     "g": "warm; lukewarm"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "碗",
+     "py": "wǎn",
+     "w": "碗"
+    },
+    {
+     "t": "酒",
+     "py": "jiǔ",
+     "w": "酒"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "en": "The owner leaned out too, saying: \"Is that Kong Yiji? You still owe nineteen coppers!\"",
+   "tokens": [
+    {
+     "t": "掌柜",
+     "py": "zhǎng guì",
+     "g": "shopkeeper"
+    },
+    {
+     "t": "也",
+     "py": "yě",
+     "w": "也"
+    },
+    {
+     "t": "伸出",
+     "py": "shēn chū",
+     "g": "to extend"
+    },
+    {
+     "t": "头",
+     "py": "tóu",
+     "w": "头"
+    },
+    {
+     "t": "去",
+     "py": "qù",
+     "w": "去"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "一面",
+     "py": "yī miàn",
+     "w": "一面"
+    },
+    {
+     "t": "说",
+     "py": "shuō",
+     "w": "说"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "孔乙己",
+     "py": "Kǒng Yǐ jǐ",
+     "name": true
+    },
+    {
+     "t": "么",
+     "py": "ma",
+     "g": "exclamatory final particle"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "你",
+     "py": "nǐ",
+     "w": "你"
+    },
+    {
+     "t": "还",
+     "py": "hái",
+     "w": "还"
+    },
+    {
+     "t": "欠",
+     "py": "qiàn",
+     "w": "欠"
+    },
+    {
+     "t": "十九",
+     "py": "shí jiǔ",
+     "g": "nineteen"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "钱",
+     "py": "qián",
+     "w": "钱"
+    },
+    {
+     "t": "呢",
+     "py": "ne",
+     "w": "呢"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "en": "Kong Yiji looked up, very dejected, and answered: \"That… I'll pay it next time. This time it's cash, and the wine must be good.\"",
+   "tokens": [
+    {
+     "t": "孔乙己",
+     "py": "Kǒng Yǐ jǐ",
+     "name": true
+    },
+    {
+     "t": "很",
+     "py": "hěn",
+     "w": "很"
+    },
+    {
+     "t": "颓唐",
+     "py": "tuí táng",
+     "g": "dispirited"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "仰",
+     "py": "yǎng",
+     "w": "仰"
+    },
+    {
+     "t": "面",
+     "py": "miàn",
+     "w": "面"
+    },
+    {
+     "t": "答",
+     "py": "dá",
+     "w": "答"
+    },
+    {
+     "t": "道",
+     "py": "dào",
+     "w": "道"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "这",
+     "py": "zhè",
+     "w": "这"
+    },
+    {
+     "t": "…"
+    },
+    {
+     "t": "…"
+    },
+    {
+     "t": "下",
+     "py": "xià",
+     "w": "下"
+    },
+    {
+     "t": "回",
+     "py": "huí",
+     "w": "回"
+    },
+    {
+     "t": "还清",
+     "py": "huán qīng",
+     "g": "to pay back in full"
+    },
+    {
+     "t": "罢",
+     "py": "ba",
+     "g": "to stop"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "这",
+     "py": "zhè",
+     "w": "这"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "回",
+     "py": "huí",
+     "w": "回"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "现钱",
+     "py": "xiàn qián",
+     "g": "cash"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "酒",
+     "py": "jiǔ",
+     "w": "酒"
+    },
+    {
+     "t": "要",
+     "py": "yào",
+     "w": "要"
+    },
+    {
+     "t": "好",
+     "py": "hǎo",
+     "w": "好"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "en": "The owner, just as usual, said to him with a laugh: \"Kong Yiji, you've been stealing again!\"",
+   "tokens": [
+    {
+     "t": "掌柜",
+     "py": "zhǎng guì",
+     "g": "shopkeeper"
+    },
+    {
+     "t": "仍然",
+     "py": "réng rán",
+     "w": "仍然"
+    },
+    {
+     "t": "同",
+     "py": "tóng",
+     "w": "同"
+    },
+    {
+     "t": "平常",
+     "py": "píng cháng",
+     "w": "平常"
+    },
+    {
+     "t": "一样",
+     "py": "yī yàng",
+     "w": "一样"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "笑",
+     "py": "xiào",
+     "w": "笑"
+    },
+    {
+     "t": "着",
+     "py": "zhe",
+     "w": "着"
+    },
+    {
+     "t": "对",
+     "py": "duì",
+     "w": "对"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "说",
+     "py": "shuō",
+     "w": "说"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "孔乙己",
+     "py": "Kǒng Yǐ jǐ",
+     "name": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "你",
+     "py": "nǐ",
+     "w": "你"
+    },
+    {
+     "t": "又",
+     "py": "yòu",
+     "w": "又"
+    },
+    {
+     "t": "偷",
+     "py": "tōu",
+     "w": "偷"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "东西",
+     "py": "dōng xi",
+     "w": "东西"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "en": "But this time he didn't protest much, only said: \"Don't make fun of me!\"",
+   "tokens": [
+    {
+     "t": "但",
+     "py": "dàn",
+     "w": "但"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "这",
+     "py": "zhè",
+     "w": "这"
+    },
+    {
+     "t": "回",
+     "py": "huí",
+     "w": "回"
+    },
+    {
+     "t": "却",
+     "py": "què",
+     "w": "却"
+    },
+    {
+     "t": "不",
+     "py": "bù",
+     "w": "不"
+    },
+    {
+     "t": "十分",
+     "py": "shí fēn",
+     "w": "十分"
+    },
+    {
+     "t": "分辩",
+     "py": "fēn biàn",
+     "g": "to explain the facts"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "单",
+     "py": "dān",
+     "w": "单"
+    },
+    {
+     "t": "说",
+     "py": "shuō",
+     "w": "说"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "一",
+     "py": "yī",
+     "w": "一"
+    },
+    {
+     "t": "句",
+     "py": "jù",
+     "w": "句"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "不要",
+     "py": "bù yào",
+     "w": "不要"
+    },
+    {
+     "t": "取笑",
+     "py": "qǔ xiào",
+     "w": "取笑"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "en": "\"Make fun of you? If you weren't stealing, how did your legs get broken?\"",
+   "tokens": [
+    {
+     "t": "“"
+    },
+    {
+     "t": "取笑",
+     "py": "qǔ xiào",
+     "w": "取笑"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "要是",
+     "py": "yào shi",
+     "w": "要是"
+    },
+    {
+     "t": "不",
+     "py": "bù",
+     "w": "不"
+    },
+    {
+     "t": "偷",
+     "py": "tōu",
+     "w": "偷"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "怎么",
+     "py": "zěn me",
+     "w": "怎么"
+    },
+    {
+     "t": "会",
+     "py": "huì",
+     "w": "会"
+    },
+    {
+     "t": "打断",
+     "py": "dǎ duàn",
+     "w": "打断"
+    },
+    {
+     "t": "腿",
+     "py": "tuǐ",
+     "w": "腿"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "en": "Kong Yiji said in a low voice: \"Broke them falling, fell, fell…\" His eyes seemed to be begging the owner not to go on.",
+   "tokens": [
+    {
+     "t": "孔乙己",
+     "py": "Kǒng Yǐ jǐ",
+     "name": true
+    },
+    {
+     "t": "低声",
+     "py": "dī shēng",
+     "g": "in a low voice"
+    },
+    {
+     "t": "说道",
+     "py": "shuō dào",
+     "w": "说道"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "跌断",
+     "py": "diē duàn",
+     "g": "to fall and fracture (a leg, vertebra etc)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "跌",
+     "py": "diē",
+     "w": "跌"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "跌",
+     "py": "diē",
+     "w": "跌"
+    },
+    {
+     "t": "…"
+    },
+    {
+     "t": "…"
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "眼色",
+     "py": "yǎn sè",
+     "w": "眼色"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "很",
+     "py": "hěn",
+     "w": "很"
+    },
+    {
+     "t": "像",
+     "py": "xiàng",
+     "w": "像"
+    },
+    {
+     "t": "恳求",
+     "py": "kěn qiú",
+     "w": "恳求"
+    },
+    {
+     "t": "掌柜",
+     "py": "zhǎng guì",
+     "g": "shopkeeper"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "不要",
+     "py": "bù yào",
+     "w": "不要"
+    },
+    {
+     "t": "再",
+     "py": "zài",
+     "w": "再"
+    },
+    {
+     "t": "提",
+     "py": "tí",
+     "w": "提"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "By now a few people had gathered, and they all laughed, the owner too.",
+   "tokens": [
+    {
+     "t": "此时",
+     "py": "cǐ shí",
+     "w": "此时"
+    },
+    {
+     "t": "已经",
+     "py": "yǐ jīng",
+     "w": "已经"
+    },
+    {
+     "t": "聚集",
+     "py": "jù jí",
+     "w": "聚集"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "几",
+     "py": "jǐ",
+     "w": "几"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "人",
+     "py": "rén",
+     "w": "人"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "便",
+     "py": "biàn",
+     "w": "便"
+    },
+    {
+     "t": "和",
+     "py": "hé",
+     "w": "和"
+    },
+    {
+     "t": "掌柜",
+     "py": "zhǎng guì",
+     "g": "shopkeeper"
+    },
+    {
+     "t": "都",
+     "py": "dōu",
+     "w": "都"
+    },
+    {
+     "t": "笑",
+     "py": "xiào",
+     "w": "笑"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "I warmed the wine, carried it out and set it on the threshold.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "温",
+     "py": "wēn",
+     "g": "warm; lukewarm"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "酒",
+     "py": "jiǔ",
+     "w": "酒"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "端",
+     "py": "duān",
+     "w": "端"
+    },
+    {
+     "t": "出去",
+     "py": "chū qù",
+     "w": "出去"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "放",
+     "py": "fàng",
+     "w": "放"
+    },
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "门槛",
+     "py": "mén kǎn",
+     "w": "门槛"
+    },
+    {
+     "t": "上",
+     "py": "shàng",
+     "w": "上"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "He fished four big coppers out of his ragged pocket and put them in my hand; I saw his hands were covered in mud: he had come here walking on them.",
+   "tokens": [
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "从",
+     "py": "cóng",
+     "w": "从"
+    },
+    {
+     "t": "破",
+     "py": "pò",
+     "w": "破"
+    },
+    {
+     "t": "衣袋",
+     "py": "yī dài",
+     "g": "pocket (in a garment)"
+    },
+    {
+     "t": "里",
+     "py": "lǐ",
+     "w": "里"
+    },
+    {
+     "t": "摸",
+     "py": "mō",
+     "w": "摸"
+    },
+    {
+     "t": "出",
+     "py": "chū",
+     "w": "出"
+    },
+    {
+     "t": "四",
+     "py": "sì",
+     "w": "四"
+    },
+    {
+     "t": "文",
+     "py": "wén",
+     "w": "文"
+    },
+    {
+     "t": "大",
+     "py": "dà",
+     "w": "大"
+    },
+    {
+     "t": "钱",
+     "py": "qián",
+     "w": "钱"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "放",
+     "py": "fàng",
+     "w": "放"
+    },
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "手里",
+     "py": "shǒu lǐ",
+     "w": "手里"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "见",
+     "py": "jiàn",
+     "w": "见"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "满手",
+     "py": "mǎn shǒu",
+     "g": "handful"
+    },
+    {
+     "t": "是",
+     "py": "shì",
+     "w": "是"
+    },
+    {
+     "t": "泥",
+     "py": "ní",
+     "w": "泥"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "原来",
+     "py": "yuán lái",
+     "w": "原来"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "便",
+     "py": "biàn",
+     "w": "便"
+    },
+    {
+     "t": "用",
+     "py": "yòng",
+     "w": "用"
+    },
+    {
+     "t": "这",
+     "py": "zhè",
+     "w": "这"
+    },
+    {
+     "t": "手",
+     "py": "shǒu",
+     "w": "手"
+    },
+    {
+     "t": "走",
+     "py": "zǒu",
+     "w": "走"
+    },
+    {
+     "t": "来",
+     "py": "lái",
+     "w": "来"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "Soon he finished the wine and, amid the talk and laughter of the others, went slowly away, sitting, on his hands.",
+   "tokens": [
+    {
+     "t": "不一会",
+     "py": "bù yī huì",
+     "g": "soon"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "喝",
+     "py": "hē",
+     "w": "喝"
+    },
+    {
+     "t": "完",
+     "py": "wán",
+     "w": "完"
+    },
+    {
+     "t": "酒",
+     "py": "jiǔ",
+     "w": "酒"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "便",
+     "py": "biàn",
+     "w": "便"
+    },
+    {
+     "t": "又",
+     "py": "yòu",
+     "w": "又"
+    },
+    {
+     "t": "在",
+     "py": "zài",
+     "w": "在"
+    },
+    {
+     "t": "旁人",
+     "py": "páng rén",
+     "g": "other people"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "说",
+     "py": "shuō",
+     "w": "说"
+    },
+    {
+     "t": "笑声",
+     "py": "xiào shēng",
+     "w": "笑声"
+    },
+    {
+     "t": "中",
+     "py": "zhōng",
+     "w": "中"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "坐",
+     "py": "zuò",
+     "w": "坐"
+    },
+    {
+     "t": "着",
+     "py": "zhe",
+     "w": "着"
+    },
+    {
+     "t": "用",
+     "py": "yòng",
+     "w": "用"
+    },
+    {
+     "t": "这",
+     "py": "zhè",
+     "w": "这"
+    },
+    {
+     "t": "手",
+     "py": "shǒu",
+     "w": "手"
+    },
+    {
+     "t": "慢慢",
+     "py": "màn màn",
+     "w": "慢慢"
+    },
+    {
+     "t": "走",
+     "py": "zǒu",
+     "w": "走"
+    },
+    {
+     "t": "去",
+     "py": "qù",
+     "w": "去"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "After that, we didn't see Kong Yiji for a long time.",
+   "tokens": [
+    {
+     "t": "自此",
+     "py": "zì cǐ",
+     "g": "since then"
+    },
+    {
+     "t": "以后",
+     "py": "yǐ hòu",
+     "w": "以后"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "又",
+     "py": "yòu",
+     "w": "又"
+    },
+    {
+     "t": "长久",
+     "py": "cháng jiǔ",
+     "w": "长久"
+    },
+    {
+     "t": "没有",
+     "py": "méi yǒu",
+     "w": "没有"
+    },
+    {
+     "t": "看见",
+     "py": "kàn jiàn",
+     "w": "看见"
+    },
+    {
+     "t": "孔乙己",
+     "py": "Kǒng Yǐ jǐ",
+     "name": true
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "At the end of the year the owner took down the board and said: \"Kong Yiji still owes nineteen coppers!\"",
+   "tokens": [
+    {
+     "t": "到",
+     "py": "dào",
+     "w": "到"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "年关",
+     "py": "nián guān",
+     "g": "end of the year"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "掌柜",
+     "py": "zhǎng guì",
+     "g": "shopkeeper"
+    },
+    {
+     "t": "取",
+     "py": "qǔ",
+     "w": "取"
+    },
+    {
+     "t": "下",
+     "py": "xià",
+     "w": "下"
+    },
+    {
+     "t": "粉板",
+     "py": "fěn bǎn",
+     "g": "blackboard"
+    },
+    {
+     "t": "说",
+     "py": "shuō",
+     "w": "说"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "孔乙己",
+     "py": "Kǒng Yǐ jǐ",
+     "name": true
+    },
+    {
+     "t": "还",
+     "py": "hái",
+     "w": "还"
+    },
+    {
+     "t": "欠",
+     "py": "qiàn",
+     "w": "欠"
+    },
+    {
+     "t": "十九",
+     "py": "shí jiǔ",
+     "g": "nineteen"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "钱",
+     "py": "qián",
+     "w": "钱"
+    },
+    {
+     "t": "呢",
+     "py": "ne",
+     "w": "呢"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "en": "At the Dragon Boat Festival the next year he said again: \"Kong Yiji still owes nineteen coppers!\"",
+   "tokens": [
+    {
+     "t": "到",
+     "py": "dào",
+     "w": "到"
+    },
+    {
+     "t": "第二",
+     "py": "dì èr",
+     "w": "第二"
+    },
+    {
+     "t": "年",
+     "py": "nián",
+     "w": "年"
+    },
+    {
+     "t": "的",
+     "py": "de",
+     "w": "的"
+    },
+    {
+     "t": "端午",
+     "py": "Duān wǔ",
+     "name": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "又",
+     "py": "yòu",
+     "w": "又"
+    },
+    {
+     "t": "说",
+     "py": "shuō",
+     "w": "说"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "孔乙己",
+     "py": "Kǒng Yǐ jǐ",
+     "name": true
+    },
+    {
+     "t": "还",
+     "py": "hái",
+     "w": "还"
+    },
+    {
+     "t": "欠",
+     "py": "qiàn",
+     "w": "欠"
+    },
+    {
+     "t": "十九",
+     "py": "shí jiǔ",
+     "g": "nineteen"
+    },
+    {
+     "t": "个",
+     "py": "gè",
+     "w": "个"
+    },
+    {
+     "t": "钱",
+     "py": "qián",
+     "w": "钱"
+    },
+    {
+     "t": "呢",
+     "py": "ne",
+     "w": "呢"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "en": "But at the Mid-Autumn Festival he didn't say it, and when the year's end came round again we still hadn't seen him.",
+   "tokens": [
+    {
+     "t": "到",
+     "py": "dào",
+     "w": "到"
+    },
+    {
+     "t": "中秋",
+     "py": "Zhōng qiū",
+     "g": "the Mid-autumn festival, the traditional moon-viewing festival on the 15th of the 8th lunar month"
+    },
+    {
+     "t": "可是",
+     "py": "kě shì",
+     "w": "可是"
+    },
+    {
+     "t": "没有",
+     "py": "méi yǒu",
+     "w": "没有"
+    },
+    {
+     "t": "说",
+     "py": "shuō",
+     "w": "说"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "再",
+     "py": "zài",
+     "w": "再"
+    },
+    {
+     "t": "到",
+     "py": "dào",
+     "w": "到"
+    },
+    {
+     "t": "年关",
+     "py": "nián guān",
+     "g": "end of the year"
+    },
+    {
+     "t": "也",
+     "py": "yě",
+     "w": "也"
+    },
+    {
+     "t": "没有",
+     "py": "méi yǒu",
+     "w": "没有"
+    },
+    {
+     "t": "看见",
+     "py": "kàn jiàn",
+     "w": "看见"
+    },
+    {
+     "t": "他",
+     "py": "tā",
+     "w": "他"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "I haven't seen him to this day: probably Kong Yiji really is dead.",
+   "tokens": [
+    {
+     "t": "我",
+     "py": "wǒ",
+     "w": "我"
+    },
+    {
+     "t": "到",
+     "py": "dào",
+     "w": "到"
+    },
+    {
+     "t": "现在",
+     "py": "xiàn zài",
+     "w": "现在"
+    },
+    {
+     "t": "终于",
+     "py": "zhōng yú",
+     "w": "终于"
+    },
+    {
+     "t": "没有",
+     "py": "méi yǒu",
+     "w": "没有"
+    },
+    {
+     "t": "见",
+     "py": "jiàn",
+     "w": "见"
+    },
+    {
+     "t": "—"
+    },
+    {
+     "t": "—"
+    },
+    {
+     "t": "大约",
+     "py": "dà yuē",
+     "w": "大约"
+    },
+    {
+     "t": "孔乙己",
+     "py": "Kǒng Yǐ jǐ",
+     "name": true
+    },
+    {
+     "t": "的确",
+     "py": "dí què",
+     "w": "的确"
+    },
+    {
+     "t": "死",
+     "py": "sǐ",
+     "w": "死"
+    },
+    {
+     "t": "了",
+     "py": "le",
+     "w": "了"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q:lit-07-kongyiji-2:1",
+   "type": "choice",
+   "level": "L7",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "Why hadn't Kong Yiji come to the tavern?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "He had been beaten and his legs broken for stealing from Mr Ding.",
+    "He had gone to take the examination.",
+    "He had found work copying books."
+   ],
+   "answerIndex": 0
+  },
+  {
+   "id": "q:lit-07-kongyiji-2:2",
+   "type": "choice",
+   "level": "L7",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "How did he get to the tavern the last time?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "On crutches.",
+    "A friend carried him.",
+    "Sitting on a mat, walking on his hands."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "id": "q:lit-07-kongyiji-2:3",
+   "type": "choice",
+   "level": "L7",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "What does the owner remember about Kong Yiji, again and again?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "That he wrote a good hand.",
+    "That he owes nineteen coppers.",
+    "That he was the only one in a long gown."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "id": "q:lit-07-kongyiji-2:4",
+   "type": "choice",
+   "level": "L7",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "How does the story end?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "The boy never sees him again and supposes he is dead.",
+    "Kong Yiji pays his debt at last.",
+    "The owner goes to visit him."
+   ],
+   "answerIndex": 0
+  }
+ ]
+}

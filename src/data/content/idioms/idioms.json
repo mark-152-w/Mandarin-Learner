@@ -1,0 +1,987 @@
+{
+  "$schema": "../../../../schemas/idiom.schema.json",
+  "items": [
+    {
+      "id": "cy-huashe-tianzu",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "画蛇添足",
+      "py": "huà shé tiān zú",
+      "literal": "draw a snake and add feet",
+      "meaning": "to spoil something by adding what is not needed; to overdo it",
+      "source": "《战国策》",
+      "story": "In the state of Chu, a few men were given a jug of wine and agreed that whoever drew a snake first would drink it. One man finished first, and with time to spare he began to add feet to his snake. Before he was done, another man had finished, taken the jug and said, \"A snake has no feet. How can you add feet to it?\" He drank the wine, and the man with the feet went without.",
+      "note": "Often a warning: 别画蛇添足. It describes the extra step that makes things worse, not just any extra step.",
+      "examples": [
+        {
+          "zh": "这篇文章已经写得很好了，再改就是画蛇添足。",
+          "py": "zhè piān wén zhāng yǐ jīng xiě de hěn hǎo le zài gǎi jiù shì huà shé tiān zú",
+          "en": "This essay is already very good; changing it more would only spoil it."
+        },
+        {
+          "zh": "菜已经很好吃了，别画蛇添足再放盐了。",
+          "py": "cài yǐ jīng hěn hǎo chī le bié huà shé tiān zú zài fàng yán le",
+          "en": "The dish already tastes great; don't overdo it by adding more salt."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-shouzhu-daitu",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "守株待兔",
+      "py": "shǒu zhū dài tù",
+      "literal": "guard a stump, wait for a hare",
+      "meaning": "to wait for luck instead of working; to cling to an old experience that will not repeat",
+      "source": "《韩非子》",
+      "story": "A farmer in the state of Song saw a hare race across his field, hit a tree stump and break its neck. He put down his plough and sat by the stump, waiting for another hare to do the same. No second hare came, his field went to weeds, and all of Song laughed at him. The story is told in the 《韩非子》 as a joke about rulers who copy old ways in a changed world.",
+      "examples": [
+        {
+          "zh": "想成功不能守株待兔，要主动去找机会。",
+          "py": "xiǎng chéng gōng bù néng shǒu zhū dài tù yào zhǔ dòng qù zhǎo jī huì",
+          "en": "You can't succeed by waiting for luck; you have to go and look for chances."
+        },
+        {
+          "zh": "他整天在家守株待兔，希望有公司来请他。",
+          "py": "tā zhěng tiān zài jiā shǒu zhū dài tù xī wàng yǒu gōng sī lái qǐng tā",
+          "en": "He sits at home all day waiting for a company to come and hire him."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-wangyang-bulao",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "亡羊补牢",
+      "py": "wáng yáng bǔ láo",
+      "literal": "lose a sheep, mend the pen",
+      "meaning": "to take measures after a loss so that it does not happen again; better late than never",
+      "source": "《战国策》",
+      "story": "A man found one morning that a sheep was missing: a wolf had come through a hole in the pen. A neighbour told him to mend it, but he said it was too late. The next day another sheep was gone, and only then did he mend the hole, and he lost no more. In the 《战国策》 the minister Zhuang Xin ({{zh:庄辛|zhuāng xīn}}) used the saying to tell the king of Chu that it was not too late to change course.",
+      "note": "A comfort or a hint: 亡羊补牢，未为迟也 (it is not too late). The loss has already happened.",
+      "examples": [
+        {
+          "zh": "出了事故以后，工厂才加强安全检查，真是亡羊补牢。",
+          "py": "chū le shì gù yǐ hòu gōng chǎng cái jiā qiáng ān quán jiǎn chá zhēn shì wáng yáng bǔ láo",
+          "en": "Only after the accident did the factory tighten its safety checks: mending the pen after the sheep was lost."
+        },
+        {
+          "zh": "这次考试没考好，现在开始复习也算亡羊补牢。",
+          "py": "zhè cì kǎo shì méi kǎo hǎo xiàn zài kāi shǐ fù xí yě suàn wáng yáng bǔ láo",
+          "en": "I did badly in the exam, but starting to review now is better late than never."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-duiniu-tanqin",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "对牛弹琴",
+      "py": "duì niú tán qín",
+      "literal": "play the zither to a cow",
+      "meaning": "to speak or write to someone who cannot understand; to waste one's effort on the wrong audience",
+      "story": "The musician Gongming Yi ({{zh:公明仪|gōng míng yí}}) once played a graceful tune to a cow, and the cow went on eating grass. It was not deaf; the music simply meant nothing to it. When he imitated the buzz of a mosquito and the cry of a calf, the cow flicked its tail, pricked up its ears and began to pace. The lesson is to speak in a way the listener can take in.",
+      "note": "Said about a listener, so it can sound rude when the listener is present.",
+      "examples": [
+        {
+          "zh": "跟他讲道理，简直是对牛弹琴。",
+          "py": "gēn tā jiǎng dào li jiǎn zhí shì duì niú tán qín",
+          "en": "Reasoning with him is simply talking to a brick wall."
+        },
+        {
+          "zh": "我给孩子讲高深的哲学，不是对牛弹琴吗？",
+          "py": "wǒ gěi hái zi jiǎng gāo shēn de zhé xué bù shì duì niú tán qín ma",
+          "en": "Isn't explaining deep philosophy to a child just playing the zither to a cow?"
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-jingdi-zhiwa",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "井底之蛙",
+      "py": "jǐng dǐ zhī wā",
+      "literal": "the frog at the bottom of a well",
+      "meaning": "a person with a narrow view who thinks the little he knows is everything",
+      "source": "《庄子》",
+      "story": "A frog lived in an old well and boasted to a sea turtle about how good it had it: it could swim, rest and sit as it pleased. It invited the turtle to come down and see. The turtle could not even fit a foot in, and told the frog about the Eastern Sea, so vast that floods and droughts never changed it. The frog was struck dumb. The tale is in the chapter 《秋水》 of the 《庄子》.",
+      "note": "The full form is 井底之蛙，所见不大. It is a noun phrase, often with 像 or 是: 他是井底之蛙.",
+      "examples": [
+        {
+          "zh": "多出去走走看看，别做井底之蛙。",
+          "py": "duō chū qù zǒu zǒu kàn kàn bié zuò jǐng dǐ zhī wā",
+          "en": "Get out and see more of the world, and don't be a frog in a well."
+        },
+        {
+          "zh": "没出过国的时候，我就像井底之蛙，以为世界就这么大。",
+          "py": "méi chū guò guó de shí hou wǒ jiù xiàng jǐng dǐ zhī wā yǐ wéi shì jiè jiù zhè me dà",
+          "en": "Before I went abroad I was like a frog in a well, thinking the world was only so big."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-kezhou-qiujian",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "刻舟求剑",
+      "py": "kè zhōu qiú jiàn",
+      "literal": "mark the boat to look for the sword",
+      "meaning": "to act stubbornly on old methods without noticing that things have changed",
+      "source": "《吕氏春秋》",
+      "story": "A man of Chu was crossing a river by boat when his sword fell into the water. He at once cut a notch in the side of the boat and said, \"This is where my sword fell.\" When the boat reached the bank, he lowered himself into the water at the notch to look for the sword. But the boat had moved on and the sword had not, so he found nothing.",
+      "examples": [
+        {
+          "zh": "市场早就变了，你还用十年前的办法，这是刻舟求剑。",
+          "py": "shì chǎng zǎo jiù biàn le nǐ hái yòng shí nián qián de bàn fǎ zhè shì kè zhōu qiú jiàn",
+          "en": "The market changed long ago, and you are still using ten-year-old methods; that is marking the boat to find the sword."
+        },
+        {
+          "zh": "做事要灵活，不能刻舟求剑。",
+          "py": "zuò shì yào líng huó bù néng kè zhōu qiú jiàn",
+          "en": "Be flexible in what you do; don't keep to old ways that no longer fit."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-yegong-haolong",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "叶公好龙",
+      "py": "yè gōng hào lóng",
+      "literal": "Lord Ye loves dragons",
+      "meaning": "to claim to love something while being afraid of the real thing",
+      "source": "《新序》",
+      "story": "Lord Ye ({{zh:叶公|yè gōng}}) loved dragons so much that dragons were drawn on his belt hooks and carved all over the walls and beams of his house. When a real dragon heard of this, it came down to visit and put its head in at the window and its tail into the hall. Lord Ye turned white with fear and ran away.",
+      "note": "In the name 叶公, 叶 is traditionally read shè, but the dictionary reading yè is the one in common use.",
+      "examples": [
+        {
+          "zh": "他说喜欢冒险，可是连爬山都不敢，真是叶公好龙。",
+          "py": "tā shuō xǐ huan mào xiǎn kě shì lián pá shān dōu bù gǎn zhēn shì yè gōng hào lóng",
+          "en": "He says he loves adventure, but he won't even climb a hill; he is just like Lord Ye and his dragons."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-hujia-huwei",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "狐假虎威",
+      "py": "hú jiǎ hǔ wēi",
+      "literal": "the fox borrows the tiger's might",
+      "meaning": "to bully others by using the power of someone stronger",
+      "source": "《战国策》",
+      "story": "A tiger caught a fox, but the fox said, \"Heaven has made me king of the animals. If you eat me, you defy Heaven. Walk behind me and see if the animals are not afraid of me.\" The tiger followed, and every animal they met ran away. The tiger did not see that it was himself they feared, and he let the fox go.",
+      "note": "Disapproving. It names the one who borrows the power, not the one who lends it.",
+      "examples": [
+        {
+          "zh": "他只是经理的亲戚，却常常狐假虎威，对同事发号施令。",
+          "py": "tā zhǐ shì jīng lǐ de qīn qi què cháng cháng hú jiǎ hǔ wēi duì tóng shì fā hào shī lìng",
+          "en": "He is only the manager's relative, but he often throws his weight around and orders his colleagues about."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-saiweng-shima",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "塞翁失马",
+      "py": "sài wēng shī mǎ",
+      "literal": "the old man at the frontier loses a horse",
+      "meaning": "a loss may turn out to be a blessing; bad luck may bring good luck",
+      "source": "《淮南子》",
+      "story": "An old man who lived near the northern frontier lost his horse. Neighbours came to console him, but he said, \"Who knows that this is not a good thing?\" Months later the horse returned with a fine horse from the north. When his son broke a leg riding it, the old man again said it might be a blessing, and the next year, when war came and young men were called up to fight, the lame son was spared.",
+      "note": "Usually in the full saying 塞翁失马，焉知非福, \"who knows it is not a blessing?\" Used to cheer up someone who has suffered a loss.",
+      "examples": [
+        {
+          "zh": "没被那家公司录取，后来却遇到更好的机会，真是塞翁失马，焉知非福。",
+          "py": "méi bèi nà jiā gōng sī lù qǔ hòu lái què yù dào gèng hǎo de jī huì zhēn shì sài wēng shī mǎ yān zhī fēi fú",
+          "en": "I wasn't hired by that company but then got a better chance: a loss that was a blessing in disguise."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-yanger-daoling",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "掩耳盗铃",
+      "py": "yǎn ěr dào líng",
+      "literal": "cover one's ears to steal a bell",
+      "meaning": "to deceive oneself; to try to hide something that everyone can see",
+      "source": "《吕氏春秋》",
+      "story": "A man wanted to steal a large bell, but it was too heavy to carry, so he tried to break it into pieces with a hammer. The bell rang out, and fearing that others would hear and take it from him, he covered his own ears. In the original story the object is a bronze bell (钟); later tellings use the smaller 铃.",
+      "examples": [
+        {
+          "zh": "问题这么明显，你假装看不见，不过是掩耳盗铃。",
+          "py": "wèn tí zhè me míng xiǎn nǐ jiǎ zhuāng kàn bu jiàn bù guò shì yǎn ěr dào líng",
+          "en": "The problem is so obvious; pretending not to see it is just fooling yourself."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-beigong-sheying",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "杯弓蛇影",
+      "py": "bēi gōng shé yǐng",
+      "literal": "a bow in the cup, a snake's shadow",
+      "meaning": "to be frightened by an imaginary danger; to be overly suspicious",
+      "source": "《晋书》",
+      "story": "Yue Guang ({{zh:乐广|yuè guǎng}}) invited a friend to drink at his house. The friend saw a little snake in his cup, drank the wine all the same, and went home so sick that he took to his bed. Yue Guang guessed the cause: a bow hung on the wall had been reflected in the wine and looked like a snake. He had the friend sit in the same place and look again, and the illness vanished.",
+      "examples": [
+        {
+          "zh": "晚上听到一点声音，她就杯弓蛇影，半天睡不着。",
+          "py": "wǎn shang tīng dào yī diǎn shēng yīn tā jiù bēi gōng shé yǐng bàn tiān shuì bù zháo",
+          "en": "At the slightest noise at night she imagines the worst and cannot sleep for hours."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-woxin-changdan",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "卧薪尝胆",
+      "py": "wò xīn cháng dǎn",
+      "literal": "sleep on brushwood and taste gall",
+      "meaning": "to endure hardship and keep one's resolve in order to take revenge or reach a great goal",
+      "story": "Goujian ({{zh:勾践|gōu jiàn}}), king of Yue, was beaten by the state of Wu and had to serve its king as a captive before he was allowed home. To keep his shame fresh he slept on brushwood and hung a gall bladder in his room, tasting its bitterness every day. After years of hard work to strengthen his state, he defeated Wu. The telling of the story as sleeping on brushwood is from later writers.",
+      "examples": [
+        {
+          "zh": "他卧薪尝胆十年，终于创办了自己的公司。",
+          "py": "tā wò xīn cháng dǎn shí nián zhōng yú chuàng bàn le zì jǐ de gōng sī",
+          "en": "After ten years of hardship and determination, he finally founded his own company."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-pofu-chenzhou",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "破釜沉舟",
+      "py": "pò fǔ chén zhōu",
+      "literal": "smash the cooking pots, sink the boats",
+      "meaning": "to burn one's bridges; to act with the resolve to win with no way back",
+      "source": "《史记》",
+      "story": "Xiang Yu ({{zh:项羽|xiàng yǔ}}) led his army across the river to relieve the city of Julu, which was besieged by Qin troops. Once across, he ordered the boats sunk and the cooking pots smashed, and had each man carry only three days' rations. With no way back, his soldiers fought fiercely and defeated the Qin army.",
+      "note": "Often used as a phrase about an attitude: 抱着破釜沉舟的决心.",
+      "examples": [
+        {
+          "zh": "为了考上大学，他下了破釜沉舟的决心。",
+          "py": "wèi le kǎo shàng dà xué tā xià le pò fǔ chén zhōu de jué xīn",
+          "en": "To get into university, he was determined to give it everything with no way back."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-zhishang-tanbing",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "纸上谈兵",
+      "py": "zhǐ shàng tán bīng",
+      "literal": "talk about war on paper",
+      "meaning": "to talk about theory without practical ability",
+      "source": "《史记》",
+      "story": "Zhao Kuo ({{zh:赵括|zhào kuò}}) had read all the military books and could out-argue even his famous father about war. When Qin attacked Zhao, he took command in place of the veteran general Lian Po. His only plan was to follow the books, and Qin's general Bai Qi trapped his army at Changping. Zhao lost a huge army and nearly the state.",
+      "examples": [
+        {
+          "zh": "光看书不实践，只能是纸上谈兵。",
+          "py": "guāng kàn shū bù shí jiàn zhǐ néng shì zhǐ shàng tán bīng",
+          "en": "Reading books without practice is only armchair strategy."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-sangu-maolu",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "三顾茅庐",
+      "py": "sān gù máo lú",
+      "literal": "visit the thatched cottage three times",
+      "meaning": "to make repeated, sincere efforts to invite a talented person to help",
+      "source": "《出师表》",
+      "story": "Near the end of the Han dynasty, the warlord Liu Bei ({{zh:刘备|liú bèi}}) heard of the gifted young scholar Zhuge Liang ({{zh:诸葛亮|zhū gě liàng}}), who lived in a thatched cottage. Liu Bei called on him three times; in the novel 《三国演义》 the first two visits miss him, and on the third Liu Bei waits until he wakes from a nap. Moved by this respect, Zhuge Liang agreed to serve him. Zhuge Liang himself recalls the three visits in his memorial 《出师表》.",
+      "examples": [
+        {
+          "zh": "公司三顾茅庐，才把这位专家请来。",
+          "py": "gōng sī sān gù máo lú cái bǎ zhè wèi zhuān jiā qǐng lái",
+          "en": "The company went to great lengths to invite this expert."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-zhilu-weima",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "指鹿为马",
+      "py": "zhǐ lù wéi mǎ",
+      "literal": "point at a deer and call it a horse",
+      "meaning": "to deliberately call black white; to distort the truth to deceive others",
+      "source": "《史记》",
+      "story": "The powerful minister Zhao Gao ({{zh:赵高|zhào gāo}}) wanted to find out which officials of the Qin court would obey him. He presented a deer to the young emperor and called it a horse. The emperor laughed, but the courtiers split: some stayed silent, some agreed it was a horse, and some said it was a deer. Zhao Gao later found a way to punish those who had told the truth.",
+      "examples": [
+        {
+          "zh": "他明明做错了，却指鹿为马，说是别人的责任。",
+          "py": "tā míng míng zuò cuò le què zhǐ lù wéi mǎ shuō shì bié ren de zé rèn",
+          "en": "He was plainly in the wrong, yet he turned things around and blamed someone else."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-yamiao-zhuzhang",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "揠苗助长",
+      "py": "yà miáo zhù zhǎng",
+      "literal": "pull the seedlings up to help them grow",
+      "meaning": "to spoil things by impatient interference",
+      "source": "《孟子》",
+      "story": "A farmer in Song was anxious that his seedlings grew too slowly, so he went into the field and pulled each one up a little. He went home worn out and told his family, \"I have helped the seedlings grow!\" His son ran to look: all the seedlings had withered.",
+      "note": "The variant 拔苗助长 means the same and is the more common spelling in speech.",
+      "examples": [
+        {
+          "zh": "孩子还小，家长不能揠苗助长，逼他学太多东西。",
+          "py": "hái zi hái xiǎo jiā zhǎng bù néng yà miáo zhù zhǎng bī tā xué tài duō dōng xi",
+          "en": "The child is still young, and parents shouldn't push too hard by forcing him to learn too much."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-zixiang-maodun",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "自相矛盾",
+      "py": "zì xiāng máo dùn",
+      "literal": "one's own spear and shield contradict each other",
+      "meaning": "to contradict oneself",
+      "source": "《韩非子》",
+      "story": "A man of Chu sold spears and shields in the market. He praised his shields as so strong that nothing could pierce them, and then praised his spears as so sharp that they could pierce anything. A bystander asked, \"What would happen if you used your spear on your shield?\" The man could not answer. The word 矛盾 (contradiction) comes from this story.",
+      "examples": [
+        {
+          "zh": "你刚才说的话前后不一样，这不是自相矛盾吗？",
+          "py": "nǐ gāng cái shuō de huà qián hòu bù yī yàng zhè bù shì zì xiāng máo dùn ma",
+          "en": "What you said just now doesn't agree with itself; isn't that contradicting yourself?"
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-bantu-erfei",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "半途而废",
+      "py": "bàn tú ér fèi",
+      "literal": "stop halfway",
+      "meaning": "to give up halfway through",
+      "source": "《礼记》",
+      "story": "The phrase is in the 《礼记》, which says that the gentleman keeps to his path and does not stop halfway. A story often told with it is that of Le Yangzi ({{zh:乐羊子|yuè yáng zǐ}}), who left home to study but returned after a year, homesick. His wife took a knife to the cloth she was weaving and said that learning, like cloth, is made thread by thread, and cutting it off wastes all the work. He went back and studied for seven years.",
+      "examples": [
+        {
+          "zh": "学汉语不能半途而废，坚持下去一定会进步。",
+          "py": "xué hàn yǔ bù néng bàn tú ér fèi jiān chí xià qù yī dìng huì jìn bù",
+          "en": "You can't give up halfway when learning Chinese; if you keep going you will certainly improve."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-yiming-jingren",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "一鸣惊人",
+      "py": "yī míng jīng rén",
+      "literal": "one cry amazes people",
+      "meaning": "to suddenly achieve something remarkable after a quiet start",
+      "source": "《史记》",
+      "story": "King Wei of Qi was fond of drink and let state affairs slide for years. His adviser Chunyu Kun ({{zh:淳于髡|chún yú kūn}}) told him a riddle: a great bird had sat on the palace roof for three years without flying or singing, so what could it be? The king answered, \"If it does not fly, it will fly to heaven; if it does not cry out, it will amaze everyone.\" He then reformed, and Qi grew strong.",
+      "note": "Praise for a late bloomer. It is usually in a result clause: 一鸣惊人的成绩.",
+      "examples": [
+        {
+          "zh": "这个新人一鸣惊人，第一部电影就得了大奖。",
+          "py": "zhè gè xīn rén yī míng jīng rén dì yī bù diàn yǐng jiù dé le dà jiǎng",
+          "en": "The newcomer amazed everybody by winning a big prize with his first film."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-xiongyou-chengzhu",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "胸有成竹",
+      "py": "xiōng yǒu chéng zhú",
+      "literal": "have a whole bamboo in one's chest",
+      "meaning": "to have a well-thought-out plan; to be confident of success",
+      "source": "《文与可画筼筜谷偃竹记》",
+      "story": "The painter Wen Tong ({{zh:文同|wén tóng}}) grew bamboo around his house and watched it through every season. When he painted a bamboo, he did not draw it stalk by stalk: the whole plant was already complete in his mind, and he painted it quickly. The Song poet Su Shi ({{zh:苏轼|sū shì}}) wrote that to paint bamboo, one must first have a whole bamboo in one's chest.",
+      "examples": [
+        {
+          "zh": "面试前他准备得很充分，回答问题时胸有成竹。",
+          "py": "miàn shì qián tā zhǔn bèi de hěn chōng fèn huí dá wèn tí shí xiōng yǒu chéng zhú",
+          "en": "He had prepared thoroughly for the interview and answered the questions with confidence."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-wangmei-zhike",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "望梅止渴",
+      "py": "wàng méi zhǐ kě",
+      "literal": "look at plums to quench thirst",
+      "meaning": "to console oneself with an empty hope",
+      "source": "《世说新语》",
+      "story": "Cao Cao ({{zh:曹操|cáo cāo}}) was leading his army on a march in the hot sun and could find no water. The soldiers were parched and slowed down. Cao Cao called out, \"Ahead is a great plum grove, full of sweet and sour fruit!\" At the thought, the soldiers' mouths watered, and they pressed on until they found water.",
+      "note": "Often used of an empty comfort, but in the story it works.",
+      "examples": [
+        {
+          "zh": "没钱买房，只能看看房子的照片，这不过是望梅止渴。",
+          "py": "méi qián mǎi fáng zhǐ néng kàn kàn fáng zi de zhào piàn zhè bù guò shì wàng méi zhǐ kě",
+          "en": "I can't afford a home, so I just look at photos of houses; it only consoles me with an empty hope."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-caomu-jiebing",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "草木皆兵",
+      "py": "cǎo mù jiē bīng",
+      "literal": "every blade of grass and tree is a soldier",
+      "meaning": "to be so scared that everything looks like an enemy",
+      "source": "《晋书》",
+      "story": "In 383, Fu Jian ({{zh:苻坚|fú jiān}}) of the Former Qin led a vast army south against the Eastern Jin. At Shouyang he climbed the city wall and saw the Jin army drawn up in good order. Looking at the hills beyond, he took the grass and trees on them for more soldiers, and his heart sank. Soon afterwards his army was crushed at the Fei River.",
+      "examples": [
+        {
+          "zh": "出了那件事以后，他变得草木皆兵，连敲门声都害怕。",
+          "py": "chū le nà jiàn shì yǐ hòu tā biàn de cǎo mù jiē bīng lián qiāo mén shēng dōu hài pà",
+          "en": "After that incident he became so jumpy that he feared even a knock on the door."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-wanbi-guizhao",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "完璧归赵",
+      "py": "wán bì guī zhào",
+      "literal": "return the jade intact to Zhao",
+      "meaning": "to return something to its owner in perfect condition",
+      "source": "《史记》",
+      "story": "The state of Zhao owned a priceless jade disc, the He Shi Bi ({{zh:和氏璧|hé shì bì}}). The king of Qin offered fifteen cities for it, though he meant to keep the jade and give nothing. The envoy Lin Xiangru ({{zh:蔺相如|lìn xiāng rú}}) took the jade to Qin, saw the king had no intention of paying, and threatened to smash it against a pillar. He then sent it secretly back to Zhao.",
+      "note": "Used when you give back a borrowed thing safe and sound: 完璧归赵.",
+      "examples": [
+        {
+          "zh": "你借给我的书我一页都没弄坏，现在完璧归赵。",
+          "py": "nǐ jiè gěi wǒ de shū wǒ yī yè dōu méi nòng huài xiàn zài wán bì guī zhào",
+          "en": "I haven't damaged a single page of the book you lent me; here it is, back in perfect condition."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-fujing-qingzui",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "负荆请罪",
+      "py": "fù jīng qǐng zuì",
+      "literal": "carry a thorn rod and ask for punishment",
+      "meaning": "to apologise humbly and offer to take the blame",
+      "source": "《史记》",
+      "story": "General Lian Po ({{zh:廉颇|lián pō}}) of Zhao was angry that the envoy Lin Xiangru had been promoted above him, and said he would insult him when they met. Lin Xiangru avoided him, because a quarrel between the two would endanger Zhao. When Lian Po learned this, he bared his back, tied thorn rods to it and came to Lin Xiangru's house to ask for punishment. They became the closest of friends.",
+      "examples": [
+        {
+          "zh": "他知道自己错怪了朋友，就亲自上门负荆请罪。",
+          "py": "tā zhī dào zì jǐ cuò guài le péng you jiù qīn zì shàng mén fù jīng qǐng zuì",
+          "en": "Realising he had wronged his friend, he went to his house in person to apologise humbly."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-yugong-yishan",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "愚公移山",
+      "py": "yú gōng yí shān",
+      "literal": "the Foolish Old Man moves mountains",
+      "meaning": "to overcome great difficulties through perseverance",
+      "source": "《列子》",
+      "story": "An old man of nearly ninety, called Yu Gong ({{zh:愚公|yú gōng}}), had two great mountains in front of his house and was tired of walking around them. He led his sons and grandsons to carry the earth away basket by basket. A self-styled wise old man laughed at him, but Yu Gong replied that he would have descendants forever, while the mountains would not grow. The Heavenly Emperor, moved by his determination, ordered the mountains carried away.",
+      "examples": [
+        {
+          "zh": "只要有愚公移山的精神，再难的事也能做成。",
+          "py": "zhǐ yào yǒu yú gōng yí shān de jīng shén zài nán de shì yě néng zuò chéng",
+          "en": "With the spirit of the Foolish Old Man, even the hardest task can be done."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-jingwei-tianhai",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "精卫填海",
+      "py": "jīng wèi tián hǎi",
+      "literal": "the bird Jingwei fills the sea",
+      "meaning": "to pursue a goal with unshakable determination despite great odds",
+      "source": "《山海经》",
+      "story": "The young daughter of the Flame Emperor drowned while playing in the Eastern Sea. Her spirit turned into a small bird called Jingwei ({{zh:精卫|jīng wèi}}), which flew daily from the western mountains with a twig or pebble in its beak and dropped it into the sea, hoping to fill it up.",
+      "examples": [
+        {
+          "zh": "他像精卫填海一样，日复一日地做着这项研究。",
+          "py": "tā xiàng jīng wèi tián hǎi yī yàng rì fù yī rì de zuò zhe zhè xiàng yán jiū",
+          "en": "Like Jingwei filling the sea, he has gone on with this research day after day."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-nanyuan-beizhe",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "南辕北辙",
+      "py": "nán yuán běi zhé",
+      "literal": "shafts to the south, wheel tracks to the north",
+      "meaning": "to act in a way that is the opposite of one's aim",
+      "source": "《战国策》",
+      "story": "The minister Ji Liang ({{zh:季梁|jì liáng}}) told the king of Wei about a man who wanted to go to Chu in the south but drove his carriage north. When asked why, the man replied that his horses were good, his money was plentiful and his driver was skilled. Ji Liang said that the better those were, the farther from Chu he would get. He used the story to dissuade the king from attacking Handan.",
+      "examples": [
+        {
+          "zh": "你想减肥却天天吃夜宵，这是南辕北辙。",
+          "py": "nǐ xiǎng jiǎn féi què tiān tiān chī yè xiāo zhè shì nán yuán běi zhé",
+          "en": "You want to lose weight but eat a late-night meal every day; that is working against your own aim."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-handan-xuebu",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "邯郸学步",
+      "py": "hán dān xué bù",
+      "literal": "learn to walk in Handan",
+      "meaning": "to imitate others blindly and lose one's own ability",
+      "source": "《庄子》",
+      "story": "A young man from Shouling ({{zh:寿陵|shòu líng}}) heard that people of Handan, capital of Zhao, walked gracefully. He went to learn their walk. He did not learn it, and in trying he forgot how he had walked before, so in the end he had to crawl home on his hands and knees.",
+      "examples": [
+        {
+          "zh": "一味模仿别人是邯郸学步，最后会失去自己的风格。",
+          "py": "yī wèi mó fǎng bié ren shì hán dān xué bù zuì hòu huì shī qù zì jǐ de fēng gé",
+          "en": "Just copying others is losing your own way trying to learn theirs; you end up with no style of your own."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-lanyu-chongshu",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "滥竽充数",
+      "py": "làn yú chōng shù",
+      "literal": "pose as a player among the yu players to make up the number",
+      "meaning": "to pass oneself off as one of a group without having the ability; to make up the numbers",
+      "source": "《韩非子》",
+      "story": "King Xuan of Qi liked to listen to a band of three hundred players of the yu, a reed instrument. A man named Nanguo ({{zh:南郭|nán guō}}) who could not play at all pretended to be one of them and drew a salary like the rest. When the king's son took the throne, he preferred solos, and Nanguo ran away.",
+      "examples": [
+        {
+          "zh": "这个项目需要真正的专家，不能让不懂的人滥竽充数。",
+          "py": "zhè gè xiàng mù xū yào zhēn zhèng de zhuān jiā bù néng ràng bù dǒng de rén làn yú chōng shù",
+          "en": "This project needs real experts; we can't let people who don't know the field pass themselves off."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-zhaosan-musi",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "朝三暮四",
+      "py": "zhāo sān mù sì",
+      "literal": "three in the morning, four in the evening",
+      "meaning": "to keep changing one's mind; to be fickle",
+      "source": "《庄子》",
+      "story": "A keeper of monkeys ({{zh:狙公|jū gōng}}) told his monkeys he would give them three acorns in the morning and four in the evening. The monkeys were furious. He then said he would give four in the morning and three in the evening, and they were all pleased. In the 《庄子》 the point is that people are taken in by names, though the total is the same.",
+      "note": "The modern meaning (fickle) differs from the original point (being fooled by words). 朝 is read zhāo here.",
+      "examples": [
+        {
+          "zh": "他对工作朝三暮四，换了五家公司还不满意。",
+          "py": "tā duì gōng zuò zhāo sān mù sì huàn le wǔ jiā gōng sī hái bù mǎn yì",
+          "en": "He is never settled in his work; he has changed five companies and is still not satisfied."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-qiren-youtian",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "杞人忧天",
+      "py": "qǐ rén yōu tiān",
+      "literal": "the man of Qi worries that the sky will fall",
+      "meaning": "to worry needlessly",
+      "source": "《列子》",
+      "story": "A man of the state of Qi was afraid that the sky would fall and the earth would give way, so he could neither eat nor sleep. A friend came to reassure him: the sky is only air, and the sun, moon and stars are bright bodies in it that cannot do any harm if they fall. The man was relieved.",
+      "examples": [
+        {
+          "zh": "这件事不会发生的，你别杞人忧天了。",
+          "py": "zhè jiàn shì bù huì fā shēng de nǐ bié qǐ rén yōu tiān le",
+          "en": "This won't happen; stop worrying for nothing."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-yubang-xiangzheng",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "鹬蚌相争",
+      "py": "yù bàng xiāng zhēng",
+      "literal": "the snipe and the clam struggle",
+      "meaning": "when two sides quarrel, a third party profits",
+      "source": "《战国策》",
+      "story": "A clam opened its shell to sun itself, and a snipe pecked at its flesh. The clam snapped shut on the snipe's beak, and neither would let go. A fisherman passing by simply picked up both. The strategist Su Dai ({{zh:苏代|sū dài}}) told the story to the king of Zhao to dissuade him from attacking Yan, because Qin would be the fisherman.",
+      "note": "The full saying is 鹬蚌相争，渔翁得利: the snipe and the clam struggle, the fisherman profits.",
+      "examples": [
+        {
+          "zh": "两家公司打价格战，真是鹬蚌相争，第三家公司却渔翁得利，抢走了市场。",
+          "py": "liǎng jiā gōng sī dǎ jià gé zhàn zhēn shì yù bàng xiāng zhēng dì sān jiā gōng sī què yú wēng dé lì qiǎng zǒu le shì chǎng",
+          "en": "The two companies fought a price war while a third profited and took the market, like the fisherman between snipe and clam."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-mingluo-sunshan",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "名落孙山",
+      "py": "míng luò sūn shān",
+      "literal": "a name falls behind Sun Shan",
+      "meaning": "to fail an examination",
+      "source": "《过庭录》",
+      "story": "Sun Shan ({{zh:孙山|sūn shān}}) was a witty scholar. When the exam results were posted, his name was the last on the list. A neighbour had asked Sun Shan to take his son along to the exam, and asked after the results; Sun Shan answered with a couplet that ended, \"The list ends with Sun Shan, and your fine son is behind him.\" The neighbour understood.",
+      "examples": [
+        {
+          "zh": "他这次考试名落孙山，不过明年还会再试一次。",
+          "py": "tā zhè cì kǎo shì míng luò sūn shān bù guò míng nián hái huì zài shì yī cì",
+          "en": "He failed the exam this time, but he will try again next year."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-rumu-sanfen",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "入木三分",
+      "py": "rù mù sān fēn",
+      "literal": "the ink sinks three tenths of an inch into the wood",
+      "meaning": "of calligraphy, forceful; of analysis or criticism, penetrating",
+      "source": "《书断》",
+      "story": "The calligrapher Wang Xizhi ({{zh:王羲之|wáng xī zhī}}) once wrote a text on a wooden board for a ceremony. When the carver set to work on it, he found that the ink had soaked through three fen (about a centimetre) of the wood. The tale is meant to show the power of Wang Xizhi's brush.",
+      "note": "Today mostly figurative, as a complement: 分析得入木三分.",
+      "examples": [
+        {
+          "zh": "这篇评论写得入木三分，一下子说到了问题的关键。",
+          "py": "zhè piān píng lùn xiě de rù mù sān fēn yī xià zi shuō dào le wèn tí de guān jiàn",
+          "en": "This review is penetrating and goes straight to the heart of the problem."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-yizi-qianjin",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "一字千金",
+      "py": "yī zì qiān jīn",
+      "literal": "one character is worth a thousand in gold",
+      "meaning": "of writing, so excellent that not a word can be changed",
+      "source": "《史记》",
+      "story": "The minister Lü Buwei ({{zh:吕不韦|lǚ bù wéi}}) of Qin had his guests compile a great book, the 《吕氏春秋》. When it was done, he hung it at the city gate of the capital and offered a thousand pieces of gold to anyone who could add or remove a single character. No one dared to claim the reward.",
+      "examples": [
+        {
+          "zh": "这位作家的文章字字精练，真是一字千金。",
+          "py": "zhè wèi zuò jiā de wén zhāng zì zì jīng liàn zhēn shì yī zì qiān jīn",
+          "en": "Every word in this writer's essays is carefully chosen; every character is worth a fortune."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-simian-chuge",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "四面楚歌",
+      "py": "sì miàn chǔ gē",
+      "literal": "Chu songs on all four sides",
+      "meaning": "to be surrounded by enemies and without support",
+      "source": "《史记》",
+      "story": "Xiang Yu ({{zh:项羽|xiàng yǔ}}), the king of Chu, was besieged at Gaixia by the army of the Han. One night he heard Chu songs rising from every side of the Han camp. \"Has Han already taken all of Chu?\" he cried. \"Why are there so many Chu people in their army?\" He knew that the end had come.",
+      "examples": [
+        {
+          "zh": "公司被各方批评，处境四面楚歌。",
+          "py": "gōng sī bèi gè fāng pī píng chǔ jìng sì miàn chǔ gē",
+          "en": "The company is criticised from all sides, in a hopeless position."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-beishui-yizhan",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "背水一战",
+      "py": "bèi shuǐ yī zhàn",
+      "literal": "fight a battle with one's back to the river",
+      "meaning": "to fight with no way of retreat, staking everything",
+      "source": "《史记》",
+      "story": "The Han general Han Xin ({{zh:韩信|hán xìn}}) went to attack Zhao with only a small army, much weaker than his enemy. He drew up his ten thousand men with their backs to a river, so there was no way to retreat. Facing certain death, they fought desperately, and meanwhile hidden troops took the enemy camp. The Zhao army fell apart.",
+      "examples": [
+        {
+          "zh": "这是最后一次机会，我们只能背水一战。",
+          "py": "zhè shì zuì hòu yī cì jī huì wǒ men zhǐ néng bèi shuǐ yī zhàn",
+          "en": "This is the last chance; we can only fight with our backs to the wall."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-maosui-zijian",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "毛遂自荐",
+      "py": "máo suì zì jiàn",
+      "literal": "Mao Sui recommends himself",
+      "meaning": "to volunteer for a task; to recommend oneself",
+      "source": "《史记》",
+      "story": "Lord Pingyuan ({{zh:平原君|píng yuán jūn}}) of Zhao needed twenty men to go with him to Chu to negotiate an alliance, and had chosen nineteen. Mao Sui ({{zh:毛遂|máo suì}}), a retainer of three years, stepped forward. The lord said that a talented man is like an awl in a bag, whose point shows at once. Mao Sui replied that he was only asking to be put in the bag now. In Chu he brought the alliance about, sword in hand.",
+      "examples": [
+        {
+          "zh": "没有人愿意做这件事，小王就毛遂自荐了。",
+          "py": "méi yǒu rén yuàn yì zuò zhè jiàn shì xiǎo wáng jiù máo suì zì jiàn le",
+          "en": "Nobody wanted to do it, so Xiao Wang volunteered."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "cy-hualong-dianjing",
+      "kind": "chengyu",
+      "level": "L7",
+      "zh": "画龙点睛",
+      "py": "huà lóng diǎn jīng",
+      "literal": "paint a dragon and dot its eyes",
+      "meaning": "to add the one touch that brings a piece to life",
+      "story": "The painter Zhang Sengyou ({{zh:张僧繇|zhāng sēng yáo}}) painted four dragons on a temple wall but left out their eyes. He said that if he added the eyes they would fly away. People did not believe him and pressed him until he dotted the eyes of two of them. With a crash of thunder, the two dragons broke through the wall and flew into the sky, and the two without eyes stayed on the wall.",
+      "examples": [
+        {
+          "zh": "最后一句话是全文的画龙点睛之笔。",
+          "py": "zuì hòu yī jù huà shì quán wén de huà lóng diǎn jīng zhī bǐ",
+          "en": "The last sentence is the finishing touch of the whole piece."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "sy-qianli-zhixing",
+      "kind": "saying",
+      "level": "L7",
+      "zh": "千里之行，始于足下",
+      "py": "qiān lǐ zhī xíng shǐ yú zú xià",
+      "literal": "a journey of a thousand li begins beneath one's feet",
+      "meaning": "every great task starts with a first small step",
+      "source": "《老子》",
+      "note": "Often quoted to encourage someone to begin. 里 is a Chinese mile of about half a kilometre.",
+      "examples": [
+        {
+          "zh": "千里之行，始于足下，先把今天的生词学会吧。",
+          "py": "qiān lǐ zhī xíng shǐ yú zú xià xiān bǎ jīn tiān de shēng cí xué huì ba",
+          "en": "A journey of a thousand miles begins with a single step; let's start by learning today's new words."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "sy-baiwen-buru-yijian",
+      "kind": "saying",
+      "level": "L7",
+      "zh": "百闻不如一见",
+      "py": "bǎi wén bù rú yī jiàn",
+      "literal": "hearing a hundred times is not as good as seeing once",
+      "meaning": "seeing for yourself is better than hearing about it",
+      "source": "《汉书》",
+      "examples": [
+        {
+          "zh": "百闻不如一见，你亲自去看看就知道了。",
+          "py": "bǎi wén bù rú yī jiàn nǐ qīn zì qù kàn kàn jiù zhī dào le",
+          "en": "Seeing is believing; go and see for yourself."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "sy-shu-neng-shengqiao",
+      "kind": "saying",
+      "level": "L7",
+      "zh": "熟能生巧",
+      "py": "shú néng shēng qiǎo",
+      "literal": "being skilled can give birth to cleverness",
+      "meaning": "practice makes perfect",
+      "examples": [
+        {
+          "zh": "熟能生巧，多练习几次你就会了。",
+          "py": "shú néng shēng qiǎo duō liàn xí jǐ cì nǐ jiù huì le",
+          "en": "Practice makes perfect; after a few more tries you'll get it."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "sy-youzhizhe-shijingcheng",
+      "kind": "saying",
+      "level": "L7",
+      "zh": "有志者事竟成",
+      "py": "yǒu zhì zhě shì jìng chéng",
+      "literal": "where there is a will, the matter is finally accomplished",
+      "meaning": "where there is a will there is a way",
+      "source": "《后汉书》",
+      "examples": [
+        {
+          "zh": "有志者事竟成，只要你努力，就一定能成功。",
+          "py": "yǒu zhì zhě shì jìng chéng zhǐ yào nǐ nǔ lì jiù yī dìng néng chéng gōng",
+          "en": "Where there is a will there is a way; if you work hard you will surely succeed."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "sy-jisuobuyu",
+      "kind": "saying",
+      "level": "L7",
+      "zh": "己所不欲，勿施于人",
+      "py": "jǐ suǒ bù yù wù shī yú rén",
+      "literal": "what you do not want yourself, do not do to others",
+      "meaning": "do not do to others what you would not want done to you",
+      "source": "《论语》",
+      "note": "A saying of Confucius from the 《论语》, the golden rule in its negative form.",
+      "examples": [
+        {
+          "zh": "己所不欲，勿施于人，你自己不喜欢的事别让别人去做。",
+          "py": "jǐ suǒ bù yù wù shī yú rén nǐ zì jǐ bù xǐ huan de shì bié ràng bié ren qù zuò",
+          "en": "Do not do to others what you would not want done to you; don't make others do what you wouldn't like."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "sy-sanrenxing",
+      "kind": "saying",
+      "level": "L7",
+      "zh": "三人行，必有我师",
+      "py": "sān rén xíng bì yǒu wǒ shī",
+      "literal": "when three people walk together, one of them is sure to be my teacher",
+      "meaning": "you can learn from anyone you meet",
+      "source": "《论语》",
+      "examples": [
+        {
+          "zh": "三人行，必有我师，我们应该多向别人学习。",
+          "py": "sān rén xíng bì yǒu wǒ shī wǒ men yīng gāi duō xiàng bié ren xué xí",
+          "en": "Among any three people there is someone I can learn from; we should learn more from others."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "xh-yaba-chi-huanglian",
+      "kind": "xiehouyu",
+      "level": "L7",
+      "zh": "哑巴吃黄连——有苦说不出",
+      "py": "yǎ ba chī huáng lián yǒu kǔ shuō bu chū",
+      "literal": "a mute eats goldthread: bitter, and cannot say so",
+      "meaning": "to suffer in silence; to be unable to voice one's grievance",
+      "note": "The first half is the scene, the second its point; in speech people often say only the first half and leave the rest unsaid. 黄连 (Coptis root) is intensely bitter.",
+      "examples": [
+        {
+          "zh": "他被人冤枉了，却无法解释，真是哑巴吃黄连——有苦说不出。",
+          "py": "tā bèi rén yuān wang le què wú fǎ jiě shì zhēn shì yǎ ba chī huáng lián yǒu kǔ shuō bu chū",
+          "en": "He was falsely accused and could not explain himself: a mute eating bitter herbs, unable to say how bitter."
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "xh-wangpo-maigua",
+      "kind": "xiehouyu",
+      "level": "L7",
+      "zh": "王婆卖瓜——自卖自夸",
+      "py": "wáng pó mài guā zì mài zì kuā",
+      "literal": "Old Mrs Wang sells melons: she praises what she sells",
+      "meaning": "to praise one's own goods or achievements",
+      "note": "Sometimes used jokingly before praising oneself: 王婆卖瓜，自卖自夸，不过我做的菜真的很好吃。",
+      "examples": [
+        {
+          "zh": "你说自己的产品最好，这不是王婆卖瓜——自卖自夸吗？",
+          "py": "nǐ shuō zì jǐ de chǎn pǐn zuì hǎo zhè bù shì wáng pó mài guā zì mài zì kuā ma",
+          "en": "You say your own product is the best; isn't that just praising your own goods?"
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "xh-nipusa-guojiang",
+      "kind": "xiehouyu",
+      "level": "L7",
+      "zh": "泥菩萨过江——自身难保",
+      "py": "ní pú sà guò jiāng zì shēn nán bǎo",
+      "literal": "a clay Buddha crosses a river: it can barely save itself",
+      "meaning": "to be in no position to help anyone else, being in danger oneself",
+      "examples": [
+        {
+          "zh": "我现在失业了，自己也是泥菩萨过江——自身难保，哪里还能帮你？",
+          "py": "wǒ xiàn zài shī yè le zì jǐ yě shì ní pú sà guò jiāng zì shēn nán bǎo nǎ lǐ hái néng bāng nǐ",
+          "en": "I've lost my job and can barely look after myself; how could I possibly help you?"
+        }
+      ],
+      "review": true
+    },
+    {
+      "id": "xh-dapo-shaguo",
+      "kind": "xiehouyu",
+      "level": "L7",
+      "zh": "打破砂锅——问到底",
+      "py": "dǎ pò shā guō wèn dào dǐ",
+      "literal": "smash a clay pot: ask to the bottom",
+      "meaning": "to keep asking until one has got to the bottom of a matter",
+      "note": "A pun: 问 (wèn, to ask) sounds like 璺 (wèn, a crack), and a cracked clay pot cracks all the way to the bottom.",
+      "examples": [
+        {
+          "zh": "他对什么事都爱打破砂锅问到底，不弄明白不罢休。",
+          "py": "tā duì shén me shì dōu ài dǎ pò shā guō wèn dào dǐ bù nòng míng bai bù bà xiū",
+          "en": "He always asks until he gets to the bottom of things, and won't rest until he understands."
+        }
+      ],
+      "review": true
+    }
+  ]
+}

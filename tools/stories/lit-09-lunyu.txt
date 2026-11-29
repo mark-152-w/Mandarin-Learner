@@ -1,0 +1,22 @@
+id: lit-09-lunyu
+kind: literature
+level: L7
+title: 论语·学而 | The Analects: "Learning"
+author: 孔子的弟子 | The disciples of Confucius
+source: lunyu
+about: The opening of the *Analects* (论语), the sayings of Confucius (孔子, 551–479 BC) collected by his disciples. This is Classical Chinese: one character is usually one word, and the grammar is terse. 子曰 is *the Master said*; 不亦…乎 is a rhetorical *isn't it…?*; 而 joins two clauses (*and, yet*). Several characters have their classical readings, kept here as dictionaries give them: 说 is yuè (= 悦 *pleased*), 省 xǐng *to examine oneself*, 鲜 xiǎn *few, rare*, and 为 wèi *for, on behalf of*. The punctuation is modern, as in every printing of the classics.
+---
+子曰：「學而時{=at the proper time}習之，不亦說{@yue4}{=pleased (= 悦)}乎{=(classical question particle)}？有朋自遠方來，不亦{/}樂{=joy}乎{=(classical question particle)}？人不知而不慍，不亦君子乎{=(classical question particle)}？」 | The Master said: "To learn something and practise it in due time: is that not a pleasure? To have friends come from far away: is that not a joy? To go unrecognised by others and feel no resentment: is that not the mark of a gentleman?"
+
+子曰：「巧言令色，鮮{@xian3}{=few, rare}矣仁。」 | The Master said: "Clever words and an ingratiating face: rarely is there goodness in them."
+
+曾{@zeng1}子{/}曰：「吾日三省{@xing3}{=to examine oneself}吾身{=oneself}：爲{@wei4}人謀{=to plan, work (for)}而不忠乎{=(classical question particle)}？與朋友交而不信乎{=(classical question particle)}？傳{=what is handed down}不習乎{=(classical question particle)}？」 | Master Zeng said: "Every day I examine myself on three things: in working for others, have I been less than loyal? In dealing with friends, have I been less than trustworthy? What was handed down to me, have I failed to practise?"
+---
+? What, according to the first saying, is the mark of a gentleman?
++ Feeling no resentment when others don't recognise you.
+- Having many friends from far away.
+- Learning faster than others.
+? What does Master Zeng ask himself about his friends?
++ Whether he has been trustworthy.
+- Whether they have visited him.
+- Whether they have learnt as much as he has.

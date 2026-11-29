@@ -1,0 +1,90 @@
+id: lit-06-kongyiji-1
+kind: literature
+level: L7
+title: 孔乙己（上） | Kong Yiji (1)
+author: 鲁迅 | Lu Xun (1881–1936)
+source: kongyiji
+names: 鲁镇=lu3 zhen4, 咸亨=xian2 heng1, 孔乙己
+about: Lu Xun's second story in the new vernacular, published in the magazine 《新青年》 in 1919 and collected in 《吶喊》 (*Call to Arms*, 1923). A boy who once warmed wine in a tavern remembers Kong Yiji, a failed scholar who never passed even the lowest imperial examination. He still wears the scholar's long gown and talks in classical phrases (之乎者也), and the whole tavern laughs at him. The language is the vernacular of 1919: 纔 for 才 *only then*, 喫 for 吃, 罢 for 吧, 么 for 吗, and old words such as 文 *a copper coin*, 掌柜 *the owner*, 主顾 *customer*. This is the first half of the story.
+---
+魯鎭的酒店的格局，是和別處不同的：都是當街一個曲尺形的大櫃臺，櫃{=counter}裏面豫備{=to prepare (old spelling of 预备)}着熱水，可以隨時温酒。 | The taverns in Luzhen are not laid out like those elsewhere: each has a big L-shaped counter facing the street, with hot water ready behind it so that wine can be warmed at any time.
+做工的人，傍午傍晚散了工，每每花四文銅錢，買一碗酒——這是二十多年前的事，現在每碗要漲到十文，——靠櫃{=counter}外站着，熱熱的喝了休息；倘肯多花一文，便可以買一碟鹽煑筍，或者茴香豆，做下酒物了，如果出到了十幾文，那就能買一樣葷菜，但這些顧客，多是短衣幫，大抵沒有這樣闊綽。 | When working men knocked off at noon or in the evening, they would often spend four coppers on a bowl of wine (that was over twenty years ago; now it costs ten a bowl) and drink it hot, standing at the counter, to rest; one more copper bought a dish of salted bamboo shoots or aniseed beans to go with it, and a dozen or so would buy a meat dish, but most of these customers wore the short jackets of working people and couldn't usually afford that.
+只有穿長衫的，纔踱進店面隔壁的房子裏，要酒要菜，慢慢地坐喝。 | Only those in long gowns strolled into the room next to the shop to order wine and dishes and drink at leisure, sitting down.
+
+我從十二歲起，便在鎭口的咸亨酒店裏當夥計{=shop boy}，掌櫃說，樣子太儍，怕侍候不了長衫主顧，就在外面做點事罷{@ba5}。 | From the age of twelve I worked as a boy in the Xianheng Tavern at the edge of town. The owner said I looked too stupid to wait on the long-gowned customers, so I should do something out at the front.
+外面的短衣主顧，雖然容易說話，但嘮嘮叨叨纏夾不淸的也很不少。 | The short-jacketed customers out there were easier to deal with, but plenty of them nagged and muddled on endlessly.
+他們往往要親眼看着黃酒從罎子裏舀出，看過壺子{@zi5}底裏有水沒有，又親看將壺子{@zi5}放在熱水裏，然後放心：在這嚴重監督之下，羼水也很爲難。 | They would insist on watching the yellow wine ladled out of the jar with their own eyes, checking there was no water at the bottom of the pot, and watching the pot put into the hot water; only then were they satisfied. Under such strict watch it was hard to water the wine.
+所以過了幾天，掌櫃又說我幹{@gan4}不了這事。 | So after a few days the owner said I couldn't do this job either.
+幸虧薦頭的情面大，辭退不得，便改爲專管温酒的一種無聊職務了。 | Luckily the person who had recommended me was too important for him to dismiss me, so I was moved to the dull job of doing nothing but warming the wine.
+
+我從此便整天的站在櫃臺裏，專管我的職務。 | From then on I stood behind the counter all day, minding my one task.
+雖然沒有什麽失職，但總覺有些單調，有些無聊。 | I never failed in my duty, but it always felt monotonous and dull.
+掌櫃是一副凶臉孔，主顧也沒有好聲氣，教人活潑不得；只有孔乙己到店，纔可以笑幾聲，所以至今還記得。 | The owner had a fierce face and the customers were surly, so there was no cheerfulness to be had; only when Kong Yiji came in could I laugh a little, which is why I still remember him.
+
+孔乙己是站着喝酒而穿長衫的唯一的人。 | Kong Yiji was the only man who drank standing up and wore a long gown.
+他身材很高大；靑白臉色，皺紋間時常夾{@jia1}些傷痕；一部亂蓬蓬的花白的鬍子。 | He was a big, tall man, with a pale, sickly face and scars often showing among the wrinkles, and a shaggy, grizzled beard.
+穿的雖然是長衫，可是又髒又破，似乎十多年沒有補，也沒有洗。 | His gown was a long one, but dirty and torn, as if it hadn't been mended or washed for more than ten years.
+他對人說話，總是滿口之乎者也，教人半懂不懂的。 | When he talked to people it was always full of classical particles, so that they only half understood him.
+因爲他姓孔{=Kong (a surname)}，別人便從描紅紙上的『上大人孔乙己』這半懂不懂的話裏，替他取下{/}一個綽號，叫作孔乙己。 | Because his surname was Kong, people took a nickname for him from the half-understood words on children's copybooks, *shang da ren Kong Yi ji*, and called him Kong Yiji.
+孔乙己一到店，所有喝酒的人便都看着他笑，有的叫道：『孔乙己，你臉上又添上新傷疤了！』 | As soon as Kong Yiji came in, all the drinkers would look at him and laugh, and someone would call out: "Kong Yiji, you've got new scars on your face!"
+他不回答，對櫃{=counter}裏說：『温兩碗酒，要一碟茴香豆。』 | He wouldn't answer, but say to the counter: "Warm two bowls of wine, and a dish of aniseed beans."
+便排出九文大錢。 | And he would lay out nine big coppers.
+他們又故意的高聲嚷道：『你一定又偸了人家的東西了！』 | Then they would shout on purpose: "You must have been stealing again!"
+孔乙己睜大眼睛說：『你怎麽這樣憑空汚人淸白……』 | Kong Yiji would open his eyes wide and say: "How can you slander an innocent man for no reason…"
+『什麽淸白？我前天親眼見你偸了何{=He (a surname)}家的書，弔着打。』 | "Innocent? The day before yesterday I saw you with my own eyes, strung up and beaten for stealing books from the He family."
+孔乙己便漲紅了臉，額上的靑筋條條綻出，爭辯道：『竊書不能算偸……竊書！……讀書人的事，能算偸麽{@ma5}？』 | Kong Yiji would flush red, the veins standing out on his forehead, and protest: "Taking books can't be called stealing… Taking books! The affairs of a scholar: can they be called stealing?"
+接連便是難懂的話，什麽『君子固窮』，什麽『者乎{=classical particle}』之類，引{/}得{@de5}衆人都哄笑起來；店內外充滿了快活的空氣。 | Then came a string of hard words, things like "a gentleman stays firm in poverty" and particles like *zhe hu*, and everyone burst out laughing; the whole tavern, inside and out, was filled with merriment.
+
+聽人家背地裏談論，孔乙己原來也讀過書，但終于沒有進學{=to pass the lowest (county) examination}，又不會營生；于是愈過愈窮，弄到將要討飯了。 | From what people said behind his back, Kong Yiji had studied, but never passed the county examination, and had no way of making a living; so he grew poorer and poorer, until he was almost reduced to begging.
+幸而寫得一筆好字，便替人家鈔{=to copy (= 抄)}鈔{=to copy (= 抄)}書，換一碗飯喫。 | Luckily he wrote a good hand, so he copied books for people in exchange for a bowl of rice.
+可惜他又有一樣壞脾氣，便是好喝嬾做。 | Unfortunately he had a bad habit too: he liked drinking and was lazy.
+坐不到幾天，便連人和書籍紙張筆硯，一齊失蹤。 | Before he had sat at it many days, he would vanish, together with the books, paper, brushes and inkstone.
+如是幾次，叫他鈔{=to copy (= 抄)}書的人也沒有了。 | After this had happened a few times, nobody would ask him to copy books any more.
+孔乙己沒有法，便免不了偶然做些偸竊的事。 | With no other way out, Kong Yiji couldn't help doing a little stealing now and then.
+但他在我們店裏，品行卻比別人都好，就是從不拖欠；雖然間或沒有現錢，暫時記在粉板上，但不出一月，定然還淸，從粉板上拭去了孔乙己的名字。 | But in our tavern he behaved better than anyone: he never fell behind. Sometimes he had no cash, and it was chalked up on the board, but within a month he always paid it off, and his name was wiped from the board.
+
+孔乙己喝過{/}半碗酒，漲紅的臉色漸漸復了原，旁人便又問道{=to ask}，『孔乙己，你當眞認識字麽{@ma5}？』 | When Kong Yiji had drunk half a bowl and his flushed face had gradually returned to normal, someone would ask again: "Kong Yiji, can you really read?"
+孔乙己看着問他的人，顯出不屑置辯的神氣。 | Kong Yiji would look at the man as if the question were beneath an answer.
+他們便接着說道：『你怎的連半個秀才也撈不到呢？』 | Then they would go on: "So how come you couldn't even scrape half a pass at the county exam?"
+孔乙己立刻顯出頹唐不安模樣，臉上籠{@long3}{=to cover, shroud}上了一層灰色，嘴裏說些話；這回可是全是之乎者也之類，一些不懂了。 | At once Kong Yiji would look dejected and uneasy; a grey shadow covered his face, and he would mutter something, but this time it was all classical particles, and not a word could be understood.
+在這時候，衆人也都哄笑起來：店內外充滿了快活的空氣。 | At this everyone would burst out laughing: the whole tavern was filled with merriment.
+
+在這些時候，我可以附和着笑，掌櫃是決不責備的。 | At such times I could join in the laughter, and the owner never scolded me.
+而且掌櫃見了孔乙己，也每每這樣問他，引人發笑。 | In fact, whenever the owner saw Kong Yiji he would often ask him the same questions, to get a laugh.
+孔乙己自己知道不能和他們談天，便只好向孩子說話。 | Kong Yiji knew he couldn't talk with them, so he could only talk to children.
+有一回對我說道，『你讀過書麽{@ma5}？』 | Once he said to me: "Have you been to school?"
+我略略點一點頭。 | I gave a slight nod.
+他說，『讀過書，……我便考你一考。茴香豆的茴字，怎樣寫的？』 | He said: "You have… then I'll test you. How do you write the *hui* of *aniseed beans*?"
+我想，討飯一樣的人，也配考我麽{@ma5}？ | I thought: what right has someone no better than a beggar to test me?
+便回過臉去，不再理會。 | So I turned my face away and ignored him.
+孔乙己等了許久，很懇切的說道：『不能寫罷{@ba5}？……我教給你，記着！這些字應該記着。將來做掌櫃的時候，寫帳{=accounts (= 账)}要用。』 | Kong Yiji waited a long time, then said earnestly: "You can't write it? … I'll teach you; remember it! You should remember characters like these. When you have a shop of your own one day, you'll need them for the accounts."
+我暗想我和掌櫃的等級還很遠呢，而且我們掌櫃也從不將茴香豆上帳{=accounts (= 账)}；又好笑，又不耐煩，嬾嬾的答他道：『誰要你教，不是草頭底下一個來回的回字麽{@ma5}？』 | I thought to myself that I was a long way from owning a shop, and besides, our owner never put aniseed beans in the accounts; half amused and half impatient, I answered lazily: "Who wants you to teach me? Isn't it the *hui* of *coming and going* under the grass radical?"
+孔乙己顯出極高興的樣子，將兩個指頭的長指甲敲着櫃臺，點頭說：『對呀對呀！……回字有四樣寫法，你知道麽{@ma5}？』 | Kong Yiji looked delighted, tapped on the counter with the long nails of two fingers and nodded: "Right, right! … Did you know there are four ways of writing *hui*?"
+我愈不耐煩了，努{=to pout (the lips)}着嘴走遠。 | I was more impatient than ever, pouted and walked away.
+孔乙己剛用指甲蘸了酒，想在櫃{=counter}上寫字，見我毫不熱心，便又歎一口氣，顯出極惋惜的樣子。 | Kong Yiji had just dipped his fingernail in wine, ready to write the characters on the counter, but seeing I wasn't the least interested he sighed and looked very disappointed.
+
+有幾回，鄰舍孩子聽得笑聲，也趕熱鬧，圍住了孔乙己。 | Several times the neighbours' children heard the laughter, came to join the fun and crowded round Kong Yiji.
+他便給他們茴香豆喫，一人一顆。 | Then he would give them aniseed beans to eat, one each.
+孩子喫完豆，仍然不散，眼睛都望着碟子。 | When the children had eaten their beans they still didn't go, but kept their eyes on the dish.
+孔乙己着了慌，伸開五指將碟子罩住，彎腰下去說道：『不多了，我已經不多了。』 | Flustered, Kong Yiji would spread his fingers over the dish, bend down and say: "Not many left, I haven't many left."
+直起身又看一看豆，自己搖頭說：『不多不多！多乎{=classical question particle}哉？不多也。』 | Then he would straighten up, look at the beans again and shake his head: "Not many, not many! Many, are there? Not many indeed."
+于是這一羣孩子都在笑聲裏走散了。 | And the children would scatter, laughing.
+
+孔乙己是這樣的使人快活，可是沒有他，別人也便這麽過。 | That was how Kong Yiji made people merry; but without him, they got along just the same.
+---
+? Why was the boy given the job of warming the wine?
++ He was too slow-looking for the inside and couldn't water the wine outside.
+- He was the owner's nephew.
+- He was good at writing accounts.
+? How did Kong Yiji get his nickname?
++ From the half-understood words in children's copybooks.
+- From the name of his home village.
+- From a famous scholar of the same name.
+? What do the drinkers tease him about?
++ His scars, his stealing and never passing the examination.
+- His wife and children.
+- Owing money everywhere in town.
+? What did he do when the children wanted more beans?
++ He covered the dish with his hand: "Not many left."
+- He bought another dish for them.
+- He sent them home to their parents.

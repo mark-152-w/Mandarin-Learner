@@ -1,0 +1,323 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l5-01",
+  "level": "L5",
+  "number": 1,
+  "title": "Relationships",
+  "zh": "人际关系",
+  "py": "rén jì guān xì",
+  "theme": "How people get along",
+  "lessons": [
+    {
+      "id": "l5-01-1",
+      "title": "不但不…反而…: the opposite happens",
+      "words": [
+        "可",
+        "将",
+        "搞",
+        "唯一",
+        "如此",
+        "肯定",
+        "其",
+        "控制",
+        "拥有",
+        "神",
+        "至",
+        "再次",
+        "放弃",
+        "即使",
+        "秒"
+      ],
+      "drills": [
+        {
+          "items": [
+            "ex-g-fan-01",
+            "ex-g-fan-02",
+            "ex-g-fan-03",
+            "ex-g-fan-04",
+            "ex-g-fan-05"
+          ]
+        },
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ],
+      "article": "g-fan"
+    },
+    {
+      "id": "l5-01-2",
+      "title": "Core words: 陪、居然、享受…",
+      "words": [
+        "陪",
+        "居然",
+        "享受",
+        "关键",
+        "抢",
+        "傻",
+        "待",
+        "恢复",
+        "棒",
+        "女性",
+        "讨厌",
+        "枪",
+        "拒绝",
+        "疯",
+        "式"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-01-3",
+      "title": "Relationships: 客户、分享、人物…",
+      "words": [
+        "客户",
+        "分享",
+        "人物",
+        "俱乐部",
+        "邀请",
+        "社区",
+        "接触",
+        "尊重",
+        "人士",
+        "浪漫",
+        "私人",
+        "本人",
+        "主管",
+        "负责人",
+        "收集"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-01-4",
+      "title": "Core words: 呆、之中、丢…",
+      "words": [
+        "呆",
+        "之中",
+        "丢",
+        "幅",
+        "加上",
+        "区域",
+        "愿",
+        "难以",
+        "运",
+        "戏",
+        "基地",
+        "剩下",
+        "吓",
+        "聪明"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-01-5",
+      "title": "Relationships: 委托、邻居、祝贺…",
+      "words": [
+        "委托",
+        "邻居",
+        "祝贺",
+        "大事",
+        "安慰",
+        "拥抱",
+        "顾问",
+        "助理",
+        "友谊",
+        "遵守",
+        "忍不住",
+        "联络",
+        "扶",
+        "尊敬",
+        "宾馆"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-01-6",
+      "title": "Relationships: 客气、隔壁、助手…",
+      "words": [
+        "客气",
+        "隔壁",
+        "助手",
+        "群体",
+        "共享",
+        "面子",
+        "终身",
+        "礼貌",
+        "专利",
+        "关怀",
+        "硕士",
+        "保养",
+        "儿女",
+        "慰问",
+        "贺卡"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    },
+    {
+      "items": [
+        "ex-g-fan-01",
+        "ex-g-fan-02",
+        "ex-g-fan-03",
+        "ex-g-fan-04"
+      ]
+    }
+  ]
+}

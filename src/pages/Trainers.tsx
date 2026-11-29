@@ -67,6 +67,17 @@ export function TrainersHub() {
           </Card>
         </Link>
       )}
+      {FEATURES.has('idioms') && (
+        <Link to="/idioms" className="block">
+          <Card className="flex items-center gap-4 transition hover:border-red">
+            <Seal text="成语" size="md" />
+            <div>
+              <h2 className="font-kai text-2xl">Idioms</h2>
+              <p className="text-sm text-ink-soft">成语 and sayings with the stories behind them, and a quiz on what they mean.</p>
+            </div>
+          </Card>
+        </Link>
+      )}
       {TRAINERS.map((t) => (
         <Link key={t.id} to={`/trainer/${t.id}`} className="block">
           <Card className="flex items-center gap-4 transition hover:border-red">

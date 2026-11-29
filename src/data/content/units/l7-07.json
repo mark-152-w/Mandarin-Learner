@@ -1,0 +1,241 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l7-07",
+  "level": "L7",
+  "number": 7,
+  "title": "Academic: research and method",
+  "zh": "研究方法",
+  "py": "yán jiū fāng fǎ",
+  "theme": "Studies, data and evidence",
+  "lessons": [
+    {
+      "id": "l7-07-1",
+      "title": "Academic: 推荐、领域、计…",
+      "words": [
+        "推荐",
+        "领域",
+        "计",
+        "结局",
+        "芯片",
+        "假设",
+        "扫描",
+        "频率",
+        "模拟",
+        "服务器",
+        "评审",
+        "数据库",
+        "挖掘",
+        "样本",
+        "审",
+        "预料",
+        "曲线",
+        "发掘",
+        "推测",
+        "样品"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-07-2",
+      "title": "Academic: 预言、验证、生态…",
+      "words": [
+        "预言",
+        "验证",
+        "生态",
+        "验",
+        "比喻",
+        "录制",
+        "预告",
+        "核实",
+        "深受",
+        "学业",
+        "测验",
+        "确诊",
+        "仿",
+        "以致",
+        "推断",
+        "对照",
+        "辨认",
+        "不算",
+        "比不上",
+        "文献"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-07-3",
+      "title": "Academic: 假定、扣除、计时…",
+      "words": [
+        "假定",
+        "扣除",
+        "计时",
+        "划算",
+        "奏效",
+        "劣势",
+        "断定",
+        "审批",
+        "定论",
+        "路子",
+        "视察",
+        "检察",
+        "说到底",
+        "比起",
+        "科目",
+        "估算",
+        "评定",
+        "功率",
+        "先天",
+        "物证"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-07-4",
+      "title": "Academic: 累计、头条、学说…",
+      "words": [
+        "累计",
+        "头条",
+        "学说",
+        "进修",
+        "钻研",
+        "解析",
+        "验收",
+        "检讨",
+        "测算",
+        "推算",
+        "卷子",
+        "拐弯",
+        "相比之下",
+        "顺理成章",
+        "纵观",
+        "难说",
+        "纪实",
+        "水槽",
+        "年限",
+        "刁难"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-07-5",
+      "title": "Academic: 国情、不了了之、玄机…",
+      "words": [
+        "国情",
+        "不了了之",
+        "玄机",
+        "茅台酒",
+        "不相上下",
+        "伯伯",
+        "操劳",
+        "逊色",
+        "按理说",
+        "误区",
+        "气魄",
+        "要领",
+        "伯母",
+        "晃荡",
+        "姥爷",
+        "教条",
+        "揣摩",
+        "卫视",
+        "反差",
+        "励志"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    }
+  ]
+}

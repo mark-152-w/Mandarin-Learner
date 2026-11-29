@@ -1,0 +1,297 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l4-05",
+  "level": "L4",
+  "number": 5,
+  "title": "Health",
+  "zh": "健康",
+  "py": "jiàn kāng",
+  "theme": "The body, illness and keeping fit",
+  "lessons": [
+    {
+      "id": "l4-05-1",
+      "title": "Health: 首、治疗、手术…",
+      "words": [
+        "首",
+        "治疗",
+        "手术",
+        "机构",
+        "伤害",
+        "医疗",
+        "药物",
+        "呼吸",
+        "吸",
+        "回复",
+        "牙",
+        "肥",
+        "脑袋",
+        "肚子",
+        "医学"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-05-2",
+      "title": "Core words: 来源、充分、批…",
+      "words": [
+        "来源",
+        "充分",
+        "批",
+        "背景",
+        "减少",
+        "限制",
+        "万一",
+        "如今",
+        "细节",
+        "维持",
+        "有趣",
+        "迅速"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-05-3",
+      "title": "Core words: 似的、出席、刺…",
+      "words": [
+        "似的",
+        "出席",
+        "刺",
+        "实施",
+        "守",
+        "标志",
+        "获",
+        "指挥",
+        "祝福",
+        "承受",
+        "松",
+        "地位"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-05-4",
+      "title": "Core words: 登、辣、质量…",
+      "words": [
+        "登",
+        "辣",
+        "质量",
+        "在乎",
+        "遇",
+        "寄",
+        "造型",
+        "引",
+        "禁止",
+        "降",
+        "圆",
+        "睡着"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-05-5",
+      "title": "Health: 刷、含、身材…",
+      "words": [
+        "刷",
+        "含",
+        "身材",
+        "眼泪",
+        "细",
+        "护士",
+        "减肥",
+        "体重",
+        "薄",
+        "胖子",
+        "嘴巴",
+        "健身",
+        "器官",
+        "胸部",
+        "身高"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-05-6",
+      "title": "Health: 抽烟、消化、骨头…",
+      "words": [
+        "抽烟",
+        "消化",
+        "骨头",
+        "泪",
+        "重量",
+        "发烧",
+        "吸烟",
+        "泪水",
+        "痛快",
+        "刷牙",
+        "牙刷",
+        "内科",
+        "前头",
+        "疗养",
+        "刷子"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

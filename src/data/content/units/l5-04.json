@@ -1,0 +1,323 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l5-04",
+  "level": "L5",
+  "number": 4,
+  "title": "Law and order",
+  "zh": "法律",
+  "py": "fǎ lǜ",
+  "theme": "Rules, crime and rights",
+  "lessons": [
+    {
+      "id": "l5-04-1",
+      "title": "之所以…是因为…: the reason why",
+      "words": [
+        "杀",
+        "令",
+        "一旦",
+        "拍摄",
+        "射",
+        "偷",
+        "骗",
+        "毒",
+        "命令",
+        "成交",
+        "自杀",
+        "线索",
+        "违法",
+        "警告",
+        "发射",
+        "违反"
+      ],
+      "drills": [
+        {
+          "items": [
+            "ex-g-zhisuo-01",
+            "ex-g-zhisuo-02",
+            "ex-g-zhisuo-03",
+            "ex-g-zhisuo-04",
+            "ex-g-zhisuo-05"
+          ]
+        },
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ],
+      "article": "g-zhisuo"
+    },
+    {
+      "id": "l5-04-2",
+      "title": "Law and order: 冲突、收拾、除非…",
+      "words": [
+        "冲突",
+        "收拾",
+        "除非",
+        "罚",
+        "治安",
+        "排除",
+        "消防",
+        "得了",
+        "公正",
+        "子弹",
+        "正义",
+        "火灾",
+        "骗子",
+        "裁判",
+        "以便",
+        "机器人"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-04-3",
+      "title": "Core words: 乘客、艰难、用来…",
+      "words": [
+        "乘客",
+        "艰难",
+        "用来",
+        "绕",
+        "喷",
+        "靠近",
+        "时机",
+        "糟糕",
+        "空中",
+        "渴望",
+        "连接",
+        "拆",
+        "此时",
+        "运行"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-04-4",
+      "title": "Core words: 局面、显、看出…",
+      "words": [
+        "局面",
+        "显",
+        "看出",
+        "随后",
+        "年度",
+        "抬",
+        "社",
+        "夹",
+        "指示",
+        "出于",
+        "偶尔",
+        "劝",
+        "分离",
+        "扇"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-04-5",
+      "title": "Core words: 珍惜、消除、匹…",
+      "words": [
+        "珍惜",
+        "消除",
+        "匹",
+        "拔",
+        "寻求",
+        "丑",
+        "冲动",
+        "如同",
+        "提起",
+        "冻",
+        "暖",
+        "戒",
+        "规划"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l5-04-6",
+      "title": "Law and order: 射击、处罚、服从…",
+      "words": [
+        "射击",
+        "处罚",
+        "服从",
+        "盒子",
+        "违规",
+        "调节",
+        "点燃",
+        "健全",
+        "摩擦",
+        "承办",
+        "依法",
+        "法制",
+        "博览会",
+        "处分",
+        "协议书",
+        "正版"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    },
+    {
+      "items": [
+        "ex-g-zhisuo-01",
+        "ex-g-zhisuo-02",
+        "ex-g-zhisuo-03",
+        "ex-g-zhisuo-04"
+      ]
+    }
+  ]
+}

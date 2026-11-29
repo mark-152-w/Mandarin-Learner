@@ -1,0 +1,266 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l4-03",
+  "level": "L4",
+  "number": 3,
+  "title": "The environment",
+  "zh": "环境",
+  "py": "huán jìng",
+  "theme": "Nature, pollution and the weather",
+  "lessons": [
+    {
+      "id": "l4-03-1",
+      "title": "The environment: 资料、土地、季…",
+      "words": [
+        "资料",
+        "土地",
+        "季",
+        "垃圾",
+        "资源",
+        "湿",
+        "暗",
+        "维护",
+        "黑暗",
+        "玉米",
+        "精力",
+        "植物",
+        "棵",
+        "高潮",
+        "季节",
+        "江"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-03-2",
+      "title": "Core words: 型、盘、翻…",
+      "words": [
+        "型",
+        "盘",
+        "翻",
+        "的确",
+        "倍",
+        "醒",
+        "身份",
+        "极",
+        "否则",
+        "牌",
+        "俩",
+        "产品",
+        "落",
+        "著名",
+        "寻找",
+        "梦想",
+        "帅"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-03-3",
+      "title": "Core words: 烧、圈、稳定…",
+      "words": [
+        "烧",
+        "圈",
+        "稳定",
+        "巨大",
+        "挑战",
+        "失败",
+        "抽",
+        "想象",
+        "吸引",
+        "顶",
+        "既然",
+        "特殊",
+        "提醒",
+        "风格",
+        "角色",
+        "彻底"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-03-4",
+      "title": "The environment: 塑料、汽油、季度…",
+      "words": [
+        "塑料",
+        "汽油",
+        "季度",
+        "燃料",
+        "性质",
+        "伞",
+        "瓜",
+        "闪电",
+        "寒冷",
+        "鲜花",
+        "冬季",
+        "树林",
+        "暑假",
+        "夏季",
+        "种植",
+        "秋季"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-03-5",
+      "title": "The environment: 叶子、爱护、暖气…",
+      "words": [
+        "叶子",
+        "爱护",
+        "暖气",
+        "茶叶",
+        "开花",
+        "登山",
+        "潮湿",
+        "树叶",
+        "塑料袋",
+        "冰雪",
+        "矿泉水",
+        "开水",
+        "松树",
+        "寒假",
+        "打雷",
+        "纯净水"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,430 @@
+{
+ "$schema": "../../../../schemas/story.schema.json",
+ "id": "lit-09-lunyu",
+ "kind": "literature",
+ "level": "L7",
+ "title": {
+  "zh": "论语·学而",
+  "py": "Lún yǔ xué ér",
+  "en": "The Analects: \"Learning\""
+ },
+ "source": {
+  "author": {
+   "zh": "孔子的弟子",
+   "en": "The disciples of Confucius"
+  },
+  "about": "The opening of the *Analects* (论语), the sayings of Confucius (孔子, 551–479 BC) collected by his disciples. This is Classical Chinese: one character is usually one word, and the grammar is terse. 子曰 is *the Master said*; 不亦…乎 is a rhetorical *isn't it…?*; 而 joins two clauses (*and, yet*). Several characters have their classical readings, kept here as dictionaries give them: 说 is yuè (= 悦 *pleased*), 省 xǐng *to examine oneself*, 鲜 xiǎn *few, rare*, and 为 wèi *for, on behalf of*. The punctuation is modern, as in every printing of the classics.",
+  "published": "Warring States period",
+  "edition": "the received text; punctuation as on Wikisource",
+  "url": "https://zh.wikisource.org/w/index.php?oldid=12807585"
+ },
+ "sentences": [
+  {
+   "para": true,
+   "en": "The Master said: \"To learn something and practise it in due time: is that not a pleasure? To have friends come from far away: is that not a joy? To go unrecognised by others and feel no resentment: is that not the mark of a gentleman?\"",
+   "tokens": [
+    {
+     "t": "子曰",
+     "py": "zǐ yuē",
+     "g": "Confucius says:"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "学",
+     "py": "xué",
+     "w": "学"
+    },
+    {
+     "t": "而",
+     "py": "ér",
+     "w": "而"
+    },
+    {
+     "t": "时",
+     "py": "shí",
+     "w": "时",
+     "g": "at the proper time"
+    },
+    {
+     "t": "习",
+     "py": "xí",
+     "g": "(bound form) to practice"
+    },
+    {
+     "t": "之",
+     "py": "zhī",
+     "w": "之"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "不亦",
+     "py": "bù yì",
+     "g": "(literary) isn't it truly …?; how … it is!"
+    },
+    {
+     "t": "说",
+     "py": "yuè",
+     "w": "说",
+     "g": "pleased (= 悦)"
+    },
+    {
+     "t": "乎",
+     "py": "hū",
+     "g": "(classical question particle)"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "有",
+     "py": "yǒu",
+     "w": "有"
+    },
+    {
+     "t": "朋",
+     "py": "péng",
+     "g": "friend"
+    },
+    {
+     "t": "自",
+     "py": "zì",
+     "w": "自"
+    },
+    {
+     "t": "远方",
+     "py": "yuǎn fāng",
+     "w": "远方"
+    },
+    {
+     "t": "来",
+     "py": "lái",
+     "w": "来"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "不亦",
+     "py": "bù yì",
+     "g": "(literary) isn't it truly …?; how … it is!"
+    },
+    {
+     "t": "乐",
+     "py": "lè",
+     "w": "乐",
+     "g": "joy"
+    },
+    {
+     "t": "乎",
+     "py": "hū",
+     "g": "(classical question particle)"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "人",
+     "py": "rén",
+     "w": "人"
+    },
+    {
+     "t": "不知",
+     "py": "bù zhī",
+     "w": "不知"
+    },
+    {
+     "t": "而",
+     "py": "ér",
+     "w": "而"
+    },
+    {
+     "t": "不",
+     "py": "bù",
+     "w": "不"
+    },
+    {
+     "t": "愠",
+     "py": "yùn",
+     "g": "indignant"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "不亦",
+     "py": "bù yì",
+     "g": "(literary) isn't it truly …?; how … it is!"
+    },
+    {
+     "t": "君子",
+     "py": "jūn zǐ",
+     "w": "君子"
+    },
+    {
+     "t": "乎",
+     "py": "hū",
+     "g": "(classical question particle)"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "The Master said: \"Clever words and an ingratiating face: rarely is there goodness in them.\"",
+   "tokens": [
+    {
+     "t": "子曰",
+     "py": "zǐ yuē",
+     "g": "Confucius says:"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "巧言令色",
+     "py": "qiǎo yán lìng sè",
+     "g": "to be glib in one's speech and wear an ingratiating expression (idiom)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "鲜",
+     "py": "xiǎn",
+     "w": "鲜",
+     "g": "few, rare"
+    },
+    {
+     "t": "矣",
+     "py": "yǐ",
+     "w": "矣"
+    },
+    {
+     "t": "仁",
+     "py": "rén",
+     "g": "humane"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  },
+  {
+   "para": true,
+   "en": "Master Zeng said: \"Every day I examine myself on three things: in working for others, have I been less than loyal? In dealing with friends, have I been less than trustworthy? What was handed down to me, have I failed to practise?\"",
+   "tokens": [
+    {
+     "t": "曾",
+     "py": "zēng",
+     "w": "曾"
+    },
+    {
+     "t": "子",
+     "py": "zǐ",
+     "w": "子"
+    },
+    {
+     "t": "曰",
+     "py": "yuē",
+     "w": "曰"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "吾",
+     "py": "wú",
+     "g": "(old) I; my"
+    },
+    {
+     "t": "日",
+     "py": "rì",
+     "w": "日"
+    },
+    {
+     "t": "三",
+     "py": "sān",
+     "w": "三"
+    },
+    {
+     "t": "省",
+     "py": "xǐng",
+     "w": "省",
+     "g": "to examine oneself"
+    },
+    {
+     "t": "吾",
+     "py": "wú",
+     "g": "(old) I; my"
+    },
+    {
+     "t": "身",
+     "py": "shēn",
+     "g": "oneself"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "为人",
+     "py": "wèi rén",
+     "w": "为人"
+    },
+    {
+     "t": "谋",
+     "py": "móu",
+     "g": "to plan, work (for)"
+    },
+    {
+     "t": "而",
+     "py": "ér",
+     "w": "而"
+    },
+    {
+     "t": "不",
+     "py": "bù",
+     "w": "不"
+    },
+    {
+     "t": "忠",
+     "py": "zhōng",
+     "g": "loyal; devoted; faithful"
+    },
+    {
+     "t": "乎",
+     "py": "hū",
+     "g": "(classical question particle)"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "与",
+     "py": "yǔ",
+     "w": "与"
+    },
+    {
+     "t": "朋友",
+     "py": "péng you",
+     "w": "朋友"
+    },
+    {
+     "t": "交",
+     "py": "jiāo",
+     "w": "交"
+    },
+    {
+     "t": "而",
+     "py": "ér",
+     "w": "而"
+    },
+    {
+     "t": "不",
+     "py": "bù",
+     "w": "不"
+    },
+    {
+     "t": "信",
+     "py": "xìn",
+     "w": "信"
+    },
+    {
+     "t": "乎",
+     "py": "hū",
+     "g": "(classical question particle)"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "传",
+     "py": "chuán",
+     "w": "传",
+     "g": "what is handed down"
+    },
+    {
+     "t": "不",
+     "py": "bù",
+     "w": "不"
+    },
+    {
+     "t": "习",
+     "py": "xí",
+     "g": "(bound form) to practice"
+    },
+    {
+     "t": "乎",
+     "py": "hū",
+     "g": "(classical question particle)"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "”"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q:lit-09-lunyu:1",
+   "type": "choice",
+   "level": "L7",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "What, according to the first saying, is the mark of a gentleman?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "Learning faster than others.",
+    "Feeling no resentment when others don't recognise you.",
+    "Having many friends from far away."
+   ],
+   "answerIndex": 1
+  },
+  {
+   "id": "q:lit-09-lunyu:2",
+   "type": "choice",
+   "level": "L7",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "What does Master Zeng ask himself about his friends?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "Whether he has been trustworthy.",
+    "Whether they have visited him.",
+    "Whether they have learnt as much as he has."
+   ],
+   "answerIndex": 0
+  }
+ ]
+}

@@ -16,9 +16,10 @@ import { SessionRunner } from '../components/SessionRunner'
 import { SentenceText } from '../components/ExampleList'
 import { WordSheet, type Lookup } from '../components/WordSheet'
 import { Zh } from '../components/Zh'
+import { Md } from '../components/Md'
 import { Button, Card, Icon } from '../components/ui'
 
-const KIND_LABEL: Record<string, string> = { story: 'Stories', dialogue: 'Dialogues' }
+const KIND_LABEL: Record<string, string> = { story: 'Stories', dialogue: 'Dialogues', literature: 'Literature' }
 const storyPath = (s: { id: string; kind: string }, listening = false) => (s.kind === 'dialogue' && listening ? `/dialogue/${s.id}` : `/story/${s.id}`)
 
 function StoryRow({ s, done, listening }: { s: StoryMeta; done: boolean; listening?: boolean }) {
@@ -33,7 +34,7 @@ function StoryRow({ s, done, listening }: { s: StoryMeta; done: boolean; listeni
             {s.title.zh}
           </Zh>
           <span className="block text-sm text-ink-soft">
-            {s.title.en} · {s.sentences} sentences
+            {s.author ? `${s.title.en} · ${s.author}` : `${s.title.en} · ${s.sentences} sentences`}
           </span>
         </span>
       </Link>
@@ -141,8 +142,11 @@ export function ReaderPage() {
   return (
     <div className="space-y-4">
       <h1 className="font-kai text-3xl">Reader</h1>
-      <p className="text-sm text-ink-soft">Tap any word for its pinyin and meaning. Each story ends with a few questions.</p>
-      <Library kinds={['story', 'dialogue']} />
+      <p className="text-sm text-ink-soft">
+        Tap any word for its pinyin and meaning. Each story ends with a few questions. From HSK 5, the literature shelf has real texts: Tang poems, the
+        <i>Analects</i>, Lu Xun, Zhu Ziqing, Xu Zhimo, all in the public domain, with the app’s own translations.
+      </p>
+      <Library kinds={['story', 'dialogue', 'literature']} />
       <SentenceSets />
     </div>
   )
@@ -256,7 +260,7 @@ export function StoryView({ listening = false }: { listening?: boolean }) {
           {listening ? 'Listening' : 'Reader'}
         </Link>
         <p className="mt-1 text-sm font-bold text-red">
-          {levelLabel(story.level)} · {story.kind === 'dialogue' ? 'Dialogue' : 'Story'}
+          {levelLabel(story.level)} · {story.kind === 'dialogue' ? 'Dialogue' : story.kind === 'literature' ? 'Literature' : 'Story'}
         </p>
         <h1 className="font-kai text-3xl">
           <Zh py={story.title.py} ruby={ruby}>
@@ -264,6 +268,21 @@ export function StoryView({ listening = false }: { listening?: boolean }) {
           </Zh>
         </h1>
         <p className="text-ink-soft">{story.title.en}</p>
+        {story.source && (
+          <div className="mt-3 space-y-2 border-t border-line pt-3 text-sm">
+            <p>
+              <span className="zh font-bold">{story.source.author.zh}</span> <span className="text-ink-soft">{story.source.author.en}</span>
+            </p>
+            <Md text={story.source.about} />
+            <p className="text-xs text-ink-soft">
+              First published: {story.source.published}. Text: {story.source.edition}, from{' '}
+              <a href={story.source.url} className="underline" target="_blank" rel="noreferrer">
+                Wikisource
+              </a>
+              , in the public domain; converted to simplified characters. Translation and notes: this app’s own.
+            </p>
+          </div>
+        )}
         <div className="mt-3 flex flex-wrap gap-2 text-sm">
           {hasVoice &&
             (playing === null ? (

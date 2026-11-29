@@ -143,8 +143,10 @@ export type ExerciseItem = {
 
 export interface ContentFiles {
   article?: Article
+  'card-set'?: CardSet
   char?: CharFile
   exercise?: ExerciseFile
+  idiom?: IdiomFile
   sentences?: SentenceFile
   story?: Story
   taxonomy?: Taxonomy
@@ -223,6 +225,87 @@ export interface Example {
    * true = hand-written content the author is not fully confident about; listed in tools/reports/review.md.
    */
   review?: boolean
+}
+/**
+ * A collectible card set (src/data/content/cards/*.json). Names carry zh + py (filled by tools/fill-pinyin.mjs, checked by validate); art is drawn from `art` by CardFace (the app's own SVG). tools/cards.mjs builds src/data/cards-index.json from these.
+ */
+export interface CardSet {
+  $schema?: string
+  id: string
+  title: Name
+  bonusXp: number
+  /**
+   * How CardFace draws the set.
+   */
+  kind: 'zodiac' | 'terms' | 'novels' | 'shanghai' | 'idioms'
+  /**
+   * @minItems 1
+   */
+  cards: [
+    {
+      id: string
+      name: Name
+      rarity: 'common' | 'rare' | 'epic' | 'legendary'
+      art: {
+        /**
+         * The character(s) at the centre.
+         */
+        icon: string
+        hue: number
+        /**
+         * Position in its cycle (zodiac, solar terms).
+         */
+        n?: number
+        /**
+         * Solar terms: the sun's ecliptic longitude.
+         */
+        deg?: number
+        /**
+         * Old Shanghai: which silhouette.
+         */
+        shape?: string
+      }
+      /**
+       * Limited markdown: **bold**, *italic*, ~~wrong~~, `code`, '- ' bullets, line breaks, [text](#/route) links, and {{zh:汉字|hàn zì}} for inline Chinese with its pinyin.
+       */
+      blurb: string
+      review?: boolean
+    },
+    ...{
+      id: string
+      name: Name
+      rarity: 'common' | 'rare' | 'epic' | 'legendary'
+      art: {
+        /**
+         * The character(s) at the centre.
+         */
+        icon: string
+        hue: number
+        /**
+         * Position in its cycle (zodiac, solar terms).
+         */
+        n?: number
+        /**
+         * Solar terms: the sun's ecliptic longitude.
+         */
+        deg?: number
+        /**
+         * Old Shanghai: which silhouette.
+         */
+        shape?: string
+      }
+      /**
+       * Limited markdown: **bold**, *italic*, ~~wrong~~, `code`, '- ' bullets, line breaks, [text](#/route) links, and {{zh:汉字|hàn zì}} for inline Chinese with its pinyin.
+       */
+      blurb: string
+      review?: boolean
+    }[]
+  ]
+}
+export interface Name {
+  zh: string
+  py?: string
+  en: string
 }
 /**
  * public/data/chars.json: every character HSK words use. From Make Me a Hanzi (LGPL-3.0), kept as a separate data file so it can be replaced; Shanghainese readings from Wiktionary (CC BY-SA 4.0).
@@ -311,6 +394,82 @@ export interface Syllable {
   hz?: string
 }
 /**
+ * Hand-written idioms (src/data/content/idioms/*.json): 成语 with the story behind them, sayings and 歇后语. py is filled by tools/fill-pinyin.mjs and checked by validate.mjs like any hand-written zh/py pair.
+ */
+export interface IdiomFile {
+  $schema?: string
+  items: {
+    id: string
+    /**
+     * 成语 (four-character set phrase), 俗语/谚语 (saying, proverb), 歇后语 (a two-part riddle: the scene, then what it means).
+     */
+    kind: 'chengyu' | 'saying' | 'xiehouyu'
+    /**
+     * The idiom's HSK band when it is in the word list, else L7.
+     */
+    level: 'L4' | 'L5' | 'L6' | 'L7'
+    /**
+     * Simplified Chinese shown to the learner.
+     */
+    zh: string
+    /**
+     * Pinyin with tone marks, syllables of a word written together, words separated by spaces.
+     */
+    py: string
+    /**
+     * Word-for-word English.
+     */
+    literal?: string
+    /**
+     * What it means and when it is said; one clause, no full stop.
+     */
+    meaning: string
+    /**
+     * The classical work it comes from, e.g. 《战国策》. Only when sure.
+     */
+    source?: string
+    /**
+     * Limited markdown: **bold**, *italic*, ~~wrong~~, `code`, '- ' bullets, line breaks, [text](#/route) links, and {{zh:汉字|hàn zì}} for inline Chinese with its pinyin.
+     */
+    story?: string
+    /**
+     * Limited markdown: **bold**, *italic*, ~~wrong~~, `code`, '- ' bullets, line breaks, [text](#/route) links, and {{zh:汉字|hàn zì}} for inline Chinese with its pinyin.
+     */
+    note?: string
+    /**
+     * @minItems 1
+     */
+    examples: [
+      {
+        /**
+         * Simplified Chinese shown to the learner.
+         */
+        zh: string
+        /**
+         * Pinyin with tone marks, syllables of a word written together, words separated by spaces.
+         */
+        py: string
+        en: string
+      },
+      ...{
+        /**
+         * Simplified Chinese shown to the learner.
+         */
+        zh: string
+        /**
+         * Pinyin with tone marks, syllables of a word written together, words separated by spaces.
+         */
+        py: string
+        en: string
+      }[]
+    ]
+    /**
+     * true = hand-written content the author is not fully confident about; listed in tools/reports/review.md.
+     */
+    review: boolean
+  }[]
+}
+/**
  * Tatoeba sentences of one level (src/data/sentences/L*.json), generated by tools/sentences.mjs. Text unchanged from Tatoeba.
  */
 export interface SentenceFile {
@@ -347,7 +506,23 @@ export interface Sentence {
 export interface Story {
   $schema?: string
   id: string
-  kind: 'story' | 'dialogue'
+  kind: 'story' | 'dialogue' | 'literature'
+  /**
+   * A literary text (kind literature): a public-domain original from a pinned Wikisource revision, converted to simplified characters by tools/stories.mjs.
+   */
+  source?: {
+    author: {
+      zh: string
+      en: string
+    }
+    /**
+     * Limited markdown: **bold**, *italic*, ~~wrong~~, `code`, '- ' bullets, line breaks, [text](#/route) links, and {{zh:汉字|hàn zì}} for inline Chinese with its pinyin.
+     */
+    about: string
+    published: string
+    edition: string
+    url: string
+  }
   /**
    * L1–L6 = HSK 3.0 bands 1–6, L7 = bands 7–9, S1–S3 = Shanghainese.
    */

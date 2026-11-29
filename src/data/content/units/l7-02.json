@@ -1,0 +1,241 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l7-02",
+  "level": "L7",
+  "number": 2,
+  "title": "News: world affairs",
+  "zh": "国际新闻",
+  "py": "guó jì xīn wén",
+  "theme": "Countries, conflict and security",
+  "lessons": [
+    {
+      "id": "l7-02-1",
+      "title": "News: 袭击、武装、港…",
+      "words": [
+        "袭击",
+        "武装",
+        "港",
+        "导弹",
+        "攻",
+        "防御",
+        "正面",
+        "封锁",
+        "国土",
+        "辩护",
+        "人质",
+        "入侵",
+        "间谍",
+        "巡逻",
+        "投降",
+        "海岸",
+        "坦克",
+        "演习",
+        "抵押",
+        "环球"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-02-2",
+      "title": "News: 防护、侵略、边界…",
+      "words": [
+        "防护",
+        "侵略",
+        "边界",
+        "前线",
+        "一线",
+        "条约",
+        "突击",
+        "核武器",
+        "境界",
+        "行使",
+        "界限",
+        "打仗",
+        "领土",
+        "轰炸",
+        "保暖",
+        "同盟",
+        "武力",
+        "防卫",
+        "出境",
+        "冷战"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-02-3",
+      "title": "News: 太平、阵容、屈服…",
+      "words": [
+        "太平",
+        "阵容",
+        "屈服",
+        "捍卫",
+        "当着",
+        "入境",
+        "逃生",
+        "扣押",
+        "取暖",
+        "自卫",
+        "严禁",
+        "受害",
+        "通缉",
+        "告诫",
+        "受贿",
+        "参军",
+        "晒太阳",
+        "淹",
+        "首府",
+        "病症"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-02-4",
+      "title": "News: 防火墙、顺手、触犯…",
+      "words": [
+        "防火墙",
+        "顺手",
+        "触犯",
+        "演练",
+        "公约",
+        "献血",
+        "扣留",
+        "输血",
+        "烟火",
+        "冒犯",
+        "抨击",
+        "受骗",
+        "宫廷",
+        "土匪",
+        "侵占",
+        "精细",
+        "外企",
+        "谎话",
+        "爆竹",
+        "血栓"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-02-5",
+      "title": "News: 害虫、绷带、血脉…",
+      "words": [
+        "害虫",
+        "绷带",
+        "血脉",
+        "核能",
+        "窃取",
+        "健壮",
+        "官兵",
+        "鞭炮",
+        "沿岸",
+        "防盗",
+        "忘不了",
+        "核电站",
+        "抵触",
+        "感染力",
+        "祸害",
+        "外援",
+        "焰火",
+        "交界",
+        "解围",
+        "查处"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l7-14",
+  "level": "L7",
+  "number": 14,
+  "title": "Idioms: widening the range",
+  "zh": "成语",
+  "py": "chéng yǔ",
+  "theme": "More idioms, from thought to behaviour",
+  "lessons": [
+    {
+      "id": "l7-14-1",
+      "title": "Idioms: 袖手旁观、力不从心、格格不入…",
+      "words": [
+        "袖手旁观",
+        "力不从心",
+        "格格不入",
+        "合情合理",
+        "水落石出",
+        "一事无成",
+        "翻天覆地",
+        "指手画脚",
+        "来龙去脉",
+        "身不由己",
+        "层出不穷",
+        "惊天动地",
+        "一干二净",
+        "意料之外",
+        "不以为然",
+        "土生土长",
+        "接二连三",
+        "错综复杂"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-14-2",
+      "title": "Idioms: 相依为命、赞不绝口、恍然大悟…",
+      "words": [
+        "相依为命",
+        "赞不绝口",
+        "恍然大悟",
+        "半途而废",
+        "后顾之忧",
+        "循序渐进",
+        "无微不至",
+        "司空见惯",
+        "喜怒哀乐",
+        "独立自主",
+        "倾家荡产",
+        "无精打采",
+        "爱不释手",
+        "以身作则",
+        "胸有成竹",
+        "居高临下",
+        "深入人心",
+        "触目惊心"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-14-3",
+      "title": "Idioms: 异想天开、哭笑不得、兢兢业业…",
+      "words": [
+        "异想天开",
+        "哭笑不得",
+        "兢兢业业",
+        "争先恐后",
+        "异口同声",
+        "密不可分",
+        "目不转睛",
+        "精疲力竭",
+        "日新月异",
+        "夜以继日",
+        "自相矛盾",
+        "古今中外",
+        "持之以恒",
+        "恼羞成怒",
+        "自私自利",
+        "喜出望外",
+        "吃喝玩乐",
+        "容光焕发"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-14-4",
+      "title": "Idioms: 弄虚作假、得不偿失、耐人寻味…",
+      "words": [
+        "弄虚作假",
+        "得不偿失",
+        "耐人寻味",
+        "天经地义",
+        "恰如其分",
+        "寥寥无几",
+        "熙熙攘攘",
+        "无可奉告",
+        "耳熟能详",
+        "素不相识",
+        "面面俱到",
+        "呼风唤雨",
+        "精打细算",
+        "目中无人",
+        "无所作为",
+        "成群结队",
+        "此起彼伏",
+        "灵机一动"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-14-5",
+      "title": "Idioms: 聚精会神、因人而异、不约而同…",
+      "words": [
+        "聚精会神",
+        "因人而异",
+        "不约而同",
+        "亡羊补牢",
+        "欣欣向荣",
+        "心急如焚",
+        "千家万户",
+        "守株待兔",
+        "美中不足",
+        "不假思索",
+        "前无古人",
+        "朝夕相处",
+        "风和日丽",
+        "家家户户",
+        "大有可为",
+        "依依不舍",
+        "可乘之机",
+        "东张西望"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    }
+  ]
+}

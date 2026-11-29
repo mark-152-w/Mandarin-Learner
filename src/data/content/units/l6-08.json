@@ -1,0 +1,341 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l6-08",
+  "level": "L6",
+  "number": 8,
+  "title": "Mind and body",
+  "zh": "身心",
+  "py": "shēn xīn",
+  "theme": "Behaviour, instinct, illness and the body",
+  "lessons": [
+    {
+      "id": "l6-08-1",
+      "title": "Mind and body: 自我、情绪、疾病…",
+      "words": [
+        "自我",
+        "情绪",
+        "疾病",
+        "症状",
+        "患者",
+        "心脏",
+        "血液",
+        "激情",
+        "肺",
+        "药品",
+        "毒品",
+        "伤口"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-08-2",
+      "title": "Mind and body: 疼痛、血管、外科…",
+      "words": [
+        "疼痛",
+        "血管",
+        "外科",
+        "康复",
+        "肝",
+        "细菌",
+        "流感",
+        "心脏病",
+        "意愿",
+        "吸毒",
+        "医药",
+        "素质"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-08-3",
+      "title": "Mind and body: 有事、压迫、心愿…",
+      "words": [
+        "有事",
+        "压迫",
+        "心愿",
+        "保健",
+        "复苏",
+        "谦虚",
+        "要好",
+        "只顾",
+        "踏实",
+        "稿子",
+        "自学"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-08-4",
+      "title": "Core words: 假日、联手、主流…",
+      "words": [
+        "假日",
+        "联手",
+        "主流",
+        "陪同",
+        "中等",
+        "一道",
+        "番茄",
+        "精美",
+        "到期",
+        "事后",
+        "不怎么",
+        "往来",
+        "此处",
+        "来往",
+        "动画"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-08-5",
+      "title": "Core words: 关爱、凡是、小麦…",
+      "words": [
+        "关爱",
+        "凡是",
+        "小麦",
+        "氧气",
+        "野生",
+        "出行",
+        "明日",
+        "去掉",
+        "巧妙",
+        "繁殖",
+        "铅笔",
+        "眼看",
+        "聘请",
+        "免得",
+        "特大"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-08-6",
+      "title": "Core words: 诸位、改装、笑脸…",
+      "words": [
+        "诸位",
+        "改装",
+        "笑脸",
+        "截止",
+        "发病",
+        "高等",
+        "法语",
+        "观光",
+        "海湾",
+        "敢于",
+        "书房",
+        "出面",
+        "奔跑",
+        "照样",
+        "上当"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-08-7",
+      "title": "Core words: 桥梁、宇航员、开创…",
+      "words": [
+        "桥梁",
+        "宇航员",
+        "开创",
+        "壮观",
+        "奶牛",
+        "国旗",
+        "网页",
+        "此前",
+        "广阔",
+        "祝愿",
+        "过时",
+        "大米",
+        "傍晚",
+        "背着"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

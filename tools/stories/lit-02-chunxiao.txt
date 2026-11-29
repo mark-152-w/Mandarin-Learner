@@ -1,0 +1,21 @@
+id: lit-02-chunxiao
+kind: literature
+level: L5
+title: 春晓 | Spring dawn
+author: 孟浩然 | Meng Haoran (689–740)
+source: chunxiao
+about: Four lines of a lazy spring morning by Meng Haoran, a poet of quiet country life. He oversleeps, hears birds everywhere, and remembers the storm in the night. The text is the one in Meng Haoran's collected poems (四部叢刊 edition). 晓 is *dawn*, 啼鸟 *birds calling*, and 知多少 is a question here: *who knows how many?*
+---
+春眠{=to sleep}不覺{=without noticing}曉{=dawn}， | Sleeping in spring, I didn't notice the dawn;
+處處聞{=to hear}啼{=to call (of birds)}鳥。 | everywhere I hear the birds calling.
+夜來風雨聲， | In the night came the sound of wind and rain:
+花落知{=to know}多少。 | who knows how many flowers have fallen?
+---
+? Why didn't the poet notice the dawn?
++ He was sleeping soundly in spring.
+- He was working through the night.
+- The sky was dark with rain.
+? What happened in the night?
++ There was wind and rain.
+- It snowed.
+- The birds sang.

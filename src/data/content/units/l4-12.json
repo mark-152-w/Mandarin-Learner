@@ -1,0 +1,297 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l4-12",
+  "level": "L4",
+  "number": 12,
+  "title": "Culture",
+  "zh": "文化",
+  "py": "wén huà",
+  "theme": "Art, tradition and history",
+  "lessons": [
+    {
+      "id": "l4-12-1",
+      "title": "Culture: 历史、传统、婚礼…",
+      "words": [
+        "历史",
+        "传统",
+        "婚礼",
+        "诗",
+        "新鲜",
+        "结构",
+        "遗产",
+        "玉",
+        "神话",
+        "诗人",
+        "豆腐",
+        "公元",
+        "日历"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-12-2",
+      "title": "Core words: 优良、转弯、期末…",
+      "words": [
+        "优良",
+        "转弯",
+        "期末",
+        "操场",
+        "上楼",
+        "下楼",
+        "百货",
+        "点名",
+        "陆地",
+        "感兴趣",
+        "运动会",
+        "降温",
+        "抽奖",
+        "概括"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-12-3",
+      "title": "Core words: 坚固、随手、转告…",
+      "words": [
+        "坚固",
+        "随手",
+        "转告",
+        "调皮",
+        "套餐",
+        "陆续",
+        "单调",
+        "养成",
+        "打针",
+        "诚信",
+        "窗子",
+        "再三",
+        "平方",
+        "果实"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-12-4",
+      "title": "Core words: 月底、深厚、一律…",
+      "words": [
+        "月底",
+        "深厚",
+        "一律",
+        "通知书",
+        "光盘",
+        "外交官",
+        "看不起",
+        "轮子",
+        "汽水",
+        "能干",
+        "摆动",
+        "倒车",
+        "后头",
+        "片面"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-12-5",
+      "title": "Core words: 轮船、宽广、急忙…",
+      "words": [
+        "轮船",
+        "宽广",
+        "急忙",
+        "期中",
+        "网址",
+        "吸管",
+        "窗台",
+        "多样",
+        "售货员",
+        "矮小",
+        "毫米",
+        "厘米",
+        "亚运会",
+        "高铁"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l4-12-6",
+      "title": "Core words: 毫升、五颜六色、隔开…",
+      "words": [
+        "毫升",
+        "五颜六色",
+        "隔开",
+        "模特儿",
+        "抄写",
+        "括号",
+        "没法儿",
+        "分之",
+        "下个月",
+        "名牌儿",
+        "有劲儿",
+        "没想到"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

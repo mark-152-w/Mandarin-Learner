@@ -1,0 +1,241 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l7-03",
+  "level": "L7",
+  "number": 3,
+  "title": "News: crime, law and disaster",
+  "zh": "事故和灾难",
+  "py": "shì gù hé zāi nàn",
+  "theme": "Courts, accidents and emergencies",
+  "lessons": [
+    {
+      "id": "l7-03-1",
+      "title": "News: 案件、感染、非法…",
+      "words": [
+        "案件",
+        "感染",
+        "非法",
+        "尸体",
+        "肿瘤",
+        "失踪",
+        "抢劫",
+        "监狱",
+        "判决",
+        "逮捕",
+        "杀手",
+        "审判",
+        "司法",
+        "绑架",
+        "欺骗",
+        "崩溃",
+        "惩罚",
+        "熬",
+        "车祸",
+        "逃避"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-03-2",
+      "title": "News: 癌症、劫、谎言…",
+      "words": [
+        "癌症",
+        "劫",
+        "谎言",
+        "趴",
+        "涉嫌",
+        "杀害",
+        "腐败",
+        "流氓",
+        "致命",
+        "出血",
+        "贿赂",
+        "见证",
+        "血压",
+        "盗",
+        "开枪",
+        "盗窃",
+        "生死",
+        "罪犯",
+        "疫苗",
+        "癌"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-03-3",
+      "title": "News: 证人、被捕、遗忘…",
+      "words": [
+        "证人",
+        "被捕",
+        "遗忘",
+        "团伙",
+        "流血",
+        "鲜血",
+        "受害人",
+        "伪造",
+        "上诉",
+        "侮辱",
+        "创伤",
+        "说谎",
+        "倒下",
+        "诈骗",
+        "传闻",
+        "拘留",
+        "传染",
+        "虐待",
+        "瘾",
+        "礼服"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-03-4",
+      "title": "News: 骗人、卧、垮…",
+      "words": [
+        "骗人",
+        "卧",
+        "垮",
+        "目睹",
+        "忘掉",
+        "查明",
+        "作弊",
+        "警车",
+        "要命",
+        "解救",
+        "丑闻",
+        "撒谎",
+        "塌",
+        "谣言",
+        "囚犯",
+        "欺诈",
+        "窜",
+        "判处",
+        "制裁",
+        "评判"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l7-03-5",
+      "title": "News: 得罪、侦察、救济…",
+      "words": [
+        "得罪",
+        "侦察",
+        "救济",
+        "肇事",
+        "重伤",
+        "营救",
+        "伤势",
+        "劫持",
+        "传染病",
+        "俘虏",
+        "破案",
+        "绯闻",
+        "心血",
+        "发火",
+        "判定",
+        "贪污",
+        "受理",
+        "烧毁",
+        "倒塌",
+        "高血压"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    }
+  ]
+}

@@ -1,0 +1,341 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "l6-11",
+  "level": "L6",
+  "number": 11,
+  "title": "Institutions",
+  "zh": "制度",
+  "py": "zhì dù",
+  "theme": "Systems, welfare and society",
+  "lessons": [
+    {
+      "id": "l6-11-1",
+      "title": "Institutions: 学会、球员、团队…",
+      "words": [
+        "学会",
+        "球员",
+        "团队",
+        "档案",
+        "协会",
+        "公",
+        "公众",
+        "总部",
+        "协调",
+        "城镇",
+        "岗位",
+        "高层",
+        "捐赠",
+        "住宅",
+        "贫困",
+        "家园"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-11-2",
+      "title": "Institutions: 捐款、海报、学员…",
+      "words": [
+        "捐款",
+        "海报",
+        "学员",
+        "理财",
+        "捐助",
+        "办事处",
+        "公安",
+        "民意",
+        "老乡",
+        "讲课",
+        "教育部",
+        "民工",
+        "节假日",
+        "补课",
+        "司长"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-11-3",
+      "title": "Core words: 指头、往年、时时…",
+      "words": [
+        "指头",
+        "往年",
+        "时时",
+        "看管",
+        "只管",
+        "更是",
+        "公鸡",
+        "平方米",
+        "客车",
+        "盛行",
+        "待会儿",
+        "单打",
+        "拆迁"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-11-4",
+      "title": "Core words: 处长、馒头、乌云…",
+      "words": [
+        "处长",
+        "馒头",
+        "乌云",
+        "内地",
+        "外头",
+        "吉祥",
+        "求职",
+        "响声",
+        "不值",
+        "师生",
+        "游玩",
+        "两侧",
+        "母鸡"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-11-5",
+      "title": "Core words: 新兴、酒水、发炎…",
+      "words": [
+        "新兴",
+        "酒水",
+        "发炎",
+        "发怒",
+        "叹气",
+        "赶不上",
+        "台灯",
+        "小费",
+        "国产",
+        "常年",
+        "无边",
+        "山峰",
+        "宽阔"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-11-6",
+      "title": "Core words: 遍地、少儿、皮球…",
+      "words": [
+        "遍地",
+        "少儿",
+        "皮球",
+        "宏大",
+        "长跑",
+        "梅花",
+        "近视",
+        "顽皮",
+        "总量",
+        "首次",
+        "凉鞋",
+        "兴旺",
+        "手续费"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    },
+    {
+      "id": "l6-11-7",
+      "title": "Core words: 通红、恩人、补习…",
+      "words": [
+        "通红",
+        "恩人",
+        "补习",
+        "多方面",
+        "晕车",
+        "不怎么样",
+        "楼道",
+        "参展",
+        "写字楼",
+        "雨衣",
+        "报考"
+      ],
+      "drills": [
+        {
+          "generator": "meaning",
+          "count": 6
+        },
+        {
+          "generator": "en-zh",
+          "count": 4
+        },
+        {
+          "generator": "listen",
+          "count": 3
+        },
+        {
+          "generator": "tone-words",
+          "count": 2
+        },
+        {
+          "generator": "write",
+          "count": 2
+        },
+        {
+          "generator": "match"
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "meaning",
+      "count": 6
+    },
+    {
+      "generator": "en-zh",
+      "count": 5
+    },
+    {
+      "generator": "listen",
+      "count": 3
+    },
+    {
+      "generator": "tone-words",
+      "count": 2
+    }
+  ]
+}

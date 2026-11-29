@@ -1,0 +1,167 @@
+{
+ "$schema": "../../../../schemas/story.schema.json",
+ "id": "lit-03-guanquelou",
+ "kind": "literature",
+ "level": "L5",
+ "title": {
+  "zh": "登鹳雀楼",
+  "py": "dēng Guàn què lóu",
+  "en": "Climbing Stork Tower"
+ },
+ "names": {
+  "鹳雀楼": "Guàn què lóu"
+ },
+ "source": {
+  "author": {
+   "zh": "王之涣",
+   "en": "Wang Zhihuan (688–742)"
+  },
+  "about": "Stork Tower stood above the Yellow River in what is now Shanxi. Wang Zhihuan climbs it at sunset; the last two lines became a saying for aiming higher: to see further, go up another floor. The text is the one in the *Complete Tang Poems* (1705). 尽 is *to end, be used up*, 穷 here *to reach the limit of*, 更 *further*.",
+  "published": "Tang dynasty",
+  "edition": "the 《御定全唐詩》 (1705) text",
+  "url": "https://zh.wikisource.org/w/index.php?oldid=12807586"
+ },
+ "sentences": [
+  {
+   "para": true,
+   "en": "The white sun sinks behind the mountains,",
+   "tokens": [
+    {
+     "t": "白日",
+     "py": "bái rì",
+     "g": "the sun"
+    },
+    {
+     "t": "依",
+     "py": "yī",
+     "w": "依",
+     "g": "to lean on; here: to sink behind"
+    },
+    {
+     "t": "山",
+     "py": "shān",
+     "w": "山"
+    },
+    {
+     "t": "尽",
+     "py": "jìn",
+     "w": "尽",
+     "g": "to come to an end"
+    },
+    {
+     "t": "，"
+    }
+   ]
+  },
+  {
+   "en": "the Yellow River flows into the sea.",
+   "tokens": [
+    {
+     "t": "黄河",
+     "py": "Huáng Hé",
+     "g": "Yellow River or Huang He"
+    },
+    {
+     "t": "入",
+     "py": "rù",
+     "w": "入"
+    },
+    {
+     "t": "海",
+     "py": "hǎi",
+     "w": "海"
+    },
+    {
+     "t": "流",
+     "py": "liú",
+     "w": "流"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  },
+  {
+   "en": "If you want to see a thousand miles,",
+   "tokens": [
+    {
+     "t": "欲",
+     "py": "yù",
+     "g": "to wish to"
+    },
+    {
+     "t": "穷",
+     "py": "qióng",
+     "w": "穷",
+     "g": "to go to the limit of"
+    },
+    {
+     "t": "千里",
+     "py": "qiān lǐ",
+     "g": "a thousand miles"
+    },
+    {
+     "t": "目",
+     "py": "mù",
+     "g": "sight, view"
+    },
+    {
+     "t": "，"
+    }
+   ]
+  },
+  {
+   "en": "climb one more storey.",
+   "tokens": [
+    {
+     "t": "更上一层楼",
+     "py": "gèng shàng yī céng lóu",
+     "g": "to climb one more storey; also: to do even better"
+    },
+    {
+     "t": "。"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q:lit-03-guanquelou:1",
+   "type": "choice",
+   "level": "L5",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "Where does the Yellow River flow?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "Into the mountains.",
+    "Round the tower.",
+    "Into the sea."
+   ],
+   "answerIndex": 2
+  },
+  {
+   "id": "q:lit-03-guanquelou:2",
+   "type": "choice",
+   "level": "L5",
+   "tags": [
+    "reading"
+   ],
+   "source": "handwritten",
+   "prompt": {
+    "en": "What do the last two lines advise?",
+    "instruction": "About the story"
+   },
+   "choices": [
+    "Look back at where you came from.",
+    "To see further, climb higher.",
+    "Rest before you climb."
+   ],
+   "answerIndex": 1
+  }
+ ]
+}
