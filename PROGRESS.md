@@ -16,9 +16,37 @@
 
 `npm run check` passes: 17 tool tests, validate (10,969 words, 21,394 sentences, 5,895 hand-written zh/py pairs,
 232 Shanghainese phrases, 0 errors, 0 warnings), lint, typecheck, 159 Vitest tests. `npm run build`: precache
-**10.5 MB** (1,375 files) against the 25 MB budget; licence audit 0 problems. `npm run e2e`, 17 checks at 390 px, no
+**15.5 MB** (1,387 files; see "Offline: what's cached") against the 25 MB budget; licence audit 0 problems. `npm run e2e`, 17 checks at 390 px, no
 page or console errors, now including a literary text with its source, the S3, HSK 5 and HSK 7–9 unit pages, and the
 idiom practice. The site deploys to https://mark-152-w.github.io/Mandarin-Learner/ on every push to `main`.
+
+## Offline: what's cached
+
+Verified by `npm run build && npm run e2e:offline` (serves a copy of `dist/`, loads once online until the service worker holds the whole
+precache, then switches the network off and runs: a full HSK 1 lesson (guess, word cards, strokes, article, practice, deck, a review), HSK 5 and
+HSK 6 lessons, a literary story, idiom practice, a Shanghainese lesson, word pages, dictionary search, a reload and a deep link). Any page
+error, console error or failed request fails it, except the stroke files of HSK 5–9 characters (handled in the UI).
+
+Precache (cached at install, 1,387 files, **15.5 MB**, was 10.5 MB in 1,375 files): the app shell and every lazy page chunk, **all** lexicon and sentence chunks
+L1–L7, hand-written content, both font subset pairs (core and ext), `data/chars.json` (+ `strokes-ext.json`, the list of ext characters),
+HSK 1–4 strokes (`strokes/core`, 1,199 files), the Shanghainese recording manifest. L5–L7 data and the ext fonts used to be runtime-only, which
+meant a learner who installed on HSK 1 and went offline could not open an HSK 5 lesson or see its characters in the right font; they cost 5.3 MB.
+
+| Cache | What | Filled | Size |
+| --- | --- | --- | --- |
+| `workbox-precache-*` | everything above | at install | 15.5 MB |
+| `strokes-ext` | `strokes/ext/<char>.json`, HSK 5–9 characters (1,771) | on first use of a character, or all at once by Settings → "Download for offline" | 5.3 MB when full; `maxEntries` 4000 so a full download never evicts itself |
+| `notices` | `.txt` licence and credit files (they skip the navigation fallback) | when opened | 0.9 MB at most (the Tatoeba credits are 0.7 MB) |
+| `wu-audio` | native-speaker Shanghainese recordings (none shipped yet) | on first play | n/a |
+
+What isn't offline: stroke order of HSK 5–9 characters until used or downloaded (the animation and the write quiz then show a note and "Skip this
+one", not an error); the Wu word lists' recordings; Mandarin speech if the device has only an online voice (Settings marks such voices "(online)");
+the licence texts until opened once. `fetchStrokes` reads `strokes-ext.json` to ask for each character in the right folder (offline, a wrong
+guess is a network failure that used to stop the search before it reached the cache).
+Settings → "Offline and install": the download (progress, cancel, remembered in kv `offline:strokes`, storage estimate, `storage.persist()`), and
+an "Install the app" row (`beforeinstallprompt` held in `src/lib/pwa.ts`; installed state; Share → Add to Home Screen on iOS). Home shows an
+install card after 2 sessions or a 2-day streak, once (kv `install:dismissed`). The backup reminder (Home, every 14 days after 5 sessions,
+"Later" = 7 days) was checked end to end: it appears, snoozes, and clears after "Save a backup".
 
 ## Phase 8: what's built
 

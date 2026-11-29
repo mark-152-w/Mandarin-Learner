@@ -20,6 +20,7 @@
   --color-accent: var(--accent);
   --color-line: var(--line);
   --color-gold: var(--gold);
+  --color-gold-ink: var(--gold-ink);
   --color-good: var(--good);
   --color-bad: var(--bad);
 }
@@ -34,15 +35,17 @@
   --red-soft: #c9503f;
   --accent: #2a5d8f;
   --line: #d5c8b0;
-  --gold: #a87a12;
-  --good: #23694a;
-  --bad: #b03224;
-  /* tone colours: separable under red-green colour blindness, ≥ 4.5:1 on paper; the marks carry the tone anyway */
-  --t1: #1f5fa8;
-  --t2: #1b7a55;
-  --t3: #a65a00;
+  /* gold fills carry dark text (≥ 4.5:1); gold-ink is the same hue as text on paper */
+  --gold: #b8861a;
+  --gold-ink: #7a5600;
+  --good: #1f5e42;
+  --bad: #9a2c20;
+  /* tone colours: separable under red-green colour blindness, ≥ 4.5:1 on paper, paper-2 and every skin's paper-2; the marks carry the tone anyway */
+  --t1: #1b5aa0;
+  --t2: #166546;
+  --t3: #8c4a00;
   --t4: #9c2f7a;
-  --t5: #6b665e;
+  --t5: #5c5750;
   --fibre: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9 0.06' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 0.35 0 0 0 0 0.3 0 0 0 0 0.22 0 0 0 0.07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E");
   color-scheme: light;
 }
@@ -54,11 +57,12 @@
     --ink: #ebe3d2;
     --ink-soft: #b2aa9a;
     --wash: #7d7a73;
-    --red: #e7735f;
+    --red: #ec7d69;
     --red-soft: #c8584a;
     --accent: #8db6e0;
     --line: #3a3f44;
     --gold: #e6bd5c;
+    --gold-ink: #e6bd5c;
     --good: #72c398;
     --bad: #ee8576;
     --t1: #8fbaf0;
@@ -76,11 +80,12 @@
   --ink: #ebe3d2;
   --ink-soft: #b2aa9a;
   --wash: #7d7a73;
-  --red: #e7735f;
+  --red: #ec7d69;
   --red-soft: #c8584a;
   --accent: #8db6e0;
   --line: #3a3f44;
   --gold: #e6bd5c;
+  --gold-ink: #e6bd5c;
   --good: #72c398;
   --bad: #ee8576;
   --t1: #8fbaf0;
@@ -107,21 +112,21 @@ body {
 :root[data-skin='palace'] { --paper: #f6ebdf; --paper-2: #edd9c3; --red: #95201a; --red-soft: #b8892e; --accent: #8a6614; --line: #dcc29d; }
 :root[data-skin='bamboo'] { --paper: #f2f3e8; --paper-2: #e2e6d1; --red: #35643a; --red-soft: #5e8a52; --accent: #6b5a2a; --line: #c9cfb4; }
 :root[data-skin='shanghai-nights'] { --paper: #eee8dc; --paper-2: #ddd4c2; --red: #1c4e57; --red-soft: #3f7880; --accent: #8a6a1a; --line: #c3b9a2; }
-:root[data-skin='dunhuang'] { --paper: #f3e6d2; --paper-2: #e8d3b5; --red: #9d4527; --red-soft: #c07a43; --accent: #2f6f5f; --line: #d8bd96; }
+:root[data-skin='dunhuang'] { --paper: #f3e6d2; --paper-2: #e8d3b5; --red: #8f3d1e; --red-soft: #c07a43; --accent: #2f6f5f; --line: #d8bd96; }
 @media (prefers-color-scheme: dark) {
-  :root[data-skin='porcelain']:not([data-theme='light']) { --red: #92b6ec; --red-soft: #6f95d0; --accent: #92b6ec; }
-  :root[data-skin='ink-wash']:not([data-theme='light']) { --red: #d8d2c6; --red-soft: #a9a296; --accent: #e7735f; }
-  :root[data-skin='palace']:not([data-theme='light']) { --red: #ef7a62; --red-soft: #d9b05a; --accent: #e6bd5c; }
-  :root[data-skin='bamboo']:not([data-theme='light']) { --red: #91c98f; --red-soft: #6fa86c; --accent: #d6c28a; }
-  :root[data-skin='shanghai-nights']:not([data-theme='light']) { --paper: #13181d; --paper-2: #1c232a; --red: #e0c068; --red-soft: #b89a4a; --accent: #7fc4c8; }
-  :root[data-skin='dunhuang']:not([data-theme='light']) { --red: #ec9a6c; --red-soft: #d0874f; --accent: #7fc8b0; }
+  :root[data-skin='porcelain']:not([data-theme='light']) { --paper: #181d24; --paper-2: #212831; --line: #36404c; --red: #92b6ec; --red-soft: #6f95d0; --accent: #92b6ec; }
+  :root[data-skin='ink-wash']:not([data-theme='light']) { --paper: #1c1c1b; --paper-2: #262625; --line: #403f3c; --red: #d8d2c6; --red-soft: #a9a296; --accent: #e7735f; }
+  :root[data-skin='palace']:not([data-theme='light']) { --paper: #231b19; --paper-2: #2e2421; --line: #4b3c36; --red: #ef7a62; --red-soft: #d9b05a; --accent: #e6bd5c; }
+  :root[data-skin='bamboo']:not([data-theme='light']) { --paper: #181e1a; --paper-2: #212922; --line: #37433a; --red: #91c98f; --red-soft: #6fa86c; --accent: #d6c28a; }
+  :root[data-skin='shanghai-nights']:not([data-theme='light']) { --paper: #13181d; --paper-2: #1c232a; --line: #36404a; --red: #e0c068; --red-soft: #b89a4a; --accent: #7fc4c8; }
+  :root[data-skin='dunhuang']:not([data-theme='light']) { --paper: #231d17; --paper-2: #2d261e; --line: #4a3f31; --red: #ec9a6c; --red-soft: #d0874f; --accent: #7fc8b0; }
 }
-:root[data-theme='dark'][data-skin='porcelain'] { --red: #92b6ec; --red-soft: #6f95d0; --accent: #92b6ec; }
-:root[data-theme='dark'][data-skin='ink-wash'] { --red: #d8d2c6; --red-soft: #a9a296; --accent: #e7735f; }
-:root[data-theme='dark'][data-skin='palace'] { --red: #ef7a62; --red-soft: #d9b05a; --accent: #e6bd5c; }
-:root[data-theme='dark'][data-skin='bamboo'] { --red: #91c98f; --red-soft: #6fa86c; --accent: #d6c28a; }
-:root[data-theme='dark'][data-skin='shanghai-nights'] { --paper: #13181d; --paper-2: #1c232a; --red: #e0c068; --red-soft: #b89a4a; --accent: #7fc4c8; }
-:root[data-theme='dark'][data-skin='dunhuang'] { --red: #ec9a6c; --red-soft: #d0874f; --accent: #7fc8b0; }
+:root[data-theme='dark'][data-skin='porcelain'] { --paper: #181d24; --paper-2: #212831; --line: #36404c; --red: #92b6ec; --red-soft: #6f95d0; --accent: #92b6ec; }
+:root[data-theme='dark'][data-skin='ink-wash'] { --paper: #1c1c1b; --paper-2: #262625; --line: #403f3c; --red: #d8d2c6; --red-soft: #a9a296; --accent: #e7735f; }
+:root[data-theme='dark'][data-skin='palace'] { --paper: #231b19; --paper-2: #2e2421; --line: #4b3c36; --red: #ef7a62; --red-soft: #d9b05a; --accent: #e6bd5c; }
+:root[data-theme='dark'][data-skin='bamboo'] { --paper: #181e1a; --paper-2: #212922; --line: #37433a; --red: #91c98f; --red-soft: #6fa86c; --accent: #d6c28a; }
+:root[data-theme='dark'][data-skin='shanghai-nights'] { --paper: #13181d; --paper-2: #1c232a; --line: #36404a; --red: #e0c068; --red-soft: #b89a4a; --accent: #7fc4c8; }
+:root[data-theme='dark'][data-skin='dunhuang'] { --paper: #231d17; --paper-2: #2d261e; --line: #4a3f31; --red: #ec9a6c; --red-soft: #d0874f; --accent: #7fc8b0; }
 
 /* ---------- Chinese text ---------- */
 .zh { font-family: var(--font-song); }
@@ -136,6 +141,8 @@ rt { font-family: var(--font-serif); font-size: 0.5em; letter-spacing: 0; }
 .tone-3 { color: var(--t3); }
 .tone-4 { color: var(--t4); }
 .tone-5 { color: var(--t5); }
+/* tone colours are for text on paper: on a filled (red/gold) surface the text takes that surface's own colour */
+.bg-red [class*='tone-'], .bg-gold [class*='tone-'] { color: inherit; }
 /* vertical titles are decoration only, never learning content */
 .vertical-title { writing-mode: vertical-rl; text-orientation: upright; letter-spacing: 0.15em; }
 

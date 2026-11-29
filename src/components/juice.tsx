@@ -80,7 +80,7 @@ export function JuiceLayer({ children }: { children: ReactNode }) {
 
 /** Combo counter: colour shifts and glows as the multiplier climbs. */
 export function ComboMeter({ combo, multiplier }: { combo: number; multiplier: number }) {
-  const tone = multiplier >= 5 ? 'text-gold anim-glow' : multiplier >= 3 ? 'text-red' : multiplier >= 2 ? 'text-red-soft' : 'text-ink-soft'
+  const tone = multiplier >= 5 ? 'text-gold-ink anim-glow' : multiplier >= 3 ? 'text-red' : multiplier >= 2 ? 'text-red-soft' : 'text-ink-soft'
   const next = comboToNext(combo)
   return (
     <div className={`flex items-baseline gap-1.5 ${tone}`} aria-label={`Combo ${combo}, multiplier ${multiplier}`}>
@@ -103,7 +103,7 @@ export function EdgePulse({ active }: { active: boolean }) {
 export function XpFloat({ amount, golden }: { amount: number; golden?: boolean }) {
   if (amount <= 0) return null
   return (
-    <span className={`anim-float pointer-events-none absolute -top-2 right-3 font-bold ${golden ? 'text-gold' : 'text-red'}`} aria-live="polite">
+    <span className={`anim-float pointer-events-none absolute -top-2 right-3 font-bold ${golden ? 'text-gold-ink' : 'text-red'}`} aria-live="polite">
       +{amount} XP
     </span>
   )
@@ -143,7 +143,8 @@ export function Celebration({ children, onDone, ms = 1800 }: { children: ReactNo
  * animations are off (index.css), so the finished picture shows: the gate and the dragon.
  */
 export function CarpToDragon() {
-  const reduced = typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches
+  const motion = document.documentElement.dataset.motion
+  const reduced = motion === 'reduce' || (motion !== 'full' && typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches)
   return (
     <svg viewBox="0 0 200 170" className="mx-auto h-44 w-52" role="img" aria-label="The carp leaps the Dragon Gate and becomes a dragon">
       {/* waves */}

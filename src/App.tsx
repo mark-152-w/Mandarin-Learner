@@ -101,11 +101,12 @@ function Header() {
   return (
     <header className="sticky top-0 z-20 border-b border-line bg-paper/95 backdrop-blur">
       <div className="mx-auto flex max-w-3xl items-center justify-between gap-3 px-4 py-3">
-        <NavLink to="/" className="flex items-center gap-2" aria-label="龙门 Lóngmén, home">
+        <NavLink to="/" className="flex min-h-11 items-center gap-2">
           <Seal text="龙门" size="sm" />
           <span className="font-kai text-2xl text-ink" lang="zh-CN">
             龙门
           </span>
+          <span className="sr-only">Lóngmén, home</span>
         </NavLink>
         {!inSession && (
           <nav className="hidden gap-5 text-sm sm:flex" aria-label="Main">
@@ -121,10 +122,10 @@ function Header() {
             <Icon name="flame" filled className="h-5 w-5" />
             {streak.shown}
           </span>
-          <NavLink to="/trophies" className="rounded-full bg-paper-2 px-2 py-0.5 hover:text-red" title={`${li.rank.en}, level ${li.level}: trophies`}>
+          <NavLink to="/trophies" className="flex min-h-11 items-center rounded-full bg-paper-2 px-3 hover:text-red" title={`${li.rank.en}, level ${li.level}: trophies`}>
             Lv {li.level}
           </NavLink>
-          <NavLink to="/settings" className="text-ink-soft hover:text-red" aria-label="Settings">
+          <NavLink to="/settings" className="flex h-11 w-11 items-center justify-center text-ink-soft hover:text-red" aria-label="Settings">
             <Icon name="gear" className="h-5 w-5" />
           </NavLink>
         </div>

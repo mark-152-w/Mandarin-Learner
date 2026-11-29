@@ -32,29 +32,35 @@ export default defineConfig({
         ],
       },
       workbox: {
-        // Precache the app, HSK 1–4 words, sentences, characters and strokes, and the core font subsets. HSK 5–9
-        // chunks, their strokes and the ext font subsets are cached on first use (Settings can fetch them all).
-        globPatterns: ['**/*.{js,css,html,svg,png,woff2}', 'data/*.json', 'strokes/core/*.json'],
-        globIgnores: ['**/lex/L[5-7]*', '**/sent/L[5-7]*', '**/*-ext-*.woff2', 'strokes/ext/**'],
+        // Precached (works offline from the first visit): the app, every lexicon and sentence chunk (HSK 1–9, so a
+        // lesson at any level opens), the character data, HSK 1–4 strokes, all font subsets and the Shanghainese
+        // recording manifest. Only the strokes of HSK 5–9 characters (strokes/ext, ~5 MB) are runtime-cached;
+        // Settings → "Download for offline" fetches them all. See PROGRESS.md, "Offline: what's cached".
+        globPatterns: ['**/*.{js,css,html,svg,png,woff2}', 'data/*.json', 'strokes/core/*.json', 'wu/phrases/manifest.json'],
+        globIgnores: ['strokes/ext/**'],
         maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
         navigateFallback: 'index.html',
         // the licence and credit files are opened as pages, not the app
         navigateFallbackDenylist: [/\.txt$/],
         runtimeCaching: [
           {
-            urlPattern: /\/assets\/(lex|sent)\/L[5-7].*\.js$/,
-            handler: 'CacheFirst',
-            options: { cacheName: 'data-ext', expiration: { maxEntries: 20 } },
-          },
-          {
-            urlPattern: /\/assets\/.*-ext-.*\.woff2$/,
-            handler: 'CacheFirst',
-            options: { cacheName: 'fonts-ext', expiration: { maxEntries: 8 } },
-          },
-          {
+            // stroke data of HSK 5–9 characters: ~1,800 files, filled on use or all at once by the Settings button
             urlPattern: /\/strokes\/ext\/.*\.json$/,
             handler: 'CacheFirst',
-            options: { cacheName: 'strokes-ext', expiration: { maxEntries: 2500 } },
+            // more than the number of ext characters (tools/ingest), so a full download never evicts itself
+            options: { cacheName: 'strokes-ext', expiration: { maxEntries: 4000 }, cacheableResponse: { statuses: [200] } },
+          },
+          {
+            // licence and credit texts (Attributions links): cached when opened
+            urlPattern: /\.txt$/i,
+            handler: 'CacheFirst',
+            options: { cacheName: 'notices', expiration: { maxEntries: 20 }, cacheableResponse: { statuses: [200] } },
+          },
+          {
+            // native-speaker Shanghainese recordings (none shipped yet): cached on first play
+            urlPattern: /\/wu\/phrases\/.*\.(mp3|m4a|ogg|wav|webm)$/,
+            handler: 'CacheFirst',
+            options: { cacheName: 'wu-audio', expiration: { maxEntries: 600 }, cacheableResponse: { statuses: [200] } },
           },
         ],
       },

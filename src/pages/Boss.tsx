@@ -129,7 +129,7 @@ export default function BossPage() {
           ) : (
             <p className="text-sm text-ink-soft">The gate opens when the unit's lessons are done.</p>
           )}
-          <Link to={`/unit/${unit.id}`} className="block text-sm text-ink-soft underline">
+          <Link to={`/unit/${unit.id}`} className="flex min-h-11 items-center justify-center text-sm text-ink-soft underline">
             Back to the unit
           </Link>
         </Card>

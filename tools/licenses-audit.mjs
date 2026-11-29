@@ -28,6 +28,7 @@ export const RULES = [
   [/^assets\/index-.*\.js$/, ['app', 'packages', 'hsk', 'cedict']], // the search index and syllable list can be inlined
   [/^assets\/.*\.(js|css)$/, ['app', 'packages']],
   [/^data\/chars\.json$/, ['makemeahanzi', 'wiktionary']],
+  [/^data\/strokes-ext\.json$/, ['app']],
   [/^wu\/phrases\/manifest\.json$/, ['app']],
   // native-speaker recordings: their own entry in tools/sources.json (speaker, licence) once there are any
   [/^wu\/phrases\/.+\.(mp3|m4a|ogg|wav|webm)$/, ['wu-recordings']],

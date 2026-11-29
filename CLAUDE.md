@@ -59,7 +59,8 @@ src/fonts/             generated subsets (longmen-{kai,song}-{core,ext}.woff2) +
 public/data/chars.json character data (LGPL, fetched at runtime) + LGPL/GPL texts; public/strokes/{core,ext}/
                        hanzi-writer-data per character (core = HSK 1–4, precached) + ARPHICPL.TXT; public/fonts/OFL-*;
                        public/credits/tatoeba.txt
-src/lib/               lexicon.ts (loadLevel, wordsUpTo, loadIndex, loadChars, strokeUrl, SYLLABLES), sentences.ts,
+src/lib/               pwa.ts (update/offline events, install prompt store), offline.ts ("Download for offline": ext strokes into the
+                       `strokes-ext` cache, storage estimate; see PROGRESS "Offline: what's cached"), lexicon.ts (loadLevel, wordsUpTo, loadIndex, loadChars, strokeUrl, SYLLABLES), sentences.ts,
                        pinyin.ts (tone marks ↔ numbers, ü spellings; no readings; tools import it too), rng, pwa, relearn, forgetting,
                        statsData (calendar, weekly XP, tone accuracy + confusion matrix, weakTags), backupReminder, ics,
                        cards (card index)
@@ -211,9 +212,11 @@ When a section ships, add its flag to `src/features.ts` so its quests, achieveme
 - `npm run data:fetch && npm run data:ingest`: rebuild all data (a minute plus the 1.2 GB Wiktextract stream).
 - `npm run data:fonts`: re-subset the fonts (needs `pip install fonttools brotli`).
 - `npm run check`: tool tests + validate + lint (oxlint) + typecheck + vitest. Must pass before a phase is done.
-- `npm run build && npm run e2e`: Playwright smoke test at 390 px; page errors and console errors fail it.
+- `npm run build && npm run e2e`: Playwright smoke test at 390 px; page errors and console errors fail it. `npm run e2e:offline`:
+  the same app with the network off after the precache is complete (e2e/offline.mjs; helpers in e2e/lib.mjs).
 - `npm run dev` / `npm run build` (`BASE=/` for root hosting; default base `/Mandarin-Learner/`).
 - `node scripts/gen-icons.mjs` after editing `public/favicon.svg`.
+- `scripts/strokes-manifest.mjs` (in `npm run build`) writes the gitignored `public/data/strokes-ext.json`, the list of characters whose strokes are runtime-cached.
 
 ## Look
 

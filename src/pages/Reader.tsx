@@ -54,7 +54,7 @@ export function Library({ kinds, listening = false }: { kinds: Story['kind'][]; 
       {kinds.length > 1 && (
         <div className="flex gap-2" role="group" aria-label="Show">
           {(['all', ...kinds] as const).map((k) => (
-            <button key={k} type="button" onClick={() => setKind(k)} aria-pressed={k === kind} className={`rounded-full px-4 py-1.5 text-sm font-bold ${k === kind ? 'bg-red text-paper' : 'border border-line'}`}>
+            <button key={k} type="button" onClick={() => setKind(k)} aria-pressed={k === kind} className={`min-h-11 rounded-full px-4 py-1.5 text-sm font-bold ${k === kind ? 'bg-red text-paper' : 'border border-line'}`}>
               {k === 'all' ? 'All' : KIND_LABEL[k]}
             </button>
           ))}
@@ -105,7 +105,7 @@ function SentenceSets() {
       <p className="text-sm text-ink-soft">Real sentences from Tatoeba, made only of HSK words of that band and below, ten to a set, shortest first.</p>
       <div className="flex flex-wrap gap-2" role="group" aria-label="Band">
         {HSK_LEVELS.slice(0, 6).map((l) => (
-          <button key={l} type="button" onClick={() => (setLevel(l), setShown(12))} aria-pressed={l === level} className={`rounded-full px-3 py-1 text-sm ${l === level ? 'bg-red font-bold text-paper' : 'border border-line'}`}>
+          <button key={l} type="button" onClick={() => (setLevel(l), setShown(12))} aria-pressed={l === level} className={`min-h-11 rounded-full px-4 py-1 text-sm ${l === level ? 'bg-red font-bold text-paper' : 'border border-line'}`}>
             {levelLabel(l)}
           </button>
         ))}
@@ -256,7 +256,7 @@ export function StoryView({ listening = false }: { listening?: boolean }) {
   return (
     <div className="space-y-4 pb-40">
       <Card>
-        <Link to={listening ? '/listening' : '/reader'} className="text-sm text-red underline">
+        <Link to={listening ? '/listening' : '/reader'} className="inline-flex min-h-11 min-w-11 items-center text-sm text-red underline">
           {listening ? 'Listening' : 'Reader'}
         </Link>
         <p className="mt-1 text-sm font-bold text-red">
@@ -306,8 +306,8 @@ export function StoryView({ listening = false }: { listening?: boolean }) {
               <button
                 type="button"
                 onClick={() => setPinyin(pinyin === 'auto' ? 'on' : pinyin === 'on' ? 'off' : 'auto')}
-                className="rounded-lg border border-line px-3 py-1.5"
-                aria-label={`Pinyin: ${pinyin === 'auto' ? 'as in Settings' : pinyin}`}
+                className="min-h-11 rounded-lg border border-line px-3 py-1.5"
+                title={pinyin === 'auto' ? 'Pinyin as in Settings' : undefined}
               >
                 Pinyin: {pinyin === 'auto' ? 'auto' : pinyin}
               </button>
@@ -340,7 +340,6 @@ export function StoryView({ listening = false }: { listening?: boolean }) {
                         <span key={ti} className="relative">
                           <button
                             type="button"
-                            aria-label={t.t}
                             onClick={() => setPopup({ t: t.t, py: t.py, word: t.w ? words.get(t.w) : undefined, gloss: t.g, name: t.name })}
                             className={`rounded hover:bg-red/10 ${popup?.t === t.t ? 'bg-red/15' : ''} ${g ? 'underline decoration-dotted decoration-1 underline-offset-8' : ''}`}
                           >
@@ -453,7 +452,7 @@ export function SentenceSetView() {
   return (
     <div className="space-y-4">
       <Card>
-        <Link to="/reader" className="text-sm text-red underline">
+        <Link to="/reader" className="inline-flex min-h-11 min-w-11 items-center text-sm text-red underline">
           Reader
         </Link>
         <h1 className="font-kai text-3xl">

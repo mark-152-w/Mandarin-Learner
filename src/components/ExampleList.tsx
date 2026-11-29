@@ -35,7 +35,7 @@ export function ExampleList({ sentences, lex, ruby }: { sentences: Sentence[]; l
     <ul className="space-y-3">
       {sentences.map((s) => (
         <li key={s.id} className="flex gap-2">
-          <button type="button" onClick={() => speak(s.zh, { rate: st.ttsRate, voice: st.ttsVoice })} className="mt-1 h-8 w-8 shrink-0 text-red" aria-label="Play the sentence">
+          <button type="button" onClick={() => speak(s.zh, { rate: st.ttsRate, voice: st.ttsVoice })} className="-mt-1 flex h-11 w-11 shrink-0 items-center justify-center text-red" aria-label="Play the sentence">
             <Icon name="speaker" className="h-5 w-5" />
           </button>
           <div>

@@ -1,139 +1,15 @@
 // End-to-end smoke test against the production build: `npm run build && npm run e2e`.
 // Plain Playwright (no test runner): each check throws on failure, and any page error or console error fails the run.
 // It runs at phone width (390 px).
-import { spawn } from 'node:child_process'
 import { readFile } from 'node:fs/promises'
 import { createRequire } from 'node:module'
+import { answerOne, assert, playSession, rows, startServer } from './lib.mjs'
 
 // require, not import: it also finds a Playwright installed outside the project (NODE_PATH)
 const { chromium } = createRequire(import.meta.url)('playwright')
 
-const PORT = 4179
+const PORT = Number(process.env.E2E_PORT ?? 4179)
 const BASE = `http://localhost:${PORT}/Mandarin-Learner/`
-
-function startServer() {
-  // vite itself, not through npx: killing an npx wrapper leaves the server running
-  const proc = spawn(process.execPath, ['node_modules/vite/bin/vite.js', 'preview', '--port', String(PORT), '--strictPort'], { stdio: 'pipe' })
-  return new Promise((resolve, reject) => {
-    const t = setTimeout(() => reject(new Error('vite preview did not start')), 30000)
-    proc.stdout.on('data', (d) => {
-      if (String(d).includes(String(PORT))) {
-        clearTimeout(t)
-        resolve(proc)
-      }
-    })
-    proc.on('exit', (code) => reject(new Error(`vite preview exited with ${code}`)))
-  })
-}
-
-const assert = (cond, msg) => {
-  if (!cond) throw new Error(msg)
-}
-
-/** Rows of an IndexedDB table in the app's database. */
-const rows = (page, table) =>
-  page.evaluate(
-    (t) =>
-      new Promise((res, rej) => {
-        const r = indexedDB.open('longmen')
-        r.onerror = () => rej(r.error)
-        r.onsuccess = () => {
-          const q = r.result.transaction(t).objectStore(t).getAll()
-          q.onsuccess = () => res(q.result)
-          q.onerror = () => rej(q.error)
-        }
-      }),
-    table,
-  )
-
-/** Tap away a level-up or achievement celebration (it animates: click with force). */
-async function dismissOverlays(page) {
-  for (let k = 0; k < 3; k++) {
-    const o = (await page.$('button.fixed.inset-0[aria-label="Continue"]')) ?? (await page.$('text=Tap to continue'))
-    if (!o) return
-    await o.click({ force: true }).catch(() => {})
-    await page.waitForTimeout(250)
-  }
-}
-
-/** Click, and if a celebration appears in the way, tap it away and click again. */
-async function clickSafe(page, el) {
-  try {
-    await el.click({ timeout: 4000 })
-  } catch {
-    await dismissOverlays(page)
-    await el.click({ timeout: 8000 })
-  }
-}
-
-/** Answer whatever item is showing (right or wrong doesn't matter), then continue. Returns false at the summary. */
-async function answerOne(page) {
-  if (await page.$('text=Session complete')) return false
-  // a level-up or achievement celebration covers the session until tapped (it animates: click with force)
-  for (let k = 0; k < 3; k++) {
-    const celebration = (await page.$('button.fixed.inset-0[aria-label="Continue"]')) ?? (await page.$('text=Tap to continue'))
-    if (!celebration) break
-    await celebration.click({ force: true }).catch(() => {})
-    await page.waitForTimeout(250)
-  }
-  const toneGroups = await page.$$('main [role=group][aria-label^="Tone of syllable"]')
-  // a matching grid: try each left item against the right ones until it's paired
-  const matchCols = await page.$$('main .rounded-2xl .grid.grid-cols-2 > div.space-y-2')
-  if (matchCols.length === 2) {
-    for (let guard = 0; guard < 40; guard++) {
-      const left = await matchCols[0].$('button:not([disabled])')
-      if (!left) break
-      await left.click()
-      for (const r of await matchCols[1].$$('button:not([disabled])')) {
-        await r.click()
-        await page.waitForTimeout(120)
-        if (await left.isDisabled().catch(() => true)) break
-        await left.click().catch(() => {})
-      }
-    }
-  } else if (toneGroups.length) {
-    for (const g of toneGroups) await (await g.$('button:not([disabled])'))?.click()
-  } else if (await page.$('input[aria-label="Your answer"]:not([readonly])')) {
-    await page.fill('input[aria-label="Your answer"]', 'ni3')
-    await page.keyboard.press('Enter')
-  } else if (await page.$('button:has-text("Show me")')) {
-    await page.click('button:has-text("Show me")')
-  } else {
-    const choice = await page.$('main .rounded-2xl .grid button:not([disabled])')
-    if (choice) await clickSafe(page, choice)
-    else {
-      const any = await page.$('main .rounded-2xl button:not([disabled])')
-      if (!any) return false
-      await clickSafe(page, any)
-      const check = await page.$('main button:has-text("Check"):not([disabled])')
-      if (check) await clickSafe(page, check)
-    }
-  }
-  const next = await page.waitForSelector('[role=status] button:has-text("Continue")', { timeout: 15000 }).catch(() => null)
-  if (!next) return true
-  const after = (await page.$('button.fixed.inset-0[aria-label="Continue"]')) ?? (await page.$('text=Tap to continue'))
-  if (after) await after.click({ force: true }).catch(() => {})
-  await clickSafe(page, next)
-  return true
-}
-
-/** Answer until the summary shows (or `max` items), ending the session by hand if needed. */
-async function playSession(page, max = 60) {
-  await page.waitForSelector('button[aria-label="End session"]', { timeout: 30000 })
-  for (let i = 0; i < max; i++) {
-    await page.waitForTimeout(150)
-    if (await page.$('text=Session complete')) return
-    if (!(await answerOne(page))) break
-  }
-  // end it by hand unless it ended itself; a celebration may be in the way, or the button may go as the session ends
-  await dismissOverlays(page)
-  if (!(await page.$('text=Session complete'))) {
-    const end = await page.$('button[aria-label="End session"]')
-    if (end) await end.click({ timeout: 5000 }).catch(async () => (await dismissOverlays(page), await page.$('button[aria-label="End session"]'))?.click({ timeout: 5000 }).catch(() => {}))
-  }
-  await dismissOverlays(page)
-  await page.waitForSelector('text=Session complete', { timeout: 15000 })
-}
 
 const checks = []
 const check = (name, fn) => checks.push([name, fn])
@@ -240,7 +116,7 @@ check('reader: a story with tappable words and a pinyin toggle, its questions, a
   await page.waitForSelector('a[href*="story/st-l1-01"]')
   await page.goto(BASE + '#/story/st-l1-01')
   await page.waitForSelector('text=My family')
-  await page.click('main button[aria-label="医生"]')
+  await page.click('main p.zh button:has-text("医生")')
   await page.waitForSelector('[role=dialog]:has-text("Word page")')
   await page.click('[role=dialog] button[aria-label="Close"]')
   await page.click('button:has-text("Pinyin: auto")')
@@ -360,6 +236,13 @@ check('the tone trainer runs to a summary with a red envelope', async (page) => 
   await page.waitForSelector('text=XP')
 })
 
+check('settings: the offline download and install sections render', async (page) => {
+  await page.goto(BASE + '#/settings')
+  await page.waitForSelector('[data-testid=download-row] button:has-text("Download stroke order for offline")')
+  await page.waitForSelector('[data-testid=install-row]')
+  await page.waitForSelector('[data-testid=storage-estimate]', { timeout: 10000 })
+})
+
 check('settings change the display; export, wipe and import round-trip', async (page) => {
   page.on('dialog', (d) => void d.accept())
   await page.goto(BASE + '#/settings')
@@ -385,7 +268,7 @@ check('phase 8: a literary text with its source, an S3 unit, HSK 5 and HSK 7–9
   await page.goto(BASE + '#/story/lit-06-kongyiji-1')
   await page.waitForSelector('text=Lu Xun (1881–1936)')
   await page.waitForSelector('a[href*="wikisource.org"]')
-  assert((await page.$$('main button[aria-label]')).length > 100, 'the words are tappable')
+  assert((await page.$$('main p.zh button')).length > 100, 'the words are tappable')
   await page.goto(BASE + '#/unit/s3-01')
   await page.waitForSelector('text=At the market')
   await page.goto(BASE + '#/unit/l5-01')
@@ -397,10 +280,10 @@ check('phase 8: a literary text with its source, an S3 unit, HSK 5 and HSK 7–9
 check('idioms: the list opens a story, and the practice records 成语 answers', async (page) => {
   await page.goto(BASE + '#/idioms')
   await page.waitForSelector('text=Idioms and sayings')
-  await page.click('button[aria-label^="画蛇添足"]')
+  await page.click('button:has-text("画蛇添足")')
   await page.waitForSelector('text=A snake has no feet')
   await page.click('button:has-text("歇后语")')
-  await page.waitForSelector('button[aria-label^="王婆卖瓜"]')
+  await page.waitForSelector('button:has-text("王婆卖瓜")')
   await page.click('text=Practise 10 idioms')
   const before = (await rows(page, 'attempts')).length
   await playSession(page, 3)
@@ -427,7 +310,7 @@ check('the main pages render', async (page) => {
   assert((await page.$$('main svg.seal')).length >= 8, 'seals on the trophy page')
 })
 
-const server = await startServer()
+const server = await startServer(PORT)
 const browser = await chromium.launch()
 let failed = 0
 try {

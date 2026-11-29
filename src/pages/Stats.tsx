@@ -32,6 +32,7 @@ function Tile({ value, label }: { value: string; label: string }) {
 
 function ActivityCalendar({ cols }: { cols: CalendarCell[][] }) {
   const [hover, setHover] = useState<CalendarCell | null>(null)
+  const lastDay = cols.flat().filter((c) => !c.future).at(-1)?.day
   const describe = (c: CalendarCell) => `${fmtDay(c.day)}: ${c.answers ? `${c.answers} answers, ${c.minutes} min` : 'no practice'}`
   return (
     <Card>
@@ -39,13 +40,32 @@ function ActivityCalendar({ cols }: { cols: CalendarCell[][] }) {
       <p className="h-5 text-sm text-ink-soft" aria-live="polite">
         {hover ? describe(hover) : 'Tap or hover a day.'}
       </p>
-      <div className="mt-2 flex justify-center gap-[2px] overflow-x-auto" role="group" aria-label={`Practice over the last ${cols.length} weeks`}>
+      <div
+        className="mt-2 flex justify-center gap-[2px] overflow-x-auto"
+        role="group"
+        aria-label={`Practice over the last ${cols.length} weeks`}
+        onKeyDown={(e) => {
+          // one tab stop for the whole grid: arrows move between days (up/down = a day, left/right = a week)
+          const step = { ArrowUp: -1, ArrowDown: 1, ArrowLeft: -7, ArrowRight: 7 }[e.key]
+          if (!step) return
+          const days = cols.flat().filter((c) => !c.future)
+          const at = days.findIndex((c) => c.day === (e.target as HTMLElement).dataset.day)
+          const to = days[Math.max(0, Math.min(days.length - 1, at + step))]
+          if (at < 0 || !to) return
+          e.preventDefault()
+          setHover(to)
+          ;(e.currentTarget.querySelector(`[data-day="${to.day}"]`) as HTMLElement | null)?.focus()
+        }}
+      >
         {cols.map((col, w) => (
           <div key={w} className="flex flex-col gap-[2px]">
             {col.map((c) => (
               <button
                 key={c.day}
                 type="button"
+                data-dense
+                data-day={c.day}
+                tabIndex={(hover?.day ?? lastDay) === c.day ? 0 : -1}
                 disabled={c.future}
                 onMouseEnter={() => setHover(c)}
                 onFocus={() => setHover(c)}

@@ -14,6 +14,7 @@ import { Zh } from '../components/Zh'
 import { Bar, Button, Card, CountUp, Icon, Seal } from '../components/ui'
 import { backupDue, exportAndDownload, snoozeBackup, useBackupState } from '../lib/backupReminder'
 import type { Profile } from '../rewards/service'
+import { InstallCard } from '../components/OfflineSettings'
 
 const STEP_ICON = { review: 'cards', course: 'path', wu: 'path', tones: 'bolt', weak: 'target' } as const
 
@@ -67,7 +68,7 @@ function VocabularyCard() {
   if (!v || !v.known) return null
   return (
     <Card className={fresh ? 'anim-pop border-gold' : ''}>
-      {fresh && <p className="text-sm font-bold text-gold">New milestone: {v.milestone.toLocaleString('en')} words!</p>}
+      {fresh && <p className="text-sm font-bold text-gold-ink">New milestone: {v.milestone.toLocaleString('en')} words!</p>}
       <p>
         You know <b>{v.known.toLocaleString('en')}</b> words: about <b className="text-red">{Math.round(v.coverage * 100)}%</b> of the words in everyday
         example sentences.
@@ -129,7 +130,7 @@ function XpBanners({ profile }: { profile: ReturnType<typeof useProfile> }) {
       )}
       {boost > 1 && !happy && (
         <div className="rounded-xl border-2 border-gold px-4 py-2 text-sm font-bold">
-          <Icon name="bolt" filled className="mr-1 inline h-4 w-4 text-gold" />×{boost} XP boost active
+          <Icon name="bolt" filled className="mr-1 inline h-4 w-4 text-gold-ink" />×{boost} XP boost active
         </div>
       )}
     </>
@@ -231,6 +232,8 @@ export default function Home() {
       </Card>
 
       <BackupNudge profile={profile} sessions={stats.sessions ?? 0} now={now} />
+
+      <InstallCard sessions={stats.sessions ?? 0} streak={streak.shown} />
 
       {FEATURES.has('vocab') && <VocabularyCard />}
 

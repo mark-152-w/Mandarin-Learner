@@ -58,7 +58,7 @@ export function PlayButtons({ play }: { play: (slow?: boolean) => void }) {
       <button type="button" onClick={() => play()} className="flex h-16 w-16 items-center justify-center rounded-full bg-red text-paper" aria-label="Play (Space)">
         <Icon name="speaker" className="h-8 w-8" />
       </button>
-      <button type="button" onClick={() => play(true)} className="flex h-16 items-center rounded-full border border-line px-4 text-sm text-ink-soft" aria-label="Play slowly">
+      <button type="button" onClick={() => play(true)} className="flex h-16 items-center rounded-full border border-line px-4 text-sm text-ink-soft" aria-label="Play slower">
         slower
       </button>
     </div>
@@ -292,7 +292,7 @@ function ToneView({ item, verdict, onSubmit }: ViewProps) {
                     disabled={!!verdict}
                     onClick={() => set(i, t)}
                     aria-pressed={chosen}
-                    aria-label={TONE_LABEL[t]}
+                    aria-label={`${numToMark(`${x.s}${t}`)}, ${TONE_LABEL[t]}`}
                     className={`flex min-h-14 flex-col items-center justify-center rounded-lg border-2 bg-paper ${right ? 'border-good' : verdict && chosen ? 'anim-shake border-bad' : chosen ? 'border-red' : 'border-line hover:border-red'}`}
                   >
                     <ToneContour tone={t} size={30} />

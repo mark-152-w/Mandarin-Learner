@@ -42,7 +42,7 @@ export const snoozeBackup = (now: number) => setKV('backup:snooze', now)
 /** Export everything to a download and remember when. */
 export async function exportAndDownload(now: number): Promise<void> {
   const b = await exportProgress()
-  downloadJson(b, `medved-progress-${b.exportedAt.slice(0, 10)}.json`)
+  downloadJson(b, `longmen-progress-${b.exportedAt.slice(0, 10)}.json`)
   await setKV('backup:last', now)
   await noteExported(now)
 }

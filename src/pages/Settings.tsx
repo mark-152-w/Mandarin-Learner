@@ -9,6 +9,7 @@ import { VoiceHelp } from '../components/VoiceHelp'
 import { recognitionSupported } from '../audio/speech'
 import { Zh } from '../components/Zh'
 import { Button, Card, Toggle } from '../components/ui'
+import { OfflineSection } from '../components/OfflineSettings'
 import { FEATURES } from '../features'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db } from '../db/db'
@@ -267,6 +268,8 @@ export default function Settings() {
           Add a daily reminder to my calendar
         </Button>
       </Section>
+
+      <OfflineSection />
 
       <Section title="Your progress">
         <p className="text-sm text-ink-soft">

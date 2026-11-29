@@ -70,7 +70,7 @@ export default function Trophies() {
         </p>
         {boost > 1 && (
           <p className="mt-1 flex items-center gap-2">
-            <Icon name="bolt" filled className="h-5 w-5 text-gold" /> ×{boost} XP boost active
+            <Icon name="bolt" filled className="h-5 w-5 text-gold-ink" /> ×{boost} XP boost active
           </p>
         )}
         <h3 className="mt-3 font-bold">Themes</h3>
@@ -87,7 +87,7 @@ export default function Trophies() {
                 className="text-left text-sm"
               >
                 <Zh py={s.py}>{s.zh}</Zh>
-                <span className="block text-xs font-normal opacity-80">{owned ? s.en : 'Found in chests'}</span>
+                <span className="block text-xs font-normal opacity-90">{owned ? s.en : 'Found in chests'}</span>
               </Button>
             )
           })}

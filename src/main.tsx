@@ -10,8 +10,11 @@ import '@fontsource/eb-garamond/latin-ext-700.css'
 import './fonts/fonts.css'
 import './index.css'
 import App from './App'
-import { setOfflineReady, setUpdateReady } from './lib/pwa'
+import { listenForInstall, setOfflineReady, setUpdateReady } from './lib/pwa'
 import { primeVoices } from './audio/tts'
+
+// the install prompt fires early, before React mounts: hold on to it
+listenForInstall()
 
 // A new version waits for the learner's go-ahead (UpdatePrompt in App), so it never reloads mid-lesson.
 const updateSW = registerSW({

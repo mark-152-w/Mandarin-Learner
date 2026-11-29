@@ -185,7 +185,7 @@ export function SessionRunner({ items, words, kind, onDone, onAgain, recallFor, 
     <div className="mx-auto max-w-xl space-y-4 pb-48">
       <EdgePulse active={multiplier >= 5} />
       <div className="flex items-center gap-3">
-        <button type="button" onClick={finish} className="text-ink-soft hover:text-red" aria-label="End session">
+        <button type="button" onClick={finish} className="-m-2 flex h-11 w-11 shrink-0 items-center justify-center text-ink-soft hover:text-red" aria-label="End session">
           <Icon name="x" className="h-6 w-6" />
         </button>
         <Bar value={idx / queue.length} className="flex-1" />

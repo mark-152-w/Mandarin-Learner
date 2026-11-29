@@ -30,7 +30,7 @@ function IdiomCard({ x, open, onToggle }: { x: Idiom; open: boolean; onToggle: (
   return (
     <Card className="space-y-2">
       <div className="flex items-start gap-2">
-        <button type="button" onClick={onToggle} aria-expanded={open} className="min-w-0 flex-1 text-left" aria-label={`${x.zh}: ${x.meaning}`}>
+        <button type="button" onClick={onToggle} aria-expanded={open} className="min-w-0 flex-1 text-left">
           <Zh py={x.py} ruby="always" className="font-kai text-2xl leading-loose">
             {x.zh}
           </Zh>
@@ -39,7 +39,7 @@ function IdiomCard({ x, open, onToggle }: { x: Idiom; open: boolean; onToggle: (
         <span className="flex shrink-0 items-center gap-2">
           <span className="text-xs text-ink-soft">{levelLabel(x.level)}</span>
           {voices.length > 0 && (
-            <button type="button" onClick={() => say(x.zh)} aria-label={`Listen to ${x.zh}`} className="text-ink-soft hover:text-red">
+            <button type="button" onClick={() => say(x.zh)} aria-label={`Listen to ${x.zh}`} className="flex h-11 w-11 items-center justify-center text-ink-soft hover:text-red">
               <Icon name="speaker" className="h-5 w-5" />
             </button>
           )}
@@ -70,7 +70,7 @@ function IdiomCard({ x, open, onToggle }: { x: Idiom; open: boolean; onToggle: (
                   <span className="block text-sm text-ink-soft">{e.en}</span>
                 </div>
                 {voices.length > 0 && (
-                  <button type="button" onClick={() => say(e.zh)} aria-label="Play the sentence" className="h-8 w-8 shrink-0 text-red">
+                  <button type="button" onClick={() => say(e.zh)} aria-label="Play the sentence" className="flex h-11 w-11 shrink-0 items-center justify-center text-red">
                     <Icon name="speaker" className="h-5 w-5" />
                   </button>
                 )}
@@ -104,16 +104,16 @@ export function IdiomsPage() {
           {all.length} well-known 成语, sayings and two-part sayings, with what they mean, what they say word for word, and (for the 成语) the story they come from.
           Practice also draws on the idioms in the HSK word list.
         </p>
-        <Link to="/idioms/practice">
+        <Link to="/idioms/practice" className="block">
           <Button className="w-full">Practise 10 idioms</Button>
         </Link>
       </Card>
       <div className="flex flex-wrap gap-2">
-        <button type="button" onClick={() => setKind(null)} aria-pressed={!kind} className={`rounded-full border-2 px-3 py-1 text-sm ${!kind ? 'border-red bg-red text-paper' : 'border-line'}`}>
+        <button type="button" onClick={() => setKind(null)} aria-pressed={!kind} className={`min-h-11 rounded-full border-2 px-4 py-1 text-sm ${!kind ? 'border-red bg-red text-paper' : 'border-line'}`}>
           All
         </button>
         {KINDS.filter((k) => all.some((x) => x.kind === k.id)).map((k) => (
-          <button key={k.id} type="button" onClick={() => setKind(k.id)} aria-pressed={kind === k.id} className={`rounded-full border-2 px-3 py-1 text-sm ${kind === k.id ? 'border-red bg-red text-paper' : 'border-line'}`}>
+          <button key={k.id} type="button" onClick={() => setKind(k.id)} aria-pressed={kind === k.id} className={`min-h-11 rounded-full border-2 px-4 py-1 text-sm ${kind === k.id ? 'border-red bg-red text-paper' : 'border-line'}`}>
             <Zh py={k.py} ruby="never">{k.zh}</Zh> · {k.en}
           </button>
         ))}

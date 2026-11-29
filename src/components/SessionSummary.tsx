@@ -114,7 +114,7 @@ export function SessionSummary({ end, onDone, onAgain, doneLabel = 'Home' }: { e
           <span>
             Level <b>{la.level}</b> · <Zh py={la.rank.py}>{la.rank.zh}</Zh>
           </span>
-          {la.level > lb.level && <span className="anim-pop font-bold text-gold">Level up!</span>}
+          {la.level > lb.level && <span className="anim-pop font-bold text-gold-ink">Level up!</span>}
         </div>
         <Bar value={la.progress} className="mt-2" />
         <p className="mt-2 text-sm text-ink-soft">{teaser}</p>

@@ -69,7 +69,7 @@ export function CardPage() {
   const have = owned.has(id)
   return (
     <div className="mx-auto max-w-md space-y-4">
-      <Link to="/cards" className="text-sm text-red underline">
+      <Link to="/cards" className="inline-flex min-h-11 items-center text-sm text-red underline">
         All cards
       </Link>
       <div className="flex justify-center">
