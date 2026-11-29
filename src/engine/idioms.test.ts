@@ -2,7 +2,8 @@ import { readFileSync } from 'node:fs'
 import { beforeAll, describe, expect, it } from 'vitest'
 import type { ExerciseItem } from '../types/content.gen'
 import { loadIdioms } from '../lib/content'
-import { wordsUpTo, SYLLABLES, type HanChar } from '../lib/lexicon'
+import { loadIdiomWords, wordsUpTo, SYLLABLES, type HanChar } from '../lib/lexicon'
+import { idiomRows } from '../../tools/lib/idioms.mjs'
 import { mulberry32 } from '../lib/rng'
 import { grade } from './grader'
 import { rightAnswer } from './answer.test-helper'
@@ -11,11 +12,20 @@ import { canFill, fillItem, idiomMeaning, idiomSession, makeBank, meaningItem, t
 const chars = new Map((JSON.parse(readFileSync('public/data/chars.json', 'utf8')).chars as HanChar[]).map((c) => [c.c, c]))
 let bank: IdiomBank
 beforeAll(async () => {
-  bank = makeBank(await loadIdioms(), await wordsUpTo('L7'))
+  bank = makeBank(await loadIdioms(), await loadIdiomWords())
 })
 const verdict = (item: ExerciseItem, value: string) => grade(item, { kind: 'choice', value }, { syllables: SYLLABLES, words: new Map() })
 
 describe('the idiom pool', () => {
+  it('src/data/lexicon/idioms.json is in step with the lexicon, and gives the same bank as every band', async () => {
+    const all = await wordsUpTo('L7')
+    expect(JSON.parse(readFileSync('src/data/lexicon/idioms.json', 'utf8')), 'run node tools/ingest.mjs').toEqual(idiomRows(all))
+    const full = makeBank(await loadIdioms(), all)
+    expect(bank.items).toEqual(full.items)
+    // every string a wrong option could spell (four characters) is known to both
+    for (const w of all) if ([...w.hanzi].length === 4) expect(bank.known.has(w.hanzi), w.hanzi).toBe(full.known.has(w.hanzi))
+  })
+
   it('holds the hand-written idioms and the word list\'s, each once', () => {
     const hand = bank.items.filter((x) => x.hand)
     expect(hand.length).toBeGreaterThanOrEqual(40)

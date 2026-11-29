@@ -2,7 +2,7 @@
 // Output is deterministic.
 //   src/data/lexicon/L1…L7.json   HSK 3.0 words by band (word.schema.json)
 //   src/data/lexicon/index.json   [id, numeric pinyin, gloss, level, freq] rows for search
-//   src/data/lexicon/idioms.json  [id, pinyin, level, meanings] for every word with a sense marked (idiom)
+//   src/data/lexicon/idioms.json  the idioms ([id, pinyin, level, meanings]) and every word of 4+ characters
 //   src/data/syllables.json       the pinyin syllable inventory (from CC-CEDICT) and a speakable character per
 //                                 syllable+tone (from HSK one-character words), for the grader and the tone trainer
 //   public/data/chars.json        character data for every HSK character (Make Me a Hanzi, LGPL: a separate file)

@@ -12,13 +12,52 @@
 | 6: reader + listening | **Done** |
 | 7: games, bosses, cards, garden | **Done** |
 | 8: HSK 4–6, S3, HSK 7–9 domains, 成语 | **Done** |
-| 9: polish, offline audit, deploy | Next |
+| 9: polish, offline audit, deploy | **Done** |
 
-`npm run check` passes: 17 tool tests, validate (10,969 words, 21,394 sentences, 5,895 hand-written zh/py pairs,
-232 Shanghainese phrases, 0 errors, 0 warnings), lint, typecheck, 159 Vitest tests. `npm run build`: precache
-**15.5 MB** (1,387 files; see "Offline: what's cached") against the 25 MB budget; licence audit 0 problems. `npm run e2e`, 17 checks at 390 px, no
-page or console errors, now including a literary text with its source, the S3, HSK 5 and HSK 7–9 unit pages, and the
-idiom practice. The site deploys to https://mark-152-w.github.io/Mandarin-Learner/ on every push to `main`.
+All nine phases are done. `npm run check` passes: 17 tool tests, validate (10,969 words, 21,394 sentences, 5,895
+hand-written zh/py pairs, 232 Shanghainese phrases, 0 errors, 0 warnings), lint, typecheck, 161 Vitest tests.
+`npm run build`: precache **15.5 MB** (1,388 files) against the 25 MB budget; licence audit 0 problems. Three
+browser suites, all at 390 px, all passing:
+- `npm run e2e`: 18 checks, no page or console errors.
+- `npm run e2e:offline`: 9 checks with the network off.
+- `npm run e2e:a11y`: axe-core (WCAG 2.1 A/AA) on 28 routes plus a practice item, in light and dark mode and in all
+  six skins, together with touch-target, keyboard and reduced-motion checks.
+
+The site deploys to https://mark-152-w.github.io/Mandarin-Learner/ on every push to `main`.
+
+## Phase 9: what's built
+
+**Accessibility** (`e2e/a11y.mjs`, axe-core as a dev dependency only):
+- **Contrast.** The tone colours, `--bad`, `--good`, `--gold` and two reds were darkened slightly to reach 4.5:1. A
+  `--gold-ink` token is used for gold text. Tone-coloured pinyin on red or gold surfaces now takes the surface's text
+  colour. Every skin has proper dark-mode paper and lines (before, dark mode with a skin was unreadable).
+- **Accessible names.** These now match the visible text: story words, idiom rows, the home link and the tone buttons.
+- **Touch targets.** 44 × 44 px on every control: the header chips, End session, filter chips, play buttons and back
+  links. The Stats heatmap is exempt: it is one tab stop with arrow keys and a live region.
+- **Keyboard and motion.** Every control on Home and on a practice item is reachable by Tab, with a visible ring, and
+  every item type can be answered from the keyboard. With reduced motion nothing animates; the carp-to-dragon now
+  respects the in-app motion setting too.
+
+**Offline** (`e2e/offline.mjs`; details below under "Offline: what's cached"):
+- **Precache.** Every band is now precached, so an HSK 5–9 lesson works offline from the first install.
+- **Strokes.** Stroke files are looked up in a build-time list. A missing one says how to get it, instead of failing.
+- **Download for offline** (Settings) saves the HSK 5–9 stroke data (1,771 characters), with progress, cancel and
+  the storage estimate, and asks for persistent storage.
+
+**Install and backups.**
+- **Install prompt.** Settings has an Install button (Android and desktop) or the Share → Add to Home Screen steps
+  (iOS). Home shows a dismissible card after two sessions or a two-day streak.
+- **Backups.** The reminder card was checked end to end. The backup file is now `longmen-progress-….json`.
+
+**Performance.** The entry chunk is 358 kB (118 kB gzipped), about two thirds of it React and the router. Every
+route settles in about 1 s on a CPU throttled 4×. Two pages loaded far more data than they used, and now don't:
+- **Idioms.** The page read all seven lexicon bands (2.4 MB) to find the dictionary's idioms. It now reads
+  `src/data/lexicon/idioms.json` (38 kB, written by ingest, checked against the lexicon by a test). Main-thread
+  blocking went from 219 ms to 0.
+- **Literary texts.** A text loaded the 540 kB search index plus every band its words came from. Story tokens now
+  carry their band (`lv`), and HSK 7–9 words carry their gloss, so the 1.2 MB HSK 7–9 band loads only when one of
+  those words is tapped. 孔乙己, the longest text, went from 3.5 s to 2.6 s; the rest is rendering ~2,000 tappable
+  words.
 
 ## Offline: what's cached
 
@@ -466,6 +505,10 @@ features; in Phase 1 that's Home and Trophies.
   elements). Failures save `e2e-failure-N.png` (gitignored).
 
 ## Review queue
+
+- **A real phone**: the browser suites emulate a 390 px phone in Chromium. Installing on an actual Android phone and an
+  iPhone (and an airplane-mode lesson there) is still worth doing once; iOS Safari has no install prompt and its own
+  storage limits.
 
 - **Phase 8 hand-written content** is all `review: true`:
   - the 12 grammar articles and their 60 exercises (I checked every distractor is ungrammatical in its sentence; a

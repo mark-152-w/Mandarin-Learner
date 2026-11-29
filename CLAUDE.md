@@ -49,7 +49,9 @@ tools/                 Node data pipeline (run from repo root; Python only for t
 schemas/               JSON Schemas for every data file (source of truth for TS types: `npm run gen:types`)
 scripts/               gen-types, licenses (third-party notices into public/, gitignored), gen-icons (from favicon.svg)
 src/data/              generated + hand-written data
-  lexicon/L1…L7.json   HSK words (word.schema.json); index.json = [id, num, gloss, level, freq] for search
+  lexicon/L1…L7.json   HSK words (word.schema.json); index.json = [id, num, gloss, level, freq] for search;
+                       idioms.json = the dictionary's idioms + ids of words of 4+ characters (tools/lib/idioms.mjs, written
+                       by ingest) so the idiom trainer needn't load every band
   sentences/L1…L7.json Tatoeba sentences: {id "t:<n>", zh, py (one syllable per Han char), en[], lv, w [[s,e,id]]}
   syllables.json       toneless syllable inventory + a one-character word per syllable+tone (for TTS)
   names.json           the few names allowed in sentences (汤姆…), with CEDICT readings
@@ -169,6 +171,8 @@ tens, ids set:<level>:<n>).
   fix whatever tools/reports/stories.md shows (a wrong split → `{/}`, a wrong reading → `{@reading}`, a name →
   `names:` in the header). Session kinds `story`, `dialogue`, `reader-set`, `listening-<mode>`. Stories and sets bump
   the `stories` stat (reading quest/achievements), dialogues `dialogues`.
+- Story tokens carry `lv` (the HSK word's band; HSK 7–9 tokens also their gloss): the reader loads only the bands
+  a story names and HSK 7–9 on a tap. Don't load every band (2.4 MB) or the index (540 kB) to render a page.
 - Shadowing's speech check needs the `speechCheck` setting (off by default: Chrome sends audio to Google).
 
 - **Games** report every attempt through a `RewardSession` (kinds `speed`, `arcade`, `crossword` = the component
@@ -214,6 +218,9 @@ When a section ships, add its flag to `src/features.ts` so its quests, achieveme
 - `npm run check`: tool tests + validate + lint (oxlint) + typecheck + vitest. Must pass before a phase is done.
 - `npm run build && npm run e2e`: Playwright smoke test at 390 px; page errors and console errors fail it. `npm run e2e:offline`:
   the same app with the network off after the precache is complete (e2e/offline.mjs; helpers in e2e/lib.mjs).
+- `npm run e2e:a11y`: axe-core (WCAG 2.1 A/AA) on the main routes in light and dark and every skin, plus touch targets
+  (44 px), keyboard reach and answering, reduced motion (e2e/a11y.mjs). A selector shared by two item types must test
+  the more specific one first (tone groups before plain choices).
 - `npm run dev` / `npm run build` (`BASE=/` for root hosting; default base `/Mandarin-Learner/`).
 - `node scripts/gen-icons.mjs` after editing `public/favicon.svg`.
 - `scripts/strokes-manifest.mjs` (in `npm run build`) writes the gitignored `public/data/strokes-ext.json`, the list of characters whose strokes are runtime-cached.

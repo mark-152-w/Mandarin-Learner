@@ -194,17 +194,18 @@ try {
         await inp.focus()
         await page.keyboard.type('ni3')
         await page.keyboard.press('Enter')
+      } else if ((await page.$$('main [role=group][aria-label^="Tone of syllable"]')).length) {
+        // a tone item: one choice per syllable (its buttons also match the plain-choice selector, so test it first)
+        for (const g of await page.$$('main [role=group][aria-label^="Tone of syllable"]')) {
+          await (await g.$('button:not([disabled])')).focus()
+          await page.keyboard.press('Enter')
+        }
       } else if (choice) {
         await choice.focus()
         await page.keyboard.press(item % 2 ? 'Space' : 'Enter')
       } else if (await page.$('button:has-text("Show me")')) {
         await page.focus('button:has-text("Show me")')
         await page.keyboard.press('Enter')
-      } else if ((await page.$$('main [role=group][aria-label^="Tone of syllable"]')).length) {
-        for (const g of await page.$$('main [role=group][aria-label^="Tone of syllable"]')) {
-          await (await g.$('button:not([disabled])')).focus()
-          await page.keyboard.press('Enter')
-        }
       } else {
         console.log('  keyboard: unhandled item:', (await page.$eval('main', (m) => m.innerText)).slice(0, 160))
         break

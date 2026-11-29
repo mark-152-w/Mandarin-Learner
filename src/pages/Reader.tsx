@@ -6,7 +6,7 @@ import { Link, useNavigate, useParams } from 'react-router-dom'
 import type { ExerciseItem, Sentence, Story, Word } from '../types/content.gen'
 import { useSettings } from '../db/settings'
 import { mandarinVoices, speak, stopSpeaking, useMandarinVoices } from '../audio/tts'
-import { HSK_LEVELS, levelLabel, loadIndex, loadLevel, type HskLevel } from '../lib/lexicon'
+import { HSK_LEVELS, levelLabel, loadLevel, type HskLevel } from '../lib/lexicon'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { getPlacement } from '../lib/learner'
 import { loadStory, recordRead, sentenceSets, sentenceText, setId, STORY_INDEX, useReaderProgress, type StoryMeta, type Token } from '../lib/stories'
@@ -152,11 +152,11 @@ export function ReaderPage() {
   )
 }
 
-/** The HSK words a set of ids names, loading only the bands they're in. */
-async function loadWords(ids: string[]): Promise<Map<string, Word>> {
-  const idx = await loadIndex()
-  const want = new Set(ids)
-  const levels = [...new Set(idx.filter((r) => want.has(r[0])).map((r) => r[3]))] as HskLevel[]
+/** A story's HSK words, loading only the bands its tokens name. HSK 7–9 (a 1.2 MB band) waits until a word of it is
+ *  tapped: its tokens carry their gloss. */
+async function loadWords(tokens: Token[]): Promise<Map<string, Word>> {
+  const want = new Set(tokens.flatMap((t) => (t.w && t.lv !== 'L7' ? [t.w] : [])))
+  const levels = [...new Set(tokens.flatMap((t) => (t.w && t.lv && t.lv !== 'L7' ? [t.lv] : [])))] as HskLevel[]
   const all = (await Promise.all(levels.map((l) => loadLevel(l)))).flat()
   return new Map(all.filter((w) => want.has(w.id)).map((w) => [w.id, w]))
 }
@@ -200,8 +200,7 @@ export function StoryView({ listening = false }: { listening?: boolean }) {
     void loadStory(id).then(async (st) => {
       if (!alive || !st) return
       setStory(st)
-      const ids = [...new Set(st.sentences.flatMap((x) => x.tokens.flatMap((t) => (t.w ? [t.w] : []))))]
-      const [w, k] = await Promise.all([loadWords(ids), knownLexemes()])
+      const [w, k] = await Promise.all([loadWords(st.sentences.flatMap((x) => x.tokens)), knownLexemes()])
       if (alive) {
         setWords(w)
         setKnown(k)
@@ -239,12 +238,25 @@ export function StoryView({ listening = false }: { listening?: boolean }) {
   const done = progress[story.id]?.read
   const ruby = pinyin === 'on' ? 'always' : pinyin === 'off' ? 'never' : undefined
   const levelIdx = HSK_LEVELS.indexOf(story.level as HskLevel)
+  /** The look-up sheet; an HSK 7–9 word's full entry loads on the first tap. */
+  const openWord = (t: Token) => {
+    const word = t.w ? words.get(t.w) : undefined
+    setPopup({ t: t.t, py: t.py, word, gloss: t.g, name: t.name })
+    if (t.w && !word && t.lv)
+      void loadLevel(t.lv as HskLevel).then((ws) => {
+        const w = ws.find((x) => x.id === t.w)
+        if (!w) return
+        setWords((m) => new Map(m).set(w.id, w))
+        setPopup((p) => (p && p.t === t.t ? { ...p, word: w } : p))
+      })
+  }
   /** A gloss over a word the reader may not know: outside HSK, or above the story's band. */
   const glossFor = (t: Token) => {
     if (!glosses || t.name) return ''
     if (t.g && !t.w) return t.g
     const w = t.w ? words.get(t.w) : undefined
-    if (w && HSK_LEVELS.indexOf(w.level as HskLevel) > levelIdx) return t.g ?? w.gloss
+    const lv = t.lv ?? w?.level
+    if (lv && HSK_LEVELS.indexOf(lv as HskLevel) > levelIdx) return t.g ?? w?.gloss ?? ''
     return ''
   }
   const paras: number[][] = []
@@ -340,7 +352,8 @@ export function StoryView({ listening = false }: { listening?: boolean }) {
                         <span key={ti} className="relative">
                           <button
                             type="button"
-                            onClick={() => setPopup({ t: t.t, py: t.py, word: t.w ? words.get(t.w) : undefined, gloss: t.g, name: t.name })}
+                            data-word={t.t}
+                            onClick={() => openWord(t)}
                             className={`rounded hover:bg-red/10 ${popup?.t === t.t ? 'bg-red/15' : ''} ${g ? 'underline decoration-dotted decoration-1 underline-offset-8' : ''}`}
                           >
                             <Zh py={t.py} ruby={ruby} known={!!t.w && known.has(t.w)}>

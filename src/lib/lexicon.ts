@@ -82,3 +82,12 @@ export const loadRadicals = (): Promise<Radical[]> => charFile().then((d) => d.r
 /** Where a character's stroke data lives (HSK 1–4 precached in core/, the rest cached on first use). */
 export const strokeUrl = (c: string, level: string) =>
   `${import.meta.env.BASE_URL}strokes/${['L1', 'L2', 'L3', 'L4'].includes(level) ? 'core' : 'ext'}/${c}.json`
+
+/** The idiom trainer's words (src/data/lexicon/idioms.json): the dictionary's idioms in full, and the other words of four
+ *  or more characters as bare ids (enough to keep a wrong option from spelling a real word). */
+export async function loadIdiomWords(): Promise<(Pick<Word, 'id' | 'hanzi' | 'pinyin' | 'level'> & { meanings: readonly string[] })[]> {
+  const { idioms, long } = (await import('../data/lexicon/idioms.json')).default as { idioms: [string, string, string, string[]][]; long: string[] }
+  const full = idioms.map(([id, pinyin, level, meanings]) => ({ id, hanzi: id, pinyin, level: level as Word['level'], meanings }))
+  const have = new Set(idioms.map((r) => r[0]))
+  return [...full, ...long.filter((id) => !have.has(id)).map((id) => ({ id, hanzi: id, pinyin: '', level: 'L7' as Word['level'], meanings: [] }))]
+}

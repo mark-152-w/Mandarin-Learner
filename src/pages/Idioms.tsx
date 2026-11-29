@@ -9,7 +9,7 @@ import { speak, useMandarinVoices } from '../audio/tts'
 import { idiomSession, makeBank } from '../engine/idioms'
 import { loadIdioms, type Idiom } from '../lib/content'
 import { learnerLevel } from '../lib/learner'
-import { levelLabel, loadChars, wordsUpTo, type HanChar } from '../lib/lexicon'
+import { levelLabel, loadChars, loadIdiomWords, type HanChar } from '../lib/lexicon'
 import { stripTones } from '../lib/pinyin'
 import { mulberry32 } from '../lib/rng'
 import { SessionRunner } from '../components/SessionRunner'
@@ -30,7 +30,7 @@ function IdiomCard({ x, open, onToggle }: { x: Idiom; open: boolean; onToggle: (
   return (
     <Card className="space-y-2">
       <div className="flex items-start gap-2">
-        <button type="button" onClick={onToggle} aria-expanded={open} className="min-w-0 flex-1 text-left">
+        <button type="button" onClick={onToggle} aria-expanded={open} data-idiom={x.zh} className="min-w-0 flex-1 text-left">
           <Zh py={x.py} ruby="always" className="font-kai text-2xl leading-loose">
             {x.zh}
           </Zh>
@@ -142,7 +142,7 @@ export function IdiomsPractice() {
   useEffect(() => {
     let alive = true
     void (async () => {
-      const [hand, words, level] = await Promise.all([loadIdioms(), wordsUpTo('L7'), learnerLevel()])
+      const [hand, words, level] = await Promise.all([loadIdioms(), loadIdiomWords(), learnerLevel()])
       // character data only sharpens the wrong options (look-alikes); the session works without it
       const chars: Map<string, HanChar> | undefined = await loadChars().catch(() => undefined)
       const built = idiomSession(makeBank(hand, words), mulberry32(Date.now() + round), level, 10, chars)

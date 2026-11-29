@@ -66,7 +66,10 @@ export function idiomMeaning(meanings: readonly string[]): string | null {
 }
 
 /** The pool: hand-written idioms first, then every word-list idiom the hand-written ones don't already cover. */
-export function makeBank(hand: readonly Idiom[], words: readonly Word[]): IdiomBank {
+/** What the bank needs of a word: src/data/lexicon/idioms.json gives it for the idioms and the words of 4+ characters. */
+export type BankWord = Pick<Word, 'id' | 'hanzi' | 'pinyin' | 'level'> & { meanings: readonly string[] }
+
+export function makeBank(hand: readonly Idiom[], words: readonly BankWord[]): IdiomBank {
   const ids = new Set(words.map((w) => w.id))
   const items: PoolIdiom[] = hand.map((h) => ({
     id: h.id, kind: h.kind, level: h.level, zh: h.zh, py: h.py, meaning: h.meaning, literal: h.literal, source: h.source, story: h.story, hand: true,
