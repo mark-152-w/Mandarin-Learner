@@ -5,14 +5,14 @@
   "title": "连…都/也: even",
   "zh": "连都",
   "py": "lián dōu",
-  "summary": "Put **{{zh:连|lián}}** before the thing that is surprising, then **{{zh:都|dōu}}** or **{{zh:也|yě}}** before the verb: {{zh:他连饭都没吃|tā lián fàn dōu méi chī}} *he didn't even eat*. The surprise is the easiest case that still fails.",
+  "summary": "Put **{{zh:连|lián}}** before the thing that is surprising, then **{{zh:都|dōu}}** or **{{zh:也|yě}}** before the verb: {{zh:他连饭都没吃|tā lián fàn dōu méi chī}} *he didn't even eat*. What follows 连 is the extreme case, the one you'd least expect: if even that is true, everything else is.",
   "tags": [
     "g.lian"
   ],
   "sections": [
     {
       "heading": "连 + extreme + 都/也 + verb",
-      "body": "The word after 连 can be a noun, a number phrase or a verb phrase. The verb is usually negative: the point is that even the simplest case did not happen.",
+      "body": "The word after 连 can be a noun, a number phrase or a verb phrase. The sentence is often negative (even the simplest thing didn't happen), but it can be positive too: *even a child knows this*.",
       "pattern": "连 + A + 都/也 + (不/没) + verb",
       "examples": [
         {

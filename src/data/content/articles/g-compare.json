@@ -12,7 +12,7 @@
   "sections": [
     {
       "heading": "A 比 B + adjective",
-      "body": "The adjective stays plain: no {{zh:很|hěn}} or {{zh:非常|fēi cháng}} after 比. ~~他比我很高~~ is wrong. To say *much* more, add {{zh:多了|duō le}} or {{zh:得多|de duō}} after it; *a little* more, {{zh:一点儿|yī diǎn r}}.",
+      "body": "The adjective stays plain: no {{zh:很|hěn}} or {{zh:非常|fēi cháng}} after 比. ~~他比我很高~~ is wrong. For *even* more, put {{zh:更|gèng}} or {{zh:还|hái}} before the adjective: {{zh:他比我更高|tā bǐ wǒ gèng gāo}}. To say *much* more, add {{zh:多了|duō le}} or {{zh:得多|de duō}} after it; *a little* more, {{zh:一点儿|yī diǎn r}}.",
       "pattern": "A + 比 + B + adjective (+ 多了 / 一点儿)",
       "examples": [
         {
@@ -39,7 +39,7 @@
     },
     {
       "heading": "A 没有 B + adjective",
-      "body": "The negative of a 比 comparison is **没有**: *A isn't as … as B*. (不比 exists, but means something else: *no more … than*.)",
+      "body": "The negative of a 比 comparison is **没有**: *A isn't as … as B*. (不比 is different: {{zh:他不比我高|tā bù bǐ wǒ gāo}} means *he's no taller than me*, about the same height.)",
       "pattern": "A + 没有 + B + adjective",
       "examples": [
         {

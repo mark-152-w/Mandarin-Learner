@@ -17,11 +17,11 @@
     },
     {
       "heading": "Reading the patterns",
-      "body": "Tones 1, 5, 6 and 7 *spread*: a high or rising start carries over the second syllable, then the word falls to 21 at the end. Tone 8 *shifts*: the word stays low and rises at the end (11 23, 11 22 23). Four-syllable tone-8 words can do either."
+      "body": "In tones 1, 5, 6 and 7 the first syllable’s pitch *spreads* over the word. Tone 1 (53) becomes 55 21; tones 5, 6 and 7 become 33 44, 22 44 and 33 44; from three syllables on, all four end with a fall to 21 (33 55 21). Tone 8 *shifts*: the word stays low and rises at the end (11 23, 11 22 23), though a four-syllable tone-8 word can also take the falling pattern (22 55 33 21)."
     },
     {
       "heading": "Verb + object: right-prominent",
-      "body": "In phrases such as verb + object, it’s the **last** syllable that keeps its tone, and the one before is levelled (to 44 after dark tones, 33 or 22 after light ones). Wiktionary has both readings of {{wu:炒面|⁵tshau-mi}} *fried noodles* (a word: left-prominent) and {{wu:炒面|⁵tshau ⁶mi}} *to fry noodles* (verb + object).",
+      "body": "In phrases such as verb + object, it’s the **last** syllable that keeps its tone, and the one before is flattened to a level pitch: 44 if its own tone is dark (1, 5, 7), 33 for tone 6, 22 for tone 8. Wiktionary has both readings of {{wu:炒面|⁵tshau-mi}} *fried noodles* (a word: left-prominent) and {{wu:炒面|⁵tshau ⁶mi}} *to fry noodles* (verb + object).",
       "pattern": "noun or compound → first syllable decides · verb + object → last syllable keeps its tone"
     },
     {

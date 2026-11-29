@@ -30,7 +30,7 @@
     },
     {
       "heading": "一 yī",
-      "body": "{{zh:一|yī}} is first tone on its own, at the end of a word, and in numbers and dates ({{zh:第一|dì yī}}, {{zh:十一|shí yī}}). Before a fourth tone it's said **yí**; before the other tones, **yì**.",
+      "body": "{{zh:一|yī}} is first tone on its own, at the end of a word, and in numbers and dates ({{zh:第一|dì yī}}, {{zh:十一|shí yī}}). Before a fourth tone it's said **yí**; before the other tones, **yì**. That includes {{zh:一个|yī gè}}: 个 is a fourth tone even when it's said lightly, so you say *yí ge*.",
       "pattern": "一 yī + 4th → yí · 一 yī + 1st/2nd/3rd → yì",
       "examples": [
         {"zh": "一样", "py": "yī yàng", "en": "the same", "note": "said *yí yàng*"},

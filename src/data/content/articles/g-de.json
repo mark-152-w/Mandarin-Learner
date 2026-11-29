@@ -45,13 +45,13 @@
         {
           "zh": "我们要认真地学习。",
           "py": "wǒ men yào rèn zhēn de xué xí",
-          "en": "We should study conscientiously."
+          "en": "We should take our studies seriously."
         }
       ]
     },
     {
       "heading": "得: how well, after the verb",
-      "body": "**得** comes after a verb (or adjective) and introduces how well or to what degree it's done. If there's an object, repeat the verb: {{zh:他说汉语说得很好|tā shuō Hàn yǔ shuō de hěn hǎo}}.",
+      "body": "**得** comes after a verb (or adjective) and introduces how well or to what degree it's done. If there's an object, repeat the verb: {{zh:他说汉语说得很好|tā shuō Hàn yǔ shuō de hěn hǎo}}; or put the object first and say the verb once: {{zh:他汉语说得很好|tā Hàn yǔ shuō de hěn hǎo}}.",
       "pattern": "verb + 得 + how · (verb + object) + verb + 得 + how",
       "examples": [
         {

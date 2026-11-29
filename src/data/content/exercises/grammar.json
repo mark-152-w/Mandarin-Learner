@@ -22,12 +22,12 @@
         {
           "zh": "在",
           "error": "grammar.wrong",
-          "why": "**是** links two nouns: *I* = *student*."
+          "why": "**在** says *where* someone is, and a student isn't a place."
         },
         {
           "zh": "很",
           "error": "grammar.wrong",
-          "why": "**是** links two nouns: *I* = *student*."
+          "why": "**很** goes before adjectives; *student* is a noun, so it takes **是**."
         }
       ],
       "reason": "**是** links two nouns: *I* = *student*."
@@ -53,12 +53,12 @@
         {
           "zh": "在",
           "error": "grammar.wrong",
-          "why": "**有** is *to have*."
+          "why": "**在** + a place says where you are; an older brother isn't a place."
         },
         {
           "zh": "很",
           "error": "grammar.wrong",
-          "why": "**有** is *to have*."
+          "why": "**很** goes before adjectives, not nouns. *To have* is **有**."
         }
       ],
       "reason": "**有** is *to have*."
@@ -84,12 +84,12 @@
         {
           "zh": "是",
           "error": "grammar.wrong",
-          "why": "**在** says where someone is."
+          "why": "**是** links two nouns (*he = home?*). Being *at* a place is **在**."
         },
         {
           "zh": "很",
           "error": "grammar.wrong",
-          "why": "**在** says where someone is."
+          "why": "**很** goes before adjectives; *home* is a place, so use **在**."
         }
       ],
       "reason": "**在** says where someone is."
@@ -115,12 +115,12 @@
         {
           "zh": "不",
           "error": "grammar.wrong",
-          "why": "**有** is negated with **没**, never 不."
+          "why": "**有** is the one verb that never takes 不: ~~不有~~ is always wrong. Say **没有**."
         },
         {
-          "zh": "很",
+          "zh": "在",
           "error": "grammar.wrong",
-          "why": "**有** is negated with **没**, never 不."
+          "why": "**在** says where something is; it can't negate **有**."
         }
       ],
       "reason": "**有** is negated with **没**, never 不."
@@ -146,12 +146,12 @@
         {
           "zh": "是",
           "error": "grammar.wrong",
-          "why": "Adjectives take no 是: a neutral sentence uses **很**."
+          "why": "Adjectives don't take **是**: ~~今天是热~~. A neutral sentence uses **很**."
         },
         {
           "zh": "有",
           "error": "grammar.wrong",
-          "why": "Adjectives take no 是: a neutral sentence uses **很**."
+          "why": "**有** is *have* or *there is*; 热 is an adjective, and takes **很**."
         }
       ],
       "reason": "Adjectives take no 是: a neutral sentence uses **很**."
@@ -177,12 +177,12 @@
         {
           "zh": "呢",
           "error": "grammar.particle",
-          "why": "A yes-or-no question ends in **吗**."
+          "why": "**呢** asks *what about…?* after a noun (你呢？); it doesn't make a yes-or-no question."
         },
         {
-          "zh": "吧",
+          "zh": "得",
           "error": "grammar.particle",
-          "why": "A yes-or-no question ends in **吗**."
+          "why": "**得** comes after a verb and says how well; it never ends a question."
         }
       ],
       "reason": "A yes-or-no question ends in **吗**."
@@ -208,12 +208,12 @@
         {
           "zh": "吗",
           "error": "grammar.particle",
-          "why": "**呢** after a noun asks *what about…?*"
+          "why": "**吗** needs a whole statement before it (你好吗？); after a bare 你 it can't ask *and you?*"
         },
         {
           "zh": "的",
           "error": "grammar.particle",
-          "why": "**呢** after a noun asks *what about…?*"
+          "why": "**的** links a description to a noun; it can't ask a question."
         }
       ],
       "reason": "**呢** after a noun asks *what about…?*"
@@ -237,14 +237,14 @@
       ],
       "distractors": [
         {
-          "zh": "吗",
-          "error": "grammar.particle",
-          "why": "**吧** makes a suggestion."
-        },
-        {
           "zh": "呢",
           "error": "grammar.particle",
-          "why": "**吧** makes a suggestion."
+          "why": "**呢** asks *what about…?*; it can't make a suggestion. *Let's* is **吧**."
+        },
+        {
+          "zh": "得",
+          "error": "grammar.particle",
+          "why": "**得** after a verb needs a description of how (走得很快); it can't end the sentence."
         }
       ],
       "reason": "**吧** makes a suggestion."
@@ -270,12 +270,12 @@
         {
           "zh": "什么",
           "error": "grammar.wrong",
-          "why": "Where = **哪儿**, in the place the answer goes."
+          "why": "**什么** is *what*: you can't *go what*. A place is asked with **哪儿**."
         },
         {
           "zh": "谁",
           "error": "grammar.wrong",
-          "why": "Where = **哪儿**, in the place the answer goes."
+          "why": "**谁** is *who*; you go to a place, so ask **哪儿**."
         }
       ],
       "reason": "Where = **哪儿**, in the place the answer goes."
@@ -301,12 +301,12 @@
         {
           "zh": "张",
           "error": "grammar.measure-word",
-          "why": "Books take **本**."
+          "why": "**张** is for flat things: paper, tables, tickets. A bound book is **本**."
         },
         {
           "zh": "条",
           "error": "grammar.measure-word",
-          "why": "Books take **本**."
+          "why": "**条** is for long, thin things: roads, rivers, fish. Books take **本**."
         }
       ],
       "reason": "Books take **本**."
@@ -332,12 +332,12 @@
         {
           "zh": "本",
           "error": "grammar.measure-word",
-          "why": "Flat things like paper take **张**."
+          "why": "**本** is for bound volumes (一本书); a single sheet is **张**."
         },
         {
           "zh": "件",
           "error": "grammar.measure-word",
-          "why": "Flat things like paper take **张**."
+          "why": "**件** is for clothes and matters (一件事); flat things take **张**."
         }
       ],
       "reason": "Flat things like paper take **张**."
@@ -363,12 +363,12 @@
         {
           "zh": "二",
           "error": "grammar.measure-word",
-          "why": "Before a measure word, *two* is **两**."
+          "why": "**二** is for counting (一、二、三) and inside numbers (二十); before a measure word, *two* is **两**."
         },
         {
           "zh": "双",
           "error": "grammar.measure-word",
-          "why": "Before a measure word, *two* is **两**."
+          "why": "**双** is itself a measure word, *a pair* (一双鞋); it can't stand before 个."
         }
       ],
       "reason": "Before a measure word, *two* is **两**."
@@ -394,12 +394,12 @@
         {
           "zh": "本",
           "error": "grammar.measure-word",
-          "why": "Clothes (on the upper body) take **件**."
+          "why": "**本** is for books and other bound volumes; clothes take **件**."
         },
         {
           "zh": "张",
           "error": "grammar.measure-word",
-          "why": "Clothes (on the upper body) take **件**."
+          "why": "**张** is for flat things like paper and tables; clothes take **件**."
         }
       ],
       "reason": "Clothes (on the upper body) take **件**."
@@ -425,12 +425,12 @@
         {
           "zh": "着",
           "error": "grammar.particle",
-          "why": "A completed action with a numbered object: verb + **了**."
+          "why": "**着** is for a lasting state (门开着); buying a book is a finished event: **了**."
         },
         {
           "zh": "得",
           "error": "grammar.particle",
-          "why": "A completed action with a numbered object: verb + **了**."
+          "why": "**得** after a verb needs a description of how well; a finished purchase takes **了**."
         }
       ],
       "reason": "A completed action with a numbered object: verb + **了**."
@@ -456,12 +456,12 @@
         {
           "zh": "的",
           "error": "grammar.particle",
-          "why": "Sentence-final **了**: the situation has changed."
+          "why": "**的** links a description to a noun; it can't say *it has started*."
         },
         {
           "zh": "着",
           "error": "grammar.particle",
-          "why": "Sentence-final **了**: the situation has changed."
+          "why": "**着** comes straight after the verb (下着雨, *it's raining*), never at the end. A new situation is **了**."
         }
       ],
       "reason": "Sentence-final **了**: the situation has changed."
@@ -475,9 +475,9 @@
       ],
       "source": "handwritten",
       "prompt": {
-        "zh": "我___买。",
-        "py": "wǒ ___ mǎi",
-        "en": "I didn't buy it.",
+        "zh": "我昨天___买。",
+        "py": "wǒ zuó tiān ___ mǎi",
+        "en": "I didn't buy it yesterday.",
         "instruction": "Fill the gap"
       },
       "accept": [
@@ -487,12 +487,12 @@
         {
           "zh": "不",
           "error": "grammar.particle",
-          "why": "*Didn’t* is **没** + verb, with no 了."
+          "why": "**不** is for now, the future and habits (我不买, *I won't buy it*). A past action that didn't happen takes **没**."
         },
         {
           "zh": "了",
           "error": "grammar.particle",
-          "why": "*Didn’t* is **没** + verb, with no 了."
+          "why": "**了** goes after a verb, and the negative drops it altogether: *didn't buy* is **没** + 买."
         }
       ],
       "reason": "*Didn’t* is **没** + verb, with no 了."
@@ -518,12 +518,12 @@
         {
           "zh": "地",
           "error": "grammar.particle",
-          "why": "A noun follows: **的**."
+          "why": "**地** goes before a verb (慢慢地走); a noun follows here, so **的**."
         },
         {
           "zh": "得",
           "error": "grammar.particle",
-          "why": "A noun follows: **的**."
+          "why": "**得** comes after a verb; here 我 describes the noun 书: **的**."
         }
       ],
       "reason": "A noun follows: **的**."
@@ -549,12 +549,12 @@
         {
           "zh": "的",
           "error": "grammar.particle",
-          "why": "A verb follows: **地**."
+          "why": "**的** goes before a noun. Before a verb the standard written form is **地** (though you'll see 的 in casual writing)."
         },
         {
           "zh": "得",
           "error": "grammar.particle",
-          "why": "A verb follows: **地**."
+          "why": "**得** comes after a verb (走得很慢); before the verb it's **地**."
         }
       ],
       "reason": "A verb follows: **地**."
@@ -568,9 +568,9 @@
       ],
       "source": "handwritten",
       "prompt": {
-        "zh": "你说___很好。",
-        "py": "nǐ shuō ___ hěn hǎo",
-        "en": "You speak very well.",
+        "zh": "他跑___很快。",
+        "py": "tā pǎo ___ hěn kuài",
+        "en": "He runs fast.",
         "instruction": "Fill the gap"
       },
       "accept": [
@@ -580,15 +580,15 @@
         {
           "zh": "的",
           "error": "grammar.particle",
-          "why": "It follows a verb and says how well: **得**."
+          "why": "**的** goes before a noun. After a verb, saying how fast, it's **得**."
         },
         {
           "zh": "地",
           "error": "grammar.particle",
-          "why": "It follows a verb and says how well: **得**."
+          "why": "**地** goes before a verb; this description comes after it: **得**."
         }
       ],
-      "reason": "It follows a verb and says how well: **得**."
+      "reason": "It follows a verb and says how fast: **得**."
     },
     {
       "id": "ex-g-de-04",
@@ -611,12 +611,12 @@
         {
           "zh": "的",
           "error": "grammar.particle",
-          "why": "Verb + **得** + how well; with an object, repeat the verb."
+          "why": "**的** goes before a noun; after the repeated verb, saying how well, it's **得**."
         },
         {
           "zh": "地",
           "error": "grammar.particle",
-          "why": "Verb + **得** + how well; with an object, repeat the verb."
+          "why": "**地** goes before a verb; this description comes after it: **得**."
         }
       ],
       "reason": "Verb + **得** + how well; with an object, repeat the verb."
@@ -642,12 +642,12 @@
         {
           "zh": "着",
           "error": "grammar.particle",
-          "why": "Experience, at some time before now: verb + **过**."
+          "why": "**着** marks a lasting state (门开着); *have been to* is experience: **过**."
         },
         {
           "zh": "在",
           "error": "grammar.particle",
-          "why": "Experience, at some time before now: verb + **过**."
+          "why": "去 takes the place straight after it: ~~去在中国~~ isn't Chinese. *Have been* is 去**过**."
         }
       ],
       "reason": "Experience, at some time before now: verb + **过**."
@@ -673,12 +673,12 @@
         {
           "zh": "了",
           "error": "grammar.particle",
-          "why": "*Never* (in experience): **没** + verb + **过**."
+          "why": "The negative drops **了**, and *have never eaten* is experience: 没吃**过**."
         },
         {
           "zh": "着",
           "error": "grammar.particle",
-          "why": "*Never* (in experience): **没** + verb + **过**."
+          "why": "**着** is for a lasting state; experience is **过**."
         }
       ],
       "reason": "*Never* (in experience): **没** + verb + **过**."
@@ -704,12 +704,12 @@
         {
           "zh": "得",
           "error": "grammar.particle",
-          "why": "A lasting state: verb + **着**."
+          "why": "**得** after a verb needs a description (开得很早); a lasting state is **着**."
         },
         {
           "zh": "地",
           "error": "grammar.particle",
-          "why": "A lasting state: verb + **着**."
+          "why": "**地** goes before a verb, never after it. A lasting state is **着**."
         }
       ],
       "reason": "A lasting state: verb + **着**."
@@ -735,12 +735,12 @@
         {
           "zh": "过",
           "error": "grammar.particle",
-          "why": "Verb 1 + **着** + verb 2: one action with another."
+          "why": "**过** says something has happened before; for one action going on during another, use **着**."
         },
         {
           "zh": "的",
           "error": "grammar.particle",
-          "why": "Verb 1 + **着** + verb 2: one action with another."
+          "why": "**的** goes before a noun, and 说 is a verb. 笑**着**说: *saying with a smile*."
         }
       ],
       "reason": "Verb 1 + **着** + verb 2: one action with another."
@@ -766,12 +766,12 @@
         {
           "zh": "跟",
           "error": "grammar.wrong",
-          "why": "A **比** B + adjective."
+          "why": "**跟** needs **一样** for *as … as* (他跟我一样高); *taller than* is **比**."
         },
         {
           "zh": "和",
           "error": "grammar.wrong",
-          "why": "A **比** B + adjective."
+          "why": "**和** means *and*: 他和我高 isn't a comparison. *Taller than* is **比**."
         }
       ],
       "reason": "A **比** B + adjective."
@@ -797,12 +797,12 @@
         {
           "zh": "不是",
           "error": "grammar.wrong",
-          "why": "*Not as … as* is **没有**."
+          "why": "**不是** denies *A is B*; *not as tall as* is **没有**."
         },
         {
           "zh": "很",
           "error": "grammar.wrong",
-          "why": "*Not as … as* is **没有**."
+          "why": "**很** can't stand between two people; *not as … as* is A **没有** B + adjective."
         }
       ],
       "reason": "*Not as … as* is **没有**."
@@ -828,12 +828,12 @@
         {
           "zh": "比",
           "error": "grammar.wrong",
-          "why": "A 跟 B **一样** + adjective."
+          "why": "**比** replaces 跟 (他比我高); it can't follow it. *As … as* is 跟 … **一样**."
         },
         {
           "zh": "很",
           "error": "grammar.wrong",
-          "why": "A 跟 B **一样** + adjective."
+          "why": "**很** can't follow 跟 + a person; *as tall as* is 跟我**一样**高."
         }
       ],
       "reason": "A 跟 B **一样** + adjective."
@@ -859,15 +859,15 @@
         {
           "zh": "很",
           "error": "grammar.wrong",
-          "why": "After 比, *much more* is adjective + **多了**, never 很 or 非常 before it."
+          "why": "**很** can't follow the adjective (~~贵很~~), and isn't used in a 比 sentence at all."
         },
         {
           "zh": "非常",
           "error": "grammar.wrong",
-          "why": "After 比, *much more* is adjective + **多了**, never 很 or 非常 before it."
+          "why": "**非常** isn't used in a 比 sentence; *much more* is adjective + **多了**."
         }
       ],
-      "reason": "After 比, *much more* is adjective + **多了**, never 很 or 非常 before it."
+      "reason": "After 比, *much more* is adjective + **多了** (or 得多). 很 and 非常 aren't used in a 比 comparison."
     },
     {
       "id": "ex-g-sd-01",
@@ -890,12 +890,12 @@
         {
           "zh": "了",
           "error": "grammar.particle",
-          "why": "The detail (how) is framed by **是…的**."
+          "why": "With 是 before the detail (坐飞机, *by plane*), the sentence closes with **的**, not 了."
         },
         {
           "zh": "过",
           "error": "grammar.particle",
-          "why": "The detail (how) is framed by **是…的**."
+          "why": "**过** says you've done something at some time; framing *how* you came takes 是…**的**."
         }
       ],
       "reason": "The detail (how) is framed by **是…的**."
@@ -921,12 +921,12 @@
         {
           "zh": "在",
           "error": "grammar.wrong",
-          "why": "**是** goes before the detail asked about."
+          "why": "**在** goes before a place or an action going on. The detail asked about is framed by **是**…的."
         },
         {
           "zh": "有",
           "error": "grammar.wrong",
-          "why": "**是** goes before the detail asked about."
+          "why": "**有** is *have*; the 是…的 frame needs **是** before the detail."
         }
       ],
       "reason": "**是** goes before the detail asked about."
@@ -952,12 +952,12 @@
         {
           "zh": "也",
           "error": "grammar.wrong",
-          "why": "**又**…**又**…: both."
+          "why": "The pattern repeats the same word: 又…**又**…; ~~又大也甜~~ is wrong."
         },
         {
           "zh": "很",
           "error": "grammar.wrong",
-          "why": "**又**…**又**…: both."
+          "why": "又 A 又 B takes no 很, and needs the second **又**."
         }
       ],
       "reason": "**又**…**又**…: both."
@@ -981,14 +981,14 @@
       ],
       "distractors": [
         {
-          "zh": "很",
+          "zh": "越",
           "error": "grammar.wrong",
-          "why": "**越来越** + adjective: more and more (no 很)."
+          "why": "A single **越** needs a partner: **越来越** cold, or 越 A 越 B."
         },
         {
-          "zh": "非常",
+          "zh": "一边",
           "error": "grammar.wrong",
-          "why": "**越来越** + adjective: more and more (no 很)."
+          "why": "**一边** is for two actions at once (一边吃一边看); *more and more* is **越来越**."
         }
       ],
       "reason": "**越来越** + adjective: more and more (no 很)."
@@ -1014,12 +1014,12 @@
         {
           "zh": "又",
           "error": "grammar.wrong",
-          "why": "**一边**…**一边**…: at the same time."
+          "why": "**又** pairs with 又, for two qualities (又大又甜). Two actions at once are 一边…**一边**…."
         },
         {
           "zh": "越",
           "error": "grammar.wrong",
-          "why": "**一边**…**一边**…: at the same time."
+          "why": "**越** pairs with 越 (*the more…, the more…*); after 一边 comes another **一边**."
         }
       ],
       "reason": "**一边**…**一边**…: at the same time."
@@ -1043,14 +1043,14 @@
       ],
       "distractors": [
         {
-          "zh": "见",
+          "zh": "干净",
           "error": "grammar.complement",
-          "why": "*Finished* is the result **完**."
+          "why": "**干净** is the result of cleaning (洗干净); reading to the end is **完**."
         },
         {
-          "zh": "到",
+          "zh": "进",
           "error": "grammar.complement",
-          "why": "*Finished* is the result **完**."
+          "why": "**进** says something goes *in* (走进); *finished* is **完**."
         }
       ],
       "reason": "*Finished* is the result **完**."
@@ -1074,14 +1074,14 @@
       ],
       "distractors": [
         {
-          "zh": "完",
+          "zh": "在",
           "error": "grammar.complement",
-          "why": "*Understood* is the result **懂**."
+          "why": "**在** after a verb needs a place (住在北京); *understood* is **懂**."
         },
         {
-          "zh": "到",
+          "zh": "干净",
           "error": "grammar.complement",
-          "why": "*Understood* is the result **懂**."
+          "why": "**干净** is the result of washing (洗干净); *understood* is **懂**."
         }
       ],
       "reason": "*Understood* is the result **懂**."
@@ -1107,12 +1107,12 @@
         {
           "zh": "完",
           "error": "grammar.complement",
-          "why": "*Found* is 找 + **到**."
+          "why": "**完** means *finished*; *found* is 找**到**."
         },
         {
           "zh": "懂",
           "error": "grammar.complement",
-          "why": "*Found* is 找 + **到**."
+          "why": "**懂** is *understood* (听懂, 看懂); *found* is 找**到**."
         }
       ],
       "reason": "*Found* is 找 + **到**."
@@ -1138,12 +1138,12 @@
         {
           "zh": "不",
           "error": "grammar.complement",
-          "why": "A result that didn’t come about: **没** + verb + result."
+          "why": "A result is negated with **没**: it came about or it didn't. (听**不**懂, with 不 in the middle, means *can't understand*.)"
         },
         {
           "zh": "了",
           "error": "grammar.complement",
-          "why": "A result that didn’t come about: **没** + verb + result."
+          "why": "**了** goes after the verb, and the negative drops it: 没 + verb + result."
         }
       ],
       "reason": "A result that didn’t come about: **没** + verb + result."
@@ -1157,9 +1157,9 @@
       ],
       "source": "handwritten",
       "prompt": {
-        "zh": "请进___。",
-        "py": "qǐng jìn ___",
-        "en": "Please come in.",
+        "zh": "我在里面，你进___吧。",
+        "py": "wǒ zài lǐ miàn nǐ jìn ___ ba",
+        "en": "I'm inside: come in.",
         "instruction": "Fill the gap"
       },
       "accept": [
@@ -1169,12 +1169,12 @@
         {
           "zh": "去",
           "error": "grammar.complement",
-          "why": "Towards the speaker: **来**."
+          "why": "The speaker is inside and you're coming towards them: **来**. 进去 is *go in*, away from the speaker."
         },
         {
           "zh": "上",
           "error": "grammar.complement",
-          "why": "Towards the speaker: **来**."
+          "why": "**上** is *up*; it can't follow 进. Coming in towards the speaker is 进**来**."
         }
       ],
       "reason": "Towards the speaker: **来**."
@@ -1188,9 +1188,9 @@
       ],
       "source": "handwritten",
       "prompt": {
-        "zh": "他跑出___了。",
-        "py": "tā pǎo chū ___ le",
-        "en": "He ran out, away from us.",
+        "zh": "我们在教室里，他跑出___了。",
+        "py": "wǒ men zài jiào shì lǐ tā pǎo chū ___ le",
+        "en": "We were in the classroom, and he ran out.",
         "instruction": "Fill the gap"
       },
       "accept": [
@@ -1200,12 +1200,12 @@
         {
           "zh": "来",
           "error": "grammar.complement",
-          "why": "Away from the speaker: **去**."
+          "why": "The speaker was inside, and he went away from them: **去**. 跑出来 would be running out towards the speaker."
         },
         {
           "zh": "上",
           "error": "grammar.complement",
-          "why": "Away from the speaker: **去**."
+          "why": "**上** is *up*; ~~出上~~ isn't a direction. Away from the speaker is **去**."
         }
       ],
       "reason": "Away from the speaker: **去**."
@@ -1229,14 +1229,14 @@
       ],
       "distractors": [
         {
-          "zh": "出",
+          "zh": "在",
           "error": "grammar.complement",
-          "why": "Up from sitting: **起来**."
+          "why": "**在** after 站 needs a place (站在门口); *stood up* is 站**起来**."
         },
         {
-          "zh": "进",
+          "zh": "去",
           "error": "grammar.complement",
-          "why": "Up from sitting: **起来**."
+          "why": "~~站去来~~ has two opposite directions. *Up from sitting* is **起** + 来."
         }
       ],
       "reason": "Up from sitting: **起来**."
@@ -1262,12 +1262,12 @@
         {
           "zh": "没",
           "error": "grammar.complement",
-          "why": "*Can’t* reach the result: verb + **不** + result."
+          "why": "**没** goes before the verb (我没听懂, *I didn't understand*); between the verb and its result, *can't* is **不**."
         },
         {
-          "zh": "得",
+          "zh": "了",
           "error": "grammar.complement",
-          "why": "*Can’t* reach the result: verb + **不** + result."
+          "why": "**了** can't go between a verb and its result; *can't understand* is 听**不**懂."
         }
       ],
       "reason": "*Can’t* reach the result: verb + **不** + result."
@@ -1291,14 +1291,14 @@
       ],
       "distractors": [
         {
-          "zh": "不",
+          "zh": "没",
           "error": "grammar.complement",
-          "why": "*Can* reach the result: verb + **得** + result."
+          "why": "**没** can't go between a verb and its result; it goes before the verb (没听懂). *Can* is **得**."
         },
         {
           "zh": "的",
           "error": "grammar.complement",
-          "why": "*Can* reach the result: verb + **得** + result."
+          "why": "**的** goes before a noun. The *can* form is verb + **得** + result."
         }
       ],
       "reason": "*Can* reach the result: verb + **得** + result."
@@ -1322,14 +1322,14 @@
       ],
       "distractors": [
         {
-          "zh": "到",
+          "zh": "见",
           "error": "grammar.complement",
-          "why": "吃不**完**: can’t finish."
+          "why": "**见** is for perceiving (看见, 听见); *can't finish* is 吃不**完**."
         },
         {
           "zh": "懂",
           "error": "grammar.complement",
-          "why": "吃不**完**: can’t finish."
+          "why": "**懂** is for understanding (听懂, 看懂); *can't finish* is 吃不**完**."
         }
       ],
       "reason": "吃不**完**: can’t finish."
@@ -1355,12 +1355,12 @@
         {
           "zh": "被",
           "error": "grammar.wrong",
-          "why": "**把** + object + verb + result."
+          "why": "**被** puts the affected thing first (门被关上了); asking someone to close the door is **把**."
         },
         {
-          "zh": "给",
+          "zh": "比",
           "error": "grammar.wrong",
-          "why": "**把** + object + verb + result."
+          "why": "**比** compares two things; doing something to the door is **把**."
         }
       ],
       "reason": "**把** + object + verb + result."
@@ -1386,12 +1386,12 @@
         {
           "zh": "把",
           "error": "grammar.wrong",
-          "why": "The affected thing comes first, with **被**."
+          "why": "**把** needs the doer first (小偷把我的自行车偷了); when the affected thing comes first, use **被**."
         },
         {
-          "zh": "给",
+          "zh": "在",
           "error": "grammar.wrong",
-          "why": "The affected thing comes first, with **被**."
+          "why": "**在** says where, or that something is going on; *was stolen* is **被** + verb."
         }
       ],
       "reason": "The affected thing comes first, with **被**."
@@ -1417,12 +1417,12 @@
         {
           "zh": "过",
           "error": "grammar.wrong",
-          "why": "把 needs something after the verb: here a place, with **在**."
+          "why": "**过** marks experience; the place a book ends up takes **在** + place."
         },
         {
           "zh": "和",
           "error": "grammar.wrong",
-          "why": "把 needs something after the verb: here a place, with **在**."
+          "why": "**和** means *and*; the place a book ends up takes **在** + place."
         }
       ],
       "reason": "把 needs something after the verb: here a place, with **在**."
@@ -1448,12 +1448,12 @@
         {
           "zh": "所以",
           "error": "grammar.wrong",
-          "why": "**虽然**…**但是**…: although."
+          "why": "**所以** gives a result (*so*), but being delicious isn't a result of being expensive. 虽然 pairs with **但是**."
         },
         {
           "zh": "就",
           "error": "grammar.wrong",
-          "why": "**虽然**…**但是**…: although."
+          "why": "**就** pairs with a condition (只要…就…); 虽然 pairs with **但是**."
         }
       ],
       "reason": "**虽然**…**但是**…: although."
@@ -1479,12 +1479,12 @@
         {
           "zh": "但是",
           "error": "grammar.wrong",
-          "why": "**因为**…**所以**…: because."
+          "why": "**但是** means *but*, and being ill and staying home aren't in contrast. 因为 pairs with **所以**."
         },
         {
           "zh": "才",
           "error": "grammar.wrong",
-          "why": "**因为**…**所以**…: because."
+          "why": "**才** pairs with 只有 (*only if*); 因为 pairs with **所以**."
         }
       ],
       "reason": "**因为**…**所以**…: because."
@@ -1510,12 +1510,12 @@
         {
           "zh": "才",
           "error": "grammar.wrong",
-          "why": "**只要**…**就**…: a condition that’s enough."
+          "why": "**才** pairs with 只有 (*only if*, a condition that's needed); 只要 (*as long as*) pairs with **就**."
         },
         {
           "zh": "所以",
           "error": "grammar.wrong",
-          "why": "**只要**…**就**…: a condition that’s enough."
+          "why": "**所以** pairs with 因为; a condition with 只要 is answered by **就**."
         }
       ],
       "reason": "**只要**…**就**…: a condition that’s enough."
@@ -1541,12 +1541,12 @@
         {
           "zh": "就",
           "error": "grammar.wrong",
-          "why": "**只有**…**才**…: a condition that’s necessary."
+          "why": "**就** pairs with 只要 (a condition that's enough); 只有 (*only if*) pairs with **才**."
         },
         {
           "zh": "也",
           "error": "grammar.wrong",
-          "why": "**只有**…**才**…: a condition that’s necessary."
+          "why": "**也** means *also*; 只有 (*only if*) pairs with **才**."
         }
       ],
       "reason": "**只有**…**才**…: a condition that’s necessary."
@@ -1899,7 +1899,7 @@
       "prompt": {
         "zh": "这个问题连小孩子___知道。",
         "py": "zhè gè wèn tí lián xiǎo hái zi ___ zhī dào",
-        "en": "Even a child knows this question.",
+        "en": "Even a child knows the answer to this.",
         "instruction": "Fill the gap"
       },
       "accept": [
@@ -2099,7 +2099,8 @@
         "instruction": "Fill the gap"
       },
       "accept": [
-        "尽管"
+        "尽管",
+        "虽然"
       ],
       "distractors": [
         {
@@ -3094,7 +3095,7 @@
       "prompt": {
         "zh": "与其___他聪明，不如说他努力。",
         "py": "yǔ qí ___ tā cōng ming bù rú shuō tā nǔ lì",
-        "en": "Better to say he is hard-working than clever.",
+        "en": "He's not so much clever as hard-working.",
         "instruction": "Fill the gap"
       },
       "accept": [
@@ -3255,7 +3256,7 @@
       "prompt": {
         "zh": "宁可累一点，___要把事情做好。",
         "py": "nìng kě lèi yī diǎn ___ yào bǎ shì qing zuò hǎo",
-        "en": "Even if it is more tiring, I will do the job well.",
+        "en": "I'd rather tire myself out a bit and do the job properly.",
         "instruction": "Fill the gap"
       },
       "accept": [

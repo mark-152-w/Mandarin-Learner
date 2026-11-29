@@ -40,7 +40,7 @@
     },
     {
       "heading": "被: what happened to it",
-      "body": "The affected thing is the subject; 被 + the doer comes before the verb (the doer can be left out). The verb again needs something after it: a result, 了.",
+      "body": "The affected thing is the subject; 被 + the doer comes before the verb (the doer can be left out). The verb again needs something after it: a result, or at least 了.",
       "pattern": "affected + 被 + (doer) + verb + complement",
       "examples": [
         {
@@ -61,8 +61,8 @@
       ]
     },
     {
-      "heading": "Negatives",
-      "body": "**没** goes before 把 or 被, not before the verb: {{zh:我没把书带来|wǒ méi bǎ shū dài lái}}, {{zh:他没被发现|tā méi bèi fā xiàn}}."
+      "heading": "Negatives, and words like 想 and 要",
+      "body": "**没** goes before 把 or 被, not before the verb: {{zh:我没把书带来|wǒ méi bǎ shū dài lái}}, {{zh:他没被发现|tā méi bèi fā xiàn}}. Verbs like 想 (*want to*), 要 and 能 go there too: {{zh:我想把房间打扫干净|wǒ xiǎng bǎ fáng jiān dǎ sǎo gān jìng}}, *I want to clean the room*."
     }
   ]
 }

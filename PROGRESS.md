@@ -545,6 +545,13 @@ features; in Phase 1 that's Home and Trophies.
   app; the pinyin is machine-filled and checked, the explanations and the choice of wrong answers deserve a teacher's
   read. Distractors were chosen to be wrong in context (with the English); I removed ones that were also grammatical
   (我有学生, 贵很多, 放到桌子上).
+- **Content review (Nov 2026)**: every article and grammar exercise re-read for accuracy and clarity. Fixed: wrong
+  answers that were really grammatical (我很有钱, 你是老师吧, 我们走吗, 我不买, 我听得懂, 你听不懂吗, 看见/看到,
+  听完/听到, 请进去, 站出来, 吃不到, 天气很冷了, 自行车给偷了; replaced, or the sentence given context that rules
+  them out); the HSK 1–3 items now explain each wrong answer instead of repeating the rule; 一起来 read *yī qi lai*;
+  Shanghainese: 买/卖 shown as a contrast though both are ⁶ma, the tone 5/6/7 sandhi description (two syllables
+  don't fall to 21), "breathy" for aspirated, and the muddled -n/-ng sentence. Added: 更/还 with 比, what 不比 means,
+  十二个 with 二, 一个 = yí ge, modal verbs before 把, positive 连 sentences, the y/w spelling rules in full.
 - **Unit themes at HSK 2–3 are thin**: the regular expressions over English senses find few themed words there, so
   most lessons are "core words" in frequency order. Better themes need a topic list per word.
 - **Polyphone choices in hand-written text**: `tools/reports/fill-pinyin.md` lists every one (88 in the exercises).

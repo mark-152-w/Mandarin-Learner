@@ -25,7 +25,7 @@
     },
     {
       "heading": "Voicing and tone go together",
-      "body": "The light tones (6 and 8) only occur after voiced initials, and the dark tones (1, 5, 7) only after voiceless ones. Know the initial and you know the tone’s register: {{wu:买|⁶ma}} *buy* (voiced m, light) vs {{wu:卖|⁶ma}} *sell*.",
+      "body": "The light tones (6 and 8) only occur after voiced initials, and the dark tones (1, 5, 7) after voiceless ones; so know the initial and you know the tone’s register. The exceptions are m, n, ng, l and gn, which mostly take light tones but sometimes dark ones ({{wu:妈|¹ma}} *mum* is tone 1). One result: {{wu:买|⁶ma}} *buy* and {{wu:卖|⁶ma}} *sell* sound exactly the same, and context tells them apart.",
       "phrases": [
         "wu-s1-money-09",
         "wu-s1-money-10"

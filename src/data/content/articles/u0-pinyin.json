@@ -5,7 +5,7 @@
   "title": "Pinyin: the sounds and how they're spelled",
   "zh": "拼音",
   "py": "pīn yīn",
-  "summary": "Every Mandarin syllable is an **initial** (a consonant), a **final** (the rest) and a **tone**. There are only about 400 syllables. Most letters sound roughly as in English; a handful don't, and those are what this lesson is about.",
+  "summary": "Every Mandarin syllable is an **initial** (the consonant at the start; a few syllables have none, like {{zh:爱|ài}}), a **final** (the rest) and a **tone**. There are only about 400 syllables, not counting tones. Most letters sound roughly as in English; a handful don't, and those are what this lesson is about.",
   "tags": ["pinyin", "pinyin.initials", "pinyin.finals"],
   "sections": [
     {
@@ -46,7 +46,7 @@
     },
     {
       "heading": "Spelling rules you'll see everywhere",
-      "body": "- A syllable that starts with *i*, *u* or *ü* is written with **y** or **w**: i → yi, u → wu, ü → yu.\n- Three finals are shortened after an initial: *iou* → **-iu** ({{zh:六|liù}}), *uei* → **-ui** ({{zh:对|duì}}), *uen* → **-un** ({{zh:春|chūn}}).\n- The tone mark sits on **a** or **e** if there is one; on the **o** of *ou*; otherwise on the last vowel: {{zh:好|hǎo}}, {{zh:谢|xiè}}, {{zh:多|duō}}, {{zh:六|liù}}.\n- In a word, syllables run together: {{zh:中国|zhōng guó}} is written *Zhōngguó*. An apostrophe marks a boundary that could be misread: *Xī'ān* is two syllables, *xiān* one."
+      "body": "- When there's no initial, a syllable can't start with *i*, *u* or *ü*: they're spelled with **y** or **w**. *i* becomes *y* (ia → **ya**, ie → **ye**), or gets a *y* in front when it's the only vowel (i → **yi**, in → **yin**); *u* becomes *w* (ua → **wa**, uo → **wo**), or **wu** on its own; *ü* is always **yu** (ü → yu, üe → yue).\n- Three finals are shortened after an initial: *iou* → **-iu** ({{zh:六|liù}}), *uei* → **-ui** ({{zh:对|duì}}), *uen* → **-un** ({{zh:春|chūn}}).\n- The tone mark sits on **a** or **e** if there is one; on the **o** of *ou*; otherwise on the last vowel: {{zh:好|hǎo}}, {{zh:谢|xiè}}, {{zh:多|duō}}, {{zh:六|liù}}.\n- In a word, syllables run together: {{zh:中国|zhōng guó}} is written *Zhōngguó*. An apostrophe marks a boundary that could be misread: *Xī'ān* is two syllables, *xiān* one."
     }
   ]
 }

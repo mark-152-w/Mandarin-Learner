@@ -34,7 +34,7 @@
     },
     {
       "heading": "Adjectives don't take 是",
-      "body": "An adjective is already a predicate: *I tired*. A plain adjective sounds like a comparison, so a neutral sentence adds {{zh:很|hěn}} (very), which here usually means no more than *is*. ~~我是好~~ is wrong; say {{zh:我很好|wǒ hěn hǎo}}.",
+      "body": "A Chinese adjective works like a verb, so it needs no 是: Chinese says, literally, *I tired*. But a bare adjective sounds like a comparison ({{zh:他高|tā gāo}} suggests *he's the taller one*), so a neutral sentence adds {{zh:很|hěn}} (very), which here means little more than *is*. ~~我是好~~ is wrong; say {{zh:我很好|wǒ hěn hǎo}}.",
       "pattern": "subject + 很 + adjective",
       "examples": [
         {

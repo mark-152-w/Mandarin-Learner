@@ -33,14 +33,14 @@
         {
           "zh": "他什么饮料都不喝，除了水以外。",
           "py": "tā shén me yǐn liào dōu bù hē chú le shuǐ yǐ wài",
-          "en": "He drinks no drinks at all except water."
+          "en": "He drinks nothing at all except water."
         }
       ]
     },
     {
       "heading": "As well as: 除了…以外，还/也…",
       "body": "Here the extra thing is added to the first, so the second part uses {{zh:还|hái}} or {{zh:也|yě}}, never 都.",
-      "pattern": "除了 + A + 以外，(主语) + 还/也 + B",
+      "pattern": "除了 + A + 以外，(subject) + 还/也 + B",
       "examples": [
         {
           "zh": "除了英语以外，他还会说日语。",
