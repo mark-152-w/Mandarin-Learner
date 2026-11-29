@@ -1,0 +1,61 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "s3-talk",
+  "level": "S3",
+  "title": "Everyday conversation",
+  "zh": "日常对话",
+  "py": "rì cháng duì huà",
+  "summary": "How people speak to each other in a Shanghai market, on the street and at home: forms of address, and the short polite formulas.",
+  "tags": [
+    "wu.talk"
+  ],
+  "sections": [
+    {
+      "heading": "Forms of address",
+      "body": "Strangers are addressed as family: an older woman is {{wu:阿姨|¹a ⁶yi}}, a man of your father’s age {{wu:爷叔|⁶ya-soq}}, a child {{wu:小囡|⁵shiau-noe}}. A driver or a workman is {{wu:师傅|¹sy-vu}}. These are friendly, not overfamiliar.",
+      "phrases": [
+        "wu-s3-market-01",
+        "wu-s3-market-02"
+      ]
+    },
+    {
+      "heading": "Bargaining",
+      "body": "At the market it is normal to ask {{wu:几钿|⁵ci-di}} and to say {{wu:忒贵了|⁷theq ⁵ciu ⁸leq}}. The stallholder may knock a little off: {{wu:算侬两块半|⁵soe ⁶non ⁶lian ⁵khue ⁵poe}}.",
+      "phrases": [
+        "wu-s3-market-03",
+        "wu-s3-market-04",
+        "wu-s3-market-05",
+        "wu-s3-market-06",
+        "wu-s3-market-07"
+      ]
+    },
+    {
+      "heading": "Asking the way",
+      "body": "{{wu:哪能走|⁶na-nen₆ ⁵tseu}} *how do I go?*; the answer uses {{wu:朝|¹tsau}} *towards* and {{wu:前头|⁶zhi-deu₆}} *ahead*.",
+      "phrases": [
+        "wu-s3-way-01",
+        "wu-s3-way-02",
+        "wu-s3-way-03",
+        "wu-s3-way-04",
+        "wu-s3-way-05",
+        "wu-s3-way-06"
+      ]
+    },
+    {
+      "heading": "Visiting",
+      "body": "A guest is offered tea at once. Leaving, you say the hour is late; the host sees you to the door with {{wu:慢慢叫走|⁶me-me₆-ciau₅ ⁵tseu}} and {{wu:下趟再来白相|⁶gho ⁵thaon ¹tse ⁶le ⁸beq-shian₅}}.",
+      "phrases": [
+        "wu-s3-visit-01",
+        "wu-s3-visit-02",
+        "wu-s3-visit-03",
+        "wu-s3-visit-04",
+        "wu-s3-visit-05",
+        "wu-s3-visit-06"
+      ]
+    },
+    {
+      "heading": "Sources",
+      "body": "**Sources.** Readings: Wiktionary. Usage: the app's own notes, marked for a native speaker's review."
+    }
+  ]
+}

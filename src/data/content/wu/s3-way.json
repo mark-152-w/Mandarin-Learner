@@ -1,0 +1,151 @@
+{
+  "$schema": "../../../../schemas/wu-phrase.schema.json",
+  "items": [
+    {
+      "id": "wu-s3-way-01",
+      "level": "S3",
+      "tags": [
+        "wu.talk"
+      ],
+      "kind": "sentence",
+      "wu": "请问，到外滩哪能走？",
+      "rom": "⁵chin-men ⁵tau ⁶nga-the ⁶na-nen₆ ⁵tseu",
+      "en": "Excuse me, how do I get to the Bund?",
+      "mandarin": {
+        "zh": "请问，到外滩怎么走？",
+        "py": "qǐng wèn dào Wài tān zěn me zǒu"
+      },
+      "note": "{{wu:哪能|⁶na-nen₆}} is *how*."
+    },
+    {
+      "id": "wu-s3-way-02",
+      "level": "S3",
+      "tags": [
+        "wu.talk"
+      ],
+      "kind": "sentence",
+      "wu": "一直朝前头走。",
+      "rom": "⁷iq-zeq₈ ¹tsau ⁶zhi-deu₆ ⁵tseu",
+      "en": "Go straight on.",
+      "mandarin": {
+        "zh": "一直往前走。",
+        "py": "yī zhí wǎng qián zǒu"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 朝 (tsau, zau); this uses tsau"
+        }
+      ]
+    },
+    {
+      "id": "wu-s3-way-03",
+      "level": "S3",
+      "tags": [
+        "wu.talk"
+      ],
+      "kind": "sentence",
+      "wu": "远伐？",
+      "rom": "⁶yoe ⁰va",
+      "pick": {
+        "伐": "va"
+      },
+      "en": "Is it far?",
+      "mandarin": {
+        "zh": "远吗？",
+        "py": "yuǎn ma"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 伐 (vaq, va, veq); this uses va"
+        }
+      ]
+    },
+    {
+      "id": "wu-s3-way-04",
+      "level": "S3",
+      "tags": [
+        "wu.talk"
+      ],
+      "kind": "sentence",
+      "wu": "勿远，走过去十分钟。",
+      "rom": "⁸veq ⁶yoe ⁵tseu ⁵ku-chi ⁸zeq ¹fen-tson",
+      "pick": {
+        "十": "zeq"
+      },
+      "en": "It isn't far: ten minutes on foot.",
+      "mandarin": {
+        "zh": "不远，走过去十分钟。",
+        "py": "bù yuǎn zǒu guò qu shí fēn zhōng"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 过去 (ku chi, ku chiu); this uses ku chi"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 十 (seq, so, zeq); this uses zeq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "勿远走: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    },
+    {
+      "id": "wu-s3-way-05",
+      "level": "S3",
+      "tags": [
+        "wu.talk"
+      ],
+      "kind": "sentence",
+      "wu": "师傅，到人民广场。",
+      "rom": "¹sy-vu ⁵tau ⁶zen-min₆ ⁵kuaon-zan",
+      "en": "The People’s Square, please (to a taxi driver).",
+      "mandarin": {
+        "zh": "师傅，到人民广场。",
+        "py": "shī fu dào rén mín guǎng chǎng"
+      },
+      "note": "{{wu:师傅|¹sy-vu}} is how you address a driver, a craftsman or any working man.",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 师傅 (sy vu, sy wu); this uses sy vu"
+        }
+      ]
+    },
+    {
+      "id": "wu-s3-way-06",
+      "level": "S3",
+      "tags": [
+        "wu.talk"
+      ],
+      "kind": "sentence",
+      "wu": "停辣搿垯好了。",
+      "rom": "⁶din ⁸laq ⁸geq ⁷taq ⁵hau ⁸leq",
+      "en": "You can stop here.",
+      "mandarin": {
+        "zh": "停在这儿就行了。",
+        "py": "tíng zài zhè r jiù xíng le"
+      },
+      "note": "{{wu:辣|⁸laq}} *at*, {{wu:搿垯|⁸geq ⁷taq}} *here*; {{wu:好了|⁵hau ⁸leq}} softens it: *that will do*.",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 了 (leq, liau); this uses leq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "停辣搿垯好了: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "$schema": "../../../../schemas/wu-phrase.schema.json",
+  "items": [
+    {
+      "id": "wu-s3-visit-01",
+      "level": "S3",
+      "tags": [
+        "wu.talk"
+      ],
+      "kind": "sentence",
+      "wu": "侬来了！快点进来。",
+      "rom": "⁶non ⁶le ⁸leq ⁵khua-ti₅ ⁵cin ⁶le",
+      "en": "You're here! Come in.",
+      "mandarin": {
+        "zh": "你来了！快进来。",
+        "py": "nǐ lái le kuài jìn lái"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 了 (leq, liau); this uses leq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "侬来了: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    },
+    {
+      "id": "wu-s3-visit-02",
+      "level": "S3",
+      "tags": [
+        "wu.talk"
+      ],
+      "kind": "sentence",
+      "wu": "吃杯茶。",
+      "rom": "⁷chiq ¹pe ⁶zo",
+      "en": "Have a cup of tea.",
+      "mandarin": {
+        "zh": "喝杯茶。",
+        "py": "hē bēi chá"
+      },
+      "note": "Tea is *eaten* in Shanghainese, like rice: {{wu:吃茶|⁷chiq ⁶zo}}.",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 吃 (chiq, ciq, keq); this uses chiq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "吃杯茶: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    },
+    {
+      "id": "wu-s3-visit-03",
+      "level": "S3",
+      "tags": [
+        "wu.talk"
+      ],
+      "kind": "sentence",
+      "wu": "侬屋里老清爽个。",
+      "rom": "⁶non ⁷oq-li₆ ⁶lau ¹chin-saon₅ ⁸geq",
+      "en": "Your home is lovely and tidy.",
+      "mandarin": {
+        "zh": "你家里很干净。",
+        "py": "nǐ jiā lǐ hěn gān jìng"
+      },
+      "note": "{{wu:清爽|¹chin-saon₅}} is *clean, tidy*; {{wu:老|⁶lau}} *very*.",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 4 readings for 个 (geq, gheq, eq, ku); this uses geq"
+        },
+        {
+          "check": "yahwe",
+          "text": "yahwe spells 个 differently"
+        }
+      ]
+    },
+    {
+      "id": "wu-s3-visit-04",
+      "level": "S3",
+      "tags": [
+        "wu.talk"
+      ],
+      "kind": "sentence",
+      "wu": "辰光勿早了，我要走了。",
+      "rom": "⁶zen-kuaon₁ ⁸veq ⁵tsau ⁸leq ⁶ngu ¹iau ⁵tseu ⁸leq",
+      "en": "It's getting late; I must go.",
+      "mandarin": {
+        "zh": "时间不早了，我要走了。",
+        "py": "shí jiān bù zǎo le wǒ yào zǒu le"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 了 (leq, liau); this uses leq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 我 (ngu, ngo, wu); this uses ngu"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 了 (leq, liau); this uses leq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "勿早了我要走了: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    },
+    {
+      "id": "wu-s3-visit-05",
+      "level": "S3",
+      "tags": [
+        "wu.talk"
+      ],
+      "kind": "sentence",
+      "wu": "慢慢叫走。",
+      "rom": "⁶me-me₆-ciau₅ ⁵tseu",
+      "en": "Take care on the way.",
+      "literal": "go slowly",
+      "mandarin": {
+        "zh": "慢走。",
+        "py": "màn zǒu"
+      },
+      "note": "What the host says at the door."
+    },
+    {
+      "id": "wu-s3-visit-06",
+      "level": "S3",
+      "tags": [
+        "wu.talk"
+      ],
+      "kind": "sentence",
+      "wu": "下趟再来白相！",
+      "rom": "⁶gho ⁵thaon ¹tse ⁶le ⁸beq-shian₅",
+      "en": "Come again!",
+      "mandarin": {
+        "zh": "下次再来玩！",
+        "py": "xià cì zài lái wán"
+      },
+      "note": "{{wu:下趟|⁶gho ⁵thaon}} *next time*; {{wu:白相|⁸beq-shian₅}} *to play, to have fun*.",
+      "review": true,
+      "why": [
+        {
+          "check": "yahwe",
+          "text": "yahwe has no reading of 白 like this one"
+        }
+      ]
+    }
+  ]
+}

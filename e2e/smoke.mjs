@@ -378,6 +378,22 @@ check('settings change the display; export, wipe and import round-trip', async (
   assert((await rows(page, 'kv')).some((r) => r.key === 'settings' && r.value.ruby === 'never'), 'import restored the settings')
 })
 
+check('phase 8: a literary text with its source, an S3 unit, HSK 5 and HSK 7–9 units', async (page) => {
+  await page.goto(BASE + '#/reader')
+  await page.click('button:has-text("Literature")')
+  await page.waitForSelector('a[href*="story/lit-06-kongyiji-1"]')
+  await page.goto(BASE + '#/story/lit-06-kongyiji-1')
+  await page.waitForSelector('text=Lu Xun (1881–1936)')
+  await page.waitForSelector('a[href*="wikisource.org"]')
+  assert((await page.$$('main button[aria-label]')).length > 100, 'the words are tappable')
+  await page.goto(BASE + '#/unit/s3-01')
+  await page.waitForSelector('text=At the market')
+  await page.goto(BASE + '#/unit/l5-01')
+  await page.waitForSelector('text=HSK 5')
+  await page.goto(BASE + '#/unit/l7-13')
+  await page.waitForSelector('text=HSK 7–9')
+})
+
 check('idioms: the list opens a story, and the practice records 成语 answers', async (page) => {
   await page.goto(BASE + '#/idioms')
   await page.waitForSelector('text=Idioms and sayings')
@@ -393,7 +409,7 @@ check('idioms: the list opens a story, and the practice records 成语 answers',
 })
 
 check('the main pages render', async (page) => {
-  for (const route of ['trophies', 'stats', 'attributions', 'settings', 'course', 'trainers', 'dictionary', 'unit/l3-05', 'trainer/chars', 'reader', 'listening', 'story/st-l4-04', 'games', 'cards', 'garden', 'idioms']) {
+  for (const route of ['trophies', 'stats', 'attributions', 'settings', 'course', 'trainers', 'dictionary', 'unit/l3-05', 'trainer/chars', 'reader', 'listening', 'story/st-l4-04', 'games', 'cards', 'garden', 'idioms', 'story/lit-04-kangqiao', 'unit/s3-03', 'unit/l6-12', 'trainer/particles']) {
     await page.goto(BASE + '#/' + route)
     await page.waitForFunction(() => !document.body.innerText.includes('Loading…'), null, { timeout: 15000 })
     assert(!(await page.$("text=This page didn't load")), `${route} showed the error page`)

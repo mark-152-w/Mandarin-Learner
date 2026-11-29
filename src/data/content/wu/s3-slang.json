@@ -1,0 +1,197 @@
+{
+  "$schema": "../../../../schemas/wu-phrase.schema.json",
+  "items": [
+    {
+      "id": "wu-s3-slang-01",
+      "level": "S3",
+      "tags": [
+        "wu.saying"
+      ],
+      "kind": "phrase",
+      "wu": "拎勿清",
+      "rom": "¹lin-veq-chin",
+      "en": "clueless: someone who can't read the situation",
+      "mandarin": {
+        "zh": "搞不清楚",
+        "py": "gǎo bù qīng chu"
+      },
+      "note": "Said of someone who misses what is going on, or does the wrong thing at the wrong moment."
+    },
+    {
+      "id": "wu-s3-slang-02",
+      "level": "S3",
+      "tags": [
+        "wu.saying"
+      ],
+      "kind": "word",
+      "wu": "结棍",
+      "rom": "⁷ciq-kuen₅",
+      "en": "formidable, tough; amazing",
+      "mandarin": {
+        "zh": "厉害",
+        "py": "lì hai"
+      }
+    },
+    {
+      "id": "wu-s3-slang-03",
+      "level": "S3",
+      "tags": [
+        "wu.saying"
+      ],
+      "kind": "word",
+      "wu": "嗲",
+      "rom": "⁵tia",
+      "en": "charming, sweet; (of things) great",
+      "mandarin": {
+        "zh": "可爱",
+        "py": "kě ài"
+      },
+      "note": "Of a woman’s manner, sweetly coquettish; of anything, *great*: {{wu:老嗲个|⁶lau ⁵tia ⁸geq}}."
+    },
+    {
+      "id": "wu-s3-slang-04",
+      "level": "S3",
+      "tags": [
+        "wu.saying"
+      ],
+      "kind": "sentence",
+      "wu": "老灵个！",
+      "rom": "⁶lau ⁶lin ⁸geq",
+      "en": "Great!",
+      "mandarin": {
+        "zh": "太好了！",
+        "py": "tài hǎo le"
+      },
+      "note": "{{wu:灵|⁶lin}} is *good, effective*.",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 4 readings for 个 (geq, gheq, eq, ku); this uses geq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "老灵个: tones are per character (Wiktionary has no word for it)"
+        },
+        {
+          "check": "yahwe",
+          "text": "yahwe spells 个 differently"
+        }
+      ]
+    },
+    {
+      "id": "wu-s3-slang-05",
+      "level": "S3",
+      "tags": [
+        "wu.saying"
+      ],
+      "kind": "word",
+      "wu": "老克勒",
+      "rom": "⁶lau ⁷kheq ⁸leq",
+      "en": "an old Shanghai gentleman of taste",
+      "mandarin": {
+        "zh": "老派绅士",
+        "py": "lǎo pài shēn shì"
+      },
+      "note": "A man of the old school: good clothes, good manners, Western habits from before 1949. Where 克勒 comes from (English *class*? *colour*?) is disputed.",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 勒 (leq, laq); this uses leq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary doesn't have 老克勒 as one word: its tones and sandhi are per character"
+        }
+      ]
+    },
+    {
+      "id": "wu-s3-slang-06",
+      "level": "S3",
+      "tags": [
+        "wu.saying"
+      ],
+      "kind": "phrase",
+      "wu": "淘浆糊",
+      "rom": "⁶dau ¹cian-wu₆",
+      "en": "to muddle through, to fudge things",
+      "literal": "to stir paste",
+      "mandarin": {
+        "zh": "敷衍",
+        "py": "fū yǎn"
+      }
+    },
+    {
+      "id": "wu-s3-slang-07",
+      "level": "S3",
+      "tags": [
+        "wu.saying"
+      ],
+      "kind": "phrase",
+      "wu": "拆烂污",
+      "rom": "⁷tshaq-le₆-u₁",
+      "en": "to do a sloppy job and leave the mess for others",
+      "mandarin": {
+        "zh": "做事马虎",
+        "py": "zuò shì mǎ hu"
+      }
+    },
+    {
+      "id": "wu-s3-slang-08",
+      "level": "S3",
+      "tags": [
+        "wu.saying"
+      ],
+      "kind": "phrase",
+      "wu": "轧闹猛",
+      "rom": "⁸gaq ⁶nau-man₆",
+      "en": "to join the crowd where something is going on",
+      "mandarin": {
+        "zh": "凑热闹",
+        "py": "còu rè nao"
+      },
+      "note": "{{wu:轧|⁸gaq}} *to squeeze*; {{wu:闹猛|⁶nau-man}} *bustle, excitement*.",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 轧闹猛 (gaq nau man, gaq nau maon); this uses gaq nau man"
+        }
+      ]
+    },
+    {
+      "id": "wu-s3-slang-09",
+      "level": "S3",
+      "tags": [
+        "wu.saying"
+      ],
+      "kind": "phrase",
+      "wu": "开洋荤",
+      "rom": "¹khe-yan ¹huen",
+      "en": "to try something new (and foreign) for the first time",
+      "literal": "to start eating foreign meat",
+      "mandarin": {
+        "zh": "尝新",
+        "py": "cháng xīn"
+      },
+      "note": "From the treaty-port days, when foreign food was the great novelty."
+    },
+    {
+      "id": "wu-s3-slang-10",
+      "level": "S3",
+      "tags": [
+        "wu.saying"
+      ],
+      "kind": "phrase",
+      "wu": "一天世界",
+      "rom": "⁷iq-thi-sy-ka",
+      "en": "a complete mess",
+      "literal": "a whole sky and world",
+      "mandarin": {
+        "zh": "一塌糊涂",
+        "py": "yī tā hú tu"
+      }
+    }
+  ]
+}

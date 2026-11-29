@@ -1,0 +1,173 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "s3-01",
+  "level": "S3",
+  "number": 1,
+  "title": "Out and about",
+  "zh": "出门",
+  "wu": true,
+  "theme": "the market, asking the way",
+  "lessons": [
+    {
+      "id": "s3-01-1",
+      "title": "At the market",
+      "article": "s3-talk",
+      "phrases": [
+        "wu-s3-market-01",
+        "wu-s3-market-02",
+        "wu-s3-market-03",
+        "wu-s3-market-04",
+        "wu-s3-market-05",
+        "wu-s3-market-06",
+        "wu-s3-market-07"
+      ],
+      "drills": [
+        {
+          "generator": "wu-meaning",
+          "params": {
+            "phrases": [
+              "wu-s3-market-01",
+              "wu-s3-market-02",
+              "wu-s3-market-03",
+              "wu-s3-market-04",
+              "wu-s3-market-05",
+              "wu-s3-market-06",
+              "wu-s3-market-07"
+            ]
+          },
+          "count": 6
+        },
+        {
+          "generator": "wu-from-zh",
+          "params": {
+            "phrases": [
+              "wu-s3-market-01",
+              "wu-s3-market-02",
+              "wu-s3-market-03",
+              "wu-s3-market-04",
+              "wu-s3-market-05",
+              "wu-s3-market-06",
+              "wu-s3-market-07"
+            ]
+          },
+          "count": 4
+        },
+        {
+          "generator": "wu-sandhi",
+          "params": {
+            "phrases": [
+              "wu-s3-market-01",
+              "wu-s3-market-02",
+              "wu-s3-market-03",
+              "wu-s3-market-04",
+              "wu-s3-market-05",
+              "wu-s3-market-06",
+              "wu-s3-market-07"
+            ]
+          },
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "s3-01-2",
+      "title": "Asking the way",
+      "phrases": [
+        "wu-s3-way-01",
+        "wu-s3-way-02",
+        "wu-s3-way-03",
+        "wu-s3-way-04",
+        "wu-s3-way-05",
+        "wu-s3-way-06"
+      ],
+      "drills": [
+        {
+          "generator": "wu-meaning",
+          "params": {
+            "phrases": [
+              "wu-s3-way-01",
+              "wu-s3-way-02",
+              "wu-s3-way-03",
+              "wu-s3-way-04",
+              "wu-s3-way-05",
+              "wu-s3-way-06"
+            ]
+          },
+          "count": 6
+        },
+        {
+          "generator": "wu-from-zh",
+          "params": {
+            "phrases": [
+              "wu-s3-way-01",
+              "wu-s3-way-02",
+              "wu-s3-way-03",
+              "wu-s3-way-04",
+              "wu-s3-way-05",
+              "wu-s3-way-06"
+            ]
+          },
+          "count": 4
+        },
+        {
+          "generator": "wu-sandhi",
+          "params": {
+            "phrases": [
+              "wu-s3-way-01",
+              "wu-s3-way-02",
+              "wu-s3-way-03",
+              "wu-s3-way-04",
+              "wu-s3-way-05",
+              "wu-s3-way-06"
+            ]
+          },
+          "count": 2
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "wu-meaning",
+      "params": {
+        "phrases": [
+          "wu-s3-market-01",
+          "wu-s3-market-02",
+          "wu-s3-market-03",
+          "wu-s3-market-04",
+          "wu-s3-market-05",
+          "wu-s3-market-06",
+          "wu-s3-market-07",
+          "wu-s3-way-01",
+          "wu-s3-way-02",
+          "wu-s3-way-03",
+          "wu-s3-way-04",
+          "wu-s3-way-05",
+          "wu-s3-way-06"
+        ]
+      },
+      "count": 6
+    },
+    {
+      "generator": "wu-from-zh",
+      "params": {
+        "phrases": [
+          "wu-s3-market-01",
+          "wu-s3-market-02",
+          "wu-s3-market-03",
+          "wu-s3-market-04",
+          "wu-s3-market-05",
+          "wu-s3-market-06",
+          "wu-s3-market-07",
+          "wu-s3-way-01",
+          "wu-s3-way-02",
+          "wu-s3-way-03",
+          "wu-s3-way-04",
+          "wu-s3-way-05",
+          "wu-s3-way-06"
+        ]
+      },
+      "count": 4
+    }
+  ]
+}

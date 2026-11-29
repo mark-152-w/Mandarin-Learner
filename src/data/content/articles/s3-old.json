@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "s3-old",
+  "level": "S3",
+  "title": "Old Shanghai",
+  "zh": "老上海",
+  "py": "lǎo Shàng hǎi",
+  "summary": "The words of the city before the high-rises: the lane houses, the hot-water shop, the rickshaws and the breakfast stalls.",
+  "tags": [
+    "wu.old"
+  ],
+  "sections": [
+    {
+      "heading": "Lane houses",
+      "body": "From the 1870s to the 1930s most Shanghai people lived in {{wu:石库门|⁸zaq ¹khu ⁶men}} houses along {{wu:弄堂|⁶lon-daon₆}} lanes. Built for one family, a house came to hold several, one to a room, down to the {{wu:亭子间|⁶din ⁵tsy ¹ke}} over the kitchen.",
+      "phrases": [
+        "wu-s3-old-01",
+        "wu-s3-old-02",
+        "wu-s3-old-03",
+        "wu-s3-old-10"
+      ]
+    },
+    {
+      "heading": "Street life",
+      "body": "Hot water came from the {{wu:老虎灶|⁶lau-hu-tsau}}; people rode {{wu:黄包车|⁶waon-pau-tsho}}; breakfast was {{wu:大饼油条|⁶da-pin ⁶yeu-diau₆}} or {{wu:生煎馒头|¹san-ci₁-moe₆-deu₆}}. The Bund ({{wu:外滩|⁶nga-the}}) faced the river, and the City God Temple ({{wu:城隍庙|⁶zen-waon-miau}}) stood in the old walled town.",
+      "phrases": [
+        "wu-s3-old-04",
+        "wu-s3-old-05",
+        "wu-s3-old-06",
+        "wu-s3-old-07",
+        "wu-s3-old-08",
+        "wu-s3-old-09"
+      ]
+    },
+    {
+      "heading": "Sources",
+      "body": "**Sources.** Readings: Wiktionary. Usage: the app's own notes, marked for a native speaker's review."
+    }
+  ]
+}

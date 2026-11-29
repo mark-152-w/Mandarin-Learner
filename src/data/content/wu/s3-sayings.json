@@ -1,0 +1,105 @@
+{
+  "$schema": "../../../../schemas/wu-phrase.schema.json",
+  "items": [
+    {
+      "id": "wu-s3-sayings-01",
+      "level": "S3",
+      "tags": [
+        "wu.saying"
+      ],
+      "kind": "phrase",
+      "wu": "螺蛳壳里做道场",
+      "rom": "⁶lu-sy ⁷khoq ⁶li ⁵tsu ⁶dau ⁶zan",
+      "en": "to do big things in a tiny space",
+      "literal": "to hold a temple service in a snail shell",
+      "mandarin": {
+        "zh": "小地方办大事",
+        "py": "xiǎo dì fang bàn dà shì"
+      },
+      "note": "Shanghai people say it of their own city, where whole families lived in one room of a lane house.",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "壳里做道场: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    },
+    {
+      "id": "wu-s3-sayings-02",
+      "level": "S3",
+      "tags": [
+        "wu.saying"
+      ],
+      "kind": "phrase",
+      "wu": "死蟹一只",
+      "rom": "⁵shi ⁵ha ⁷iq ⁷tsaq",
+      "pick": {
+        "只": "tsaq"
+      },
+      "en": "a hopeless case",
+      "literal": "a dead crab",
+      "mandarin": {
+        "zh": "没救了",
+        "py": "méi jiù le"
+      },
+      "note": "Said of a situation, or a person, beyond saving.",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 死 (shi, sy); this uses shi"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 3 readings for 只 (tsy, tseq, tsaq); this uses tsaq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "死蟹一只: tones are per character (Wiktionary has no word for it)"
+        },
+        {
+          "check": "yahwe",
+          "text": "yahwe spells 只 differently"
+        },
+        {
+          "check": "qian",
+          "text": "Qian Nairong spells 只 differently"
+        }
+      ]
+    },
+    {
+      "id": "wu-s3-sayings-03",
+      "level": "S3",
+      "tags": [
+        "wu.saying"
+      ],
+      "kind": "phrase",
+      "wu": "吃生活",
+      "rom": "⁷chiq ¹san-weq",
+      "en": "to get a beating",
+      "literal": "to eat work",
+      "mandarin": {
+        "zh": "挨打",
+        "py": "ái dǎ"
+      },
+      "note": "What children were threatened with."
+    },
+    {
+      "id": "wu-s3-sayings-04",
+      "level": "S3",
+      "tags": [
+        "wu.saying"
+      ],
+      "kind": "word",
+      "wu": "猪头三",
+      "rom": "¹tsy-deu-se",
+      "en": "idiot",
+      "mandarin": {
+        "zh": "傻瓜",
+        "py": "shǎ guā"
+      },
+      "note": "Rude, if common: not for strangers."
+    }
+  ]
+}

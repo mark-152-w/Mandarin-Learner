@@ -1,0 +1,169 @@
+{
+  "$schema": "../../../../schemas/wu-phrase.schema.json",
+  "items": [
+    {
+      "id": "wu-s3-market-01",
+      "level": "S3",
+      "tags": [
+        "wu.talk"
+      ],
+      "kind": "word",
+      "wu": "小菜场",
+      "rom": "⁵shiau-tshe-zan",
+      "en": "the food market",
+      "mandarin": {
+        "zh": "菜市场",
+        "py": "cài shì chǎng"
+      },
+      "note": "Shanghainese calls the food market 小菜场: {{wu:小菜|⁵shiau-tshe₅}} is anything you eat with rice."
+    },
+    {
+      "id": "wu-s3-market-02",
+      "level": "S3",
+      "tags": [
+        "wu.talk"
+      ],
+      "kind": "sentence",
+      "wu": "阿姨，青菜几钿一斤？",
+      "rom": "¹a ⁶yi ¹chin-tshe₅ ⁵ci-di ⁷iq ¹cin",
+      "en": "Auntie, how much are the greens a jin?",
+      "mandarin": {
+        "zh": "阿姨，青菜多少钱一斤？",
+        "py": "ā yí qīng cài duō shao qián yī jīn"
+      },
+      "note": "Calling a stallholder {{wu:阿姨|¹a ⁶yi}} (or a man {{wu:爷叔|⁶ya-soq}}) is polite and friendly. A jin is half a kilo.",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 4 readings for 阿 (a, u, aq, o); this uses a"
+        }
+      ]
+    },
+    {
+      "id": "wu-s3-market-03",
+      "level": "S3",
+      "tags": [
+        "wu.talk"
+      ],
+      "kind": "sentence",
+      "wu": "三块一斤。",
+      "rom": "¹se ⁵khue ⁷iq ¹cin",
+      "en": "Three yuan a jin.",
+      "mandarin": {
+        "zh": "三块一斤。",
+        "py": "sān kuài yī jīn"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "三块一斤: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    },
+    {
+      "id": "wu-s3-market-04",
+      "level": "S3",
+      "tags": [
+        "wu.talk"
+      ],
+      "kind": "sentence",
+      "wu": "忒贵了！",
+      "rom": "⁷theq ⁵ciu ⁸leq",
+      "en": "That's too expensive!",
+      "mandarin": {
+        "zh": "太贵了！",
+        "py": "tài guì le"
+      },
+      "note": "{{wu:忒|⁷theq}} *too* where Mandarin says 太.",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 贵 (ciu, kue); this uses ciu"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 了 (leq, liau); this uses leq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "忒贵了: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    },
+    {
+      "id": "wu-s3-market-05",
+      "level": "S3",
+      "tags": [
+        "wu.talk"
+      ],
+      "kind": "sentence",
+      "wu": "好个，算侬两块半。",
+      "rom": "⁵hau ⁸geq ⁵soe ⁶non ⁶lian ⁵khue ⁵poe",
+      "en": "All right, two and a half for you.",
+      "mandarin": {
+        "zh": "好的，算你两块半。",
+        "py": "hǎo de suàn nǐ liǎng kuài bàn"
+      },
+      "note": "{{wu:好个|⁵hau ⁸geq}} is *OK, fine*.",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 4 readings for 个 (geq, gheq, eq, ku); this uses geq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "好个算侬两块半: tones are per character (Wiktionary has no word for it)"
+        },
+        {
+          "check": "yahwe",
+          "text": "yahwe spells 个 differently"
+        }
+      ]
+    },
+    {
+      "id": "wu-s3-market-06",
+      "level": "S3",
+      "tags": [
+        "wu.talk"
+      ],
+      "kind": "sentence",
+      "wu": "一共几钿？",
+      "rom": "⁷iq-gon ⁵ci-di",
+      "en": "How much is that altogether?",
+      "mandarin": {
+        "zh": "一共多少钱？",
+        "py": "yī gòng duō shao qián"
+      }
+    },
+    {
+      "id": "wu-s3-market-07",
+      "level": "S3",
+      "tags": [
+        "wu.talk"
+      ],
+      "kind": "sentence",
+      "wu": "找侬五块。",
+      "rom": "⁵tsau ⁶non ⁶ng ⁵khue",
+      "en": "Here's five back.",
+      "mandarin": {
+        "zh": "找你五块。",
+        "py": "zhǎo nǐ wǔ kuài"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 五 (ng, u); this uses ng"
+        },
+        {
+          "check": "wiktionary",
+          "text": "找侬五块: tones are per character (Wiktionary has no word for it)"
+        }
+      ]
+    }
+  ]
+}

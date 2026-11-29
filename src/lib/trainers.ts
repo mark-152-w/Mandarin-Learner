@@ -43,6 +43,8 @@ export const TRAINERS: Trainer[] = [
       { id: 'aspect', title: '了, 过 and 着', detail: 'Finished, experienced, ongoing.', drills: [tagged(['g.le', 'g.guo', 'g.zhe'], 12)], tags: ['g.le', 'g.guo', 'g.zhe'] },
       { id: 'complements', title: 'Complements', detail: 'Results, directions and 听得懂 / 听不懂.', drills: [tagged(['g.result', 'g.direction', 'g.potential'], 12)], tags: ['g.result', 'g.direction', 'g.potential'] },
       { id: 'sentences', title: 'Sentence patterns', detail: '是 / 有 / 在, questions, word order, 比, 是…的, 把 and 被, conjunctions.', drills: [tagged(['g.shi', 'g.questions', 'g.order', 'g.compare', 'g.shi-de', 'g.patterns', 'g.ba', 'g.bei', 'g.conj'], 14)], tags: ['g.shi', 'g.questions', 'g.order', 'g.compare', 'g.shi-de', 'g.patterns', 'g.ba', 'g.bei', 'g.conj'] },
+      { id: 'linked', title: 'Linked clauses (HSK 4–5)', detail: '除了, 连…都, 即使…也, 不是…而是, 反而, 之所以, 以…为, 无论…都.', drills: [tagged(['g.chu', 'g.lian', 'g.jishi', 'g.bushi', 'g.fan', 'g.zhisuo', 'g.yiwei', 'g.wulun'], 14)], tags: ['g.chu', 'g.lian', 'g.jishi', 'g.bushi', 'g.fan', 'g.zhisuo', 'g.yiwei', 'g.wulun'] },
+      { id: 'written', title: 'Choices and written style (HSK 6)', detail: '与其…不如, 宁可…也, 非…不可, and 之 / 其 / 于 / 以.', drills: [tagged(['g.yuqi', 'g.ningke', 'g.fei', 'g.shumian'], 12)], tags: ['g.yuqi', 'g.ningke', 'g.fei', 'g.shumian'] },
     ],
   },
   {

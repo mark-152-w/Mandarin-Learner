@@ -1,0 +1,179 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "s3-03",
+  "level": "S3",
+  "number": 3,
+  "title": "Old Shanghai",
+  "zh": "弄堂",
+  "wu": true,
+  "theme": "sayings; lane houses and street life",
+  "lessons": [
+    {
+      "id": "s3-03-1",
+      "title": "Sayings",
+      "phrases": [
+        "wu-s3-sayings-01",
+        "wu-s3-sayings-02",
+        "wu-s3-sayings-03",
+        "wu-s3-sayings-04"
+      ],
+      "drills": [
+        {
+          "generator": "wu-meaning",
+          "params": {
+            "phrases": [
+              "wu-s3-sayings-01",
+              "wu-s3-sayings-02",
+              "wu-s3-sayings-03",
+              "wu-s3-sayings-04"
+            ]
+          },
+          "count": 5
+        },
+        {
+          "generator": "wu-from-zh",
+          "params": {
+            "phrases": [
+              "wu-s3-sayings-01",
+              "wu-s3-sayings-02",
+              "wu-s3-sayings-03",
+              "wu-s3-sayings-04"
+            ]
+          },
+          "count": 4
+        },
+        {
+          "generator": "wu-sandhi",
+          "params": {
+            "phrases": [
+              "wu-s3-sayings-01",
+              "wu-s3-sayings-02",
+              "wu-s3-sayings-03",
+              "wu-s3-sayings-04"
+            ]
+          },
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "s3-03-2",
+      "title": "Old Shanghai",
+      "article": "s3-old",
+      "phrases": [
+        "wu-s3-old-01",
+        "wu-s3-old-02",
+        "wu-s3-old-03",
+        "wu-s3-old-04",
+        "wu-s3-old-05",
+        "wu-s3-old-06",
+        "wu-s3-old-07",
+        "wu-s3-old-08",
+        "wu-s3-old-09",
+        "wu-s3-old-10"
+      ],
+      "drills": [
+        {
+          "generator": "wu-meaning",
+          "params": {
+            "phrases": [
+              "wu-s3-old-01",
+              "wu-s3-old-02",
+              "wu-s3-old-03",
+              "wu-s3-old-04",
+              "wu-s3-old-05",
+              "wu-s3-old-06",
+              "wu-s3-old-07",
+              "wu-s3-old-08",
+              "wu-s3-old-09",
+              "wu-s3-old-10"
+            ]
+          },
+          "count": 6
+        },
+        {
+          "generator": "wu-from-zh",
+          "params": {
+            "phrases": [
+              "wu-s3-old-01",
+              "wu-s3-old-02",
+              "wu-s3-old-03",
+              "wu-s3-old-04",
+              "wu-s3-old-05",
+              "wu-s3-old-06",
+              "wu-s3-old-07",
+              "wu-s3-old-08",
+              "wu-s3-old-09",
+              "wu-s3-old-10"
+            ]
+          },
+          "count": 4
+        },
+        {
+          "generator": "wu-sandhi",
+          "params": {
+            "phrases": [
+              "wu-s3-old-01",
+              "wu-s3-old-02",
+              "wu-s3-old-03",
+              "wu-s3-old-04",
+              "wu-s3-old-05",
+              "wu-s3-old-06",
+              "wu-s3-old-07",
+              "wu-s3-old-08",
+              "wu-s3-old-09",
+              "wu-s3-old-10"
+            ]
+          },
+          "count": 2
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "wu-meaning",
+      "params": {
+        "phrases": [
+          "wu-s3-sayings-01",
+          "wu-s3-sayings-02",
+          "wu-s3-sayings-03",
+          "wu-s3-sayings-04",
+                    "wu-s3-old-01",
+          "wu-s3-old-02",
+          "wu-s3-old-03",
+          "wu-s3-old-04",
+          "wu-s3-old-05",
+          "wu-s3-old-06",
+          "wu-s3-old-07",
+          "wu-s3-old-08",
+          "wu-s3-old-09",
+          "wu-s3-old-10"
+        ]
+      },
+      "count": 6
+    },
+    {
+      "generator": "wu-from-zh",
+      "params": {
+        "phrases": [
+          "wu-s3-sayings-01",
+          "wu-s3-sayings-02",
+          "wu-s3-sayings-03",
+          "wu-s3-sayings-04",
+                    "wu-s3-old-01",
+          "wu-s3-old-02",
+          "wu-s3-old-03",
+          "wu-s3-old-04",
+          "wu-s3-old-05",
+          "wu-s3-old-06",
+          "wu-s3-old-07",
+          "wu-s3-old-08",
+          "wu-s3-old-09",
+          "wu-s3-old-10"
+        ]
+      },
+      "count": 4
+    }
+  ]
+}

@@ -26,11 +26,14 @@ tools/                 Node data pipeline (run from repo root; Python only for t
                        writing Shanghainese
   stories.mjs          tools/stories/*.txt → content/stories/*.json + src/data/stories-index.json; every token an HSK word,
                        a CEDICT word (glossed) or a declared name, reading agreeing with pinyin-pro; hints {=gloss},
-                       {@reading} (one of the word's own), {/} (word boundary); report tools/reports/stories.md
+                       {@reading} (one of the word's own), {/} (word boundary); report tools/reports/stories.md.
+                       Literature (kind literature): lines verbatim from tools/raw/wikisource/<key>.html (pinned in
+                       sources.json → wikisource.texts), old forms normalised, OpenCC; {~X} = the pinned edition prints X
   cards.mjs            src/data/content/cards/*.json → src/data/cards-index.json (names, rarities, art; no blurbs). Run after
                        fill-pinyin on the card files
-  units.mjs            HSK 1–3 units from the word lists (themes by sense, else frequency; grammar articles on fixed
-                       units); report tools/reports/units.md. Keeps hand-written py/summary on regeneration
+  units.mjs            HSK 1–6 units from the word lists (themes by sense, else frequency; grammar articles on fixed
+                       units), then HSK 7–9 by domain (news, business, academic, literature, 成语; one lesson per word at
+                       most). Restore l3-0[1-6] after a run (see PROGRESS); report tools/reports/units.md. Keeps hand-written py/summary on regeneration
   attribution.mjs      public/credits/tatoeba.txt from tools/reports/tatoeba-shipped.json
   wu.mjs, lib/wu.mjs   Wiktionary Wu index; yahwe / Qian Nairong → Wugniu converters and their agreement report
   font-chars.mjs       every CJK character shown (core = UI + HSK 1–4, ext = the rest) → tools/cache/font-chars.json
@@ -100,13 +103,15 @@ src/pages/             Home (plan + coverage), Course (/course, /unit/:id, /less
                        Stats, Settings, Attributions
 src/data/content/      articles/*.json (article.schema: sections with markdown, pattern, table, examples, `show` panel),
                        units/*.json (unit.schema: lessons with article + words + drills, checkpoint; l1-00 by hand,
-                       l1-01…l3-10 from tools/units.mjs; s1-00…s2-03 Shanghainese, lessons with `phrases`),
+                       l1-01…l7-15 from tools/units.mjs; s1-00…s3-03 Shanghainese, lessons with `phrases`),
+                       idioms/idioms.json (idiom.schema: 成语, sayings, 歇后语 with stories; ids cy-*),
                        exercises/grammar.json (hand-written, ids ex-g-*), wu/*.json (Shanghainese phrases, ids wu-<file>-NN)
 src/features.ts        features that exist; quests, achievements and nav items for anything else stay hidden
 ```
 
-Modules waiting for their phase (idioms, the adventure) are not in the repo yet;
-port them from Russian-learner when their dependencies exist. `src/lib/`: also content.ts (UNITS, loadArticle,
+The 1930s adventure is not in the repo (dropped for budget, as the brief allows); idioms: src/engine/idioms.ts (meaning
+quiz, complete-the-idiom over the hand-written and dictionary idioms), src/pages/Idioms.tsx (/idioms, /idioms/practice,
+session kind `idioms`, items tagged `chengyu` bump idiomsCorrect). `src/lib/`: also content.ts (UNITS, loadArticle,
 loadHandwritten), course.ts (progress in kv `course`, PASS_MARK 0.8, canTestOut, nextUnit skips test-out units),
 drillContext.ts, plan.ts (daily plan, coverageOf; weak tag → its trainer mode), search.ts (dictionary search),
 learner.ts (level: placement or the furthest unit passed, whichever is higher), trainers.ts (trainer modes as drill
@@ -150,10 +155,15 @@ tens, ids set:<level>:<n>).
   node tools/fill-pinyin.mjs src/data/content/wu/*.json`. Inline Shanghainese in markdown is `{{wu:侬好}}`.
 - Wiktionary Wugniu notation: superscript before a hyphen-joined domain = the tone it's said with; subscripts =
   later syllables' own tones; ⁰ = no tone (particles). `src/lib/wugniu.ts` parses it.
-- Shanghainese units: level S1/S2, `wu: true` on their Chinese title (no pinyin), drills `wu-*` with `phrases` or
+- Shanghainese units: level S1–S3, `wu: true` on their Chinese title (no pinyin), drills `wu-*` with `phrases` or
   `tags` params. wu cards: kind/dir `wu`, `lex` = phrase id. Session kinds `wu-lesson`, `wu-checkpoint`.
 - Never let a Mandarin voice read Shanghainese. Recordings only from the manifest, each with speaker + licence.
 
+- **Literature**: `tools/stories/lit-NN-<name>.txt` with `kind: literature`, `author:`, `source:` (a key in
+  sources.json → wikisource.texts; add the text there with its revision, then `npm run data:fetch`) and `about:`. Copy
+  lines from the fetched page exactly (traditional, as printed), one sentence per line. Only works whose author died
+  before 1956 and that were first published before 1931; record each in CONTENT-LICENSE.md. A `{@x}` reading may be a
+  CC-CEDICT variant entry or, for one character, a reading pinyin-pro lists (说 yuè); validate accepts the same.
 - **Stories**: write `tools/stories/<band>-NN.txt` (format in tools/stories.mjs), then `node tools/stories.mjs`;
   fix whatever tools/reports/stories.md shows (a wrong split → `{/}`, a wrong reading → `{@reading}`, a name →
   `names:` in the header). Session kinds `story`, `dialogue`, `reader-set`, `listening-<mode>`. Stories and sets bump

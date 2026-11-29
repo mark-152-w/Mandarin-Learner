@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../../schemas/article.schema.json",
+  "id": "s3-sayings",
+  "level": "S3",
+  "title": "Set phrases and sayings",
+  "zh": "俗语",
+  "py": "sú yǔ",
+  "summary": "Shanghainese is rich in vivid phrases that Mandarin speakers from elsewhere often don’t know. These are some of the best known.",
+  "tags": [
+    "wu.saying"
+  ],
+  "sections": [
+    {
+      "heading": "People and how they behave",
+      "body": "Words for someone clueless ({{wu:拎勿清|¹lin-veq-chin}}), formidable ({{wu:结棍|⁷ciq-kuen₅}}) or charming ({{wu:嗲|⁵tia}}), and the old-style gentleman ({{wu:老克勒|⁶lau ⁷kheq ⁸leq}}).",
+      "phrases": [
+        "wu-s3-slang-01",
+        "wu-s3-slang-02",
+        "wu-s3-slang-03",
+        "wu-s3-slang-04",
+        "wu-s3-slang-05"
+      ]
+    },
+    {
+      "heading": "Doing things badly",
+      "body": "Fudging ({{wu:淘浆糊|⁶dau ¹cian-wu₆}}), leaving a mess for others ({{wu:拆烂污|⁷tshaq-le₆-u₁}}), and a total mess ({{wu:一天世界|⁷iq-thi-sy-ka}}).",
+      "phrases": [
+        "wu-s3-slang-06",
+        "wu-s3-slang-07",
+        "wu-s3-slang-08",
+        "wu-s3-slang-09",
+        "wu-s3-slang-10"
+      ]
+    },
+    {
+      "heading": "Sayings",
+      "body": "Images from daily life: a snail shell, a dead crab.",
+      "phrases": [
+        "wu-s3-sayings-01",
+        "wu-s3-sayings-02",
+        "wu-s3-sayings-03",
+        "wu-s3-sayings-04"
+      ]
+    },
+    {
+      "heading": "Sources",
+      "body": "**Sources.** Readings: Wiktionary. Usage: the app's own notes, marked for a native speaker's review."
+    }
+  ]
+}

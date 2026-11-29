@@ -1,0 +1,223 @@
+{
+  "$schema": "../../../../schemas/unit.schema.json",
+  "id": "s3-02",
+  "level": "S3",
+  "number": 2,
+  "title": "At home and among friends",
+  "zh": "白相",
+  "wu": true,
+  "theme": "visiting; slang and set phrases",
+  "lessons": [
+    {
+      "id": "s3-02-1",
+      "title": "Visiting",
+      "phrases": [
+        "wu-s3-visit-01",
+        "wu-s3-visit-02",
+        "wu-s3-visit-03",
+        "wu-s3-visit-04",
+        "wu-s3-visit-05",
+        "wu-s3-visit-06"
+      ],
+      "drills": [
+        {
+          "generator": "wu-meaning",
+          "params": {
+            "phrases": [
+              "wu-s3-visit-01",
+              "wu-s3-visit-02",
+              "wu-s3-visit-03",
+              "wu-s3-visit-04",
+              "wu-s3-visit-05",
+              "wu-s3-visit-06"
+            ]
+          },
+          "count": 6
+        },
+        {
+          "generator": "wu-from-zh",
+          "params": {
+            "phrases": [
+              "wu-s3-visit-01",
+              "wu-s3-visit-02",
+              "wu-s3-visit-03",
+              "wu-s3-visit-04",
+              "wu-s3-visit-05",
+              "wu-s3-visit-06"
+            ]
+          },
+          "count": 4
+        },
+        {
+          "generator": "wu-sandhi",
+          "params": {
+            "phrases": [
+              "wu-s3-visit-01",
+              "wu-s3-visit-02",
+              "wu-s3-visit-03",
+              "wu-s3-visit-04",
+              "wu-s3-visit-05",
+              "wu-s3-visit-06"
+            ]
+          },
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "s3-02-2",
+      "title": "People and how they behave",
+      "article": "s3-sayings",
+      "phrases": [
+        "wu-s3-slang-01",
+        "wu-s3-slang-02",
+        "wu-s3-slang-03",
+        "wu-s3-slang-04",
+        "wu-s3-slang-05"
+      ],
+      "drills": [
+        {
+          "generator": "wu-meaning",
+          "params": {
+            "phrases": [
+              "wu-s3-slang-01",
+              "wu-s3-slang-02",
+              "wu-s3-slang-03",
+              "wu-s3-slang-04",
+              "wu-s3-slang-05"
+            ]
+          },
+          "count": 5
+        },
+        {
+          "generator": "wu-from-zh",
+          "params": {
+            "phrases": [
+              "wu-s3-slang-01",
+              "wu-s3-slang-02",
+              "wu-s3-slang-03",
+              "wu-s3-slang-04",
+              "wu-s3-slang-05"
+            ]
+          },
+          "count": 4
+        },
+        {
+          "generator": "wu-sandhi",
+          "params": {
+            "phrases": [
+              "wu-s3-slang-01",
+              "wu-s3-slang-02",
+              "wu-s3-slang-03",
+              "wu-s3-slang-04",
+              "wu-s3-slang-05"
+            ]
+          },
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "s3-02-3",
+      "title": "Doing things badly",
+      "phrases": [
+        "wu-s3-slang-06",
+        "wu-s3-slang-07",
+        "wu-s3-slang-08",
+        "wu-s3-slang-09",
+        "wu-s3-slang-10"
+      ],
+      "drills": [
+        {
+          "generator": "wu-meaning",
+          "params": {
+            "phrases": [
+              "wu-s3-slang-06",
+              "wu-s3-slang-07",
+              "wu-s3-slang-08",
+              "wu-s3-slang-09",
+              "wu-s3-slang-10"
+            ]
+          },
+          "count": 5
+        },
+        {
+          "generator": "wu-from-zh",
+          "params": {
+            "phrases": [
+              "wu-s3-slang-06",
+              "wu-s3-slang-07",
+              "wu-s3-slang-08",
+              "wu-s3-slang-09",
+              "wu-s3-slang-10"
+            ]
+          },
+          "count": 4
+        },
+        {
+          "generator": "wu-sandhi",
+          "params": {
+            "phrases": [
+              "wu-s3-slang-06",
+              "wu-s3-slang-07",
+              "wu-s3-slang-08",
+              "wu-s3-slang-09",
+              "wu-s3-slang-10"
+            ]
+          },
+          "count": 2
+        }
+      ]
+    }
+  ],
+  "checkpoint": [
+    {
+      "generator": "wu-meaning",
+      "params": {
+        "phrases": [
+          "wu-s3-visit-01",
+          "wu-s3-visit-02",
+          "wu-s3-visit-03",
+          "wu-s3-visit-04",
+          "wu-s3-visit-05",
+          "wu-s3-visit-06",
+          "wu-s3-slang-01",
+          "wu-s3-slang-02",
+          "wu-s3-slang-03",
+          "wu-s3-slang-04",
+          "wu-s3-slang-05",
+          "wu-s3-slang-06",
+          "wu-s3-slang-07",
+          "wu-s3-slang-08",
+          "wu-s3-slang-09",
+          "wu-s3-slang-10"
+        ]
+      },
+      "count": 6
+    },
+    {
+      "generator": "wu-from-zh",
+      "params": {
+        "phrases": [
+          "wu-s3-visit-01",
+          "wu-s3-visit-02",
+          "wu-s3-visit-03",
+          "wu-s3-visit-04",
+          "wu-s3-visit-05",
+          "wu-s3-visit-06",
+          "wu-s3-slang-01",
+          "wu-s3-slang-02",
+          "wu-s3-slang-03",
+          "wu-s3-slang-04",
+          "wu-s3-slang-05",
+          "wu-s3-slang-06",
+          "wu-s3-slang-07",
+          "wu-s3-slang-08",
+          "wu-s3-slang-09",
+          "wu-s3-slang-10"
+        ]
+      },
+      "count": 4
+    }
+  ]
+}

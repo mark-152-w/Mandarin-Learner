@@ -11,15 +11,56 @@
 | 5: Shanghainese S0–S2 + validator + review report | **Done** |
 | 6: reader + listening | **Done** |
 | 7: games, bosses, cards, garden | **Done** |
-| 8: HSK 4–6, S3, HSK 7–9 domains, 成语 | Next |
-| 9: polish, offline audit, deploy | |
+| 8: HSK 4–6, S3, HSK 7–9 domains, 成语 | **Done** |
+| 9: polish, offline audit, deploy | Next |
 
-`npm run check` passes: 17 tool tests, validate (10,969 words, 21,394 sentences, 2,303 hand-written zh/py pairs,
-189 Shanghainese phrases, 0 errors, 0 warnings), lint, typecheck, 150 Vitest tests. `npm run build`: precache
-**9.6 MB** (1,342 files) against the 25 MB budget; licence audit 0 problems. `npm run e2e`, 15 checks at 390 px, no
-page or console errors, now including speed match, the arcade and the daily component puzzle to their summaries, a
-unit's guardian, the card album and the garden. The site deploys to https://mark-152-w.github.io/Mandarin-Learner/ on
-every push to `main`.
+`npm run check` passes: 17 tool tests, validate (10,969 words, 21,394 sentences, 5,895 hand-written zh/py pairs,
+232 Shanghainese phrases, 0 errors, 0 warnings), lint, typecheck, 159 Vitest tests. `npm run build`: precache
+**10.5 MB** (1,375 files) against the 25 MB budget; licence audit 0 problems. `npm run e2e`, 17 checks at 390 px, no
+page or console errors, now including a literary text with its source, the S3, HSK 5 and HSK 7–9 unit pages, and the
+idiom practice. The site deploys to https://mark-152-w.github.io/Mandarin-Learner/ on every push to `main`.
+
+## Phase 8: what's built
+
+**HSK 4–6 course** (`tools/units.mjs`): 12 units per band (36 units, 229 lessons of about 14 words), every word of
+the band in exactly one lesson (tested). Themes by English sense per band (people and character, work, environment,
+media… up to law, economy, history, psychology), the rest as "core words" in frequency order. Grammar articles sit on
+units 1, 4, 7 and 10 of each band, each with five hand-written exercises:
+- HSK 4: 除了…以外, 连…都/也, 即使/哪怕…也 (with 尽管), 不是…而是.
+- HSK 5: 不但不…反而, 之所以…是因为, 以…为, 无论/不管…都.
+- HSK 6: 与其…不如, 宁可…也不, 非…不可, written-style 之 / 其 / 于 / 以.
+The particle trainer has two new modes for them (linked clauses; choices and written style). Achievements hsk-4,
+hsk-5, hsk-6 and hsk-7-9 (更上一层楼, 渐入佳境, 融会贯通, 炉火纯青).
+
+**HSK 7–9 by domain**, leaning on generation as the brief allows: 15 units of 5 lessons. Three each for news, business,
+academic and literature (the 300 commonest words of each domain, chosen by English sense), and three for 成语 (all 270
+dictionary idioms of the band). That is 1,470 of the 5,606 words; the rest are for the deck, the dictionary and the reader.
+
+**成语** (`/idioms`, from Practice): 50 hand-written entries (40 成语, 6 sayings, 4 歇后语), each with its literal
+meaning, origin story, classical source where certain, a usage note and examples. Practice mixes a meaning quiz and
+complete-the-idiom (one character out of four; the wrong ones never form another idiom or a known variant). It covers
+these and the 270 dictionary idioms. Correct answers feed the `idiomsCorrect` achievements.
+
+**Literature shelf** (Reader → Literature, HSK 5–7): ten public-domain texts, the original wording from pinned
+Wikisource revisions:
+- three Tang poems (静夜思, 春晓, 登鹳雀楼);
+- 论语·学而 and the opening of 三国演义;
+- Xu Zhimo's 再别康桥 and Zhu Ziqing's 背影;
+- Lu Xun's 孔乙己 complete in two parts, and passages from 故乡.
+
+`tools/stories.mjs` checks every line verbatim against the pinned source. It normalises old character forms and
+converts with OpenCC, and segments and reads each text like the stories. Every polyphone choice was checked by hand:
+classical readings 说 yuè, 鲜 xiǎn, 省 xǐng; colloquial 罢 ba, 么 ma, 打折 "to break". Each text has my translation,
+an introduction, glosses in context and questions. Author, dates, edition and source revision are on the page and in
+`CONTENT-LICENSE.md`.
+
+**Shanghainese S3** (3 units, 43 phrases, 3 articles):
+- at the market, asking the way, visiting someone's home;
+- slang and set phrases (拎勿清, 结棍, 老克勒, 拆烂污, 轧闹猛, 开洋荤…);
+- sayings (螺蛳壳里做道场, 死蟹一只);
+- old Shanghai (石库门, 弄堂, 亭子间, 老虎灶, 黄包车, 生煎馒头…).
+
+Every reading is Wiktionary's, via `tools/fill-wu.mjs`. One saying was dropped because Wiktionary lacks a character's reading (叮).
 
 ## Phase 7: what's built
 
@@ -397,6 +438,21 @@ features; in Phase 1 that's Home and Trophies.
   elements). Failures save `e2e-failure-N.png` (gitignored).
 
 ## Review queue
+
+- **Phase 8 hand-written content** is all `review: true`:
+  - the 12 grammar articles and their 60 exercises (I checked every distractor is ungrammatical in its sentence; a
+    teacher should still read the 无论 and 即使 items);
+  - the 50 idioms (least sure of: the sources given for 叶公好龙, 杯弓蛇影, 名落孙山, 入木三分, and the register of
+    the 歇后语 examples);
+  - the S3 phrases (`tools/reports/wu-review.md`);
+  - the literary translations and notes.
+- **HSK 4–6 themes** are thinner than HSK 1–3: abstract vocabulary matches few theme words, so 30–60% of each unit is
+  "core words". A few words land in odd units (总统, 战争).
+- **Regenerating HSK 1–3**: `node tools/units.mjs` now writes `l3-01…06` with different word placement from the
+  committed files (the lexicon moved since Phase 4). Restore them with `git checkout src/data/content/units/l3-0[1-6].json`
+  after a run until someone decides which to keep.
+- **Dictionary idiom glosses** used by the idiom quiz are CC-CEDICT's and sometimes odd (层出不穷 "breeding like
+  flies"); literal and over-long senses are filtered, but not every gloss was audited.
 
 - **Card blurbs** (`src/data/content/cards/*.json`): the novels', Old Shanghai's and the idioms' texts are from my own
   knowledge and carry `review: true` (shown as "not yet checked by a second reader"); the dates of the solar terms

@@ -1,0 +1,193 @@
+{
+  "$schema": "../../../../schemas/wu-phrase.schema.json",
+  "items": [
+    {
+      "id": "wu-s3-old-01",
+      "level": "S3",
+      "tags": [
+        "wu.old"
+      ],
+      "kind": "word",
+      "wu": "石库门",
+      "rom": "⁸zaq ¹khu ⁶men",
+      "en": "shikumen: a terrace house behind a stone-framed gate",
+      "literal": "stone storehouse gate",
+      "mandarin": {
+        "zh": "石库门",
+        "py": "shí kù mén"
+      },
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 石 (zaq, te); this uses zaq"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary doesn't have 石库门 as one word: its tones and sandhi are per character"
+        }
+      ]
+    },
+    {
+      "id": "wu-s3-old-02",
+      "level": "S3",
+      "tags": [
+        "wu.old"
+      ],
+      "kind": "word",
+      "wu": "弄堂",
+      "rom": "⁶lon-daon₆",
+      "en": "a lane between rows of houses",
+      "mandarin": {
+        "zh": "巷子",
+        "py": "xiàng zi"
+      }
+    },
+    {
+      "id": "wu-s3-old-03",
+      "level": "S3",
+      "tags": [
+        "wu.old"
+      ],
+      "kind": "word",
+      "wu": "亭子间",
+      "rom": "⁶din ⁵tsy ¹ke",
+      "en": "the small room over the kitchen",
+      "literal": "pavilion room",
+      "mandarin": {
+        "zh": "亭子间",
+        "py": "tíng zi jiān"
+      },
+      "note": "The cheapest room in a lane house, let to students and writers.",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 间 (ke, ci); this uses ke"
+        },
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary doesn't have 亭子间 as one word: its tones and sandhi are per character"
+        }
+      ]
+    },
+    {
+      "id": "wu-s3-old-04",
+      "level": "S3",
+      "tags": [
+        "wu.old"
+      ],
+      "kind": "word",
+      "wu": "老虎灶",
+      "rom": "⁶lau-hu-tsau",
+      "en": "a hot-water shop",
+      "literal": "tiger stove",
+      "mandarin": {
+        "zh": "开水房",
+        "py": "kāi shuǐ fáng"
+      },
+      "note": "Neighbours bought boiling water there for tea and washing."
+    },
+    {
+      "id": "wu-s3-old-05",
+      "level": "S3",
+      "tags": [
+        "wu.old"
+      ],
+      "kind": "word",
+      "wu": "外滩",
+      "rom": "⁶nga-the",
+      "en": "the Bund",
+      "mandarin": {
+        "zh": "外滩",
+        "py": "Wài tān"
+      }
+    },
+    {
+      "id": "wu-s3-old-06",
+      "level": "S3",
+      "tags": [
+        "wu.old"
+      ],
+      "kind": "word",
+      "wu": "黄包车",
+      "rom": "⁶waon-pau-tsho",
+      "en": "a rickshaw",
+      "literal": "yellow cart",
+      "mandarin": {
+        "zh": "人力车",
+        "py": "rén lì chē"
+      }
+    },
+    {
+      "id": "wu-s3-old-07",
+      "level": "S3",
+      "tags": [
+        "wu.old"
+      ],
+      "kind": "phrase",
+      "wu": "大饼油条",
+      "rom": "⁶da-pin ⁶yeu-diau₆",
+      "en": "flatbread and fried dough sticks",
+      "mandarin": {
+        "zh": "大饼油条",
+        "py": "dà bǐng yóu tiáo"
+      },
+      "note": "The classic breakfast, with soy milk."
+    },
+    {
+      "id": "wu-s3-old-08",
+      "level": "S3",
+      "tags": [
+        "wu.old"
+      ],
+      "kind": "phrase",
+      "wu": "生煎馒头",
+      "rom": "¹san-ci₁-moe₆-deu₆",
+      "en": "pan-fried pork buns",
+      "mandarin": {
+        "zh": "生煎包",
+        "py": "shēng jiān bāo"
+      },
+      "note": "In Shanghainese {{wu:馒头|⁶moe-deu₆}} also means filled buns."
+    },
+    {
+      "id": "wu-s3-old-09",
+      "level": "S3",
+      "tags": [
+        "wu.old"
+      ],
+      "kind": "word",
+      "wu": "城隍庙",
+      "rom": "⁶zen-waon-miau",
+      "en": "the City God Temple and its bazaar",
+      "mandarin": {
+        "zh": "城隍庙",
+        "py": "Chéng Huáng miào"
+      }
+    },
+    {
+      "id": "wu-s3-old-10",
+      "level": "S3",
+      "tags": [
+        "wu.old"
+      ],
+      "kind": "sentence",
+      "wu": "阿拉小辰光住辣弄堂里。",
+      "rom": "⁷aq-laq₈ ⁵shiau ⁶zen-kuaon₁ ⁶zy ⁸laq ⁶lon-daon₆ ⁶li",
+      "en": "When we were little, we lived in a lane.",
+      "mandarin": {
+        "zh": "我们小时候住在弄堂里。",
+        "py": "wǒ men xiǎo shí hou zhù zài lòng táng lǐ"
+      },
+      "note": "{{wu:小辰光|⁵shiau ⁶zen-kuaon₁}} *childhood*.",
+      "review": true,
+      "why": [
+        {
+          "check": "wiktionary",
+          "text": "Wiktionary has 2 readings for 阿拉 (aq laq, aq la); this uses aq laq"
+        }
+      ]
+    }
+  ]
+}
