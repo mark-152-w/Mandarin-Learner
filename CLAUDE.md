@@ -83,6 +83,8 @@ src/srs/               fsrs.ts (directions zh-en, en-zh, audio, py, tone, write,
                        deck.ts (tiers: zh-en+audio, en-zh, py, tone, write unlock at stability 5; cardToItem; recordReview;
                        addWord(…, taught) for lesson words: no guess as their first card),
                        confusion.ts (a picked deck word = a mix-up; pair card on the 2nd occasion), leech.ts, memory.ts
+                       (refit + stored /stats curve in kv `memory:report`; the work runs in memory.worker.ts over
+                       memoryModel.ts, the pure maths)
 src/db/                Dexie database `longmen` v1, settings, backup (export/import/reset; app id 'longmen')
 src/rewards/           pure: xp, levels (科举 ranks), chest (红包/宝箱 tiers), streak, quests, achievements, goals;
                        service.ts persists them
@@ -247,6 +249,12 @@ shanghai-nights, dunhuang (`[data-skin]` in index.css).
 - Chromium's `scrollIntoView()` returns a Promise: never return it from a `useEffect` arrow.
 - Vitest caches transforms in `node_modules/.vitest-cache`: a new JSON file under an `import.meta.glob` needs that
   folder deleted.
+- Deck-wide reads: `toArray()` (one getAll, or an index range), never `.filter()`/`.each()`/`orderBy().uniqueKeys()`
+  over `srs` or `attempts`: a cursor is an event-loop round trip per row, seconds on a phone with a year's data.
+  `node e2e/perf-profile.mjs [--session=review] [--cpu] [route…]` seeds such a learner (15k cards, 75k reviews,
+  120k attempts) and times routes at 4× CPU throttle, with the IndexedDB rows each one read.
+- SessionRunner: moving on (Continue, ✕) waits for the answer's persistence (`pending`): the requeue of a miss and a
+  boss's last blow are known only then.
 - `npm run data:test` uses a quoted glob (`'tools/tests/*.test.mjs'`); `node --test <dir>` doesn't work on Node 22.
 
 ## Working rules (from the brief)

@@ -56,7 +56,11 @@ export function isBuried(card: SrsCard, siblings: readonly SrsCard[], dayStart: 
 /** The cards to review now: due, unlocked, not buried, one per word; cards being learned before new ones. */
 export function pickDue(all: readonly SrsCard[], now: number, limit = Infinity): SrsCard[] {
   const byLex = new Map<string, SrsCard[]>()
-  for (const c of all) byLex.set(c.lex, [...(byLex.get(c.lex) ?? []), c])
+  for (const c of all) {
+    const list = byLex.get(c.lex)
+    if (list) list.push(c)
+    else byLex.set(c.lex, [c])
+  }
   const dayStart = startOfDay(now)
   const due = all
     .filter((c) => isDue(c, now) && !isWaiting(c, byLex.get(c.lex)!) && !isBuried(c, byLex.get(c.lex)!, dayStart))
@@ -92,12 +96,15 @@ export function isCardOf(item: string, lex: string): boolean {
 }
 
 export async function attemptsOf(lex: string) {
-  const [direct, reviews] = await Promise.all([
+  // the word's own cards and the (few) pair cards, by index range: never every review attempt ever made
+  const [direct, cards, pairs] = await Promise.all([
     db.attempts.where('lex').equals(lex).toArray(),
-    db.attempts.where('item').startsWith('srs:').filter((a) => isCardOf(a.item, lex)).toArray(),
+    db.attempts.where('item').startsWith(`srs:vocab:${lex}:`).toArray(),
+    db.attempts.where('item').startsWith('srs:pair:').toArray(),
   ])
   const seen = new Set(direct.map((a) => a.id))
-  return [...direct, ...reviews.filter((a) => !seen.has(a.id))].sort((a, b) => a.ts - b.ts)
+  const reviews = [...cards, ...pairs].filter((a) => isCardOf(a.item, lex) && !seen.has(a.id))
+  return [...direct, ...reviews].sort((a, b) => a.ts - b.ts)
 }
 
 export async function inDeck(lex: string): Promise<boolean> {
@@ -123,14 +130,21 @@ export async function addWuPhrase(phrase: string, now: number): Promise<boolean>
 
 const isFirstCard = (c: SrsCard) => c.dir === 'zh-en'
 
-export async function wordsAddedToday(now: number): Promise<string[]> {
+// Whole-deck reads use toArray() (one getAll), never filter()/each(): a cursor is an event-loop round trip per
+// card, which on a deck of thousands of cards takes seconds on a phone.
+
+/** The words whose cards were added today, oldest first, from a snapshot of the deck. */
+export function addedToday(all: readonly SrsCard[], now: number): string[] {
   const start = startOfDay(now)
-  return (await db.srs.filter((c) => isFirstCard(c) && c.added >= start).toArray()).sort((a, b) => a.added - b.added).map((c) => c.lex)
+  return all.filter((c) => isFirstCard(c) && c.added >= start).sort((a, b) => a.added - b.added).map((c) => c.lex)
+}
+
+export async function wordsAddedToday(now: number): Promise<string[]> {
+  return addedToday(await db.srs.toArray(), now)
 }
 
 export async function newWordsAddedToday(now: number): Promise<number> {
-  const start = startOfDay(now)
-  return db.srs.filter((c) => isFirstCard(c) && c.added >= start).count()
+  return addedToday(await db.srs.toArray(), now).length
 }
 
 /** Words queued for learning ahead of plain frequency order (e.g. the current lesson's words). */
@@ -151,7 +165,7 @@ export function isCardWorthy(w: Word): boolean {
 export function introduceNewWords(pool: Word[], limit: number, now: number, hasVoice: boolean): Promise<string[]> {
   return db.transaction('rw', db.srs, db.kv, async () => {
     const all = await db.srs.toArray()
-    const room = newWordRoom(limit, await newWordsAddedToday(now), backlogOf(all, now))
+    const room = newWordRoom(limit, addedToday(all, now).length, backlogOf(all, now))
     if (!room) return []
     const deck = new Set(all.map((c) => c.lex))
     const byId = new Map(pool.map((x) => [x.id, x]))
@@ -177,6 +191,20 @@ export async function dueCards(now: number, limit = 200): Promise<SrsCard[]> {
 
 export async function countDue(now: number): Promise<number> {
   return pickDue(await db.srs.toArray(), now).length
+}
+
+let inFlight: Promise<SrsCard[]> | null = null
+/** The whole deck, one read shared by callers that ask at the same moment (Home's plan and vocabulary cards);
+ *  nothing is kept once it resolves. Not for use inside a transaction. */
+export function deckSnapshot(): Promise<SrsCard[]> {
+  inFlight ??= db.srs.toArray().finally(() => (inFlight = null))
+  return inFlight
+}
+
+/** Due cards and today's new words from one read of the deck (the daily plan needs both). */
+export async function deckToday(now: number): Promise<{ due: number; newToday: number }> {
+  const all = await deckSnapshot()
+  return { due: pickDue(all, now).length, newToday: addedToday(all, now).length }
 }
 
 export async function newWordsHeldBack(now: number): Promise<{ backlog: number; paused: boolean; slowed: boolean }> {
@@ -238,18 +266,23 @@ export async function recordReview(cardIdValue: string, v: Pick<Verdict, 'correc
   const { card: next, log } = reviewCard(card, rating, now, ms)
   await db.srs.put(next)
   await db.reviews.add(log)
-  const changed = card.kind === 'vocab' && isKnown(card) !== isKnown(next)
-  await bumpStatsExternal({ reviews: 1 }, changed ? { knownWords: await countKnownWords() } : undefined)
+  // knownWords is a high-water mark: it can only rise when this card just became known and its word wasn't already
+  const newlyKnown = card.kind === 'vocab' && !isKnown(card) && isKnown(next) && !(await db.srs.where('lex').equals(card.lex).filter((c) => c.id !== card.id && c.kind === 'vocab' && isKnown(c)).count())
+  await bumpStatsExternal({ reviews: 1 }, newlyKnown ? { knownWords: await countKnownWords() } : undefined)
   await progressQuestsExternal({ reviews: 1 }, now)
   return next
 }
 
 /** Words with a mature vocabulary card. */
 export async function knownLexemes(): Promise<Set<string>> {
+  // a known card is in the Review state: read those through the index in one go
+  return knownIn(await db.srs.where('state').equals(State.Review).toArray())
+}
+
+/** Words with a mature vocabulary card among these cards. */
+export function knownIn(cards: readonly SrsCard[]): Set<string> {
   const lexes = new Set<string>()
-  await db.srs.each((c) => {
-    if (c.kind === 'vocab' && isKnown(c)) lexes.add(c.lex)
-  })
+  for (const c of cards) if (c.kind === 'vocab' && isKnown(c)) lexes.add(c.lex)
   return lexes
 }
 

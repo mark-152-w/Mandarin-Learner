@@ -57,7 +57,8 @@ export default function Review() {
       const rng = mulberry32(now)
       const items = cards.map((c) => cardToItem(c, words, chars, sentences, rng, hasVoice, wu)).filter((x): x is DeckItem => !!x)
       const recall = new Map(cards.map((c) => [`srs:${c.id}`, retrievability(c, now)]))
-      const next = await db.srs.orderBy('due').filter((c) => c.due > now && !c.suspended).first()
+      // from now on in the due index (not from the oldest overdue card)
+      const next = await db.srs.where('due').above(now).filter((c) => !c.suspended).first()
       const rescue: Rescue[] = []
       for (const { lex, lapses } of await leechesToRescue(cards)) {
         const w = words.get(lex)

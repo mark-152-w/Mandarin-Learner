@@ -65,6 +65,12 @@ export function SessionRunner({ items, words, kind, onDone, onAgain, recallFor, 
   const stop = useRef(false)
   /** Set synchronously on submit: a double tap lands before the verdict state does. */
   const answered = useRef(false)
+  /** The current answer's persistence (reward service, SRS, requeue): moving on waits for it. */
+  const pending = useRef<Promise<void>>(Promise.resolve())
+  /** The queue as of the last requeue, ahead of the re-render. */
+  const queueNow = useRef(items)
+  /** Set while moving on or finishing: a second tap mustn't skip an item or the summary. */
+  const leaving = useRef(false)
   const cardRef = useRef<HTMLDivElement>(null)
   const juice = useJuice()
   const item = queue[idx]!
@@ -75,9 +81,13 @@ export function SessionRunner({ items, words, kind, onDone, onAgain, recallFor, 
     shownAt.current = Date.now()
   }, [idx])
 
-  const submit = async (r: Response) => {
+  const submit = (r: Response) => {
     if (verdict || answered.current) return
     answered.current = true
+    pending.current = record(r).catch((err) => console.error(err))
+  }
+
+  const record = async (r: Response) => {
     const v = grade(item, r, { syllables: SYLLABLES, words })
     setVerdict(v)
     const ms = Date.now() - shownAt.current
@@ -120,13 +130,19 @@ export function SessionRunner({ items, words, kind, onDone, onAgain, recallFor, 
     if (!v.correct) {
       const n = (misses.current.get(item.id) ?? 0) + 1
       misses.current.set(item.id, n)
-      const q = requeueMissed(queue, idx, n, relearn, asRetry)
-      if (q) setQueue(q)
+      const q = requeueMissed(queueNow.current, idx, n, relearn, asRetry)
+      if (q) {
+        queueNow.current = q
+        setQueue(q)
+      }
     }
   }
 
   const finish = useCallback(async () => {
+    if (leaving.current) return
+    leaving.current = true
     stopSpeaking()
+    await pending.current
     const e = await session.current.finish(Date.now())
     requestPersistence()
     if (e) {
@@ -147,14 +163,19 @@ export function SessionRunner({ items, words, kind, onDone, onAgain, recallFor, 
     }
   }, [])
 
-  const next = useCallback(() => {
-    if (stop.current || idx + 1 >= queue.length) return void finish()
+  const next = useCallback(async () => {
+    if (leaving.current) return
+    leaving.current = true
+    // the requeue of a miss and a boss's last blow are known only once the answer is saved
+    await pending.current
+    leaving.current = false
+    if (stop.current || idx + 1 >= queueNow.current.length) return void finish()
     answered.current = false
     setIdx(idx + 1)
     setVerdict(null)
     setFx(null)
     setHook('')
-  }, [idx, queue.length, finish])
+  }, [idx, finish])
 
   useEffect(() => {
     if (!verdict || levelUp) return

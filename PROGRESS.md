@@ -25,6 +25,34 @@ browser suites, all at 390 px, all passing:
 
 The site deploys to https://mark-152-w.github.io/Mandarin-Learner/ on every push to `main`.
 
+## After Phase 9: speed with a year's data, and two session races
+
+Profiled with a seeded heavy learner (`e2e/perf-profile.mjs`: 2,500 words = 15,000 cards, 75,000 reviews, 120,000
+attempts) at 4× CPU throttle. The earlier profiling used an empty database, which hid all of this.
+
+| Route | Before | After |
+| --- | --- | --- |
+| Home | 2.7 s | 1.2 s |
+| Review (start) | 3.5 s | 2.1 s |
+| Word page | 5.6 s | 0.9 s |
+| Stats | 5.8 s (3.5 s frozen) | 0.5 s (first visit: curve computed in a worker, UI free) |
+| Garden | 3.0 s | 1.1 s |
+| 15 review answers | 54,171 card rows walked by cursor, main thread ~85% busy | 0 rows; idle time back to empty-database level |
+
+- **Cursor walks → single reads.** `knownLexemes` (state index), the new-words-today count (one `getAll`, shared with
+  the due count; Home's two cards share one read via `deckSnapshot`), Review's next-due (range from now), a word's
+  history (`attemptsOf`: `srs:vocab:<word>:` and `srs:pair:` ranges, not every review ever) and `noteConfusion`
+  (candidates first, then those in the deck).
+- **`recordReview`** recounts known words only when a word newly becomes known (the stat is a high-water mark).
+- **Forgetting-curve fit**: `recallAt` without ts-fsrs recomputing the decay factor per call (same values to the bit),
+  a golden-section search that reuses its probe (40 passes, not 120): 815 → 440 ms over 75k reviews at 1×. The refit
+  after a review session runs in a Web Worker (`memory.worker.ts`, plain IndexedDB) and also stores the /stats curve
+  (`memory:report`), so Stats no longer reads the review log.
+- **Session races** (SessionRunner): Continue or ✕ tapped before an answer was saved could end the session before a
+  missed item was requeued, let a guardian fight go on past the last blow, or (a single-answer session) end with
+  nothing counted; a double tap on ✕ or the last Continue skipped the summary and its chest. Moving on now waits for
+  the answer's persistence, and a second tap is ignored.
+
 ## Phase 9: what's built
 
 **Accessibility** (`e2e/a11y.mjs`, axe-core as a dev dependency only):

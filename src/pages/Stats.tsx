@@ -11,8 +11,7 @@ import errorsJson from '../data/errors.json'
 import { Card } from '../components/ui'
 import { ForgettingCurve } from '../components/ForgettingCurve'
 import { FEATURES } from '../features'
-import { State } from '../srs/fsrs'
-import { curveReport, fitStrength, MIN_OBSERVATIONS, observations, type CurveReport } from '../srs/memory'
+import { getMemoryReport, MIN_OBSERVATIONS, refitMemory, type CurveReport } from '../srs/memory'
 
 const ERROR_LABEL = new Map(errorsJson.items.map((e) => [e.id, e.label]))
 const TAG_LABEL = new Map(tagsJson.items.map((t) => [t.id, t.label]))
@@ -126,9 +125,11 @@ function MemoryCard() {
   const [report, setReport] = useState<CurveReport | null>(null)
   useEffect(() => {
     void (async () => {
-      const [logs, cards] = await Promise.all([db.reviews.toArray(), db.srs.where('state').equals(State.Review).toArray()])
-      const obs = observations(logs)
-      setReport(curveReport(obs, cards.map((c) => c.stability), fitStrength(obs)))
+      // stored by the refit after each review session; computed (off the main thread) the first time
+      const stored = await getMemoryReport()
+      if (stored) return setReport(stored)
+      await refitMemory(Date.now())
+      setReport(await getMemoryReport())
     })()
   }, [])
   if (!report) return null

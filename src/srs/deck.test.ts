@@ -10,7 +10,7 @@ import { grade, choiceOptions, type Response } from '../engine/grader'
 import { enZhItem, hanziDistractors, lookAlike, meaningItem, pairItem, toneItem, writeItem } from '../engine/generators'
 import { confusedWith, noteConfusion } from './confusion'
 import { newCard, setScheduler, State, type SrsCard } from './fsrs'
-import { addWord, BACKLOG_PAUSE, BACKLOG_SLOW, cardToItem, countDue, introduceNewWords, isCardOf, isWaiting, newWordRoom, pickDue, queueWords, recordReview, UNLOCK_STABILITY } from './deck'
+import { addWord, attemptsOf, BACKLOG_PAUSE, BACKLOG_SLOW, cardToItem, countDue, countKnownWords, deckToday, introduceNewWords, isCardOf, isWaiting, newWordRoom, pickDue, queueWords, recordReview, UNLOCK_STABILITY } from './deck'
 
 const T0 = new Date(2026, 3, 1, 10).getTime()
 const DAY = 86400000
@@ -78,6 +78,29 @@ describe('deck', () => {
     expect(isCardOf('srs:vocab:学生:zh-en', '学')).toBe(false)
     expect(isCardOf('srs:pair:己|已', '已')).toBe(true)
   })
+  it("a word's history: its own attempts, its cards' reviews and its pair cards, never another word's", async () => {
+    const a = (item: string, ts: number, lex?: string) => ({ ts, item, type: 'choice', level: 'L1', tags: [], correct: true, ms: 1, xp: 1, ...(lex ? { lex } : {}) })
+    await db.attempts.bulkAdd([
+      a('gen:meaning:书', 1, '书'),
+      a('srs:vocab:书:zh-en', 2),
+      a('srs:vocab:书:py', 3, '书'),
+      a('srs:pair:书|本', 4),
+      a('srs:vocab:书:2:zh-en', 5),
+      a('srs:vocab:书包:zh-en', 6),
+      a('srs:pair:本|笔', 7),
+    ])
+    expect((await attemptsOf('书')).map((x) => x.ts)).toEqual([1, 2, 3, 4])
+  })
+  it('counts known words from Review-state vocabulary cards only', async () => {
+    const card = (lex: string, dir: SrsCard['dir'], state: State, stability: number, kind: SrsCard['kind'] = 'vocab') => ({ ...newCard({ id: `${kind}:${lex}:${dir}`, kind, dir, lex }, T0), state, stability })
+    await db.srs.bulkPut([card('书', 'zh-en', State.Review, 30), card('书', 'py', State.Review, 9), card('本', 'zh-en', State.Review, 3), card('笔', 'zh-en', State.Relearning, 30), card('笔|书', 'pair', State.Review, 30, 'pair')])
+    expect(await countKnownWords()).toBe(1)
+  })
+  it("the plan's due count and today's new words come from one read and match the separate counts", async () => {
+    await addWord('书', T0, false)
+    await addWord('本', T0 - DAY, false)
+    expect(await deckToday(T0)).toEqual({ due: await countDue(T0), newToday: 1 })
+  })
   it('every direction of an HSK 1 word becomes an item that grades its own right answer', async () => {
     const rng = mulberry32(3)
     const ctx = { syllables: SYLLABLES, words }
@@ -138,6 +161,14 @@ describe('Chinese distractors', () => {
     await noteConfusion(it, '卖', words, T0)
     await noteConfusion(it, '卖', words, T0 + 2 * 3600_000)
     expect(await db.srs.get('pair:买|卖')).toBeTruthy()
+    // a word outside the deck is a guess, not a mix-up
+    const it2 = enZhItem(words.get('书')!, pool, chars, mulberry32(5))!
+    await addWord('书', T0, false)
+    await noteConfusion(it2, '本', words, T0)
+    expect(await db.kv.where('key').startsWith('confuse:').keys()).toEqual(['confuse:买|卖'])
+    await addWord('本', T0, false)
+    await noteConfusion(it2, '本', words, T0)
+    expect(await db.kv.where('key').startsWith('confuse:').keys()).toEqual(['confuse:买|卖', 'confuse:书|本'].sort())
     expect(pairItem(words.get('买')!, words.get('卖')!, 0, mulberry32(1))).toBeTruthy()
   })
 })

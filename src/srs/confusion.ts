@@ -62,8 +62,11 @@ export async function noteConfusion(item: ExerciseItem, given: string, words: Ma
   const target = words.get(itemLexeme(item) ?? '')
   if (!target) return
   if (!(await db.srs.where('lex').equals(target.id).count())) return
-  const deck = new Set((await db.srs.orderBy('lex').uniqueKeys()) as string[])
-  for (const id of confusedWith(item, given, words, deck)) await recordConfusion(target, words.get(id)!, now)
+  // the words the answer points to, then which of those are in the deck (not every deck word's key)
+  const candidates = confusedWith(item, given, words, new Set(words.keys()))
+  if (!candidates.length) return
+  const deck = new Set((await db.srs.where('lex').anyOf(candidates).keys()) as string[])
+  for (const id of candidates.filter((c) => deck.has(c)).sort()) await recordConfusion(target, words.get(id)!, now)
 }
 
 /** Words this one has been confused with, most often first. */

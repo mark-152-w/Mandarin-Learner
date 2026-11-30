@@ -3,7 +3,7 @@
 import type { Unit } from '../types/content.gen'
 import { db, type Mastery } from '../db/db'
 import { dayKey } from '../rewards/streak'
-import { BACKLOG_PAUSE, BACKLOG_SLOW, countDue, knownLexemes, newWordsAddedToday } from '../srs/deck'
+import { BACKLOG_PAUSE, BACKLOG_SLOW, deckSnapshot, deckToday, knownIn } from '../srs/deck'
 import { UNITS } from './content'
 import { getProgress, nextLesson, nextUnit, type CourseProgress } from './course'
 import { getPlacement } from './learner'
@@ -87,12 +87,11 @@ export function planSteps(x: PlanInput): PlanStep[] {
 
 export async function loadPlan(now: number, features: ReadonlySet<string>): Promise<PlanStep[]> {
   const start = new Date(dayKey(now) + 'T00:00').getTime()
-  const [due, sessions, progress, tagMastery, newToday] = await Promise.all([
-    countDue(now),
+  const [{ due, newToday }, sessions, progress, tagMastery] = await Promise.all([
+    deckToday(now),
     db.sessions.where('start').aboveOrEqual(start).toArray(),
     getProgress(),
     db.mastery.where('kind').equals('tag').toArray(),
-    newWordsAddedToday(now),
   ])
   const mandarin = UNITS.filter((u) => u.level.startsWith('L'))
   const wuOn = (await loadSettings()).wu
@@ -122,7 +121,8 @@ export interface Vocabulary {
 }
 
 export async function loadVocabulary(): Promise<Vocabulary> {
-  const known = (await knownLexemes()).size
+  // Home asks for this alongside the plan: the two share one read of the deck
+  const known = knownIn(await deckSnapshot()).size
   const milestone = [...MILESTONES].reverse().find((m) => known >= m) ?? 0
   return { known, coverage: coverageOf(known), milestone, nextMilestone: MILESTONES.find((m) => m > known) }
 }
