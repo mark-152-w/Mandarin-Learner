@@ -15,7 +15,7 @@
 | 9: polish, offline audit, deploy | **Done** |
 
 All nine phases are done. `npm run check` passes: 17 tool tests, validate (10,969 words, 21,394 sentences, 5,895
-hand-written zh/py pairs, 232 Shanghainese phrases, 0 errors, 0 warnings), lint, typecheck, 161 Vitest tests.
+hand-written zh/py pairs, 232 Shanghainese phrases, 0 errors, 0 warnings), lint, typecheck, 164 Vitest tests.
 `npm run build`: precache **15.5 MB** (1,388 files) against the 25 MB budget; licence audit 0 problems. Three
 browser suites, all at 390 px, all passing:
 - `npm run e2e`: 18 checks, no page or console errors.
@@ -32,11 +32,11 @@ attempts) at 4× CPU throttle. The earlier profiling used an empty database, whi
 
 | Route | Before | After |
 | --- | --- | --- |
-| Home | 2.7 s | 1.2 s |
+| Home | 2.7 s | 0.8 s |
 | Review (start) | 3.5 s | 2.1 s |
-| Word page | 5.6 s | 0.9 s |
+| Word page | 5.6 s | 0.7–0.9 s |
 | Stats | 5.8 s (3.5 s frozen) | 0.5 s (first visit: curve computed in a worker, UI free) |
-| Garden | 3.0 s | 1.1 s |
+| Garden | 3.0 s | 0.4–1.1 s |
 | 15 review answers | 54,171 card rows walked by cursor, main thread ~85% busy | 0 rows; idle time back to empty-database level |
 
 - **Cursor walks → single reads.** `knownLexemes` (state index), the new-words-today count (one `getAll`, shared with
