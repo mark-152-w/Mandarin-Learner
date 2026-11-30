@@ -184,6 +184,7 @@ export function StoryView({ listening = false }: { listening?: boolean }) {
   const { voices } = useMandarinVoices()
   const progress = useReaderProgress()
   const [story, setStory] = useState<Story | null>(null)
+  const [missing, setMissing] = useState(false)
   const [words, setWords] = useState<Map<string, Word>>(new Map())
   const [known, setKnown] = useState<Set<string>>(new Set())
   const [pinyin, setPinyin] = useState<'auto' | 'on' | 'off'>('auto')
@@ -198,7 +199,8 @@ export function StoryView({ listening = false }: { listening?: boolean }) {
   useEffect(() => {
     let alive = true
     void loadStory(id).then(async (st) => {
-      if (!alive || !st) return
+      if (!alive) return
+      if (!st) return setMissing(true)
       setStory(st)
       const [w, k] = await Promise.all([loadWords(st.sentences.flatMap((x) => x.tokens)), knownLexemes()])
       if (alive) {
@@ -233,6 +235,7 @@ export function StoryView({ listening = false }: { listening?: boolean }) {
     setPlaying(null)
   }
 
+  if (missing) return <NoSuchStory />
   if (!story) return <p className="py-12 text-center text-ink-soft">Opening…</p>
   const hasVoice = voices.length > 0
   const done = progress[story.id]?.read
@@ -390,14 +393,28 @@ export function StoryView({ listening = false }: { listening?: boolean }) {
   )
 }
 
+/** An old link or a mistyped address: say so rather than "Opening…" for ever. */
+function NoSuchStory() {
+  return (
+    <Card className="mx-auto max-w-md space-y-3 text-center">
+      <h1 className="font-kai text-2xl">No such story</h1>
+      <p className="text-ink-soft">This link doesn't lead to a story in the library.</p>
+      <Link to="/reader">
+        <Button>Go to the library</Button>
+      </Link>
+    </Card>
+  )
+}
+
 export function StoryQuiz({ listening = false }: { listening?: boolean }) {
   const { id = '' } = useParams()
   const nav = useNavigate()
-  const [story, setStory] = useState<Story | null>(null)
+  const [story, setStory] = useState<Story | null | undefined>(undefined)
   const [round, setRound] = useState(0)
   useEffect(() => {
     void loadStory(id).then(setStory)
   }, [id])
+  if (story === null) return <NoSuchStory />
   if (!story) return <p className="py-12 text-center text-ink-soft">Opening…</p>
   return (
     <SessionRunner
@@ -441,6 +458,7 @@ export function SentenceSetView() {
   const [quiz, setQuiz] = useState<{ items: ExerciseItem[]; round: number } | null>(null)
   useEffect(() => {
     let alive = true
+    if (!(HSK_LEVELS as readonly string[]).includes(level)) return setSet([])
     void sentenceSets(level as HskLevel).then((s) => alive && setSet(s[Number(n) - 1] ?? []))
     return () => {
       alive = false

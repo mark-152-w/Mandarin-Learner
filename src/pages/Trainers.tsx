@@ -258,6 +258,7 @@ export function TrainerRun() {
       alive = false
     }
   }, [ready, id, mode, round])
+  if (id !== 'tones' && !trainerById(id ?? '')?.modes.some((x) => x.id === mode)) return <p className="py-12 text-center text-ink-soft">Unknown practice.</p>
   if (!built) return <p className="py-12 text-center text-ink-soft">Tuning…</p>
   if (!built.items.length) return <p className="py-12 text-center text-ink-soft">Nothing to practise here yet.</p>
   return (

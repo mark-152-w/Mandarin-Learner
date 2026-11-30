@@ -6,6 +6,7 @@ import { bumpStatsExternal, progressQuestsExternal } from '../rewards/service'
 import storyIndex from '../data/stories-index.json'
 import { loadSentences } from './sentences'
 import type { HskLevel } from './lexicon'
+import { withRetry } from './retry'
 
 export interface StoryMeta {
   id: string
@@ -23,7 +24,7 @@ export const STORY_INDEX = storyIndex.stories as StoryMeta[]
 const files = import.meta.glob<{ default: Story }>('../data/content/stories/*.json')
 export async function loadStory(id: string): Promise<Story | null> {
   const f = files[`../data/content/stories/${id}.json`]
-  return f ? (await f()).default : null
+  return f ? (await withRetry(f)).default : null
 }
 
 export type Token = Story['sentences'][number]['tokens'][number]

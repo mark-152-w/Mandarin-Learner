@@ -103,6 +103,7 @@ export default function BossPage() {
     }
   }, [id, round, ready])
 
+  if (!UNITS.some((u) => u.id === id)) return <p className="py-12 text-center text-ink-soft">Unknown unit.</p>
   if (!data || !state) return <p className="py-12 text-center text-ink-soft">The guardian is getting ready…</p>
   const { unit, art, hp } = data
   const rec = records[unit.id]

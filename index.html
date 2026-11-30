@@ -10,6 +10,57 @@
   </head>
   <body>
     <div id="root"></div>
+    <script>
+      // If the app itself can't start (a file of it failed to download, or a page cached from before an update asks for
+      // files that are gone), say so instead of leaving a blank page, and reload once by itself. main.tsx sets
+      // __longmenBooted as soon as it runs; failures after that are the in-app banner's (src/lib/loadFailure.ts).
+      ;(function () {
+        var KEY = 'longmen:boot-reload'
+        function show(stuck) {
+          if (window.__longmenBooted || document.getElementById('boot-failed')) return
+          var again = false
+          try {
+            again = Date.now() - Number(sessionStorage.getItem(KEY) || 0) < 60000
+          } catch (e) {}
+          if (!stuck && !again && navigator.onLine !== false) {
+            try {
+              sessionStorage.setItem(KEY, String(Date.now()))
+            } catch (e) {}
+            return location.reload()
+          }
+          var d = document.createElement('div')
+          d.id = 'boot-failed'
+          d.setAttribute('role', 'alert')
+          d.style.cssText = 'max-width:28rem;margin:4rem auto;padding:1.5rem;font:16px/1.5 Georgia,serif;color:#2a1d0f;background:#f5efe3;border:2px solid #a8291f;border-radius:12px;text-align:center'
+          d.innerHTML =
+            '<p style="margin:0 0 1rem">' +
+            (stuck ? 'Lóngmén is taking a long time to load. The connection may be slow.' : navigator.onLine === false ? "You're offline, and Lóngmén isn't saved on this device yet." : "Lóngmén didn't finish downloading.") +
+            ' Your progress is safe.</p><button type="button" style="min-height:44px;padding:0 1.5rem;font:inherit;font-weight:700;color:#fff;background:#a8291f;border:0;border-radius:9999px">Reload</button>'
+          d.querySelector('button').onclick = function () {
+            location.reload()
+          }
+          document.body.appendChild(d)
+        }
+        // a script or stylesheet of the app that fails to download (capture: these events don't bubble)
+        window.addEventListener(
+          'error',
+          function (e) {
+            var t = e.target
+            if (t && (t.tagName === 'SCRIPT' || t.tagName === 'LINK') && /\/assets\//.test(t.src || t.href || '')) show(false)
+          },
+          true,
+        )
+        // an import inside the entry that fails surfaces as an error on the module script, or as nothing at all: check
+        window.addEventListener('load', function () {
+          setTimeout(function () {
+            if (!window.__longmenBooted) show(false)
+          }, 3000)
+        })
+        setTimeout(function () {
+          show(true)
+        }, 20000)
+      })()
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

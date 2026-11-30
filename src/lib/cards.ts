@@ -3,6 +3,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { db } from '../db/db'
 import type { Tier } from '../rewards/chest'
 import index from '../data/cards-index.json'
+import { withRetry } from './retry'
 
 export interface CardMeta {
   id: string
@@ -37,5 +38,5 @@ const setFiles = import.meta.glob<{ default: { cards: CardText[] } }>('../data/c
 /** A set's card texts (the blurbs), loaded when a card is opened. */
 export async function loadCardTexts(file: string): Promise<Map<string, CardText>> {
   const f = setFiles[`../data/content/cards/${file}.json`]
-  return new Map(f ? (await f()).default.cards.map((c) => [c.id, c] as const) : [])
+  return new Map(f ? (await withRetry(f)).default.cards.map((c) => [c.id, c] as const) : [])
 }

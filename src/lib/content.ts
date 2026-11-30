@@ -1,5 +1,6 @@
 // Hand-written content (articles, units, exercises), loaded through import.meta.glob.
 import type { Article, ExerciseFile, ExerciseItem, IdiomFile, Unit } from '../types/content.gen'
+import { once, withRetry } from './retry'
 
 const articleFiles = import.meta.glob<{ default: Article }>('../data/content/articles/*.json')
 const unitFiles = import.meta.glob<{ default: Unit }>('../data/content/units/*.json', { eager: true })
@@ -22,20 +23,16 @@ export const lessonById = (id: string) => {
 }
 
 export async function loadArticle(id: string): Promise<Article | undefined> {
-  return (await articleFiles[`../data/content/articles/${id}.json`]?.())?.default
+  const f = articleFiles[`../data/content/articles/${id}.json`]
+  return f ? (await withRetry(f)).default : undefined
 }
 
-let handwritten: Promise<Map<string, ExerciseItem>> | null = null
 /** Every hand-written exercise item by id. */
-export function loadHandwritten(): Promise<Map<string, ExerciseItem>> {
-  handwritten ??= Promise.all(Object.values(exerciseFiles).map((f) => f())).then((ms) => new Map(ms.flatMap((m) => m.default.items.map((i) => [i.id, i] as const))))
-  return handwritten
-}
+export const loadHandwritten: () => Promise<Map<string, ExerciseItem>> = once(() =>
+  Promise.all(Object.values(exerciseFiles).map((f) => withRetry(f))).then((ms) => new Map(ms.flatMap((m) => m.default.items.map((i) => [i.id, i] as const)))),
+)
 
 const idiomFiles = import.meta.glob<{ default: IdiomFile }>('../data/content/idioms/*.json')
 export type Idiom = IdiomFile['items'][number]
-let idioms: Promise<Idiom[]> | null = null
 /** The hand-written idioms (成语 with their stories, sayings, 歇后语). */
-export function loadIdioms(): Promise<Idiom[]> {
-  return (idioms ??= Promise.all(Object.values(idiomFiles).map((f) => f())).then((ms) => ms.flatMap((m) => m.default.items)))
-}
+export const loadIdioms: () => Promise<Idiom[]> = once(() => Promise.all(Object.values(idiomFiles).map((f) => withRetry(f))).then((ms) => ms.flatMap((m) => m.default.items)))

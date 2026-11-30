@@ -28,3 +28,5 @@ jobs:
         run: |
           npx playwright install --with-deps chromium
           npm run e2e
+      - name: Patchy connection and bad links (no page hangs or goes blank)
+        run: npm run e2e:flaky

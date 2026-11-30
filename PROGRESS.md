@@ -25,6 +25,20 @@ browser suites, all at 390 px, all passing:
 
 The site deploys to https://mark-152-w.github.io/Mandarin-Learner/ on every push to `main`.
 
+## After Phase 9: "sometimes it just doesn't load"
+
+Reproduced in a browser (`npm run e2e:flaky`): on a first visit, before the offline copy is complete, one dropped
+download (a word list, sentences, a story, the dictionary index, a page) left the page on "Gathering your cards…",
+"Loading…", "Tuning…" or "Opening…" for good: the load's promise rejected and nothing caught it. If the app's own
+start-up file was the one dropped (also what happens to a page cached from before a deploy), the screen stayed blank.
+Unknown ids (an old link to a story, a boss, a trainer mode, a sentence set) spun for ever too. Now:
+- every data download and page chunk is retried twice (0.4 s, 1.5 s) and a failure is never cached, so a blip heals
+  unseen;
+- a failure that sticks shows a banner ("Part of this page didn't download… Try again"), cleared on navigation;
+- index.html's inline check reloads once if the start-up files fail, then shows a message with Reload;
+- unknown ids say so; a top-level ErrorBoundary wraps the whole shell, not just the pages.
+The old build fails 15 of the suite's 18 cases; this one passes all 18 (CI runs it).
+
 ## After Phase 9: speed with a year's data, and two session races
 
 Profiled with a seeded heavy learner (`e2e/perf-profile.mjs`: 2,500 words = 15,000 cards, 75,000 reviews, 120,000

@@ -2,6 +2,7 @@
 // index, the syllable inventory and the character data (public/data/chars.json, a separate LGPL data file).
 import type { Word } from '../types/content.gen'
 import syllablesJson from '../data/syllables.json'
+import { withRetry } from './retry'
 
 export type Level = Word['level']
 export const HSK_LEVELS = ['L1', 'L2', 'L3', 'L4', 'L5', 'L6', 'L7'] as const
@@ -22,7 +23,7 @@ export function loadLevel(lv: HskLevel): Promise<Word[]> {
   if (!p) {
     const loader = loaders[`../data/lexicon/${lv}.json`]
     if (!loader) return Promise.reject(new Error(`unknown level ${lv}`))
-    p = loader().then((m) => m.default.words)
+    p = withRetry(loader).then((m) => m.default.words)
     cache.set(lv, p)
     p.catch(() => cache.delete(lv))
   }
@@ -39,7 +40,7 @@ export async function wordsUpTo(lv: HskLevel): Promise<Word[]> {
 export type IndexRow = [string, string, string, string, number]
 let indexP: Promise<IndexRow[]> | null = null
 export function loadIndex(): Promise<IndexRow[]> {
-  indexP ??= import('../data/lexicon/index.json').then((m) => m.default as IndexRow[])
+  indexP ??= withRetry(() => import('../data/lexicon/index.json')).then((m) => m.default as IndexRow[])
   indexP.catch(() => (indexP = null))
   return indexP
 }
@@ -65,7 +66,10 @@ export interface Radical {
 }
 let fileP: Promise<{ chars: HanChar[]; radicals: Radical[] }> | null = null
 const charFile = () => {
-  fileP ??= fetch(`${import.meta.env.BASE_URL}data/chars.json`).then((r) => r.json() as Promise<{ chars: HanChar[]; radicals: Radical[] }>)
+  fileP ??= withRetry(() => fetch(`${import.meta.env.BASE_URL}data/chars.json`).then((r) => {
+    if (!r.ok) throw new Error(`Failed to fetch chars.json: ${r.status}`)
+    return r.json() as Promise<{ chars: HanChar[]; radicals: Radical[] }>
+  }))
   fileP.catch(() => (fileP = null))
   return fileP
 }
@@ -86,7 +90,7 @@ export const strokeUrl = (c: string, level: string) =>
 /** The idiom trainer's words (src/data/lexicon/idioms.json): the dictionary's idioms in full, and the other words of four
  *  or more characters as bare ids (enough to keep a wrong option from spelling a real word). */
 export async function loadIdiomWords(): Promise<(Pick<Word, 'id' | 'hanzi' | 'pinyin' | 'level'> & { meanings: readonly string[] })[]> {
-  const { idioms, long } = (await import('../data/lexicon/idioms.json')).default as { idioms: [string, string, string, string[]][]; long: string[] }
+  const { idioms, long } = (await withRetry(() => import('../data/lexicon/idioms.json'))).default as { idioms: [string, string, string, string[]][]; long: string[] }
   const full = idioms.map(([id, pinyin, level, meanings]) => ({ id, hanzi: id, pinyin, level: level as Word['level'], meanings }))
   const have = new Set(idioms.map((r) => r[0]))
   return [...full, ...long.filter((id) => !have.has(id)).map((id) => ({ id, hanzi: id, pinyin: '', level: 'L7' as Word['level'], meanings: [] }))]

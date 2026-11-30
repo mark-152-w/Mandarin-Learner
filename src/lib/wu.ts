@@ -1,15 +1,14 @@
 // Shanghainese phrases (content/wu/*.json) and their licensed recordings (public/wu/phrases/manifest.json).
 import type { WuPhraseFile } from '../types/content.gen'
+import { once, withRetry } from './retry'
 
 export type WuPhrase = WuPhraseFile['items'][number]
 
 const files = import.meta.glob<{ default: WuPhraseFile }>('../data/content/wu/*.json')
-let phrases: Promise<WuPhrase[]> | null = null
 /** Every phrase, S1 before S2, in file order. */
-export function loadWuPhrases(): Promise<WuPhrase[]> {
-  phrases ??= Promise.all(Object.values(files).map((f) => f())).then((ms) => ms.flatMap((m) => m.default.items).sort((a, b) => a.level.localeCompare(b.level)))
-  return phrases
-}
+export const loadWuPhrases: () => Promise<WuPhrase[]> = once(() =>
+  Promise.all(Object.values(files).map((f) => withRetry(f))).then((ms) => ms.flatMap((m) => m.default.items).sort((a, b) => a.level.localeCompare(b.level))),
+)
 
 export interface Recording {
   file: string

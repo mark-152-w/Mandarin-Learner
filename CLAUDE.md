@@ -223,6 +223,8 @@ When a section ships, add its flag to `src/features.ts` so its quests, achieveme
 - `npm run e2e:a11y`: axe-core (WCAG 2.1 A/AA) on the main routes in light and dark and every skin, plus touch targets
   (44 px), keyboard reach and answering, reduced motion (e2e/a11y.mjs). A selector shared by two item types must test
   the more specific one first (tone groups before plain choices).
+- `npm run e2e:flaky`: first visits where a download fails once (must heal), always (banner or error card, never
+  "Loading…" for good, never a blank page) or the address names an unknown id (e2e/flaky.mjs).
 - `npm run dev` / `npm run build` (`BASE=/` for root hosting; default base `/Mandarin-Learner/`).
 - `node scripts/gen-icons.mjs` after editing `public/favicon.svg`.
 - `scripts/strokes-manifest.mjs` (in `npm run build`) writes the gitignored `public/data/strokes-ext.json`, the list of characters whose strokes are runtime-cached.
@@ -253,6 +255,11 @@ shanghai-nights, dunhuang (`[data-skin]` in index.css).
   over `srs` or `attempts`: a cursor is an event-loop round trip per row, seconds on a phone with a year's data.
   `node e2e/perf-profile.mjs [--session=review] [--cpu] [route…]` seeds such a learner (15k cards, 75k reviews,
   120k attempts) and times routes at 4× CPU throttle, with the IndexedDB rows each one read.
+- Downloads: data loaders go through `withRetry` / `once` (src/lib/retry.ts: two retries, a failure never cached); a
+  failure that sticks, or any unhandled rejected download, raises the shell's banner (src/lib/loadFailure.ts). Pages
+  are `lazyPage(...)` (retried; the ErrorBoundary covers a final failure). A page that loads by id says when the id is
+  unknown, never "Loading…" for ever. index.html's inline boot check reloads once (then explains) if the app's own
+  files fail; main.tsx sets `__longmenBooted`.
 - SessionRunner: moving on (Continue, ✕) waits for the answer's persistence (`pending`): the requeue of a miss and a
   boss's last blow are known only then.
 - `npm run data:test` uses a quoted glob (`'tools/tests/*.test.mjs'`); `node --test <dir>` doesn't work on Node 22.

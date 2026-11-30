@@ -1,6 +1,7 @@
 // Tatoeba example sentences by level (src/data/sentences/L*.json, built by tools/sentences.mjs), loaded lazily.
 import type { Sentence } from '../types/content.gen'
 import { HSK_LEVELS, type HskLevel } from './lexicon'
+import { withRetry } from './retry'
 
 const loaders = import.meta.glob<{ default: { sentences: Sentence[] } }>('../data/sentences/L[1-7].json')
 const cache = new Map<string, Promise<Sentence[]>>()
@@ -10,7 +11,7 @@ export function loadSentences(lv: HskLevel): Promise<Sentence[]> {
   if (!p) {
     const loader = loaders[`../data/sentences/${lv}.json`]
     if (!loader) return Promise.reject(new Error(`unknown level ${lv}`))
-    p = loader().then((m) => m.default.sentences)
+    p = withRetry(loader).then((m) => m.default.sentences)
     cache.set(lv, p)
     p.catch(() => cache.delete(lv))
   }

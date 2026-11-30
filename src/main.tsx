@@ -10,11 +10,18 @@ import '@fontsource/eb-garamond/latin-ext-700.css'
 import './fonts/fonts.css'
 import './index.css'
 import App from './App'
+import { ErrorBoundary } from './components/ErrorBoundary'
 import { listenForInstall, setOfflineReady, setUpdateReady } from './lib/pwa'
 import { primeVoices } from './audio/tts'
+import { listenForLoadFailures } from './lib/loadFailure'
+
+// every file the app starts with arrived (index.html's boot check)
+;(window as { __longmenBooted?: boolean }).__longmenBooted = true
 
 // the install prompt fires early, before React mounts: hold on to it
 listenForInstall()
+// a download that fails shows a banner, not a page stuck on "Loading…"
+listenForLoadFailures()
 
 // A new version waits for the learner's go-ahead (UpdatePrompt in App), so it never reloads mid-lesson.
 const updateSW = registerSW({
@@ -29,6 +36,9 @@ primeVoices()
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <App />
+    {/* the shell itself (its live queries throw if the database fails, e.g. iOS dropping it): a message, not a blank page */}
+    <ErrorBoundary>
+      <App />
+    </ErrorBoundary>
   </StrictMode>,
 )

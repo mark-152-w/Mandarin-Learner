@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect, useRef, useState } from 'react'
+import { lazy, Suspense, useEffect, useRef, useState, type ComponentType } from 'react'
 import { HashRouter, NavLink, Route, Routes, useLocation } from 'react-router-dom'
 import { prefersReducedMotion, useSettings } from './db/settings'
 import { setSoundEnabled } from './audio/sound'
@@ -14,39 +14,45 @@ import { Button, Icon } from './components/ui'
 import { ErrorBoundary } from './components/ErrorBoundary'
 import { pendingUpdate, subscribe, takeOfflineReady } from './lib/pwa'
 import Home from './pages/Home'
+import { clearLoadFailure, useLoadFailure } from './lib/loadFailure'
+import { withRetry } from './lib/retry'
 
-const Trophies = lazy(() => import('./pages/Trophies'))
-const Settings = lazy(() => import('./pages/Settings'))
-const Attributions = lazy(() => import('./pages/Attributions'))
-const Stats = lazy(() => import('./pages/Stats'))
-const Review = lazy(() => import('./pages/Review'))
-const WordPage = lazy(() => import('./pages/Word'))
-const Dictionary = lazy(() => import('./pages/Dictionary'))
-const Write = lazy(() => import('./pages/Write'))
-const Placement = lazy(() => import('./pages/Placement'))
-const Record = lazy(() => import('./pages/Record'))
-const ReaderPage = lazy(() => import('./pages/Reader').then((m) => ({ default: m.ReaderPage })))
-const StoryView = lazy(() => import('./pages/Reader').then((m) => ({ default: m.StoryView })))
-const StoryQuiz = lazy(() => import('./pages/Reader').then((m) => ({ default: m.StoryQuiz })))
-const SentenceSetView = lazy(() => import('./pages/Reader').then((m) => ({ default: m.SentenceSetView })))
-const ListeningPage = lazy(() => import('./pages/Listening').then((m) => ({ default: m.ListeningPage })))
-const ListenRun = lazy(() => import('./pages/Listening').then((m) => ({ default: m.ListenRun })))
-const GamesHub = lazy(() => import('./pages/Games').then((m) => ({ default: m.GamesHub })))
-const PuzzleRun = lazy(() => import('./pages/Games').then((m) => ({ default: m.PuzzleRun })))
-const Arcade = lazy(() => import('./pages/Arcade'))
-const Speed = lazy(() => import('./pages/Speed'))
-const BossPage = lazy(() => import('./pages/Boss'))
-const CardsPage = lazy(() => import('./pages/Cards').then((m) => ({ default: m.CardsPage })))
-const CardPage = lazy(() => import('./pages/Cards').then((m) => ({ default: m.CardPage })))
-const Garden = lazy(() => import('./pages/Garden'))
-const IdiomsPage = lazy(() => import('./pages/Idioms').then((m) => ({ default: m.IdiomsPage })))
-const IdiomsPractice = lazy(() => import('./pages/Idioms').then((m) => ({ default: m.IdiomsPractice })))
-const CoursePage = lazy(() => import('./pages/Course').then((m) => ({ default: m.CoursePage })))
-const UnitPage = lazy(() => import('./pages/Course').then((m) => ({ default: m.UnitPage })))
-const LessonPage = lazy(() => import('./pages/Course').then((m) => ({ default: m.LessonPage })))
-const TrainersHub = lazy(() => import('./pages/Trainers').then((m) => ({ default: m.TrainersHub })))
-const TrainerPage = lazy(() => import('./pages/Trainers').then((m) => ({ default: m.TrainerPage })))
-const TrainerRun = lazy(() => import('./pages/Trainers').then((m) => ({ default: m.TrainerRun })))
+/** A lazily loaded page whose download is retried (the ErrorBoundary covers a failure that sticks). */
+// oxlint-disable-next-line no-explicit-any -- the page's own props, as React.lazy types them
+const lazyPage = <C extends ComponentType<any>>(load: () => Promise<{ default: C }>) => lazy(() => withRetry(load, [400, 1500], false))
+
+const Trophies = lazyPage(() => import('./pages/Trophies'))
+const Settings = lazyPage(() => import('./pages/Settings'))
+const Attributions = lazyPage(() => import('./pages/Attributions'))
+const Stats = lazyPage(() => import('./pages/Stats'))
+const Review = lazyPage(() => import('./pages/Review'))
+const WordPage = lazyPage(() => import('./pages/Word'))
+const Dictionary = lazyPage(() => import('./pages/Dictionary'))
+const Write = lazyPage(() => import('./pages/Write'))
+const Placement = lazyPage(() => import('./pages/Placement'))
+const Record = lazyPage(() => import('./pages/Record'))
+const ReaderPage = lazyPage(() => import('./pages/Reader').then((m) => ({ default: m.ReaderPage })))
+const StoryView = lazyPage(() => import('./pages/Reader').then((m) => ({ default: m.StoryView })))
+const StoryQuiz = lazyPage(() => import('./pages/Reader').then((m) => ({ default: m.StoryQuiz })))
+const SentenceSetView = lazyPage(() => import('./pages/Reader').then((m) => ({ default: m.SentenceSetView })))
+const ListeningPage = lazyPage(() => import('./pages/Listening').then((m) => ({ default: m.ListeningPage })))
+const ListenRun = lazyPage(() => import('./pages/Listening').then((m) => ({ default: m.ListenRun })))
+const GamesHub = lazyPage(() => import('./pages/Games').then((m) => ({ default: m.GamesHub })))
+const PuzzleRun = lazyPage(() => import('./pages/Games').then((m) => ({ default: m.PuzzleRun })))
+const Arcade = lazyPage(() => import('./pages/Arcade'))
+const Speed = lazyPage(() => import('./pages/Speed'))
+const BossPage = lazyPage(() => import('./pages/Boss'))
+const CardsPage = lazyPage(() => import('./pages/Cards').then((m) => ({ default: m.CardsPage })))
+const CardPage = lazyPage(() => import('./pages/Cards').then((m) => ({ default: m.CardPage })))
+const Garden = lazyPage(() => import('./pages/Garden'))
+const IdiomsPage = lazyPage(() => import('./pages/Idioms').then((m) => ({ default: m.IdiomsPage })))
+const IdiomsPractice = lazyPage(() => import('./pages/Idioms').then((m) => ({ default: m.IdiomsPractice })))
+const CoursePage = lazyPage(() => import('./pages/Course').then((m) => ({ default: m.CoursePage })))
+const UnitPage = lazyPage(() => import('./pages/Course').then((m) => ({ default: m.UnitPage })))
+const LessonPage = lazyPage(() => import('./pages/Course').then((m) => ({ default: m.LessonPage })))
+const TrainersHub = lazyPage(() => import('./pages/Trainers').then((m) => ({ default: m.TrainersHub })))
+const TrainerPage = lazyPage(() => import('./pages/Trainers').then((m) => ({ default: m.TrainerPage })))
+const TrainerRun = lazyPage(() => import('./pages/Trainers').then((m) => ({ default: m.TrainerRun })))
 
 /** The main sections; one shows once its feature ships (src/features.ts). */
 const NAV: { to: string; label: string; icon: string; feature?: string }[] = [
@@ -195,6 +201,32 @@ function UpdatePrompt() {
   )
 }
 
+/** A download failed for good (after retries): say so, with a way out, instead of a page stuck on "Loading…". */
+function LoadFailureBanner() {
+  const failed = useLoadFailure()
+  const { pathname } = useLocation()
+  // another page is another try: clear it when the learner moves on (a failure there arrives after this)
+  const shownOn = useRef(pathname)
+  useEffect(() => {
+    if (pathname === shownOn.current) return
+    shownOn.current = pathname
+    clearLoadFailure()
+  }, [pathname])
+  if (!failed) return null
+  const offline = typeof navigator !== 'undefined' && !navigator.onLine
+  return (
+    <div role="alert" className="mb-4 flex items-center gap-3 rounded-xl border-2 border-red bg-paper p-3">
+      <span className="flex-1 text-sm">
+        {offline ? "You're offline, and part of this page isn't saved on your device yet." : "Part of this page didn't download. It's usually a patchy connection."} Your progress is safe.
+      </span>
+      <Button onClick={() => location.reload()}>Try again</Button>
+      <button type="button" onClick={clearLoadFailure} className="-m-2 flex h-11 w-11 shrink-0 items-center justify-center text-ink-soft hover:text-red" aria-label="Dismiss">
+        <Icon name="x" className="h-5 w-5" />
+      </button>
+    </div>
+  )
+}
+
 function BottomNav() {
   const { pathname } = useLocation()
   if (inSessionPath(pathname)) return null
@@ -269,6 +301,7 @@ export default function App() {
         <Header />
         <main id="main" tabIndex={-1} className="mx-auto max-w-3xl px-4 pb-24 pt-4 outline-none sm:pb-8">
           <PageTitle />
+          <LoadFailureBanner />
           <Pages />
         </main>
         <UpdatePrompt />
